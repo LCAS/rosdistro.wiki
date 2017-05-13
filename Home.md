@@ -4,7 +4,7 @@ The [L-CAS](https://lcas.lincoln.ac.uk/wp) build farm generates and provides Ubu
 
 It also offers Continuous integrations for software developed by [L-CAS](https://lcas.lincoln.ac.uk/wp) and affiliated projects.
 
-## Using the L-CAS repository (if you just want to use our sowtware)
+## Using the L-CAS repository (if you just want to use our software)
 These steps are for a system administrator who wants to install L-CAS' released packages:
 
 1. Enable the generic ROS repositories (here shown for "ROS Kinectic", similar for "ROS Indigo"): Accomplish all the steps under `1. Installation` http://wiki.ros.org/kinetic/Installation/Ubuntu#Installation.
