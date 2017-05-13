@@ -1,0 +1,72 @@
+# The L-CAS build farm
+
+The [L-CAS](https://lcas.lincoln.ac.uk/wp) build farm generates and provides Ubuntu packages for Ubuntu 14.04 (ROS Indigo) and Ubuntu 16.04 (ROS Kinetic), both for 64 bit architectures (`amd64`).
+
+It also offers Continuous integrations for software developed by [L-CAS](https://lcas.lincoln.ac.uk/wp) and affiliated projects.
+
+## Using the L-CAS repository (if you just want to use our sowtware)
+These steps are for a system administrator who wants to install L-CAS' released packages:
+
+1. Enable the generic ROS repositories (here shown for "ROS Kinectic", similar for "ROS Indigo"): Accomplish all the steps under `1. Installation` http://wiki.ros.org/kinetic/Installation/Ubuntu#Installation.
+1. Enable the L-CAS public repositories:
+  1. Add the L-CAS public key to verify packages: 
+
+     ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
+  1. Add the L-CAS repository: 
+
+     ```sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main```
+1. update your index: 
+
+   ```sudo apt-get update```
+
+1. install any packages you want using `sudo apt-get install <pkg-name>`
+
+
+***
+
+__DISCLAIMER: If you just want to use L-CAS software, no need to read further than this. _You are ready to go!_ The following is for people who want to develop and release L-CAS software.__
+
+***
+
+# Developing in the L-CAS environment
+
+We assume the previous steps of installing packages to have completed successfully here.
+
+## One time setup on a computer (by sys admin)
+
+In order to resolve packages that are _not_ in the official ROS repositories, but in STRANDS' own, you need to make `rosdep` aware of this. 
+
+1. Initialise the rosdep system globally: `sudo rosdep init`
+1. add L-CAS dependencies `sudo curl -o /etc/ros/rosdep/sources.list.d/50-lcas.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/50-lcas.list`
+
+## One time setup in a user's account (for a developer)
+
+The ROS index plays a vital role in any ROS system. L-CAS uses its own [ROS distro](https://github.com/lcas/rosdistro) configuration, which is the central configuration place listing _all_ packages available for a ROS distribution. Our L-CAS fork of rosdistro is regularly (daily) updated, pulling in changes from the official [ROS distro](https://github.com/ros/rosdistro), but has our own packages added.
+
+1. Tell ROS to use L-CAS' own ROS index! Put the following in ` ~/.config/rosdistro/config.yaml`:
+
+  ```
+index_url: https://raw.github.com/lcas/rosdistro/master/index.yaml
+  ```
+
+1. update your rosdep cache:`rosdep update`
+
+## Releasing to the L-CAS Build Farm (Manual)
+
+1. Make sure you have configured your system to use the L-CAS ROS index (see [above](#one-time-setup-on-your-computer-for-your-accout)).
+1. simply follow this [simple guide](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#bloom.2BAC8-Tutorials.2BAC8-PrepareUpstream.Preparing_the_Upstream_Repository) to prepare your upstream repository. Usually this involved the following steps:
+  1. `catkin_generate_changelog` to generate Debian Changelogs from `git log`
+  1. `git commit -a -m "updated Changelogs"` to commit the new logs
+  1. `catkin_prepare_release` to bump the version number and tag the source with it (with `--bump {major|minor|patch}` to choose which version part to increase)
+1. run `bloom-release` as described [here](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#Release_the_catkin_Package), usually something like this: `bloom-release mongodb_store -t kinetic -r kinetic` with `kinetic` replaced by `indigo` where needed and `mongodb_store` replaces with the name of your repository as configured in https://github.com/lcas/rosdistro
+
+## Release to the official ROS rosdistro
+
+__Disclaimer: Usually you don't do this, but the software management team will release version that are considered stable to the official repos__
+
+Same steps as above, but the `bloom-release` command needs another environment variable to be defined: 
+
+```
+ROSDISTRO_INDEX_URL=https://raw.github.com/ros/rosdistro/master/index.yaml bloom-release mongodb_store -r indigo -t indigo
+```
+  
