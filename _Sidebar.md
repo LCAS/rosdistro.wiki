@@ -1,7 +1,7 @@
 
-* ROS distro cache Indigo
+* ROS distro Indigo
   * [Repository Status](http://lcas.lincoln.ac.uk/status_page/indigo_default.html)
-  * [![Build Status](https://lcas.lincoln.ac.uk/buildfarm/buildStatus/icon?job=indigo_rosdistro-cache)](https://lcas.lincoln.ac.uk/buildfarm/job/indigo_rosdistro-cache)
-* ROS distro cache Kinetic
+  * Cache Job: [![Build Status](https://lcas.lincoln.ac.uk/buildfarm/buildStatus/icon?job=indigo_rosdistro-cache)](https://lcas.lincoln.ac.uk/buildfarm/job/indigo_rosdistro-cache)
+* ROS distro Kinetic
   * [Repository Status](http://lcas.lincoln.ac.uk/status_page/kinetic_default.html)
-  * [![Build Status](https://lcas.lincoln.ac.uk/buildfarm/buildStatus/icon?job=kinetic_rosdistro-cache)](https://lcas.lincoln.ac.uk/buildfarm/job/kinetic_rosdistro-cache)
+  * Cache Job: [![Build Status](https://lcas.lincoln.ac.uk/buildfarm/buildStatus/icon?job=kinetic_rosdistro-cache)](https://lcas.lincoln.ac.uk/buildfarm/job/kinetic_rosdistro-cache)
