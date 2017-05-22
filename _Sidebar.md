@@ -1,0 +1,2 @@
+* ROS distro cache Indigo: [![Build Status](https://lcas.lincoln.ac.uk/buildfarm/buildStatus/icon?job=indigo_rosdistro-cache)](https://lcas.lincoln.ac.uk/buildfarm/job/indigo_rosdistro-cache)
+* ROS distro cache Kinetic: [![Build Status](https://lcas.lincoln.ac.uk/buildfarm/buildStatus/icon?job=kinetic_rosdistro-cache)](https://lcas.lincoln.ac.uk/buildfarm/job/kinetic_rosdistro-cache)
