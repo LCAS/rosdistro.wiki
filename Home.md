@@ -9,12 +9,12 @@ These steps are for a system administrator who wants to install L-CAS' released 
 
 1. Enable the generic ROS repositories (here shown for "ROS Kinectic", similar for "ROS Indigo"): Accomplish all the steps under `1. Installation` http://wiki.ros.org/kinetic/Installation/Ubuntu#Installation.
 1. Enable the L-CAS public repositories:
-  1. Add the L-CAS public key to verify packages: 
+   1. Add the L-CAS public key to verify packages: 
 
-     ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
-  1. Add the L-CAS repository: 
+      ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
+   1. Add the L-CAS repository: 
 
-     ```sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main```
+      ```sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main```
 1. update your index: 
 
    ```sudo apt-get update```
