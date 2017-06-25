@@ -43,8 +43,8 @@ In order to resolve packages that are _not_ in the official ROS repositories, bu
 1. Initialise the rosdep system globally: `sudo rosdep init`
 1. overwrite with L-CAS dependencies: 
     ```
-sudo curl -o /etc/ros/rosdep/sources.list.d/20-default.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/20-default.list
-sudo curl -o /etc/ros/rosdep/sources.list.d/50-lcas.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/50-lcas.list
+    sudo curl -o /etc/ros/rosdep/sources.list.d/20-default.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/20-default.list
+    sudo curl -o /etc/ros/rosdep/sources.list.d/50-lcas.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/50-lcas.list
     ```
 
 ## One time setup in a user's account (for a developer)
@@ -53,9 +53,9 @@ The ROS index plays a vital role in any ROS system. L-CAS uses its own [ROS dist
 
 1. Tell ROS to use L-CAS' own ROS index! Put the following in ` ~/.config/rosdistro/config.yaml`:
 
-  ```
-index_url: https://raw.github.com/lcas/rosdistro/master/index.yaml
-  ```
+    ```
+    index_url: https://raw.github.com/lcas/rosdistro/master/index.yaml
+    ```
 
 1. update your rosdep cache:`rosdep update`
 
