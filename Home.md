@@ -41,7 +41,11 @@ We assume the previous steps of installing packages to have completed successful
 In order to resolve packages that are _not_ in the official ROS repositories, but in STRANDS' own, you need to make `rosdep` aware of this. 
 
 1. Initialise the rosdep system globally: `sudo rosdep init`
-1. add L-CAS dependencies `sudo curl -o /etc/ros/rosdep/sources.list.d/50-lcas.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/50-lcas.list`
+1. overwrite with L-CAS dependencies: 
+    ```
+sudo curl -o /etc/ros/rosdep/sources.list.d/20-default.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/20-default.list
+sudo curl -o /etc/ros/rosdep/sources.list.d/50-lcas.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/50-lcas.list
+    ```
 
 ## One time setup in a user's account (for a developer)
 
