@@ -25,6 +25,13 @@ These steps are for a system administrator who wants to install L-CAS' released 
     * `sudo apt-get install ros-indigo-strands-desktop` for the Simulation distribution of STRANDS
     * check *our* released packages at http://lcas.lincoln.ac.uk/status_page/indigo_default.html or http://lcas.lincoln.ac.uk/status_page/kinetic_default.html for a full list
 
+Some packages are *not* released publicly, but sit in their own restricted repository. That repository can be added *in addition* to the one above with:
+
+```sudo apt-add-repository http://restricted:PASSWORD@lcas.lincoln.ac.uk/ubuntu/restricted```
+
+Obviously, `PASSWORD` will not be published here, request it from marc@hanheide.net if you believe you should have it. Also, please not you need to have `apt-transport-https` installed beforehand, e.g. by `sudo apt-get install apt-transport-https`.
+
+
 
 ***
 
