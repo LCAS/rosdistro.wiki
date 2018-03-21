@@ -13,7 +13,7 @@ _Dependency Graph (download as [PDF](repos.pdf))_
 See the [documentation](https://github.com/LCAS/rosdistro/wiki#using-the-l-cas-repository-if-you-just-want-to-use-our-software) to enable the Ubuntu repositories to be ready to install binary releases. To install all packages documented here, simply run 
 
 ```
-sudo apt install rasberry strands_morse strands_qsr_lib thin_navigation scitos_apps iliad_distribution velodyne frongoweb iliad_human_perception_launch uol_cmp3641m spqrel_navigation strands_apps strands_hri strands_morse strands_navigation strands_perception_people strands_ui
+sudo apt install ros-kinetic-rasberry ros-kinetic-strands-morse ros-kinetic-strands-qsr-lib ros-kinetic-thin-navigation ros-kinetic-scitos-apps ros-kinetic-iliad-distribution ros-kinetic-velodyne ros-kinetic-frongoweb ros-kinetic-iliad-human-perception-launch ros-kinetic-uol-cmp3641m ros-kinetic-spqrel-navigation ros-kinetic-strands-apps ros-kinetic-strands-hri ros-kinetic-strands-morse ros-kinetic-strands-navigation ros-kinetic-strands-perception-people ros-kinetic-strands-ui
 ```
 
 after having enabled the repositories.
