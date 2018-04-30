@@ -64,7 +64,7 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     version: kinetic-devel
 - git:
     local-name: rasberry
-    uri: https://github.com/lcas/rasberry.git
+    uri: https://github.com/LCAS/RASberry.git
     version: master
 - git:
     local-name: acado
@@ -349,8 +349,8 @@ __included packages:__
 | [strands_morse](apt://ros-kinetic-strands-morse) | Marc Hanheide, Lars Kunze, Chris Burbridge | Lars Kunze, Chris Burbridge | BSD | [`topic_republisher`](#strands_apps) , [`openni_wrapper`](#) , [`scitos_description`](#scitos_common) , [`scitos_msgs`](#scitos_common) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`sensor_msgs`](#) , [`std_msgs`](#) , [`rospy`](#) , [`scitos_ptu`](#scitos_apps) , [`tf`](#) , [`cv_bridge`](#) , [`strands_movebase`](#strands_movebase) , [`pcl_ros`](#)  |
 ---
 
-# [rasberry](https://github.com/lcas/rasberry.git)
-Source Code: https://github.com/lcas/rasberry.git (branch: master)
+# [rasberry](https://github.com/LCAS/RASberry.git)
+Source Code: https://github.com/LCAS/RASberry.git (branch: master)
 
 
 __`rosinstall` definition:__
@@ -358,7 +358,7 @@ __`rosinstall` definition:__
 ```
 - git:
     local-name: rasberry
-    uri: https://github.com/lcas/rasberry.git
+    uri: https://github.com/LCAS/RASberry.git
     version: master
 ```
 
