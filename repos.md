@@ -1,8 +1,10 @@
 This is an overview of repositories and packages that form part of the distribution. Included are all repositories and packages that are hosted under one of the following organisations:
+* [palmieri](https://gitsvn-nt.oru.se/palmieri)
 * [lcas](https://github.com/lcas)
 * [iliad](https://gitsvn-nt.oru.se/iliad)
 * [strands-project](https://github.com/strands-project)
 * [orebrouniversity](https://github.com/OrebroUniversity)
+* [iliad-project](https://github.com/iliad-project)
 * [federicopecora](https://github.com/FedericoPecora)
 * [marc-hanheide](https://gitsvn-nt.oru.se/marc-hanheide)
 
@@ -49,6 +51,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git
     version: master
 - git:
+    local-name: steering_functions
+    uri: https://github.com/iliad-project/steering_functions.git
+    version: iliad
+- git:
     local-name: strands_ui
     uri: https://github.com/strands-project/strands_ui.git
     version: hydro-devel
@@ -57,6 +63,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/LCAS/teaching.git
     version: kinetic
 - git:
+    local-name: iliad_smp
+    uri: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git
+    version: master
+- git:
     local-name: people_detection
     uri: https://github.com/lcas/people_detection.git
     version: kinetic-devel
@@ -64,6 +74,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     local-name: coordination_oru_ros
     uri: https://github.com/FedericoPecora/coordination_oru_ros.git
     version: master
+- git:
+    local-name: strands_hri
+    uri: https://github.com/strands-project/strands_hri.git
+    version: kinetic-devel
 - git:
     local-name: strands_movebase
     uri: https://github.com/strands-project/strands_movebase.git
@@ -93,10 +107,6 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/strands-project/strands_executive.git
     version: indigo-devel
 - git:
-    local-name: strands_perception_people
-    uri: https://github.com/strands-project/strands_perception_people.git
-    version: kinetic-devel
-- git:
     local-name: genjava
     uri: https://github.com/LCAS/genjava.git
     version: kinetic
@@ -121,8 +131,8 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/strands-project/twitter_bootstrap.git
     version: master
 - git:
-    local-name: strands_hri
-    uri: https://github.com/strands-project/strands_hri.git
+    local-name: strands_perception_people
+    uri: https://github.com/strands-project/strands_perception_people.git
     version: kinetic-devel
 - git:
     local-name: oru_navigation
@@ -274,6 +284,26 @@ __included packages:__
 | [iliad_executive](apt://ros-kinetic-iliad-executive) | marc |  | TODO | [`task_executor`](#strands_executive) , [`catkin`](#) , [`rospy`](#) , [`scheduler`](#strands_executive) , [`mdp_plan_exec`](#strands_executive)  |
 ---
 
+# [steering_functions](https://github.com/iliad-project/steering_functions.git)
+Source Code: https://github.com/iliad-project/steering_functions.git (branch: iliad)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: steering_functions
+    uri: https://github.com/iliad-project/steering_functions.git
+    version: iliad
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [steering_functions](apt://ros-kinetic-steering-functions) | Marc Hanheide | Holger Banzhaf | Apache-2.0 | [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`costmap_2d`](#) , [`roslib`](#) , [`cmake_modules`](#) , [`geometry_msgs`](#) , [`visualization_msgs`](#) , [`tf`](#)  |
+---
+
 # [strands_ui](https://github.com/strands-project/strands_ui.git)
 Source Code: https://github.com/strands-project/strands_ui.git (branch: hydro-devel)
 
@@ -322,6 +352,26 @@ __included packages:__
 | [uol_turtlebot_simulator](apt://ros-kinetic-uol-turtlebot-simulator) | Christian Dondrup | Christian Dondrup | TODO | [`turtlebot_simulator`](#turtlebot_simulator) , [`turtlebot_apps`](#turtlebot_apps) , [`turtlebot_rviz_launchers`](#) , [`catkin`](#) , [`kobuki_gazebo_plugins`](#)  |
 ---
 
+# [iliad_smp](https://gitsvn-nt.oru.se/palmieri/iliad_smp.git)
+Source Code: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git (branch: master)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: iliad_smp
+    uri: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git
+    version: master
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [iliad_smp_global_planner](apt://ros-kinetic-iliad-smp-global-planner) | Luigi.Palmieri |  | Proprietary | [`catkin`](#) , [`costmap_2d`](#) , [`orunav_msgs`](#oru_navigation) , [`std_msgs`](#) , [`orunav_geometry`](#oru_navigation) , [`nav_core`](#) , [`orunav_rviz`](#oru_navigation) , [`ompl`](#) , [`steering_functions`](#steering_functions) , [`nav_msgs`](#) , [`roscpp`](#) , [`orunav_conversions`](#oru_navigation) , [`pluginlib`](#) , [`orunav_generic`](#oru_navigation) , [`geometry_msgs`](#) , [`visualization_msgs`](#) , [`tf`](#) , [`jsk_recognition_msgs`](#) , [`base_local_planner`](#)  |
+---
+
 # [people_detection](https://github.com/lcas/people_detection.git)
 Source Code: https://github.com/lcas/people_detection.git (branch: kinetic-devel)
 
@@ -363,6 +413,37 @@ __included packages:__
 | ------- | ---------- | ------- | ------- | ---------- |
 | [coordination_oru_msgs](apt://ros-kinetic-coordination-oru-msgs) | Marc Hanheide |  | TODO | [`genjava`](#genjava) , [`orunav_msgs`](#oru_navigation) , [`catkin`](#) , [`roslib`](#) , [`rosjava_build_tools`](#)  |
 | [coordination_oru_ros](apt://ros-kinetic-coordination-oru-ros) | Federico Pecora |  | GPLv3 | [`roslib`](#) , [`catkin`](#) , [`rosjava_messages`](#) , [`genjava`](#genjava) , [`message_runtime`](#) , [`rosjava_build_tools`](#) , [`coordination_oru_msgs`](#coordination_oru_ros) , [`message_generation`](#)  |
+---
+
+# [strands_hri](https://github.com/strands-project/strands_hri.git)
+Source Code: https://github.com/strands-project/strands_hri.git (branch: kinetic-devel)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: strands_hri
+    uri: https://github.com/strands-project/strands_hri.git
+    version: kinetic-devel
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [hrsi_launch](apt://ros-kinetic-hrsi-launch) | Christian Dondrup | Christian Dondrup | MIT | [`hrsi_state_prediction`](#strands_hri) , [`catkin`](#) , [`hrsi_representation`](#strands_hri) , [`qsr_lib`](#strands_qsr_lib) , [`qsr_prob_rep`](#strands_qsr_lib) , [`hrsi_velocity_costmaps`](#strands_hri)  |
+| [strands_interaction_behaviours](apt://ros-kinetic-strands-interaction-behaviours) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`std_srvs`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`roscpp`](#) , [`flir_pantilt_d46`](#scitos_drivers) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`actionlib_msgs`](#) , [`strands_gazing`](#strands_hri) , [`mary_tts`](#strands_ui)  |
+| [strands_human_following](apt://ros-kinetic-strands-human-following) | Ferdian Jovan | Ferdian Jovan | MIT | [`smach_ros`](#) , [`catkin`](#) , [`std_msgs`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`sensor_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`smach`](#) , [`nav_goals_generator`](#strands_navigation) , [`rospy`](#) , [`scitos_ptu`](#scitos_apps) , [`tf`](#) , [`geometry_msgs`](#) , [`actionlib_msgs`](#)  |
+| [strands_hri](apt://ros-kinetic-strands-hri) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`strands_interaction_behaviours`](#strands_hri) , [`strands_human_following`](#strands_hri) , [`strands_simple_follow_me`](#strands_hri) , [`strands_hri_launch`](#strands_hri) , [`strands_visualise_speech`](#strands_hri) , [`strands_human_aware_navigation`](#strands_hri) , [`strands_gazing`](#strands_hri)  |
+| [strands_simple_follow_me](apt://ros-kinetic-strands-simple-follow-me) | Christian Dondrup | Christian Dondrup | MIT | [`tf`](#) , [`catkin`](#) , [`roscpp`](#) , [`move_base_msgs`](#) , [`geometry_msgs`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people)  |
+| [hrsi_state_prediction](apt://ros-kinetic-hrsi-state-prediction) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`hrsi_representation`](#strands_hri) , [`message_generation`](#) , [`rospy`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`qsr_prob_rep`](#strands_qsr_lib)  |
+| [strands_hri_launch](apt://ros-kinetic-strands-hri-launch) | Christian Dondrup | Christian Dondrup | MIT | [`pose_extractor`](#strands_apps) , [`catkin`](#) , [`strands_human_aware_navigation`](#strands_hri) , [`strands_gazing`](#strands_hri)  |
+| [hrsi_representation](apt://ros-kinetic-hrsi-representation) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`roslib`](#) , [`catkin`](#) , [`qsr_lib`](#strands_qsr_lib) , [`std_msgs`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`sensor_msgs`](#) , [`rostest`](#) , [`geometry_msgs`](#) , [`rosunit`](#) , [`rospy`](#)  |
+| [hrsi_velocity_costmaps](apt://ros-kinetic-hrsi-velocity-costmaps) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`catkin`](#) , [`message_filters`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`hrsi_state_prediction`](#strands_hri) , [`rospy`](#) , [`hrsi_representation`](#strands_hri) , [`geometry_msgs`](#)  |
+| [strands_visualise_speech](apt://ros-kinetic-strands-visualise-speech) | Christian Dondrup | Christian Dondrup | LGPL | [`catkin`](#) , [`roscpp`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`rospy`](#) , [`message_generation`](#) , [`actionlib_msgs`](#) , [`mary_tts`](#strands_ui)  |
+| [strands_human_aware_navigation](apt://ros-kinetic-strands-human-aware-navigation) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`dwa_local_planner`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`geometry_msgs`](#) , [`move_base_msgs`](#) , [`rospy`](#) , [`actionlib_msgs`](#) , [`strands_gazing`](#strands_hri)  |
+| [strands_gazing](apt://ros-kinetic-strands-gazing) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`actionlib_msgs`](#)  |
 ---
 
 # [strands_movebase](https://github.com/strands-project/strands_movebase.git)
@@ -526,39 +607,6 @@ __included packages:__
 | [mdp_plan_exec](apt://ros-kinetic-mdp-plan-exec) | Bruno Lacerda |  | MIT | [`catkin`](#) , [`actionlib`](#) , [`strands_executive_msgs`](#strands_executive) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`topological_navigation`](#strands_navigation) , [`rospy`](#) , [`door_pass`](#strands_apps) , [`prism_strands`](#strands_executive) , [`actionlib_msgs`](#)  |
 ---
 
-# [strands_perception_people](https://github.com/strands-project/strands_perception_people.git)
-Source Code: https://github.com/strands-project/strands_perception_people.git (branch: kinetic-devel)
-
-
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_perception_people
-    uri: https://github.com/strands-project/strands_perception_people.git
-    version: kinetic-devel
-```
-
-__included packages:__
-
-| package | maintainer | authors | licence | depends on |
-| ------- | ---------- | ------- | ------- | ---------- |
-| [vision_people_logging](apt://ros-kinetic-vision-people-logging) | Lucas Beyer | Lucas Beyer | MIT | [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`message_filters`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`upper_body_detector`](#strands_perception_people)  |
-| [human_trajectory](apt://ros-kinetic-human-trajectory) | Ferdian Jovan | Ferdian Jovan | MIT | [`bayes_people_tracker`](#strands_perception_people) , [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`message_filters`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`topological_logging_manager`](#strands_navigation) , [`geometry_msgs`](#) , [`tf`](#) , [`rospy`](#) , [`message_generation`](#)  |
-| [visual_odometry](apt://ros-kinetic-visual-odometry) | Marc Hanheide | Christian Dondrup, Dennis Mitzel | GPL-3 | [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`cmake_modules`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`cv_bridge`](#)  |
-| [odometry_to_motion_matrix](apt://ros-kinetic-odometry-to-motion-matrix) | Marc Hanheide | Christian Dondrup | MIT | [`nav_msgs`](#) , [`visual_odometry`](#strands_perception_people) , [`catkin`](#) , [`roscpp`](#) , [`eigen_conversions`](#) , [`cmake_modules`](#) , [`tf`](#) , [`tf_conversions`](#)  |
-| [bayes_people_tracker](apt://ros-kinetic-bayes-people-tracker) | Marc Hanheide | Christian Dondrup | MIT | [`bayes_tracking`](#bayes_tracking) , [`catkin`](#) , [`roscpp`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`people_msgs`](#people_detection) , [`visualization_msgs`](#) , [`message_generation`](#) , [`rosbag_migration_rule`](#)  |
-| [perception_people_launch](apt://ros-kinetic-perception-people-launch) | Marc Hanheide | Christian Dondrup, Dennis Mitzel | MIT | [`map_laser`](#) , [`catkin`](#) , [`odometry_to_motion_matrix`](#strands_perception_people) , [`bayes_people_tracker`](#strands_perception_people) , [`leg_detector`](#people_detection) , [`people_tracker_filter`](#strands_perception_people) , [`detector_msg_to_pose_array`](#strands_perception_people) , [`people_msgs`](#people_detection) , [`ground_plane_estimation`](#strands_perception_people) , [`laser_filters`](#) , [`mdl_people_tracker`](#strands_perception_people) , [`bayes_people_tracker_logging`](#strands_perception_people) , [`upper_body_detector`](#strands_perception_people)  |
-| [people_tracker_filter](apt://ros-kinetic-people-tracker-filter) | Marc Hanheide | Christian Dondrup | MIT | [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`std_msgs`](#) , [`geometry_msgs`](#) , [`people_msgs`](#people_detection) , [`visualization_msgs`](#) , [`tf`](#)  |
-| [detector_msg_to_pose_array](apt://ros-kinetic-detector-msg-to-pose-array) | Marc Hanheide | Christian Dondrup | MIT | [`genpy`](#) , [`catkin`](#) , [`rostopic`](#) , [`rospy`](#) , [`roslib`](#) , [`geometry_msgs`](#)  |
-| [people_tracker_emulator](apt://ros-kinetic-people-tracker-emulator) | Marc Hanheide | Christian Dondrup | MIT | [`catkin`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`std_msgs`](#) , [`rospy`](#) , [`people_msgs`](#people_detection) , [`visualization_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#)  |
-| [ground_plane_estimation](apt://ros-kinetic-ground-plane-estimation) | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD | [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`tf`](#) , [`message_generation`](#) , [`cv_bridge`](#)  |
-| [mdl_people_tracker](apt://ros-kinetic-mdl-people-tracker) | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD | [`visual_odometry`](#strands_perception_people) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`ground_plane_estimation`](#strands_perception_people) , [`message_generation`](#) , [`cv_bridge`](#) , [`visualization_msgs`](#) , [`upper_body_detector`](#strands_perception_people)  |
-| [bayes_people_tracker_logging](apt://ros-kinetic-bayes-people-tracker-logging) | Marc Hanheide | Christian Dondrup | MIT | [`bayes_people_tracker`](#strands_perception_people) , [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`message_filters`](#) , [`message_runtime`](#) , [`tf`](#) , [`rospy`](#) , [`message_generation`](#) , [`geometry_msgs`](#) , [`mdl_people_tracker`](#strands_perception_people) , [`upper_body_detector`](#strands_perception_people)  |
-| [strands_perception_people](apt://ros-kinetic-strands-perception-people) | Marc Hanheide | Christian Dondrup | MIT | [`vision_people_logging`](#strands_perception_people) , [`catkin`](#) , [`human_trajectory`](#strands_perception_people) , [`visual_odometry`](#strands_perception_people) , [`odometry_to_motion_matrix`](#strands_perception_people) , [`bayes_people_tracker`](#strands_perception_people) , [`perception_people_launch`](#strands_perception_people) , [`people_tracker_filter`](#strands_perception_people) , [`people_tracker_emulator`](#strands_perception_people) , [`ground_plane_estimation`](#strands_perception_people) , [`mdl_people_tracker`](#strands_perception_people) , [`bayes_people_tracker_logging`](#strands_perception_people) , [`upper_body_detector`](#strands_perception_people)  |
-| [upper_body_detector](apt://ros-kinetic-upper-body-detector) | Marc Hanheide | Christian Dondrup, Dennis Mitzel | BSD | [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`geometry_msgs`](#) , [`ground_plane_estimation`](#strands_perception_people) , [`message_generation`](#) , [`cv_bridge`](#) , [`visualization_msgs`](#)  |
----
-
 # [genjava](https://github.com/LCAS/genjava.git)
 Source Code: https://github.com/LCAS/genjava.git (branch: kinetic)
 
@@ -596,7 +644,10 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [iliad_distribution](apt://ros-kinetic-iliad-distribution) | Marc Hanheide |  | MIT | [`kmo_cpi_interface`](#kmo_interfaces) , [`frongo`](#fremen) , [`catkin`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking) , [`velodyne`](#velodyne) , [`iliad_executive`](#iliad_execution) , [`frongoweb`](#fremen) , [`hrsi_velocity_costmaps`](#strands_hri) , [`iliad_topological`](#iliad_execution) , [`navigation_oru`](#oru_navigation) , [`kmo_fork_control`](#kmo_interfaces) , [`hrsi_launch`](#strands_hri) , [`kmo_navserver`](#kmo_interfaces) , [`coordination_oru_ros`](#coordination_oru_ros)  |
+| [iliad_launch_manipulation](apt://ros-kinetic-iliad-launch-manipulation) | Marc Hanheide |  | TODO | [`catkin`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking)  |
+| [iliad_distribution](apt://ros-kinetic-iliad-distribution) | Marc Hanheide |  | MIT | [`frongo`](#fremen) , [`catkin`](#) , [`iliad_executive`](#iliad_execution) , [`frongoweb`](#fremen) , [`iliad_launch_system`](#iliad_distribution) , [`iliad_topological`](#iliad_execution) , [`iliad_launch_navigation`](#iliad_distribution) , [`hrsi_launch`](#strands_hri) , [`iliad_launch_manipulation`](#iliad_distribution) , [`hrsi_velocity_costmaps`](#strands_hri)  |
+| [iliad_launch_navigation](apt://ros-kinetic-iliad-launch-navigation) | Marc Hanheide |  | TODO | [`kmo_cpi_interface`](#kmo_interfaces) , [`catkin`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking) , [`velodyne`](#velodyne) , [`iliad_human_perception_launch`](#iliad_human_perception) , [`iliad_smp_global_planner`](#iliad_smp) , [`iliad_topological`](#iliad_execution) , [`coordination_oru_ros`](#coordination_oru_ros) , [`kmo_fork_control`](#kmo_interfaces) , [`kmo_navserver`](#kmo_interfaces) , [`navigation_oru`](#oru_navigation)  |
+| [iliad_launch_system](apt://ros-kinetic-iliad-launch-system) | Marc Hanheide |  | TODO | [`iliad_launch_manipulation`](#iliad_distribution) , [`iliad_launch_navigation`](#iliad_distribution) , [`catkin`](#)  |
 ---
 
 # [spencer_people_tracking](https://github.com/lcas/spencer_people_tracking.git)
@@ -729,16 +780,16 @@ __included packages:__
 | [twitter_bootstrap](apt://ros-kinetic-twitter-bootstrap) | Nick Hawes |  | MIT | [`catkin`](#)  |
 ---
 
-# [strands_hri](https://github.com/strands-project/strands_hri.git)
-Source Code: https://github.com/strands-project/strands_hri.git (branch: kinetic-devel)
+# [strands_perception_people](https://github.com/strands-project/strands_perception_people.git)
+Source Code: https://github.com/strands-project/strands_perception_people.git (branch: kinetic-devel)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: strands_hri
-    uri: https://github.com/strands-project/strands_hri.git
+    local-name: strands_perception_people
+    uri: https://github.com/strands-project/strands_perception_people.git
     version: kinetic-devel
 ```
 
@@ -746,18 +797,20 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [hrsi_velocity_costmaps](apt://ros-kinetic-hrsi-velocity-costmaps) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`catkin`](#) , [`message_filters`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`hrsi_state_prediction`](#strands_hri) , [`rospy`](#) , [`hrsi_representation`](#strands_hri) , [`geometry_msgs`](#)  |
-| [strands_interaction_behaviours](apt://ros-kinetic-strands-interaction-behaviours) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`std_srvs`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`roscpp`](#) , [`flir_pantilt_d46`](#scitos_drivers) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`actionlib_msgs`](#) , [`strands_gazing`](#strands_hri) , [`mary_tts`](#strands_ui)  |
-| [strands_human_following](apt://ros-kinetic-strands-human-following) | Ferdian Jovan | Ferdian Jovan | MIT | [`smach_ros`](#) , [`catkin`](#) , [`std_msgs`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`sensor_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`smach`](#) , [`nav_goals_generator`](#strands_navigation) , [`rospy`](#) , [`scitos_ptu`](#scitos_apps) , [`tf`](#) , [`geometry_msgs`](#) , [`actionlib_msgs`](#)  |
-| [strands_hri](apt://ros-kinetic-strands-hri) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`strands_interaction_behaviours`](#strands_hri) , [`strands_human_following`](#strands_hri) , [`strands_simple_follow_me`](#strands_hri) , [`strands_hri_launch`](#strands_hri) , [`strands_visualise_speech`](#strands_hri) , [`strands_human_aware_navigation`](#strands_hri) , [`strands_gazing`](#strands_hri)  |
-| [strands_simple_follow_me](apt://ros-kinetic-strands-simple-follow-me) | Christian Dondrup | Christian Dondrup | MIT | [`tf`](#) , [`catkin`](#) , [`roscpp`](#) , [`move_base_msgs`](#) , [`geometry_msgs`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people)  |
-| [hrsi_state_prediction](apt://ros-kinetic-hrsi-state-prediction) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`hrsi_representation`](#strands_hri) , [`message_generation`](#) , [`rospy`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`qsr_prob_rep`](#strands_qsr_lib)  |
-| [strands_hri_launch](apt://ros-kinetic-strands-hri-launch) | Christian Dondrup | Christian Dondrup | MIT | [`pose_extractor`](#strands_apps) , [`catkin`](#) , [`strands_human_aware_navigation`](#strands_hri) , [`strands_gazing`](#strands_hri)  |
-| [hrsi_representation](apt://ros-kinetic-hrsi-representation) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`roslib`](#) , [`catkin`](#) , [`qsr_lib`](#strands_qsr_lib) , [`std_msgs`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`sensor_msgs`](#) , [`rostest`](#) , [`geometry_msgs`](#) , [`rosunit`](#) , [`rospy`](#)  |
-| [hrsi_launch](apt://ros-kinetic-hrsi-launch) | Christian Dondrup | Christian Dondrup | MIT | [`hrsi_state_prediction`](#strands_hri) , [`catkin`](#) , [`hrsi_representation`](#strands_hri) , [`qsr_lib`](#strands_qsr_lib) , [`qsr_prob_rep`](#strands_qsr_lib) , [`hrsi_velocity_costmaps`](#strands_hri)  |
-| [strands_visualise_speech](apt://ros-kinetic-strands-visualise-speech) | Christian Dondrup | Christian Dondrup | LGPL | [`catkin`](#) , [`roscpp`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`rospy`](#) , [`message_generation`](#) , [`actionlib_msgs`](#) , [`mary_tts`](#strands_ui)  |
-| [strands_human_aware_navigation](apt://ros-kinetic-strands-human-aware-navigation) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`dwa_local_planner`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`geometry_msgs`](#) , [`move_base_msgs`](#) , [`rospy`](#) , [`actionlib_msgs`](#) , [`strands_gazing`](#strands_hri)  |
-| [strands_gazing](apt://ros-kinetic-strands-gazing) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`actionlib_msgs`](#)  |
+| [vision_people_logging](apt://ros-kinetic-vision-people-logging) | Lucas Beyer | Lucas Beyer | MIT | [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`message_filters`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`upper_body_detector`](#strands_perception_people)  |
+| [human_trajectory](apt://ros-kinetic-human-trajectory) | Ferdian Jovan | Ferdian Jovan | MIT | [`bayes_people_tracker`](#strands_perception_people) , [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`message_filters`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`topological_logging_manager`](#strands_navigation) , [`geometry_msgs`](#) , [`tf`](#) , [`rospy`](#) , [`message_generation`](#)  |
+| [visual_odometry](apt://ros-kinetic-visual-odometry) | Marc Hanheide | Christian Dondrup, Dennis Mitzel | GPL-3 | [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`cmake_modules`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`cv_bridge`](#)  |
+| [odometry_to_motion_matrix](apt://ros-kinetic-odometry-to-motion-matrix) | Marc Hanheide | Christian Dondrup | MIT | [`nav_msgs`](#) , [`visual_odometry`](#strands_perception_people) , [`catkin`](#) , [`roscpp`](#) , [`eigen_conversions`](#) , [`cmake_modules`](#) , [`tf`](#) , [`tf_conversions`](#)  |
+| [bayes_people_tracker](apt://ros-kinetic-bayes-people-tracker) | Marc Hanheide | Christian Dondrup | MIT | [`bayes_tracking`](#bayes_tracking) , [`catkin`](#) , [`roscpp`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`people_msgs`](#people_detection) , [`visualization_msgs`](#) , [`message_generation`](#) , [`rosbag_migration_rule`](#)  |
+| [perception_people_launch](apt://ros-kinetic-perception-people-launch) | Marc Hanheide | Christian Dondrup, Dennis Mitzel | MIT | [`map_laser`](#) , [`catkin`](#) , [`odometry_to_motion_matrix`](#strands_perception_people) , [`bayes_people_tracker`](#strands_perception_people) , [`leg_detector`](#people_detection) , [`people_tracker_filter`](#strands_perception_people) , [`detector_msg_to_pose_array`](#strands_perception_people) , [`people_msgs`](#people_detection) , [`ground_plane_estimation`](#strands_perception_people) , [`laser_filters`](#) , [`mdl_people_tracker`](#strands_perception_people) , [`bayes_people_tracker_logging`](#strands_perception_people) , [`upper_body_detector`](#strands_perception_people)  |
+| [people_tracker_filter](apt://ros-kinetic-people-tracker-filter) | Marc Hanheide | Christian Dondrup | MIT | [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`std_msgs`](#) , [`geometry_msgs`](#) , [`people_msgs`](#people_detection) , [`visualization_msgs`](#) , [`tf`](#)  |
+| [detector_msg_to_pose_array](apt://ros-kinetic-detector-msg-to-pose-array) | Marc Hanheide | Christian Dondrup | MIT | [`genpy`](#) , [`catkin`](#) , [`rostopic`](#) , [`rospy`](#) , [`roslib`](#) , [`geometry_msgs`](#)  |
+| [people_tracker_emulator](apt://ros-kinetic-people-tracker-emulator) | Marc Hanheide | Christian Dondrup | MIT | [`catkin`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`std_msgs`](#) , [`rospy`](#) , [`people_msgs`](#people_detection) , [`visualization_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#)  |
+| [ground_plane_estimation](apt://ros-kinetic-ground-plane-estimation) | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD | [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`tf`](#) , [`message_generation`](#) , [`cv_bridge`](#)  |
+| [mdl_people_tracker](apt://ros-kinetic-mdl-people-tracker) | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD | [`visual_odometry`](#strands_perception_people) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`ground_plane_estimation`](#strands_perception_people) , [`message_generation`](#) , [`cv_bridge`](#) , [`visualization_msgs`](#) , [`upper_body_detector`](#strands_perception_people)  |
+| [bayes_people_tracker_logging](apt://ros-kinetic-bayes-people-tracker-logging) | Marc Hanheide | Christian Dondrup | MIT | [`bayes_people_tracker`](#strands_perception_people) , [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`message_filters`](#) , [`message_runtime`](#) , [`tf`](#) , [`rospy`](#) , [`message_generation`](#) , [`geometry_msgs`](#) , [`mdl_people_tracker`](#strands_perception_people) , [`upper_body_detector`](#strands_perception_people)  |
+| [strands_perception_people](apt://ros-kinetic-strands-perception-people) | Marc Hanheide | Christian Dondrup | MIT | [`vision_people_logging`](#strands_perception_people) , [`catkin`](#) , [`human_trajectory`](#strands_perception_people) , [`visual_odometry`](#strands_perception_people) , [`odometry_to_motion_matrix`](#strands_perception_people) , [`bayes_people_tracker`](#strands_perception_people) , [`perception_people_launch`](#strands_perception_people) , [`people_tracker_filter`](#strands_perception_people) , [`people_tracker_emulator`](#strands_perception_people) , [`ground_plane_estimation`](#strands_perception_people) , [`mdl_people_tracker`](#strands_perception_people) , [`bayes_people_tracker_logging`](#strands_perception_people) , [`upper_body_detector`](#strands_perception_people)  |
+| [upper_body_detector](apt://ros-kinetic-upper-body-detector) | Marc Hanheide | Christian Dondrup, Dennis Mitzel | BSD | [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`geometry_msgs`](#) , [`ground_plane_estimation`](#strands_perception_people) , [`message_generation`](#) , [`cv_bridge`](#) , [`visualization_msgs`](#)  |
 ---
 
 # [oru_navigation](https://github.com/OrebroUniversity/navigation_oru-release.git)
