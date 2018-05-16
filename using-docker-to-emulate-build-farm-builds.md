@@ -2,7 +2,7 @@ This page describes the few steps to compile some software in a clean environmen
 
 1. [Install Docker-CE](https://docs.docker.com/install/linux/docker-ce/ubuntu/). (_Docker provides a way to run applications securely isolated in a container. Effectively a very efficient virtualisation_)
     * add your local user to the `docker` group so you have access
-1. After docker is installed, you can simply run `docker run --rm -it lcasuol/lcas-docker:xenial-base /bin/bash`. This gives you a basic virtual machine with ROS and L-CAS repositories enabled (effectively with all installation steps described in "[Using L-CAS repository](https://github.com/lcas/rosdistro/wiki)" carried out. This command will download the image and then start a container. (_Note: if you leave this container, it will be removed and all resources are purged, that's what `--rm` does for you_)
+1. After docker is installed, you can simply run `docker run --rm -it lcasuol/lcas-docker:xenial-base /bin/bash`. This gives you a basic virtual container with ROS and L-CAS repositories enabled (effectively with all installation steps described in "[Using L-CAS repository](https://github.com/lcas/rosdistro/wiki)" carried out. This command will download the image and then start a container. (_Note: if you leave this container, it will be removed and all resources are purged, that's what `--rm` does for you_)
 1. In the docker container do the following steps:
     1. `apt update && apt upgrade` (just making sure we have the latest version of everything)
     1. `rosdep update` (making sure you have the latest rosdep)
