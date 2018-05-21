@@ -481,9 +481,10 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [rasberry_gazebo](apt://ros-kinetic-rasberry-gazebo) | marc |  | TODO | [`catkin`](#) , [`gazebo_plugins`](#) , [`rospy`](#) , [`std_msgs`](#) , [`geometry_msgs`](#) , [`gazebo_ros`](#)  |
-| [rasberry_des](apt://ros-kinetic-rasberry-des) | gpdas |  | TODO | [`topological_navigation`](#strands_navigation) , [`catkin`](#) , [`gazebo_plugins`](#) , [`rospy`](#) , [`std_msgs`](#) , [`geometry_msgs`](#) , [`gazebo_ros`](#)  |
-| [rasberry](apt://ros-kinetic-rasberry) | Marc Hanheide |  | TODO | [`rasberry_gazebo`](#rasberry) , [`rasberry_des`](#rasberry) , [`catkin`](#)  |
+| [rasberry_gazebo](apt://ros-kinetic-rasberry-gazebo) | Marc Hanheide |  | MIT | [`catkin`](#) , [`std_msgs`](#) , [`rospy`](#) , [`gazebo_plugins`](#) , [`thorvald_gazebo_plugins`](#thorvald) , [`geometry_msgs`](#) , [`thorvald_model`](#thorvald) , [`gazebo_ros`](#)  |
+| [rasberry_navigation](apt://ros-kinetic-rasberry-navigation) | marc |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`std_msgs`](#) , [`rospy`](#)  |
+| [rasberry_des](apt://ros-kinetic-rasberry-des) | gpdas |  | TODO | [`topological_navigation`](#strands_navigation) , [`catkin`](#) , [`rospy`](#) , [`strands_navigation_msgs`](#strands_navigation)  |
+| [rasberry](apt://ros-kinetic-rasberry) | Marc Hanheide |  | TODO | [`rasberry_gazebo`](#rasberry) , [`rasberry_navigation`](#rasberry) , [`rasberry_des`](#rasberry) , [`thorvald_model`](#thorvald) , [`catkin`](#)  |
 ---
 
 # [acado](https://github.com/LCAS/acado.git)
