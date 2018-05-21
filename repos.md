@@ -15,7 +15,7 @@ _Dependency Graph (download as [PDF](repos.pdf))_
 See the [documentation](https://github.com/LCAS/rosdistro/wiki#using-the-l-cas-repository-if-you-just-want-to-use-our-software) to enable the Ubuntu repositories to be ready to install binary releases. To install all packages documented here, simply run 
 
 ```
-sudo apt install ros-kinetic-rasberry ros-kinetic-thorvald-bringup ros-kinetic-iliad-distribution ros-kinetic-velodyne ros-kinetic-frongoweb ros-kinetic-uol-cmp3641m ros-kinetic-spqrel-navigation ros-kinetic-strands-apps ros-kinetic-strands-hri ros-kinetic-strands-morse ros-kinetic-strands-navigation ros-kinetic-strands-perception-people ros-kinetic-strands-ui
+sudo apt install ros-kinetic-rasberry ros-kinetic-thorvald-bringup ros-kinetic-thorvald-gazebo-plugins ros-kinetic-thorvald-model ros-kinetic-iliad-distribution ros-kinetic-velodyne ros-kinetic-frongoweb ros-kinetic-uol-cmp3641m ros-kinetic-spqrel-navigation ros-kinetic-strands-apps ros-kinetic-strands-hri ros-kinetic-strands-morse ros-kinetic-strands-navigation ros-kinetic-strands-perception-people ros-kinetic-strands-ui
 ```
 
 after having enabled the repositories.
@@ -228,7 +228,12 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
+| [thorvald_msgs](apt://ros-kinetic-thorvald-msgs) | Lars Grimstad |  | TODO | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`geometry_msgs`](#) , [`std_msgs`](#)  |
+| [thorvald_base](apt://ros-kinetic-thorvald-base) | Lars Grimstad |  | TODO | [`thorvald_msgs`](#thorvald) , [`catkin`](#) , [`angles`](#) , [`sensor_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`message_generation`](#) , [`cob_generic_can`](#) , [`tf`](#) , [`serial`](#) , [`diagnostic_msgs`](#) , [`nav_msgs`](#) , [`std_srvs`](#) , [`roscpp`](#) , [`pluginlib`](#) , [`cob_utilities`](#) , [`thorvald_can_devices`](#thorvald) , [`control_msgs`](#) , [`libpcan`](#) , [`geometry_msgs`](#) , [`libntcan`](#)  |
+| [thorvald_can_devices](apt://ros-kinetic-thorvald-can-devices) | Lars Grimstad | Lars Grimstad | TODO | [`angles`](#) , [`catkin`](#) , [`roscpp`](#) , [`cob_generic_can`](#)  |
+| [thorvald_model](apt://ros-kinetic-thorvald-model) | Lars Grimstad |  | TODO | [`catkin`](#) , [`rospy`](#) , [`roscpp`](#)  |
 | [thorvald_bringup](apt://ros-kinetic-thorvald-bringup) | Lars Grimstad |  | TODO | [`catkin`](#) , [`std_msgs`](#) , [`roscpp`](#)  |
+| [thorvald_gazebo_plugins](apt://ros-kinetic-thorvald-gazebo-plugins) | Lars Grimstad |  | TODO | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`thorvald_base`](#thorvald) , [`std_msgs`](#) , [`geometry_msgs`](#) , [`gazebo_plugins`](#) , [`tf`](#) , [`std_srvs`](#) , [`gazebo_ros`](#)  |
 ---
 
 # [scitos_apps](https://github.com/strands-project/scitos_apps.git)
