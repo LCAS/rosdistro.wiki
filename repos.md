@@ -228,12 +228,15 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [thorvald_msgs](apt://ros-kinetic-thorvald-msgs) | Lars Grimstad |  | TODO | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`geometry_msgs`](#) , [`std_msgs`](#)  |
-| [thorvald_base](apt://ros-kinetic-thorvald-base) | Lars Grimstad |  | TODO | [`thorvald_msgs`](#thorvald) , [`catkin`](#) , [`angles`](#) , [`sensor_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`message_generation`](#) , [`cob_generic_can`](#) , [`tf`](#) , [`serial`](#) , [`diagnostic_msgs`](#) , [`nav_msgs`](#) , [`std_srvs`](#) , [`roscpp`](#) , [`pluginlib`](#) , [`cob_utilities`](#) , [`thorvald_can_devices`](#thorvald) , [`control_msgs`](#) , [`libpcan`](#) , [`geometry_msgs`](#) , [`thorvald_model`](#thorvald) , [`libntcan`](#)  |
-| [thorvald_can_devices](apt://ros-kinetic-thorvald-can-devices) | Lars Grimstad | Lars Grimstad | TODO | [`angles`](#) , [`catkin`](#) , [`roscpp`](#) , [`cob_generic_can`](#)  |
-| [thorvald_model](apt://ros-kinetic-thorvald-model) | Lars Grimstad |  | TODO | [`catkin`](#) , [`rospy`](#) , [`roscpp`](#)  |
-| [thorvald_bringup](apt://ros-kinetic-thorvald-bringup) | Lars Grimstad |  | TODO | [`catkin`](#) , [`std_msgs`](#) , [`roscpp`](#)  |
+| [thorvald_msgs](apt://ros-kinetic-thorvald-msgs) | Lars Grimstad |  | TODO | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`geometry_msgs`](#)  |
+| [thorvald_base](apt://ros-kinetic-thorvald-base) | Lars Grimstad |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`angles`](#) , [`sensor_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`message_generation`](#) , [`cob_generic_can`](#) , [`tf`](#) , [`serial`](#) , [`diagnostic_msgs`](#) , [`thorvald_msgs`](#thorvald) , [`std_srvs`](#) , [`roscpp`](#) , [`pluginlib`](#) , [`cob_utilities`](#) , [`thorvald_can_devices`](#thorvald) , [`geometry_msgs`](#) , [`libpcan`](#) , [`control_msgs`](#) , [`thorvald_model`](#thorvald) , [`libntcan`](#)  |
+| [thorvald_teleop](apt://ros-kinetic-thorvald-teleop) | Lars Grimstad |  | TODO | [`catkin`](#) , [`roscpp`](#) , [`joy`](#) , [`actionlib_msgs`](#) , [`sensor_msgs`](#) , [`geometry_msgs`](#) , [`std_msgs`](#) , [`std_srvs`](#)  |
+| [thorvald_can_devices](apt://ros-kinetic-thorvald-can-devices) | Lars Grimstad | Lars Grimstad | TODO | [`cob_utilities`](#) , [`catkin`](#) , [`cob_generic_can`](#) , [`angles`](#) , [`roscpp`](#)  |
+| [thorvald_model](apt://ros-kinetic-thorvald-model) | Lars Grimstad |  | TODO | [`xacro`](#) , [`roscpp`](#) , [`controller_manager`](#) , [`rospy`](#) , [`robot_state_publisher`](#) , [`gazebo_ros`](#) , [`catkin`](#)  |
+| [thorvald_bringup](apt://ros-kinetic-thorvald-bringup) | Lars Grimstad |  | TODO | [`thorvald_base`](#thorvald) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`thorvald_model`](#thorvald) , [`thorvald_twist_mux`](#thorvald) , [`gazebo_ros`](#) , [`thorvald_2dnav`](#thorvald) , [`thorvald_teleop`](#thorvald)  |
 | [thorvald_gazebo_plugins](apt://ros-kinetic-thorvald-gazebo-plugins) | Lars Grimstad |  | TODO | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`thorvald_base`](#thorvald) , [`std_msgs`](#) , [`geometry_msgs`](#) , [`gazebo_plugins`](#) , [`tf`](#) , [`std_srvs`](#) , [`gazebo_ros`](#)  |
+| [thorvald_twist_mux](apt://ros-kinetic-thorvald-twist-mux) | Lars Grimstad |  | TODO | [`catkin`](#) , [`rospy`](#) , [`roscpp`](#) , [`twist_mux`](#)  |
+| [thorvald_2dnav](apt://ros-kinetic-thorvald-2dnav) | Lars Grimstad |  | TODO | [`move_base`](#) , [`map_server`](#) , [`razor_imu_9dof`](#) , [`catkin`](#) , [`roscpp`](#) , [`robot_localization`](#) , [`amcl`](#) , [`rospy`](#) , [`tf`](#) , [`fake_localization`](#)  |
 ---
 
 # [scitos_apps](https://github.com/strands-project/scitos_apps.git)
@@ -481,7 +484,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [rasberry_gazebo](apt://ros-kinetic-rasberry-gazebo) | Marc Hanheide |  | MIT | [`catkin`](#) , [`std_msgs`](#) , [`rospy`](#) , [`gazebo_plugins`](#) , [`thorvald_gazebo_plugins`](#thorvald) , [`geometry_msgs`](#) , [`thorvald_model`](#thorvald) , [`gazebo_ros`](#)  |
+| [rasberry_gazebo](apt://ros-kinetic-rasberry-gazebo) | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT | [`catkin`](#) , [`rospy`](#) , [`gazebo_ros`](#) , [`gazebo_plugins`](#)  |
 | [rasberry_navigation](apt://ros-kinetic-rasberry-navigation) | marc |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`std_msgs`](#) , [`rospy`](#)  |
 | [rasberry_des](apt://ros-kinetic-rasberry-des) | gpdas |  | TODO | [`topological_navigation`](#strands_navigation) , [`catkin`](#) , [`rospy`](#) , [`strands_navigation_msgs`](#strands_navigation)  |
 | [rasberry](apt://ros-kinetic-rasberry) | Marc Hanheide |  | TODO | [`rasberry_gazebo`](#rasberry) , [`rasberry_navigation`](#rasberry) , [`rasberry_des`](#rasberry) , [`thorvald_model`](#thorvald) , [`catkin`](#)  |
