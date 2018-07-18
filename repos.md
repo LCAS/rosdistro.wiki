@@ -484,7 +484,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [rasberry_gazebo](apt://ros-kinetic-rasberry-gazebo) | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT | [`catkin`](#) , [`rospy`](#) , [`gazebo_ros`](#) , [`gazebo_plugins`](#)  |
+| [rasberry_gazebo](apt://ros-kinetic-rasberry-gazebo) | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT | [`catkin`](#) , [`rospy`](#)  |
 | [rasberry_navigation](apt://ros-kinetic-rasberry-navigation) | marc |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`std_msgs`](#) , [`rospy`](#)  |
 | [rasberry_des](apt://ros-kinetic-rasberry-des) | gpdas |  | TODO | [`topological_navigation`](#strands_navigation) , [`catkin`](#) , [`rospy`](#) , [`strands_navigation_msgs`](#strands_navigation)  |
 | [rasberry](apt://ros-kinetic-rasberry) | Marc Hanheide |  | TODO | [`rasberry_gazebo`](#rasberry) , [`rasberry_navigation`](#rasberry) , [`rasberry_des`](#rasberry) , [`thorvald_model`](#thorvald) , [`catkin`](#)  |
