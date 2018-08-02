@@ -65,6 +65,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/lcas/people_detection.git
     version: kinetic-devel
 - git:
+    local-name: depth_sensors
+    uri: https://github.com/LCAS/depth_sensors.git
+    version: master
+- git:
     local-name: coordination_oru_ros
     uri: https://github.com/FedericoPecora/coordination_oru_ros.git
     version: master
@@ -104,6 +108,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     local-name: genjava
     uri: https://github.com/LCAS/genjava.git
     version: kinetic
+- git:
+    local-name: velodyne_simulator8
+    uri: https://github.com/LCAS/velodyne_simulator.git
+    version: gazebo8
 - git:
     local-name: iliad_distribution
     uri: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git
@@ -232,7 +240,7 @@ __included packages:__
 | [thorvald_base](apt://ros-kinetic-thorvald-base) | Lars Grimstad |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`angles`](#) , [`sensor_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`message_generation`](#) , [`cob_generic_can`](#) , [`tf`](#) , [`serial`](#) , [`diagnostic_msgs`](#) , [`thorvald_msgs`](#thorvald) , [`std_srvs`](#) , [`roscpp`](#) , [`pluginlib`](#) , [`cob_utilities`](#) , [`geometry_msgs`](#) , [`thorvald_can_devices`](#thorvald) , [`control_msgs`](#) , [`libpcan`](#) , [`thorvald_model`](#thorvald) , [`libntcan`](#)  |
 | [thorvald_teleop](apt://ros-kinetic-thorvald-teleop) | Lars Grimstad |  | TODO | [`catkin`](#) , [`roscpp`](#) , [`joy`](#) , [`actionlib_msgs`](#) , [`sensor_msgs`](#) , [`geometry_msgs`](#) , [`std_msgs`](#) , [`std_srvs`](#)  |
 | [thorvald_can_devices](apt://ros-kinetic-thorvald-can-devices) | Lars Grimstad | Lars Grimstad | TODO | [`cob_utilities`](#) , [`catkin`](#) , [`cob_generic_can`](#) , [`angles`](#) , [`roscpp`](#)  |
-| [thorvald_model](apt://ros-kinetic-thorvald-model) | Lars Grimstad |  | TODO | [`xacro`](#) , [`catkin`](#) , [`roscpp`](#) , [`controller_manager`](#) , [`rospy`](#) , [`robot_state_publisher`](#)  |
+| [thorvald_model](apt://ros-kinetic-thorvald-model) | Lars Grimstad |  | TODO | [`catkin`](#) , [`roscpp`](#) , [`controller_manager`](#) , [`kinect2_description`](#depth_sensors) , [`robot_state_publisher`](#) , [`velodyne_description8`](#velodyne_simulator8) , [`rospy`](#) , [`xacro`](#)  |
 | [thorvald_bringup](apt://ros-kinetic-thorvald-bringup) | Lars Grimstad |  | TODO | [`thorvald_base`](#thorvald) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`thorvald_model`](#thorvald) , [`thorvald_twist_mux`](#thorvald) , [`thorvald_2dnav`](#thorvald) , [`thorvald_teleop`](#thorvald)  |
 | [thorvald_gazebo_plugins](apt://ros-kinetic-thorvald-gazebo-plugins) | Lars Grimstad |  | TODO | [`dynamic_reconfigure`](#) , [`thorvald_base`](#thorvald) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`nav_msgs`](#) , [`geometry_msgs`](#) , [`tf`](#) , [`std_srvs`](#)  |
 | [thorvald_twist_mux](apt://ros-kinetic-thorvald-twist-mux) | Lars Grimstad |  | TODO | [`catkin`](#) , [`rospy`](#) , [`roscpp`](#) , [`twist_mux`](#)  |
@@ -369,6 +377,26 @@ __included packages:__
 | [people_msgs](apt://ros-kinetic-people-msgs) | Marc Hanheide | Caroline Pantofaru | BSD | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`geometry_msgs`](#) , [`std_msgs`](#)  |
 | [people_tracking_filter](apt://ros-kinetic-people-tracking-filter) | Marc Hanheide | Caroline Pantofaru | BSD | [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`sensor_msgs`](#) , [`std_msgs`](#) , [`bfl`](#) , [`geometry_msgs`](#) , [`people_msgs`](#people_detection) , [`tf`](#)  |
 | [leg_detector](apt://ros-kinetic-leg-detector) | Marc Hanheide | Caroline Pantofaru | BSD | [`image_geometry`](#) , [`catkin`](#) , [`people_tracking_filter`](#people_detection) , [`std_msgs`](#) , [`sensor_msgs`](#) , [`laser_filters`](#) , [`dynamic_reconfigure`](#) , [`laser_geometry`](#) , [`map_laser`](#) , [`std_srvs`](#) , [`roscpp`](#) , [`easy_markers`](#) , [`bfl`](#) , [`geometry_msgs`](#) , [`people_msgs`](#people_detection) , [`visualization_msgs`](#) , [`tf`](#) , [`kalman_filter`](#)  |
+---
+
+# [depth_sensors](https://github.com/LCAS/depth_sensors.git)
+Source Code: https://github.com/LCAS/depth_sensors.git (branch: master)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: depth_sensors
+    uri: https://github.com/LCAS/depth_sensors.git
+    version: master
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [kinect2_description](apt://ros-kinetic-kinect2-description) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`catkin`](#)  |
 ---
 
 # [coordination_oru_ros](https://github.com/FedericoPecora/coordination_oru_ros.git)
@@ -601,6 +629,26 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [genjava](apt://ros-kinetic-genjava) | Marc Hanheide | Daniel Stonier | BSD | [`rosjava_bootstrap`](#) , [`genmsg`](#) , [`catkin`](#) , [`rosjava_build_tools`](#)  |
+---
+
+# [velodyne_simulator8](https://github.com/LCAS/velodyne_simulator.git)
+Source Code: https://github.com/LCAS/velodyne_simulator.git (branch: gazebo8)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: velodyne_simulator8
+    uri: https://github.com/LCAS/velodyne_simulator.git
+    version: gazebo8
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [velodyne_description8](apt://ros-kinetic-velodyne-description8) | Manuel Fernandez-Carmona | Kevin Hallenbeck | BSD | [`catkin`](#) , [`urdf`](#) , [`xacro`](#)  |
 ---
 
 # [iliad_distribution](https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git)
