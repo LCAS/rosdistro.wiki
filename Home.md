@@ -59,11 +59,12 @@ In order to resolve packages that are _not_ in the official ROS repositories, bu
 
 The ROS index plays a vital role in any ROS system. L-CAS uses its own [ROS distro](https://github.com/lcas/rosdistro) configuration, which is the central configuration place listing _all_ packages available for a ROS distribution. Our L-CAS fork of rosdistro is regularly (daily) updated, pulling in changes from the official [ROS distro](https://github.com/ros/rosdistro), but has our own packages added.
 
-1. Tell ROS to use L-CAS' own ROS index! Put the following in ` ~/.config/rosdistro/config.yaml`:
+1. Tell ROS to use L-CAS' own ROS index! Put the following in `~/.config/rosdistro/config.yaml`:
 
     ```
     index_url: https://raw.github.com/lcas/rosdistro/master/index.yaml
     ```
+    easy one-liner: `mkdir -p ~/.config/rosdistro && echo "index_url: https://raw.github.com/lcas/rosdistro/master/index.yaml" >> ~/.config/rosdistro/config.yaml`
 
 1. update your rosdep cache:`rosdep update`
 
