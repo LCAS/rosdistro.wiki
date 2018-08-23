@@ -77,12 +77,14 @@ The ROS index plays a vital role in any ROS system. L-CAS uses its own [ROS dist
     1. `git commit -m "updated Changelogs"` to commit the new logs
     1. `catkin_prepare_release` to bump the version number and tag the source with it (with `--bump {major|minor|patch}` to choose which version part to increase)
 1. __Invoke bloom through the release wizard__ (which builds the respective Debian control file etc)
-    1. Goto to https://lcas.github.io/rosdistro/, enter the name of your repository and hit release. 
+    1. Goto to https://lcas.github.io/rosdistro/, enter the name of your repository (auto-completes for most) and hit release (please leave the answer to the question _"Which part of the version string to bump in upstream repository?"_ at its default, as you have already prepared your upstream repo in step 1. 
     2. You can _alternatively_ run `bloom_release` yourself, see below
+
+The release wizard at https://lcas.github.io/rosdistro/ _can_ also to the first step for you, but only if the system user has write access to _your_ repository. If it has (e.g. because your repo is in the LCAS organisation), then the process can be done entirely through the release wizard, by changing the option to _"Which part of the version string to bump in upstream repository?"_ to what you want it to be.
 
 ## Releasing to the L-CAS Build Farm (Manual, deprecated)
 
-__Better follow the guid above!__
+__Better follow the guide above and ignore this part__
 
 1. Make sure you have configured your system to use the L-CAS ROS index (see [above](#one-time-setup-on-your-computer-for-your-account)).
 1. simply follow this [simple guide](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#bloom.2BAC8-Tutorials.2BAC8-PrepareUpstream.Preparing_the_Upstream_Repository) to prepare your upstream repository. Usually this involved the following steps:
