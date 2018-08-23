@@ -68,9 +68,20 @@ The ROS index plays a vital role in any ROS system. L-CAS uses its own [ROS dist
 
 1. update your rosdep cache:`rosdep update`
 
-## Releasing to the L-CAS Build Farm (Manual)
+## Releasing to the L-CAS Build Farm (Recommended Way)
 
-1. Make sure you have configured your system to use the L-CAS ROS index (see [above](#one-time-setup-on-your-computer-for-your-accout)).
+1. __Prepare you repository (changelogs and tags)__:
+    This step involves creating changelogs form git log and then bumping the version and tagging the version (making a git release). More details in this [simple guide](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#bloom.2BAC8-Tutorials.2BAC8-PrepareUpstream.Preparing_the_Upstream_Repository). Usually this just involves the following steps:
+    1. `catkin_generate_changelog` to generate Debian Changelogs (you may have to add `--all`, when no previous changelogs exist)
+    1. add all the changelogs to be committed, e.g. `find -name CHANGELOG.rst | xargs git add`
+    1. `git commit -m "updated Changelogs"` to commit the new logs
+    1. `catkin_prepare_release` to bump the version number and tag the source with it (with `--bump {major|minor|patch}` to choose which version part to increase)
+1. Invoke bloom (which build the respective Debian control file etc)
+  1. Goto to https://lcas.github.io/rosdistro/, enter the name of your repository, and hit release
+
+## Releasing to the L-CAS Build Farm (Manual, deprecated)
+
+1. Make sure you have configured your system to use the L-CAS ROS index (see [above](#one-time-setup-on-your-computer-for-your-account)).
 1. simply follow this [simple guide](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#bloom.2BAC8-Tutorials.2BAC8-PrepareUpstream.Preparing_the_Upstream_Repository) to prepare your upstream repository. Usually this involved the following steps:
   1. `catkin_generate_changelog` to generate Debian Changelogs from `git log`
   1. `git commit -a -m "updated Changelogs"` to commit the new logs
