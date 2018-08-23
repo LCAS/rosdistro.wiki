@@ -77,8 +77,8 @@ The ROS index plays a vital role in any ROS system. L-CAS uses its own [ROS dist
     1. `git commit -m "updated Changelogs"` to commit the new logs
     1. `catkin_prepare_release` to bump the version number and tag the source with it (with `--bump {major|minor|patch}` to choose which version part to increase)
 1. __Invoke bloom through the release wizard__ (which builds the respective Debian control file etc)
-  1. Goto to https://lcas.github.io/rosdistro/, enter the name of your repository and hit release. 
-  You can alternatively run `bloom_release` yourself, see below
+    1. Goto to https://lcas.github.io/rosdistro/, enter the name of your repository and hit release. 
+    2. You can _alternatively_ run `bloom_release` yourself, see below
 
 ## Releasing to the L-CAS Build Farm (Manual, deprecated)
 
