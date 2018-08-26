@@ -10,7 +10,7 @@ The ['lcas-rosdistro.setup.bash`](https://github.com/LCAS/rosdistro/blob/master/
 
 Just copy this and paste in your shell:
 
-`curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash`
+`curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -`
 
 
 ## Using the L-CAS repository (if you just want to use our software)
