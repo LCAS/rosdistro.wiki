@@ -45,6 +45,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/LCAS/Thorvald.git
     version: kinetic-devel
 - git:
+    local-name: executive_smach_strands
+    uri: https://github.com/strands-project/executive_smach.git
+    version: indigo-devel
+- git:
     local-name: scitos_apps
     uri: https://github.com/strands-project/scitos_apps.git
     version: hydro-devel
@@ -277,6 +281,28 @@ __included packages:__
 | [thorvald_2dnav](apt://ros-kinetic-thorvald-2dnav) | Lars Grimstad |  | TODO | [`move_base`](#) , [`map_server`](#) , [`razor_imu_9dof`](#) , [`catkin`](#) , [`roscpp`](#) , [`robot_localization`](#) , [`amcl`](#) , [`fake_localization`](#) , [`tf`](#) , [`rospy`](#)  |
 ---
 
+# [executive_smach_strands](https://github.com/strands-project/executive_smach.git)
+Source Code: https://github.com/strands-project/executive_smach.git (branch: indigo-devel)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: executive_smach_strands
+    uri: https://github.com/strands-project/executive_smach.git
+    version: indigo-devel
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [smach_ros](apt://ros-kinetic-smach-ros) | Marc Hanheide | Jonathan Bohren | BSD | [`catkin`](#) , [`actionlib_msgs`](#) , [`std_msgs`](#) , [`smach`](#executive_smach_strands) , [`rostest`](#) , [`rospy`](#) , [`rostopic`](#) , [`smach_msgs`](#executive_smach_strands) , [`std_srvs`](#) , [`actionlib`](#)  |
+| [smach](apt://ros-kinetic-smach) | Marc Hanheide | Jonathan Bohren | BSD | [`catkin`](#)  |
+| [smach_msgs](apt://ros-kinetic-smach-msgs) | Marc Hanheide | Jonathan Bohren | BSD | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
+---
+
 # [scitos_apps](https://github.com/strands-project/scitos_apps.git)
 Source Code: https://github.com/strands-project/scitos_apps.git (branch: hydro-devel)
 
@@ -452,7 +478,7 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [strands_interaction_behaviours](apt://ros-kinetic-strands-interaction-behaviours) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`std_srvs`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`roscpp`](#) , [`flir_pantilt_d46`](#scitos_drivers) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`actionlib_msgs`](#) , [`strands_gazing`](#strands_hri) , [`mary_tts`](#strands_ui)  |
-| [strands_human_following](apt://ros-kinetic-strands-human-following) | Ferdian Jovan | Ferdian Jovan | MIT | [`smach_ros`](#) , [`catkin`](#) , [`std_msgs`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`sensor_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`smach`](#) , [`nav_goals_generator`](#strands_navigation) , [`rospy`](#) , [`scitos_ptu`](#scitos_apps) , [`tf`](#) , [`geometry_msgs`](#) , [`actionlib_msgs`](#)  |
+| [strands_human_following](apt://ros-kinetic-strands-human-following) | Ferdian Jovan | Ferdian Jovan | MIT | [`smach_ros`](#executive_smach_strands) , [`catkin`](#) , [`std_msgs`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`sensor_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`smach`](#executive_smach_strands) , [`nav_goals_generator`](#strands_navigation) , [`rospy`](#) , [`scitos_ptu`](#scitos_apps) , [`tf`](#) , [`geometry_msgs`](#) , [`actionlib_msgs`](#)  |
 | [strands_simple_follow_me](apt://ros-kinetic-strands-simple-follow-me) | Christian Dondrup | Christian Dondrup | MIT | [`tf`](#) , [`catkin`](#) , [`roscpp`](#) , [`move_base_msgs`](#) , [`geometry_msgs`](#) , [`actionlib`](#) , [`bayes_people_tracker`](#strands_perception_people)  |
 | [strands_hri_launch](apt://ros-kinetic-strands-hri-launch) | Christian Dondrup | Christian Dondrup | MIT | [`pose_extractor`](#strands_apps) , [`catkin`](#) , [`strands_human_aware_navigation`](#strands_hri) , [`strands_gazing`](#strands_hri)  |
 | [strands_gazing](apt://ros-kinetic-strands-gazing) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`actionlib_msgs`](#)  |
@@ -791,7 +817,7 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [message_store_map_switcher](apt://ros-kinetic-message-store-map-switcher) | Nick Hawes | Nick Hawes | MIT | [`nav_msgs`](#) , [`message_generation`](#) , [`map_server`](#) , [`catkin`](#) , [`mongodb_store`](#mongodb_store)  |
-| [monitored_navigation](apt://ros-kinetic-monitored-navigation) | Bruno Lacerda |  | MIT | [`smach_ros`](#) , [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`rospy`](#) , [`std_srvs`](#) , [`actionlib`](#) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`smach`](#) , [`movebase_state_service`](#strands_movebase) , [`move_base_msgs`](#) , [`geometry_msgs`](#) , [`actionlib_msgs`](#)  |
+| [monitored_navigation](apt://ros-kinetic-monitored-navigation) | Bruno Lacerda |  | MIT | [`smach_ros`](#executive_smach_strands) , [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`rospy`](#) , [`std_srvs`](#) , [`actionlib`](#) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`smach`](#executive_smach_strands) , [`movebase_state_service`](#strands_movebase) , [`move_base_msgs`](#) , [`geometry_msgs`](#) , [`actionlib_msgs`](#)  |
 | [topological_rviz_tools](apt://ros-kinetic-topological-rviz-tools) | Michal Staniaszek | Michal Staniaszek | BSD | [`catkin`](#) , [`roscpp`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rviz`](#)  |
 | [strands_navigation](apt://ros-kinetic-strands-navigation) | Bruno Lacerda |  | MIT | [`catkin`](#) , [`message_store_map_switcher`](#strands_navigation) , [`monitored_navigation`](#strands_navigation) , [`strands_navigation_msgs`](#strands_navigation) , [`topological_navigation`](#strands_navigation) , [`emergency_behaviours`](#strands_navigation) , [`nav_goals_generator`](#strands_navigation) , [`topological_utils`](#strands_navigation) , [`topological_logging_manager`](#strands_navigation) , [`joy_map_saver`](#strands_navigation)  |
 | [topological_utils](apt://ros-kinetic-topological-utils) | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT | [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`message_runtime`](#) , [`topological_navigation`](#strands_navigation) , [`geometry_msgs`](#) , [`visualization_msgs`](#) , [`message_generation`](#) , [`rospy`](#)  |
