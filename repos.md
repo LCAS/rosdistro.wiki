@@ -431,12 +431,13 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [depth_sensors](apt://ros-kinetic-depth-sensors) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`senz3d_description`](#depth_sensors) , [`simple_description`](#depth_sensors) , [`catkin`](#) , [`kinect_control`](#depth_sensors) , [`kinect2_description`](#depth_sensors) , [`kinect_description`](#depth_sensors)  |
 | [kinect_control](apt://ros-kinetic-kinect-control) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`catkin`](#) , [`controller_manager`](#)  |
+| [depth_sensors](apt://ros-kinetic-depth-sensors) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`senz3d_description`](#depth_sensors) , [`simple_description`](#depth_sensors) , [`catkin`](#) , [`kinect_control`](#depth_sensors) , [`kinect2_description`](#depth_sensors) , [`kinect_description`](#depth_sensors)  |
 | [kinect2_description](apt://ros-kinetic-kinect2-description) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`catkin`](#)  |
 | [kinect_description](apt://ros-kinetic-kinect-description) | Marvin Ludersdorfer | Marvin Ludersdorfer | BSD | [`catkin`](#)  |
 | [senz3d_description](apt://ros-kinetic-senz3d-description) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`catkin`](#)  |
 | [simple_description](apt://ros-kinetic-simple-description) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`catkin`](#)  |
+| [asus_description](apt://ros-kinetic-asus-description) | Manuel Fernandez | Manuel Fernandez | BSD | [`catkin`](#) , [`kinect_control`](#depth_sensors) , [`turtlebot_description`](#)  |
 ---
 
 # [coordination_oru_ros](https://github.com/FedericoPecora/coordination_oru_ros.git)
@@ -930,7 +931,7 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [orunav_constraint_extract](apt://ros-kinetic-orunav-constraint-extract) | Henrik Andreasson |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`orunav_conversions`](#oru_navigation) , [`orunav_msgs`](#oru_navigation) , [`std_msgs`](#) , [`orunav_geometry`](#oru_navigation) , [`cmake_modules`](#) , [`orunav_generic`](#oru_navigation) , [`orunav_rviz`](#oru_navigation) , [`tf`](#)  |
-| [cititruck_description](apt://ros-kinetic-cititruck-description) | Henrik Andreasson |  | TODO | [`catkin`](#)  |
+| [cititruck_description](apt://ros-kinetic-cititruck-description) | Henrik Andreasson |  | TODO | [`xacro`](#) , [`create_description`](#) , [`kinect2_description`](#depth_sensors) , [`urdf`](#) , [`catkin`](#) , [`velodyne_description8`](#velodyne_simulator8) , [`asus_description`](#depth_sensors) , [`kobuki_description`](#)  |
 | [orunav_params](apt://ros-kinetic-orunav-params) | Henrik Andreasson |  | TODO | [`catkin`](#)  |
 | [orunav_msgs](apt://ros-kinetic-orunav-msgs) | Henrik Andreasson, Federico Pecora |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`message_generation`](#) , [`geometry_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
 | [orunav_debug](apt://ros-kinetic-orunav-debug) | Henrik Andreasson |  | TODO | [`orunav_node_utils`](#oru_navigation) , [`catkin`](#) , [`roscpp`](#) , [`orunav_conversions`](#oru_navigation) , [`orunav_msgs`](#oru_navigation) , [`orunav_geometry`](#oru_navigation) , [`cmake_modules`](#) , [`orunav_generic`](#oru_navigation) , [`orunav_rviz`](#oru_navigation) , [`tf`](#)  |
