@@ -11,8 +11,8 @@ The ['lcas-rosdistro.setup.bash`](https://github.com/LCAS/rosdistro/blob/master/
 To make it simple, just copy this and paste in your shell:
 
 1. `sudo ls` (this is just to cache you admin password for the next steps)
-1. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -`
-
+1. `sudo apt-get update && sudo apt-get install curl` (curl is required for the next step)
+1. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -` (should install everything required)
 
 ## Using the L-CAS repository (if you just want to use our software)
 
