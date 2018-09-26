@@ -14,6 +14,8 @@ To make it simple, just copy this and paste in your shell:
 1. `sudo apt-get update && sudo apt-get install curl` (curl is required for the next step)
 1. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -` (should install everything required)
 
+If the above has worked, there's no need to read any further.
+
 ## Using the L-CAS repository (if you just want to use our software)
 
 These steps are for a system administrator who wants to install L-CAS' released packages:
