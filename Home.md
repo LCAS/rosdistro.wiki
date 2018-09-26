@@ -8,9 +8,10 @@ It also offers Continuous integrations for software developed by [L-CAS](https:/
 
 The ['lcas-rosdistro.setup.bash`](https://github.com/LCAS/rosdistro/blob/master/lcas-rosdistro-setup.sh) script is an easy way to configure a system completely very quickly (does all the steps below):
 
-Just copy this and paste in your shell:
+To make it simple, just copy this and paste in your shell:
 
-`curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -`
+1. `sudo ls` (this is just to cache you admin password for the next steps)
+1. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -`
 
 
 ## Using the L-CAS repository (if you just want to use our software)
