@@ -549,9 +549,10 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [rasberry_gazebo](apt://ros-kinetic-rasberry-gazebo) | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT | [`catkin`](#) , [`rospy`](#)  |
-| [rasberry_navigation](apt://ros-kinetic-rasberry-navigation) | marc |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`std_msgs`](#) , [`rospy`](#)  |
+| [rasberry_gazebo](apt://ros-kinetic-rasberry-gazebo) | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT | [`move_base`](#) , [`xacro`](#) , [`map_server`](#) , [`razor_imu_9dof`](#) , [`catkin`](#) , [`robot_state_publisher`](#) , [`std_msgs`](#) , [`fake_localization`](#) , [`robot_localization`](#) , [`amcl`](#) , [`rospy`](#) , [`tf`](#) , [`geometry_msgs`](#)  |
+| [rasberry_navigation](apt://ros-kinetic-rasberry-navigation) | Marc Hanheide |  | MIT | [`nav_msgs`](#) , [`catkin`](#) , [`std_msgs`](#) , [`monitored_navigation`](#strands_navigation) , [`nmea_navsat_driver`](#) , [`topological_navigation`](#strands_navigation) , [`tf`](#) , [`robot_localization`](#) , [`rospy`](#) , [`xsens_driver`](#) , [`rasberry_move_base`](#rasberry)  |
 | [rasberry_des](apt://ros-kinetic-rasberry-des) | gpdas |  | TODO | [`topological_navigation`](#strands_navigation) , [`catkin`](#) , [`rospy`](#) , [`strands_navigation_msgs`](#strands_navigation)  |
+| [rasberry_move_base](apt://ros-kinetic-rasberry-move-base) | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT | [`move_base`](#) , [`map_server`](#) , [`catkin`](#) , [`dwa_local_planner`](#) , [`eband_local_planner`](#) , [`teb_local_planner`](#) , [`amcl`](#) , [`tf`](#) , [`robot_pose_publisher`](#)  |
 | [rasberry](apt://ros-kinetic-rasberry) | Marc Hanheide |  | TODO | [`rasberry_gazebo`](#rasberry) , [`rasberry_navigation`](#rasberry) , [`rasberry_des`](#rasberry) , [`thorvald_model`](#thorvald) , [`catkin`](#)  |
 ---
 
