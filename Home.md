@@ -35,8 +35,7 @@ These steps are for a system administrator who wants to install L-CAS' released 
 1. install any packages you want using `sudo apt-get install <pkg-name>`, e.g.
     * `sudo apt-get install ros-kinetic-navigation-oru` for the CitiTruck navigation stack of ILIAD project
     * `sudo apt-get install ros-kinetic-spencer-people-tracking-full` for the person detection and tracking pipeline of SPENCER/ILIAD
-    * `sudo apt-get install ros-indigo-strands-desktop` for the Simulation distribution of STRANDS
-    * check *our* released packages at http://lcas.lincoln.ac.uk/status_page/indigo_default.html or http://lcas.lincoln.ac.uk/status_page/kinetic_default.html for a full list
+    * read about all *our* [released packages](repos), to find out what options are available. 
 
 ### restricted repositories
 Some packages are *not* released publicly, but sit in their own restricted repository. That repository can be added *in addition* to the one above with:
