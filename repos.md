@@ -143,7 +143,7 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     version: master
 - git:
     local-name: turtlebot_apps
-    uri: https://github.com/lcas/turtlebot_apps.git
+    uri: https://github.com/LCAS/turtlebot_apps.git
     version: indigo
 - git:
     local-name: ndt_tools
@@ -183,7 +183,7 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     version: kinetic
 - git:
     local-name: spencer_people_tracking
-    uri: https://github.com/lcas/spencer_people_tracking.git
+    uri: https://github.com/LCAS/spencer_people_tracking.git
     version: master
 - git:
     local-name: sicks300
@@ -207,7 +207,7 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     version: master
 - git:
     local-name: turtlebot_simulator
-    uri: https://github.com/lcas/turtlebot_simulator.git
+    uri: https://github.com/LCAS/turtlebot_simulator.git
     version: indigo
 - git:
     local-name: lcas_nav_branch
@@ -243,7 +243,7 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     version: kinetic-devel
 - git:
     local-name: people_detection
-    uri: https://github.com/lcas/people_detection.git
+    uri: https://github.com/LCAS/people_detection.git
     version: kinetic-devel
 - git:
     local-name: strands_qsr_lib
@@ -926,8 +926,8 @@ __included packages:__
 | [`froctomap`](apt://ros-kinetic-froctomap): _The FrOctoMap (Frequency Enhanced OctoMap) method allows for efficient volumetric representation of dynamic three-dimensional environments over long periods of time. It is based on combination of a well-established 3D mapping framework called Octomaps and an idea to model environment dynamics by its frequency spectrum (FreMeN) [3]. The proposed method allows not only for efficient representation, but also reliable prediction of the future states of dynamic three-dimensional environments._ | Tom Krajnik | Tom Krajnik | MIT | [`genmsg`](#) , [`catkin`](#) , [`roscpp`](#) , [`octomap_server`](#) , [`std_msgs`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`octomap`](#) , [`rospy`](#) , [`visualization_msgs`](#) , [`message_generation`](#) , [`pcl_conversions`](#) , [`actionlib_msgs`](#) , [`pcl_ros`](#)  |
 ---
 
-# [turtlebot_apps](https://github.com/lcas/turtlebot_apps.git)
-Source Code: https://github.com/lcas/turtlebot_apps.git (branch: indigo)
+# [turtlebot_apps](https://github.com/LCAS/turtlebot_apps.git)
+Source Code: https://github.com/LCAS/turtlebot_apps.git (branch: indigo)
 
 
 __`rosinstall` definition:__
@@ -935,7 +935,7 @@ __`rosinstall` definition:__
 ```
 - git:
     local-name: turtlebot_apps
-    uri: https://github.com/lcas/turtlebot_apps.git
+    uri: https://github.com/LCAS/turtlebot_apps.git
     version: indigo
 ```
 
@@ -1156,8 +1156,8 @@ __included packages:__
 | [`uol_cmp3103m`](apt://ros-kinetic-uol-cmp3103m): _The uol_cmp3103m package_ | Marc Hanheide |  | MIT | [`uol_turtlebot_simulator`](#lcas_teaching) , [`catkin`](#) , [`kobuki_gazebo_plugins`](#)  |
 ---
 
-# [spencer_people_tracking](https://github.com/lcas/spencer_people_tracking.git)
-Source Code: https://github.com/lcas/spencer_people_tracking.git (branch: master)
+# [spencer_people_tracking](https://github.com/LCAS/spencer_people_tracking.git)
+Source Code: https://github.com/LCAS/spencer_people_tracking.git (branch: master)
 
 
 __`rosinstall` definition:__
@@ -1165,7 +1165,7 @@ __`rosinstall` definition:__
 ```
 - git:
     local-name: spencer_people_tracking
-    uri: https://github.com/lcas/spencer_people_tracking.git
+    uri: https://github.com/LCAS/spencer_people_tracking.git
     version: master
 ```
 
@@ -1358,8 +1358,8 @@ __included packages:__
 | [`cititruck_gazebo`](apt://ros-kinetic-cititruck-gazebo): _The cititruck_gazebo package_ | Henrik Andreasson |  | TODO | [`catkin`](#)  |
 ---
 
-# [turtlebot_simulator](https://github.com/lcas/turtlebot_simulator.git)
-Source Code: https://github.com/lcas/turtlebot_simulator.git (branch: indigo)
+# [turtlebot_simulator](https://github.com/LCAS/turtlebot_simulator.git)
+Source Code: https://github.com/LCAS/turtlebot_simulator.git (branch: indigo)
 
 
 __`rosinstall` definition:__
@@ -1367,7 +1367,7 @@ __`rosinstall` definition:__
 ```
 - git:
     local-name: turtlebot_simulator
-    uri: https://github.com/lcas/turtlebot_simulator.git
+    uri: https://github.com/LCAS/turtlebot_simulator.git
     version: indigo
 ```
 
@@ -1562,8 +1562,8 @@ __included packages:__
 | [`strands_webtools`](apt://ros-kinetic-strands-webtools): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD | [`scitos_description`](#scitos_common) , [`catkin`](#) , [`web_video_server`](#) , [`rosapi`](#) , [`rosbridge_library`](#) , [`rosauth`](#) , [`tf2_web_republisher`](#) , [`rosbridge_server`](#) , [`robot_pose_publisher`](#)  |
 ---
 
-# [people_detection](https://github.com/lcas/people_detection.git)
-Source Code: https://github.com/lcas/people_detection.git (branch: kinetic-devel)
+# [people_detection](https://github.com/LCAS/people_detection.git)
+Source Code: https://github.com/LCAS/people_detection.git (branch: kinetic-devel)
 
 
 __`rosinstall` definition:__
@@ -1571,7 +1571,7 @@ __`rosinstall` definition:__
 ```
 - git:
     local-name: people_detection
-    uri: https://github.com/lcas/people_detection.git
+    uri: https://github.com/LCAS/people_detection.git
     version: kinetic-devel
 ```
 
