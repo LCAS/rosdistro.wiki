@@ -473,7 +473,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`uol_cmp9767m_tutorial`](apt://ros-kinetic-uol-cmp9767m-tutorial): _The uol_cmp9767m_tutorial package_ | mhanheide | mhanheide, gcielniak, gpdas | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`cv_bridge`](#) , [`std_msgs`](#) , [`sensor_msgs`](#) , [`uol_cmp9767m_base`](#uol_cmp9767m) , [`topological_navigation`](#strands_navigation) , [`rostest`](#) , [`geometry_msgs`](#) , [`rospy`](#) , [`nodelet`](#) , [`pcl_ros`](#)  |
+| [`uol_cmp9767m_tutorial`](apt://ros-kinetic-uol-cmp9767m-tutorial): _The uol_cmp9767m_tutorial package_ | mhanheide | mhanheide, gcielniak, gpdas | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`cv_bridge`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`uol_cmp9767m_base`](#uol_cmp9767m) , [`topological_navigation`](#strands_navigation) , [`rostest`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`nodelet`](#) , [`pcl_ros`](#)  |
 | [`uol_cmp9767m_base`](apt://ros-kinetic-uol-cmp9767m-base): _The uol_cmp9767m_base package_ | mhanheide | mhanheide, gpdas | TODO | [`nav_msgs`](#) , [`thorvald_base`](#thorvald) , [`map_server`](#) , [`catkin`](#) , [`kinect2_description`](#depth_sensors) , [`std_msgs`](#) , [`thorvald_description`](#thorvald) , [`sensor_msgs`](#) , [`velodyne_gazebo_plugins8`](#velodyne_simulator8) , [`velodyne_description8`](#velodyne_simulator8) , [`rospy`](#) , [`thorvald_gazebo_plugins`](#thorvald) , [`thorvald_twist_mux`](#thorvald)  |
 ---
 
