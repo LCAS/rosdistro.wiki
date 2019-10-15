@@ -16,7 +16,7 @@ _Dependency Graph (download as [PDF](repos.pdf))_
 See the [documentation](https://github.com/LCAS/rosdistro/wiki#using-the-l-cas-repository-if-you-just-want-to-use-our-software) to enable the Ubuntu repositories to be ready to install binary releases. To install all packages documented here, simply run 
 
 ```
-sudo apt install ros-kinetic-coordination-oru-msgs ros-kinetic-coordination-oru-ros ros-kinetic-asus-description ros-kinetic-depth-sensors ros-kinetic-kinect2-description ros-kinetic-kinect-control ros-kinetic-kinect-description ros-kinetic-senz3d-description ros-kinetic-simple-description ros-kinetic-executive-smach ros-kinetic-smach ros-kinetic-smach-msgs ros-kinetic-smach-ros ros-kinetic-franka-control ros-kinetic-franka-description ros-kinetic-franka-example-controllers ros-kinetic-franka-gripper ros-kinetic-franka-hw ros-kinetic-franka-msgs ros-kinetic-franka-ros ros-kinetic-franka-visualization ros-kinetic-fremen2dgrid ros-kinetic-fremenarray ros-kinetic-fremengrid ros-kinetic-fremenserver ros-kinetic-froctomap ros-kinetic-frongo ros-kinetic-frongoweb ros-kinetic-contact-monitor ros-kinetic-graph-localization ros-kinetic-graph-map ros-kinetic-ndt-calibration ros-kinetic-ndt-evaluation ros-kinetic-iai-kinect2 ros-kinetic-kinect2-bridge ros-kinetic-kinect2-calibration ros-kinetic-kinect2-registration ros-kinetic-kinect2-viewer ros-kinetic-iliad-launch-system ros-kinetic-iliad-executive ros-kinetic-iliad-topological ros-kinetic-iliad-human-perception-launch ros-kinetic-iliad-leg-tracker ros-kinetic-iliad-smp-global-planner ros-kinetic-kmo-cpi-interface ros-kinetic-kmo-fork-control ros-kinetic-kmo-navserver ros-kinetic-sick-s3x ros-kinetic-vmc-navserver ros-kinetic-dwa-local-planner-constraint ros-kinetic-uol-cmp3103m ros-kinetic-uol-rpi-tbot ros-kinetic-uol-turtlebot-common ros-kinetic-uol-turtlebot-simulator ros-kinetic-marvelmind-nav ros-kinetic-cliffmap-ros ros-kinetic-cliffmap-rviz-plugin ros-kinetic-gmmtmap-ros ros-kinetic-gmmtmap-rviz-plugin ros-kinetic-pedsim-scenarios ros-kinetic-stefmap-ros ros-kinetic-stefmap-rviz-plugin ros-kinetic-libmongocxx-ros ros-kinetic-mongodb-log ros-kinetic-mongodb-store ros-kinetic-mongodb-store-msgs ros-kinetic-ndt-core ros-kinetic-ndt-generic ros-kinetic-ndt-map ros-kinetic-ndt-registration ros-kinetic-ndt-rviz ros-kinetic-ndt-visualisation ros-kinetic-ndt-feature-finder ros-kinetic-ndt-fuser ros-kinetic-ndt-localization ros-kinetic-ndt-offline ros-kinetic-ndt-tools ros-kinetic-ompl-mod-objectives ros-kinetic-ompl-planners-ros ros-kinetic-optris-drivers ros-kinetic-cititruck-description ros-kinetic-cititruck-gazebo ros-kinetic-cititruck-teleop ros-kinetic-euro-pallet ros-kinetic-gazebo-models-oru ros-kinetic-gazebo-plugins-oru ros-kinetic-gazebo-worlds-oru ros-kinetic-navigation-oru ros-kinetic-orunav-constraint-extract ros-kinetic-orunav-conversions ros-kinetic-orunav-coordinator-fake ros-kinetic-orunav-debug ros-kinetic-orunav-fork-control ros-kinetic-orunav-generic ros-kinetic-orunav-geometry ros-kinetic-orunav-launch ros-kinetic-orunav-motion-planner ros-kinetic-orunav-mpc ros-kinetic-orunav-msgs ros-kinetic-orunav-node-utils ros-kinetic-orunav-pallet-detection-sdf ros-kinetic-orunav-params ros-kinetic-orunav-path-pool ros-kinetic-orunav-path-smoother ros-kinetic-orunav-rosbag-tools ros-kinetic-orunav-rviz ros-kinetic-orunav-trajectory-processor ros-kinetic-orunav-vehicle-execution ros-kinetic-ouster-client ros-kinetic-ouster-ros ros-kinetic-object3d-detector ros-kinetic-face-detector ros-kinetic-leg-detector ros-kinetic-people ros-kinetic-people-msgs ros-kinetic-people-tracking-filter ros-kinetic-pcl-ros-c11 ros-kinetic-perception-pcl-c11 ros-kinetic-rasberry ros-kinetic-rasberry-bringup ros-kinetic-rasberry-coordination ros-kinetic-rasberry-des ros-kinetic-rasberry-gazebo ros-kinetic-rasberry-move-base ros-kinetic-rasberry-navigation ros-kinetic-rasberry-people-perception ros-kinetic-rasberry-uv ros-kinetic-ddynamic-reconfigure ros-kinetic-realsense2-camera ros-kinetic-rgbd-gpu-person-detector ros-kinetic-catkin-test-pkg ros-kinetic-ptu-follow-frame ros-kinetic-scitos-apps ros-kinetic-scitos-cmd-vel-mux ros-kinetic-scitos-dashboard ros-kinetic-scitos-docking ros-kinetic-scitos-ptu ros-kinetic-scitos-teleop ros-kinetic-scitos-touch ros-kinetic-scitos-virtual-bumper ros-kinetic-scitos-common ros-kinetic-scitos-description ros-kinetic-scitos-msgs ros-kinetic-flir-pantilt-d46 ros-kinetic-scitos-bringup ros-kinetic-scitos-drivers ros-kinetic-scitos-mira ros-kinetic-scitos-pc-monitor ros-kinetic-pcl-people-detector ros-kinetic-rwth-ground-hog ros-kinetic-rwth-ground-plane ros-kinetic-rwth-perception-people-msgs ros-kinetic-rwth-upper-body-detector ros-kinetic-spencer-bagfile-tools ros-kinetic-spencer-control-msgs ros-kinetic-spencer-detected-person-association ros-kinetic-spencer-detected-person-conversion ros-kinetic-spencer-diagnostics ros-kinetic-spencer-group-tracking ros-kinetic-spencer-human-attribute-msgs ros-kinetic-spencer-leg-detector-wrapper ros-kinetic-spencer-people-tracking-full ros-kinetic-spencer-people-tracking-launch ros-kinetic-spencer-perception-mocks ros-kinetic-spencer-social-relation-msgs ros-kinetic-spencer-social-relations ros-kinetic-spencer-tracking-metrics ros-kinetic-spencer-tracking-msgs ros-kinetic-spencer-tracking-rviz-plugin ros-kinetic-spencer-tracking-utils ros-kinetic-spencer-vision-msgs ros-kinetic-srl-laser-detectors ros-kinetic-srl-laser-features ros-kinetic-srl-laser-segmentation ros-kinetic-srl-nearest-neighbor-tracker ros-kinetic-srl-tracking-exporter ros-kinetic-srl-tracking-logfile-import ros-kinetic-track-annotation-tool ros-kinetic-video-to-bagfile ros-kinetic-door-pass ros-kinetic-marathon-reporter ros-kinetic-odometry-mileage ros-kinetic-pose-extractor ros-kinetic-ramp-climb ros-kinetic-reconfigure-inflation ros-kinetic-roslaunch-axserver ros-kinetic-state-checker ros-kinetic-static-transform-manager ros-kinetic-strands-apps ros-kinetic-strands-emails ros-kinetic-topic-republisher ros-kinetic-topological-roslaunch ros-kinetic-watchdog-node ros-kinetic-gcal-routine ros-kinetic-mdp-plan-exec ros-kinetic-prism-strands ros-kinetic-scheduler ros-kinetic-scipoptsuite ros-kinetic-sim-clock ros-kinetic-strands-executive-msgs ros-kinetic-task-executor ros-kinetic-wait-action ros-kinetic-han-action-dispatcher ros-kinetic-hrsi-launch ros-kinetic-hrsi-representation ros-kinetic-hrsi-state-prediction ros-kinetic-hrsi-velocity-costmaps ros-kinetic-strands-gazing ros-kinetic-strands-hri ros-kinetic-strands-hri-launch ros-kinetic-strands-human-aware-navigation ros-kinetic-strands-human-following ros-kinetic-strands-interaction-behaviours ros-kinetic-strands-simple-follow-me ros-kinetic-strands-visualise-speech ros-kinetic-calibrate-chest ros-kinetic-movebase-state-service ros-kinetic-param-loader ros-kinetic-strands-description ros-kinetic-strands-movebase ros-kinetic-strands-navfn ros-kinetic-emergency-behaviours ros-kinetic-joy-map-saver ros-kinetic-monitored-navigation ros-kinetic-nav-goals-generator ros-kinetic-pose-initialiser ros-kinetic-strands-navigation ros-kinetic-strands-navigation-msgs ros-kinetic-topological-logging-manager ros-kinetic-topological-navigation ros-kinetic-topological-rviz-tools ros-kinetic-topological-utils ros-kinetic-bayes-people-tracker ros-kinetic-bayes-people-tracker-logging ros-kinetic-detector-msg-to-pose-array ros-kinetic-ground-plane-estimation ros-kinetic-human-trajectory ros-kinetic-mdl-people-tracker ros-kinetic-odometry-to-motion-matrix ros-kinetic-people-tracker-emulator ros-kinetic-people-tracker-filter ros-kinetic-perception-people-launch ros-kinetic-rwth-upper-body-skeleton-random-walk ros-kinetic-strands-perception-people ros-kinetic-upper-body-detector ros-kinetic-vision-people-logging ros-kinetic-visual-odometry ros-kinetic-qsr-lib ros-kinetic-qsr-prob-rep ros-kinetic-strands-qsr-lib ros-kinetic-backoff-behaviour ros-kinetic-backtrack-behaviour ros-kinetic-strands-human-help ros-kinetic-strands-monitored-nav-states ros-kinetic-strands-recovery-behaviours ros-kinetic-walking-group-recovery ros-kinetic-card-image-tweet ros-kinetic-fake-camera-effects ros-kinetic-image-branding ros-kinetic-social-card-reader ros-kinetic-strands-social ros-kinetic-strands-tweets ros-kinetic-mary-tts ros-kinetic-mongodb-media-server ros-kinetic-music-player ros-kinetic-pygame-managed-player ros-kinetic-robot-talk ros-kinetic-sound-player-server ros-kinetic-strands-ui ros-kinetic-strands-webserver ros-kinetic-thorvald ros-kinetic-thorvald-2dnav ros-kinetic-thorvald-base ros-kinetic-thorvald-bringup ros-kinetic-thorvald-can-devices ros-kinetic-thorvald-description ros-kinetic-thorvald-example-robots ros-kinetic-thorvald-gazebo-plugins ros-kinetic-thorvald-gui ros-kinetic-thorvald-msgs ros-kinetic-thorvald-simulator ros-kinetic-thorvald-teleop ros-kinetic-thorvald-twist-mux ros-kinetic-exploration-msgs ros-kinetic-ms-octomap-mapping ros-kinetic-ms-octomap-server ros-kinetic-networkanalysis-msgs ros-kinetic-nifti-launchers ros-kinetic-nifti-robot-description ros-kinetic-nifti-robot-driver-msgs ros-kinetic-nifti-teleop ros-kinetic-patrolling-build-graph-msgs ros-kinetic-robot-trajectory-saver-msgs ros-kinetic-stamped-msgs ros-kinetic-tradr-path-planner ros-kinetic-tradr-path-planner-rviz-wp-plugin ros-kinetic-tradr-trajectory-control ros-kinetic-tradr-trajectory-control-msgs ros-kinetic-vrep-common ros-kinetic-vrep-ugv-plugin ros-kinetic-vrep-ugv-simulation ros-kinetic-wireless-network-msgs ros-kinetic-turtlebot-actions ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-calibration ros-kinetic-turtlebot-follower ros-kinetic-turtlebot-navigation ros-kinetic-turtlebot-rapps ros-kinetic-turtlebot-gazebo ros-kinetic-turtlebot-simulator ros-kinetic-turtlebot-stage ros-kinetic-turtlebot-stdr ros-kinetic-uol-cmp9767m-base ros-kinetic-uol-cmp9767m-tutorial ros-kinetic-velodyne ros-kinetic-velodyne-driver ros-kinetic-velodyne-msgs ros-kinetic-velodyne-pointcloud ros-kinetic-velodyne-description8 ros-kinetic-velodyne-gazebo-plugins8 ros-kinetic-velodyne-simulator8
+sudo apt install ros-kinetic-coordination-oru-msgs ros-kinetic-coordination-oru-ros ros-kinetic-asus-description ros-kinetic-depth-sensors ros-kinetic-kinect2-description ros-kinetic-kinect-control ros-kinetic-kinect-description ros-kinetic-senz3d-description ros-kinetic-simple-description ros-kinetic-executive-smach ros-kinetic-smach ros-kinetic-smach-msgs ros-kinetic-smach-ros ros-kinetic-franka-control ros-kinetic-franka-description ros-kinetic-franka-example-controllers ros-kinetic-franka-gripper ros-kinetic-franka-hw ros-kinetic-franka-msgs ros-kinetic-franka-ros ros-kinetic-franka-visualization ros-kinetic-fremen2dgrid ros-kinetic-fremenarray ros-kinetic-fremengrid ros-kinetic-fremenserver ros-kinetic-froctomap ros-kinetic-frongo ros-kinetic-frongoweb ros-kinetic-contact-monitor ros-kinetic-graph-localization ros-kinetic-graph-map ros-kinetic-ndt-calibration ros-kinetic-ndt-evaluation ros-kinetic-iai-kinect2 ros-kinetic-kinect2-bridge ros-kinetic-kinect2-calibration ros-kinetic-kinect2-registration ros-kinetic-kinect2-viewer ros-kinetic-iliad-launch-system ros-kinetic-iliad-executive ros-kinetic-iliad-topological ros-kinetic-iliad-human-perception-launch ros-kinetic-iliad-leg-tracker ros-kinetic-iliad-smp-global-planner ros-kinetic-kmo-cpi-interface ros-kinetic-kmo-fork-control ros-kinetic-kmo-navserver ros-kinetic-sick-s3x ros-kinetic-vmc-navserver ros-kinetic-dwa-local-planner-constraint ros-kinetic-uol-cmp3103m ros-kinetic-uol-rpi-tbot ros-kinetic-uol-turtlebot-common ros-kinetic-uol-turtlebot-simulator ros-kinetic-marvelmind-nav ros-kinetic-cliffmap-ros ros-kinetic-cliffmap-rviz-plugin ros-kinetic-gmmtmap-ros ros-kinetic-gmmtmap-rviz-plugin ros-kinetic-pedsim-scenarios ros-kinetic-stefmap-ros ros-kinetic-stefmap-rviz-plugin ros-kinetic-libmongocxx-ros ros-kinetic-mongodb-log ros-kinetic-mongodb-store ros-kinetic-mongodb-store-msgs ros-kinetic-ndt-core ros-kinetic-ndt-generic ros-kinetic-ndt-map ros-kinetic-ndt-registration ros-kinetic-ndt-rviz ros-kinetic-ndt-visualisation ros-kinetic-ndt-feature-finder ros-kinetic-ndt-fuser ros-kinetic-ndt-localization ros-kinetic-ndt-offline ros-kinetic-ndt-tools ros-kinetic-ompl-mod-objectives ros-kinetic-ompl-planners-ros ros-kinetic-optris-drivers ros-kinetic-cititruck-description ros-kinetic-cititruck-gazebo ros-kinetic-cititruck-teleop ros-kinetic-euro-pallet ros-kinetic-gazebo-models-oru ros-kinetic-gazebo-plugins-oru ros-kinetic-gazebo-worlds-oru ros-kinetic-navigation-oru ros-kinetic-orunav-constraint-extract ros-kinetic-orunav-conversions ros-kinetic-orunav-coordinator-fake ros-kinetic-orunav-debug ros-kinetic-orunav-fork-control ros-kinetic-orunav-generic ros-kinetic-orunav-geometry ros-kinetic-orunav-launch ros-kinetic-orunav-motion-planner ros-kinetic-orunav-mpc ros-kinetic-orunav-msgs ros-kinetic-orunav-node-utils ros-kinetic-orunav-pallet-detection-sdf ros-kinetic-orunav-params ros-kinetic-orunav-path-pool ros-kinetic-orunav-path-smoother ros-kinetic-orunav-rosbag-tools ros-kinetic-orunav-rviz ros-kinetic-orunav-trajectory-processor ros-kinetic-orunav-vehicle-execution ros-kinetic-ouster-client ros-kinetic-ouster-ros ros-kinetic-object3d-detector ros-kinetic-face-detector ros-kinetic-leg-detector ros-kinetic-people ros-kinetic-people-msgs ros-kinetic-people-tracking-filter ros-kinetic-pcl-ros-c11 ros-kinetic-perception-pcl-c11 ros-kinetic-rasberry ros-kinetic-rasberry-bringup ros-kinetic-rasberry-coordination ros-kinetic-rasberry-des ros-kinetic-rasberry-gazebo ros-kinetic-rasberry-move-base ros-kinetic-rasberry-navigation ros-kinetic-rasberry-people-perception ros-kinetic-rasberry-uv ros-kinetic-ddynamic-reconfigure ros-kinetic-realsense2-camera ros-kinetic-rgbd-gpu-person-detector ros-kinetic-rosapi ros-kinetic-rosbridge-library ros-kinetic-rosbridge-msgs ros-kinetic-rosbridge-server ros-kinetic-rosbridge-suite ros-kinetic-catkin-test-pkg ros-kinetic-ptu-follow-frame ros-kinetic-scitos-apps ros-kinetic-scitos-cmd-vel-mux ros-kinetic-scitos-dashboard ros-kinetic-scitos-docking ros-kinetic-scitos-ptu ros-kinetic-scitos-teleop ros-kinetic-scitos-touch ros-kinetic-scitos-virtual-bumper ros-kinetic-scitos-common ros-kinetic-scitos-description ros-kinetic-scitos-msgs ros-kinetic-flir-pantilt-d46 ros-kinetic-scitos-bringup ros-kinetic-scitos-drivers ros-kinetic-scitos-mira ros-kinetic-scitos-pc-monitor ros-kinetic-pcl-people-detector ros-kinetic-rwth-ground-hog ros-kinetic-rwth-ground-plane ros-kinetic-rwth-perception-people-msgs ros-kinetic-rwth-upper-body-detector ros-kinetic-spencer-bagfile-tools ros-kinetic-spencer-control-msgs ros-kinetic-spencer-detected-person-association ros-kinetic-spencer-detected-person-conversion ros-kinetic-spencer-diagnostics ros-kinetic-spencer-group-tracking ros-kinetic-spencer-human-attribute-msgs ros-kinetic-spencer-leg-detector-wrapper ros-kinetic-spencer-people-tracking-full ros-kinetic-spencer-people-tracking-launch ros-kinetic-spencer-perception-mocks ros-kinetic-spencer-social-relation-msgs ros-kinetic-spencer-social-relations ros-kinetic-spencer-tracking-metrics ros-kinetic-spencer-tracking-msgs ros-kinetic-spencer-tracking-rviz-plugin ros-kinetic-spencer-tracking-utils ros-kinetic-spencer-vision-msgs ros-kinetic-srl-laser-detectors ros-kinetic-srl-laser-features ros-kinetic-srl-laser-segmentation ros-kinetic-srl-nearest-neighbor-tracker ros-kinetic-srl-tracking-exporter ros-kinetic-srl-tracking-logfile-import ros-kinetic-track-annotation-tool ros-kinetic-video-to-bagfile ros-kinetic-door-pass ros-kinetic-marathon-reporter ros-kinetic-odometry-mileage ros-kinetic-pose-extractor ros-kinetic-ramp-climb ros-kinetic-reconfigure-inflation ros-kinetic-roslaunch-axserver ros-kinetic-state-checker ros-kinetic-static-transform-manager ros-kinetic-strands-apps ros-kinetic-strands-emails ros-kinetic-topic-republisher ros-kinetic-topological-roslaunch ros-kinetic-watchdog-node ros-kinetic-gcal-routine ros-kinetic-mdp-plan-exec ros-kinetic-prism-strands ros-kinetic-scheduler ros-kinetic-scipoptsuite ros-kinetic-sim-clock ros-kinetic-strands-executive-msgs ros-kinetic-task-executor ros-kinetic-wait-action ros-kinetic-han-action-dispatcher ros-kinetic-hrsi-launch ros-kinetic-hrsi-representation ros-kinetic-hrsi-state-prediction ros-kinetic-hrsi-velocity-costmaps ros-kinetic-strands-gazing ros-kinetic-strands-hri ros-kinetic-strands-hri-launch ros-kinetic-strands-human-aware-navigation ros-kinetic-strands-human-following ros-kinetic-strands-interaction-behaviours ros-kinetic-strands-simple-follow-me ros-kinetic-strands-visualise-speech ros-kinetic-calibrate-chest ros-kinetic-movebase-state-service ros-kinetic-param-loader ros-kinetic-strands-description ros-kinetic-strands-movebase ros-kinetic-strands-navfn ros-kinetic-emergency-behaviours ros-kinetic-joy-map-saver ros-kinetic-monitored-navigation ros-kinetic-nav-goals-generator ros-kinetic-pose-initialiser ros-kinetic-strands-navigation ros-kinetic-strands-navigation-msgs ros-kinetic-topological-logging-manager ros-kinetic-topological-navigation ros-kinetic-topological-rviz-tools ros-kinetic-topological-utils ros-kinetic-bayes-people-tracker ros-kinetic-bayes-people-tracker-logging ros-kinetic-detector-msg-to-pose-array ros-kinetic-ground-plane-estimation ros-kinetic-human-trajectory ros-kinetic-mdl-people-tracker ros-kinetic-odometry-to-motion-matrix ros-kinetic-people-tracker-emulator ros-kinetic-people-tracker-filter ros-kinetic-perception-people-launch ros-kinetic-rwth-upper-body-skeleton-random-walk ros-kinetic-strands-perception-people ros-kinetic-upper-body-detector ros-kinetic-vision-people-logging ros-kinetic-visual-odometry ros-kinetic-qsr-lib ros-kinetic-qsr-prob-rep ros-kinetic-strands-qsr-lib ros-kinetic-backoff-behaviour ros-kinetic-backtrack-behaviour ros-kinetic-strands-human-help ros-kinetic-strands-monitored-nav-states ros-kinetic-strands-recovery-behaviours ros-kinetic-walking-group-recovery ros-kinetic-card-image-tweet ros-kinetic-fake-camera-effects ros-kinetic-image-branding ros-kinetic-social-card-reader ros-kinetic-strands-social ros-kinetic-strands-tweets ros-kinetic-mary-tts ros-kinetic-mongodb-media-server ros-kinetic-music-player ros-kinetic-pygame-managed-player ros-kinetic-robot-talk ros-kinetic-sound-player-server ros-kinetic-strands-ui ros-kinetic-strands-webserver ros-kinetic-thorvald ros-kinetic-thorvald-2dnav ros-kinetic-thorvald-base ros-kinetic-thorvald-bringup ros-kinetic-thorvald-can-devices ros-kinetic-thorvald-description ros-kinetic-thorvald-example-robots ros-kinetic-thorvald-gazebo-plugins ros-kinetic-thorvald-gui ros-kinetic-thorvald-msgs ros-kinetic-thorvald-simulator ros-kinetic-thorvald-teleop ros-kinetic-thorvald-twist-mux ros-kinetic-exploration-msgs ros-kinetic-ms-octomap-mapping ros-kinetic-ms-octomap-server ros-kinetic-networkanalysis-msgs ros-kinetic-nifti-launchers ros-kinetic-nifti-robot-description ros-kinetic-nifti-robot-driver-msgs ros-kinetic-nifti-teleop ros-kinetic-patrolling-build-graph-msgs ros-kinetic-robot-trajectory-saver-msgs ros-kinetic-stamped-msgs ros-kinetic-tradr-path-planner ros-kinetic-tradr-path-planner-rviz-wp-plugin ros-kinetic-tradr-trajectory-control ros-kinetic-tradr-trajectory-control-msgs ros-kinetic-vrep-common ros-kinetic-vrep-ugv-plugin ros-kinetic-vrep-ugv-simulation ros-kinetic-wireless-network-msgs ros-kinetic-turtlebot-actions ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-calibration ros-kinetic-turtlebot-follower ros-kinetic-turtlebot-navigation ros-kinetic-turtlebot-rapps ros-kinetic-turtlebot-gazebo ros-kinetic-turtlebot-simulator ros-kinetic-turtlebot-stage ros-kinetic-turtlebot-stdr ros-kinetic-uol-cmp9767m-base ros-kinetic-uol-cmp9767m-tutorial ros-kinetic-velodyne ros-kinetic-velodyne-driver ros-kinetic-velodyne-msgs ros-kinetic-velodyne-pointcloud ros-kinetic-velodyne-description8 ros-kinetic-velodyne-gazebo-plugins8 ros-kinetic-velodyne-simulator8
 ```
 
 after having enabled the repositories.
@@ -66,9 +66,9 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/LCAS/CMP9767M.git
     version: master
 - git:
-    local-name: optis_drivers
-    uri: https://github.com/LCAS/optris_drivers.git
-    version: kinetic-devel
+    local-name: rosbridge_suite_lcas
+    uri: https://github.com/LCAS/rosbridge_suite.git
+    version: develop
 - git:
     local-name: iliad_human_perception
     uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
@@ -134,13 +134,13 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/strands-project/strands_morse.git
     version: kinetic-devel
 - git:
-    local-name: pcl_detector
-    uri: https://github.com/LCAS/pcl_detector.git
-    version: master
+    local-name: optis_drivers
+    uri: https://github.com/LCAS/optris_drivers.git
+    version: kinetic-devel
 - git:
-    local-name: acado
-    uri: https://github.com/LCAS/acado.git
-    version: stable
+    local-name: strands_webtools
+    uri: https://github.com/strands-project/strands_webtools.git
+    version: kinetic-devel
 - git:
     local-name: fremen
     uri: https://github.com/strands-project/fremen.git
@@ -202,6 +202,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/LCAS/franka_ros.git
     version: kinetic-devel
 - git:
+    local-name: strands_qsr_lib
+    uri: https://github.com/strands-project/strands_qsr_lib.git
+    version: master
+- git:
     local-name: twitter_bootstrap
     uri: https://github.com/strands-project/twitter_bootstrap.git
     version: master
@@ -250,17 +254,17 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/LCAS/sandbox.git
     version: master
 - git:
-    local-name: strands_webtools
-    uri: https://github.com/strands-project/strands_webtools.git
-    version: kinetic-devel
+    local-name: pcl_detector
+    uri: https://github.com/LCAS/pcl_detector.git
+    version: master
 - git:
     local-name: people_detection
     uri: https://github.com/LCAS/people_detection.git
     version: kinetic-devel
 - git:
-    local-name: strands_qsr_lib
-    uri: https://github.com/strands-project/strands_qsr_lib.git
-    version: master
+    local-name: acado
+    uri: https://github.com/LCAS/acado.git
+    version: stable
 - git:
     local-name: ouster
     uri: https://github.com/LCAS/ouster_example.git
@@ -477,24 +481,28 @@ __included packages:__
 | [`uol_cmp9767m_base`](apt://ros-kinetic-uol-cmp9767m-base): _The uol_cmp9767m_base package_ | mhanheide | mhanheide, gpdas | TODO | [`nav_msgs`](#) , [`thorvald_base`](#thorvald) , [`map_server`](#) , [`catkin`](#) , [`kinect2_description`](#depth_sensors) , [`std_msgs`](#) , [`thorvald_description`](#thorvald) , [`sensor_msgs`](#) , [`velodyne_gazebo_plugins8`](#velodyne_simulator8) , [`velodyne_description8`](#velodyne_simulator8) , [`rospy`](#) , [`thorvald_gazebo_plugins`](#thorvald) , [`thorvald_twist_mux`](#thorvald)  |
 ---
 
-# [optis_drivers](https://github.com/LCAS/optris_drivers.git)
-Source Code: https://github.com/LCAS/optris_drivers.git (branch: kinetic-devel)
+# [rosbridge_suite_lcas](https://github.com/LCAS/rosbridge_suite.git)
+Source Code: https://github.com/LCAS/rosbridge_suite.git (branch: develop)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: optis_drivers
-    uri: https://github.com/LCAS/optris_drivers.git
-    version: kinetic-devel
+    local-name: rosbridge_suite_lcas
+    uri: https://github.com/LCAS/rosbridge_suite.git
+    version: develop
 ```
 
 __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`optris_drivers`](apt://ros-kinetic-optris-drivers): _ROS nodes wrapping the binary driver for Optris thermal imager devices._ | Marc Hanheide | Stefan May (Nuremberg Institute of Technology Georg Simon Ohm - www.th-nuernberg.de), 64-Bit platform supported by Fraunhofer IPA (www.ipa.fraunhofer.de), Support for ROS hydro migration by Christopher-Eyk Hrabia (DAI-Labor, Technische Universität Berlin) | BSD | [`dynamic_reconfigure`](#) , [`camera_info_manager`](#) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`message_generation`](#) , [`std_srvs`](#)  |
+| [`rosbridge_suite`](apt://ros-kinetic-rosbridge-suite): _Rosbridge provides a JSON API to ROS functionality for non-ROS programs. There are a variety of front ends that interface with rosbridge, including a WebSocket server for web browsers to interact with. Rosbridge_suite is a meta-package containing rosbridge, various front end packages for rosbridge like a WebSocket package, and helper packages._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD | [`rosbridge_library`](#rosbridge_suite_lcas) , [`rosbridge_server`](#rosbridge_suite_lcas) , [`catkin`](#) , [`rosapi`](#rosbridge_suite_lcas)  |
+| [`rosbridge_library`](apt://ros-kinetic-rosbridge-library): _The core rosbridge package, repsonsible for interpreting JSON andperforming the appropriate ROS action, like subscribe, publish, call service, and interact with params._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD | [`message_runtime`](#) , [`catkin`](#) , [`stereo_msgs`](#) , [`std_msgs`](#) , [`actionlib_msgs`](#) , [`trajectory_msgs`](#) , [`rosgraph`](#) , [`message_generation`](#) , [`rospy_tutorials`](#) , [`rosservice`](#) , [`rospy`](#) , [`diagnostic_msgs`](#) , [`nav_msgs`](#) , [`std_srvs`](#) , [`roscpp`](#) , [`tf2_msgs`](#) , [`rostest`](#) , [`geometry_msgs`](#) , [`rostopic`](#) , [`visualization_msgs`](#) , [`sensor_msgs`](#)  |
+| [`rosbridge_server`](apt://ros-kinetic-rosbridge-server): _A WebSocket interface to rosbridge._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD | [`rosbridge_library`](#rosbridge_suite_lcas) , [`rostest`](#) , [`catkin`](#) , [`rosauth`](#) , [`rospy`](#) , [`rosapi`](#rosbridge_suite_lcas) , [`rosbridge_msgs`](#rosbridge_suite_lcas)  |
+| [`rosapi`](apt://ros-kinetic-rosapi): _Provides service calls for getting ros meta-information, like list of topics, services, params, etc._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD | [`rosbridge_library`](#rosbridge_suite_lcas) , [`message_runtime`](#) , [`catkin`](#) , [`message_generation`](#) , [`rospy`](#) , [`rosnode`](#) , [`rosgraph`](#)  |
+| [`rosbridge_msgs`](apt://ros-kinetic-rosbridge-msgs): _Package containing message files_ | Marc Hanheide | Hans-Joachim Krauch | BSD | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
 ---
 
 # [iliad_human_perception](https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git)
@@ -623,9 +631,9 @@ __included packages:__
 | [`robot_talk`](apt://ros-kinetic-robot-talk): _The robot_talk package_ | Lars Kunze |  | BSD | [`message_generation`](#) , [`catkin`](#) , [`rospy`](#) , [`mongodb_store`](#mongodb_store) , [`mary_tts`](#strands_ui)  |
 | [`music_player`](apt://ros-kinetic-music-player): _The media player for AAF, working with general mp3 folders_ | Nils Bore | Nils Bore | BSD | [`pygame_managed_player`](#strands_ui) , [`catkin`](#) , [`rospy`](#) , [`actionlib`](#) , [`mongodb_media_server`](#strands_ui) , [`actionlib_msgs`](#)  |
 | [`sound_player_server`](apt://ros-kinetic-sound-player-server): _The media player for AAF, working with general mp3 folders_ | Nils Bore | Nils Bore | BSD | [`pygame_managed_player`](#strands_ui) , [`mongodb_media_server`](#strands_ui) , [`rospy`](#) , [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#)  |
-| [`strands_webserver`](apt://ros-kinetic-strands-webserver): _A webserver which responds to ROS service calls to display content._ | Nick Hawes, Chris Burbridge | Nick Hawes, Chris Burbridge | MIT | [`rosbridge_server`](#) , [`catkin`](#) , [`actionlib`](#) , [`std_msgs`](#) , [`rospy`](#) , [`strands_webtools`](#strands_webtools) , [`std_srvs`](#) , [`twitter_bootstrap`](#twitter_bootstrap) , [`actionlib_msgs`](#)  |
+| [`strands_webserver`](apt://ros-kinetic-strands-webserver): _A webserver which responds to ROS service calls to display content._ | Nick Hawes, Chris Burbridge | Nick Hawes, Chris Burbridge | MIT | [`rosbridge_server`](#rosbridge_suite_lcas) , [`catkin`](#) , [`actionlib`](#) , [`std_msgs`](#) , [`rospy`](#) , [`strands_webtools`](#strands_webtools) , [`std_srvs`](#) , [`twitter_bootstrap`](#twitter_bootstrap) , [`actionlib_msgs`](#)  |
 | [`mongodb_media_server`](apt://ros-kinetic-mongodb-media-server): _The mongodb_media_server package provides a web based interface for storing and retrieving media files in a mongodb database._ | Chris Burbridge |  | MIT | [`catkin`](#) , [`rospy`](#) , [`mongodb_store`](#mongodb_store)  |
-| [`strands_ui`](apt://ros-kinetic-strands-ui): _The strands_ui metapackage_ | Christian Dondrup | Christian Dondrup | MIT | [`pygame_managed_player`](#strands_ui) , [`mongodb_media_server`](#strands_ui) , [`catkin`](#) , [`music_player`](#strands_ui) , [`sound_player_server`](#strands_ui) , [`strands_webserver`](#strands_ui) , [`tf2_web_republisher`](#) , [`rosbridge_server`](#) , [`mary_tts`](#strands_ui)  |
+| [`strands_ui`](apt://ros-kinetic-strands-ui): _The strands_ui metapackage_ | Christian Dondrup | Christian Dondrup | MIT | [`pygame_managed_player`](#strands_ui) , [`mongodb_media_server`](#strands_ui) , [`catkin`](#) , [`music_player`](#strands_ui) , [`sound_player_server`](#strands_ui) , [`strands_webserver`](#strands_ui) , [`tf2_web_republisher`](#) , [`rosbridge_server`](#rosbridge_suite_lcas) , [`mary_tts`](#strands_ui)  |
 | [`mary_tts`](apt://ros-kinetic-mary-tts): _The mary-tts package_ | Marc Hanheide |  | MARY License | [`pygame_managed_player`](#strands_ui) , [`roslib`](#) , [`catkin`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`rospy`](#) , [`message_generation`](#) , [`actionlib_msgs`](#)  |
 ---
 
@@ -894,44 +902,44 @@ __included packages:__
 | [`strands_morse`](apt://ros-kinetic-strands-morse): _The strands_morse package_ | Marc Hanheide, Lars Kunze, Chris Burbridge | Lars Kunze, Chris Burbridge | BSD | [`topic_republisher`](#strands_apps) , [`openni_wrapper`](#) , [`scitos_description`](#scitos_common) , [`scitos_msgs`](#scitos_common) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`sensor_msgs`](#) , [`std_msgs`](#) , [`rospy`](#) , [`scitos_ptu`](#scitos_apps) , [`tf`](#) , [`cv_bridge`](#) , [`strands_movebase`](#strands_movebase) , [`pcl_ros`](#)  |
 ---
 
-# [pcl_detector](https://github.com/LCAS/pcl_detector.git)
-Source Code: https://github.com/LCAS/pcl_detector.git (branch: master)
+# [optis_drivers](https://github.com/LCAS/optris_drivers.git)
+Source Code: https://github.com/LCAS/optris_drivers.git (branch: kinetic-devel)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: pcl_detector
-    uri: https://github.com/LCAS/pcl_detector.git
-    version: master
+    local-name: optis_drivers
+    uri: https://github.com/LCAS/optris_drivers.git
+    version: kinetic-devel
 ```
 
 __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`object3d_detector`](apt://ros-kinetic-object3d-detector): _3D object detection in scenes scanned by 3D LiDAR._ | Marc Hanheide | Zhi Yan | BSD | [`catkin`](#) , [`roscpp`](#) , [`visualization_msgs`](#) , [`pcl_conversions`](#) , [`sensor_msgs`](#) , [`geometry_msgs`](#) , [`pcl_ros`](#)  |
+| [`optris_drivers`](apt://ros-kinetic-optris-drivers): _ROS nodes wrapping the binary driver for Optris thermal imager devices._ | Marc Hanheide | Stefan May (Nuremberg Institute of Technology Georg Simon Ohm - www.th-nuernberg.de), 64-Bit platform supported by Fraunhofer IPA (www.ipa.fraunhofer.de), Support for ROS hydro migration by Christopher-Eyk Hrabia (DAI-Labor, Technische Universität Berlin) | BSD | [`dynamic_reconfigure`](#) , [`camera_info_manager`](#) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`image_transport`](#) , [`message_generation`](#) , [`std_srvs`](#)  |
 ---
 
-# [acado](https://github.com/LCAS/acado.git)
-Source Code: https://github.com/LCAS/acado.git (branch: stable)
+# [strands_webtools](https://github.com/strands-project/strands_webtools.git)
+Source Code: https://github.com/strands-project/strands_webtools.git (branch: kinetic-devel)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: acado
-    uri: https://github.com/LCAS/acado.git
-    version: stable
+    local-name: strands_webtools
+    uri: https://github.com/strands-project/strands_webtools.git
+    version: kinetic-devel
 ```
 
 __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`acado`](apt://ros-kinetic-acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 | [`catkin`](#)  |
+| [`strands_webtools`](apt://ros-kinetic-strands-webtools): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD | [`scitos_description`](#scitos_common) , [`catkin`](#) , [`web_video_server`](#) , [`rosapi`](#rosbridge_suite_lcas) , [`rosbridge_library`](#rosbridge_suite_lcas) , [`rosauth`](#) , [`tf2_web_republisher`](#) , [`rosbridge_server`](#rosbridge_suite_lcas) , [`robot_pose_publisher`](#)  |
 ---
 
 # [fremen](https://github.com/strands-project/fremen.git)
@@ -1320,6 +1328,28 @@ __included packages:__
 | [`franka_gripper`](apt://ros-kinetic-franka-gripper): _This package implements the franka gripper of type Franka Hand for the use in ros_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 | [`catkin`](#) , [`roscpp`](#) , [`xmlrpcpp`](#) , [`libfranka`](#) , [`actionlib`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`control_msgs`](#) , [`message_generation`](#) , [`actionlib_msgs`](#)  |
 ---
 
+# [strands_qsr_lib](https://github.com/strands-project/strands_qsr_lib.git)
+Source Code: https://github.com/strands-project/strands_qsr_lib.git (branch: master)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: strands_qsr_lib
+    uri: https://github.com/strands-project/strands_qsr_lib.git
+    version: master
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [`qsr_lib`](apt://ros-kinetic-qsr-lib): _The qsr_lib package_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT | [`roslib`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`rostest`](#) , [`rospy`](#) , [`rosunit`](#) , [`message_generation`](#)  |
+| [`qsr_prob_rep`](apt://ros-kinetic-qsr-prob-rep): _The qsr_prob_rep package_ | Marc Hanheide | Christian Dondrup | GPLv2 | [`roslib`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`rostest`](#) , [`rospy`](#) , [`rosunit`](#) , [`message_generation`](#) , [`std_srvs`](#)  |
+| [`strands_qsr_lib`](apt://ros-kinetic-strands-qsr-lib): _The strands_qsr_lib metapackage_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT | [`qsr_lib`](#strands_qsr_lib) , [`catkin`](#) , [`qsr_prob_rep`](#strands_qsr_lib)  |
+---
+
 # [twitter_bootstrap](https://github.com/strands-project/twitter_bootstrap.git)
 Source Code: https://github.com/strands-project/twitter_bootstrap.git (branch: master)
 
@@ -1531,7 +1561,7 @@ __included packages:__
 | [`rasberry_people_perception`](apt://ros-kinetic-rasberry-people-perception): _The rasberry_people_perception package_ | vicky |  | TODO | [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`topological_navigation`](#strands_navigation) , [`rospy`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`marvelmind_nav`](#marvelmind_nav_lcas)  |
 | [`rasberry_uv`](apt://ros-kinetic-rasberry-uv): _The rasberry_uv package_ | marc-hanheide | gpdas | TODO | [`topological_navigation`](#strands_navigation) , [`catkin`](#) , [`std_srvs`](#) , [`actionlib`](#) , [`sensor_msgs`](#) , [`rasberry_navigation`](#rasberry) , [`rospy`](#) , [`rasberry_people_perception`](#rasberry) , [`geometry_msgs`](#)  |
 | [`rasberry_bringup`](apt://ros-kinetic-rasberry-bringup): _The rasberry_bringup package_ | Marc Hanheide |  | MIT | [`thorvald_base`](#thorvald) , [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`persistent_topics`](#persistent_topics) , [`rasberry_navigation`](#rasberry) , [`rospy`](#) , [`xsens_driver`](#) , [`rasberry_people_perception`](#rasberry) , [`thorvald_twist_mux`](#thorvald) , [`marvelmind_nav`](#marvelmind_nav_lcas) , [`thorvald_teleop`](#thorvald) , [`rviz`](#) , [`rasberry_gazebo`](#rasberry) , [`rasberry_move_base`](#rasberry) , [`urg_node`](#) , [`rasberry_coordination`](#rasberry)  |
-| [`rasberry_coordination`](apt://ros-kinetic-rasberry-coordination): _The rasberry_coordination package_ | marc |  | TODO | [`strands_executive_msgs`](#strands_executive) , [`catkin`](#) , [`actionlib_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`rospy`](#) , [`rasberry_people_perception`](#rasberry) , [`rosbridge_server`](#) , [`rosduct`](#rosduct) , [`std_srvs`](#) , [`actionlib`](#) , [`rasberry_des`](#rasberry) , [`topological_navigation`](#strands_navigation) , [`topic_tools`](#) , [`geometry_msgs`](#) , [`message_generation`](#)  |
+| [`rasberry_coordination`](apt://ros-kinetic-rasberry-coordination): _The rasberry_coordination package_ | marc |  | TODO | [`strands_executive_msgs`](#strands_executive) , [`catkin`](#) , [`actionlib_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`strands_navigation_msgs`](#strands_navigation) , [`rospy`](#) , [`rasberry_people_perception`](#rasberry) , [`rosbridge_server`](#rosbridge_suite_lcas) , [`rosduct`](#rosduct) , [`std_srvs`](#) , [`actionlib`](#) , [`rasberry_des`](#rasberry) , [`topological_navigation`](#strands_navigation) , [`topic_tools`](#) , [`geometry_msgs`](#) , [`message_generation`](#)  |
 | [`rasberry`](apt://ros-kinetic-rasberry): _The rasberry package_ | Marc Hanheide |  | TODO | [`rasberry_gazebo`](#rasberry) , [`rasberry_navigation`](#rasberry) , [`rasberry_des`](#rasberry) , [`catkin`](#)  |
 ---
 
@@ -1624,24 +1654,24 @@ __included packages:__
 | [`catkin_test_pkg`](apt://ros-kinetic-catkin-test-pkg): _The catkin_test_pkg package_ | marc |  | TODO | [`catkin`](#)  |
 ---
 
-# [strands_webtools](https://github.com/strands-project/strands_webtools.git)
-Source Code: https://github.com/strands-project/strands_webtools.git (branch: kinetic-devel)
+# [pcl_detector](https://github.com/LCAS/pcl_detector.git)
+Source Code: https://github.com/LCAS/pcl_detector.git (branch: master)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: strands_webtools
-    uri: https://github.com/strands-project/strands_webtools.git
-    version: kinetic-devel
+    local-name: pcl_detector
+    uri: https://github.com/LCAS/pcl_detector.git
+    version: master
 ```
 
 __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`strands_webtools`](apt://ros-kinetic-strands-webtools): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD | [`scitos_description`](#scitos_common) , [`catkin`](#) , [`web_video_server`](#) , [`rosapi`](#) , [`rosbridge_library`](#) , [`rosauth`](#) , [`tf2_web_republisher`](#) , [`rosbridge_server`](#) , [`robot_pose_publisher`](#)  |
+| [`object3d_detector`](apt://ros-kinetic-object3d-detector): _3D object detection in scenes scanned by 3D LiDAR._ | Marc Hanheide | Zhi Yan | BSD | [`catkin`](#) , [`roscpp`](#) , [`visualization_msgs`](#) , [`pcl_conversions`](#) , [`sensor_msgs`](#) , [`geometry_msgs`](#) , [`pcl_ros`](#)  |
 ---
 
 # [people_detection](https://github.com/LCAS/people_detection.git)
@@ -1668,26 +1698,24 @@ __included packages:__
 | [`people`](apt://ros-kinetic-people): _The people stack holds algorithms for perceiving people from a number of sensors._ | Marc Hanheide | Caroline Pantofaru | BSD | [`face_detector`](#people_detection) , [`catkin`](#) , [`people_msgs`](#people_detection) , [`people_tracking_filter`](#people_detection) , [`leg_detector`](#people_detection)  |
 ---
 
-# [strands_qsr_lib](https://github.com/strands-project/strands_qsr_lib.git)
-Source Code: https://github.com/strands-project/strands_qsr_lib.git (branch: master)
+# [acado](https://github.com/LCAS/acado.git)
+Source Code: https://github.com/LCAS/acado.git (branch: stable)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: strands_qsr_lib
-    uri: https://github.com/strands-project/strands_qsr_lib.git
-    version: master
+    local-name: acado
+    uri: https://github.com/LCAS/acado.git
+    version: stable
 ```
 
 __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`qsr_lib`](apt://ros-kinetic-qsr-lib): _The qsr_lib package_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT | [`roslib`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`rostest`](#) , [`rospy`](#) , [`rosunit`](#) , [`message_generation`](#)  |
-| [`qsr_prob_rep`](apt://ros-kinetic-qsr-prob-rep): _The qsr_prob_rep package_ | Marc Hanheide | Christian Dondrup | GPLv2 | [`roslib`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`rostest`](#) , [`rospy`](#) , [`rosunit`](#) , [`message_generation`](#) , [`std_srvs`](#)  |
-| [`strands_qsr_lib`](apt://ros-kinetic-strands-qsr-lib): _The strands_qsr_lib metapackage_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT | [`qsr_lib`](#strands_qsr_lib) , [`catkin`](#) , [`qsr_prob_rep`](#strands_qsr_lib)  |
+| [`acado`](apt://ros-kinetic-acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 | [`catkin`](#)  |
 ---
 
 # [ouster](https://github.com/LCAS/ouster_example.git)
