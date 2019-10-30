@@ -230,8 +230,8 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/strands-project/scitos_common.git
     version: indigo-devel
 - git:
-    local-name: velodyne
-    uri: https://github.com/OrebroUniversity/velodyne.git
+    local-name: ouster
+    uri: https://github.com/LCAS/ouster_example.git
     version: master
 - git:
     local-name: rasberry
@@ -265,10 +265,6 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     local-name: acado
     uri: https://github.com/LCAS/acado.git
     version: stable
-- git:
-    local-name: ouster
-    uri: https://github.com/LCAS/ouster_example.git
-    version: master
 
 ```
 
@@ -522,7 +518,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`iliad_human_perception_launch`](apt://ros-kinetic-iliad-human-perception-launch): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`rospy_message_converter`](#) , [`compressed_image_transport`](#) , [`spencer_tracking_utils`](#spencer_people_tracking) , [`srl_nearest_neighbor_tracker`](#spencer_people_tracking) , [`openni2_launch`](#) , [`cititruck_description`](#oru_navigation) , [`velodyne_pointcloud`](#velodyne) , [`spencer_detected_person_association`](#spencer_people_tracking) , [`multimaster_fkie`](#)  |
+| [`iliad_human_perception_launch`](apt://ros-kinetic-iliad-human-perception-launch): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`rospy_message_converter`](#) , [`compressed_image_transport`](#) , [`spencer_tracking_utils`](#spencer_people_tracking) , [`srl_nearest_neighbor_tracker`](#spencer_people_tracking) , [`openni2_launch`](#) , [`cititruck_description`](#oru_navigation) , [`velodyne_pointcloud`](#) , [`spencer_detected_person_association`](#spencer_people_tracking) , [`multimaster_fkie`](#)  |
 | [`iliad_leg_tracker`](apt://ros-kinetic-iliad-leg-tracker): _The iliad_leg_tracker package_ | Timm Linder |  | TODO | [`nav_msgs`](#) , [`image_geometry`](#) , [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`srl_laser_segmentation`](#spencer_people_tracking) , [`message_generation`](#) , [`rospy`](#) , [`tf`](#) , [`rosbag`](#)  |
 ---
 
@@ -544,7 +540,7 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [`ndt_map`](apt://ros-kinetic-ndt-map): _Contains the definitions of the 3D Normal Distributions Transform data structures, used for mapping, registration, etc._ | Todor Stoyanov, Henrik Andreasson, Martin Magnusson, Tomasz Kucner | Todor Stoyanov, Jari Saarinen, Henrik Andreasson | BSD | [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`cmake_modules`](#) , [`message_generation`](#) , [`pcl_conversions`](#) , [`cv_bridge`](#) , [`pcl_ros`](#)  |
-| [`ndt_generic`](apt://ros-kinetic-ndt-generic): _The ndt_generic package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | BSD | [`laser_geometry`](#) , [`catkin`](#) , [`sensor_msgs`](#) , [`cmake_modules`](#) , [`velodyne_msgs`](#velodyne) , [`angles`](#) , [`velodyne_pointcloud`](#velodyne) , [`tf_conversions`](#)  |
+| [`ndt_generic`](apt://ros-kinetic-ndt-generic): _The ndt_generic package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | BSD | [`laser_geometry`](#) , [`catkin`](#) , [`sensor_msgs`](#) , [`cmake_modules`](#) , [`velodyne_msgs`](#) , [`angles`](#) , [`velodyne_pointcloud`](#) , [`tf_conversions`](#)  |
 | [`ndt_rviz`](apt://ros-kinetic-ndt-rviz): _The ndt_rviz package_ | Tomasz Kucner, Todor Stoyanov | Tomasz Kucner | BSD | [`ndt_map`](#ndt_core) , [`catkin`](#) , [`rviz`](#) , [`message_runtime`](#) , [`eigen_conversions`](#) , [`cmake_modules`](#) , [`message_generation`](#) , [`tf_conversions`](#)  |
 | [`ndt_core`](apt://ros-kinetic-ndt-core): _The ndt_core package_ | Tomasz Kucner, Henrik Andreasson, Todor Stoyanov, Martin Magnusson | Henrik Andreasson, Todor Stoyanov, Jari Saarinen, Tomasz Kucner | BSD | [`ndt_map`](#ndt_core) , [`catkin`](#) , [`ndt_visualisation`](#ndt_core) , [`ndt_generic`](#ndt_core) , [`ndt_rviz`](#ndt_core) , [`ndt_registration`](#ndt_core)  |
 | [`ndt_visualisation`](apt://ros-kinetic-ndt-visualisation): _Contains classes for creating an ndt visualization window. Initial implementation on top of mrpt._ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson, Todor Stoyanov | BSD | [`ndt_map`](#ndt_core) , [`message_runtime`](#) , [`catkin`](#) , [`cmake_modules`](#) , [`pcl_ros`](#)  |
@@ -1010,8 +1006,8 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`ndt_offline`](apt://ros-kinetic-ndt-offline): _The ndt_offline package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | BSD | [`tf_conversions`](#) , [`ndt_map`](#ndt_core) , [`genmsg`](#) , [`catkin`](#) , [`ndt_generic`](#ndt_core) , [`ndt_rviz`](#ndt_core) , [`velodyne_msgs`](#velodyne) , [`eigen_conversions`](#) , [`ndt_fuser`](#ndt_tools) , [`ndt_localization`](#ndt_tools) , [`ndt_visualisation`](#ndt_core) , [`tf`](#) , [`velodyne_pointcloud`](#velodyne) , [`ndt_registration`](#ndt_core) , [`pcl_ros`](#)  |
-| [`ndt_localization`](apt://ros-kinetic-ndt-localization): _The ndt_ilocalization package_ | Tomasz Kucner, Todor Stoyanov | Tomasz Kucner | BSD | [`ndt_map`](#ndt_core) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`sensor_msgs`](#) , [`laser_geometry`](#) , [`geometry_msgs`](#) , [`velodyne_pointcloud`](#velodyne) , [`tf_conversions`](#)  |
+| [`ndt_offline`](apt://ros-kinetic-ndt-offline): _The ndt_offline package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | BSD | [`tf_conversions`](#) , [`ndt_map`](#ndt_core) , [`genmsg`](#) , [`catkin`](#) , [`ndt_generic`](#ndt_core) , [`ndt_rviz`](#ndt_core) , [`velodyne_msgs`](#) , [`eigen_conversions`](#) , [`ndt_fuser`](#ndt_tools) , [`ndt_localization`](#ndt_tools) , [`ndt_visualisation`](#ndt_core) , [`tf`](#) , [`velodyne_pointcloud`](#) , [`ndt_registration`](#ndt_core) , [`pcl_ros`](#)  |
+| [`ndt_localization`](apt://ros-kinetic-ndt-localization): _The ndt_ilocalization package_ | Tomasz Kucner, Todor Stoyanov | Tomasz Kucner | BSD | [`ndt_map`](#ndt_core) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`sensor_msgs`](#) , [`laser_geometry`](#) , [`geometry_msgs`](#) , [`velodyne_pointcloud`](#) , [`tf_conversions`](#)  |
 | [`ndt_tools`](apt://ros-kinetic-ndt-tools): _The ndt_tools package_ | Tomasz Kucner, Henrik Andreasson, Todor Stoyanov, Martin Magnusson | Henrik Andreasson, Todor Stoyanov, Jari Saarinen, Tomasz Kucner | BSD | [`ndt_offline`](#ndt_tools) , [`ndt_localization`](#ndt_tools) , [`catkin`](#) , [`ndt_feature_finder`](#ndt_tools) , [`ndt_fuser`](#ndt_tools)  |
 | [`ndt_feature_finder`](apt://ros-kinetic-ndt-feature-finder): _The ndt_feature_finder package_ | MalcolmMielle | MalcolmMielle | TODO | [`ndt_fuser`](#ndt_tools) , [`ndt_map`](#ndt_core) , [`catkin`](#) , [`rviz`](#)  |
 | [`ndt_fuser`](apt://ros-kinetic-ndt-fuser): _ndt_fuser_ | Todor Stoyanov, Henrik Andreasson, Tomasz Kucner, Malcolm Mielle, Daniel Adolfsson | Todor Stoyanov, Jari Saarinen, Henrik Andreasson | BSD | [`rosconsole`](#) , [`ndt_map`](#ndt_core) , [`ndt_generic`](#ndt_core) , [`catkin`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`laser_geometry`](#) , [`ndt_visualisation`](#ndt_core) , [`visualization_msgs`](#) , [`std_srvs`](#) , [`ndt_registration`](#ndt_core)  |
@@ -1060,9 +1056,9 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [`ndt_evaluation`](apt://ros-kinetic-ndt-evaluation): _The ndt_evaluation package_ | Henrik Andreasson |  | TODO | [`tf`](#) , [`cmake_modules`](#) , [`catkin`](#) , [`tf_conversions`](#) , [`pcl_ros`](#)  |
-| [`ndt_calibration`](apt://ros-kinetic-ndt-calibration): _The ndt_calibration package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | BSD | [`ndt_offline`](#ndt_tools) , [`ndt_map`](#ndt_core) , [`catkin`](#) , [`graph_map`](#graph_map) , [`ndt_visualisation`](#ndt_core) , [`angles`](#) , [`pcl_conversions`](#) , [`velodyne_pointcloud`](#velodyne) , [`tf_conversions`](#) , [`tf2`](#) , [`roscpp`](#) , [`ndt_generic`](#ndt_core) , [`ndt_rviz`](#ndt_core) , [`eigen_conversions`](#) , [`velodyne_msgs`](#velodyne) , [`ndt_registration`](#ndt_core) , [`tf`](#) , [`pcl_ros`](#)  |
+| [`ndt_calibration`](apt://ros-kinetic-ndt-calibration): _The ndt_calibration package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | BSD | [`ndt_offline`](#ndt_tools) , [`ndt_map`](#ndt_core) , [`catkin`](#) , [`graph_map`](#graph_map) , [`ndt_visualisation`](#ndt_core) , [`angles`](#) , [`pcl_conversions`](#) , [`velodyne_pointcloud`](#) , [`tf_conversions`](#) , [`tf2`](#) , [`roscpp`](#) , [`ndt_generic`](#ndt_core) , [`ndt_rviz`](#ndt_core) , [`eigen_conversions`](#) , [`velodyne_msgs`](#) , [`ndt_registration`](#ndt_core) , [`tf`](#) , [`pcl_ros`](#)  |
 | [`graph_localization`](apt://ros-kinetic-graph-localization): _The graph_localization package_ | Daniel Adolfsson |  | TODO | [`ndt_offline`](#ndt_tools) , [`ndt_map`](#ndt_core) , [`catkin`](#) , [`graph_map`](#graph_map) , [`sensor_msgs`](#) , [`cmake_modules`](#) , [`pcl_conversions`](#) , [`tf_conversions`](#) , [`pcl_ros`](#) , [`laser_geometry`](#) , [`genmsg`](#) , [`roscpp`](#) , [`ndt_generic`](#ndt_core) , [`ndt_localization`](#ndt_tools) , [`eigen_conversions`](#) , [`geometry_msgs`](#) , [`ndt_registration`](#ndt_core) , [`tf`](#)  |
-| [`graph_map`](apt://ros-kinetic-graph-map): _The graph_map package_ | Daniel Adolfsson | Daniel Adolfsson, Henrik Andreasson | TODO | [`ndt_offline`](#ndt_tools) , [`ndt_map`](#ndt_core) , [`catkin`](#) , [`sensor_msgs`](#) , [`cmake_modules`](#) , [`pcl_conversions`](#) , [`velodyne_msgs`](#velodyne) , [`ndt_registration`](#ndt_core) , [`pcl_ros`](#) , [`laser_geometry`](#) , [`genmsg`](#) , [`roscpp`](#) , [`ndt_generic`](#ndt_core) , [`ndt_rviz`](#ndt_core) , [`ndt_localization`](#ndt_tools) , [`eigen_conversions`](#) , [`octomap`](#) , [`geometry_msgs`](#) , [`tf_conversions`](#) , [`tf`](#)  |
+| [`graph_map`](apt://ros-kinetic-graph-map): _The graph_map package_ | Daniel Adolfsson | Daniel Adolfsson, Henrik Andreasson | TODO | [`ndt_offline`](#ndt_tools) , [`ndt_map`](#ndt_core) , [`catkin`](#) , [`sensor_msgs`](#) , [`cmake_modules`](#) , [`pcl_conversions`](#) , [`velodyne_msgs`](#) , [`ndt_registration`](#ndt_core) , [`pcl_ros`](#) , [`laser_geometry`](#) , [`genmsg`](#) , [`roscpp`](#) , [`ndt_generic`](#ndt_core) , [`ndt_rviz`](#ndt_core) , [`ndt_localization`](#ndt_tools) , [`eigen_conversions`](#) , [`octomap`](#) , [`geometry_msgs`](#) , [`tf_conversions`](#) , [`tf`](#)  |
 ---
 
 # [marvelmind_nav_lcas](https://github.com/LCAS/ros_marvelmind_package.git)
@@ -1514,16 +1510,16 @@ __included packages:__
 | [`scitos_msgs`](apt://ros-kinetic-scitos-msgs): _Messages for the Scitos-G5 using the MIRA framework._ | cburbridge | cburbridge, Tom Krajnik | MIT | [`message_generation`](#) , [`catkin`](#) , [`std_msgs`](#)  |
 ---
 
-# [velodyne](https://github.com/OrebroUniversity/velodyne.git)
-Source Code: https://github.com/OrebroUniversity/velodyne.git (branch: master)
+# [ouster](https://github.com/LCAS/ouster_example.git)
+Source Code: https://github.com/LCAS/ouster_example.git (branch: master)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: velodyne
-    uri: https://github.com/OrebroUniversity/velodyne.git
+    local-name: ouster
+    uri: https://github.com/LCAS/ouster_example.git
     version: master
 ```
 
@@ -1531,10 +1527,8 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`velodyne_msgs`](apt://ros-kinetic-velodyne-msgs): _ROS message definitions for Velodyne 3D LIDARs._ | Jack O'Quin | Jack O'Quin | BSD | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
-| [`velodyne_pointcloud`](apt://ros-kinetic-velodyne-pointcloud): _Point cloud conversions for Velodyne 3D LIDARs._ | Jack O'Quin | Jack O'Quin, Piyush Khandelwal, Jesse Vera | BSD | [`dynamic_reconfigure`](#) , [`catkin`](#) , [`sensor_msgs`](#) , [`angles`](#) , [`pcl_conversions`](#) , [`pcl_ros`](#) , [`roslaunch`](#) , [`roscpp`](#) , [`pluginlib`](#) , [`roslib`](#) , [`velodyne_driver`](#velodyne) , [`velodyne_msgs`](#velodyne) , [`rostest`](#) , [`tf2_ros`](#) , [`tf`](#) , [`nodelet`](#)  |
-| [`velodyne_driver`](apt://ros-kinetic-velodyne-driver): _ROS device driver for Velodyne 3D LIDARs._ | Jack O'Quin, Brice Rebsamen | Jack O'Quin, Patrick Beeson, Michael Quinlan, Yaxin Liu | BSD | [`dynamic_reconfigure`](#) , [`roslaunch`](#) , [`catkin`](#) , [`roscpp`](#) , [`pluginlib`](#) , [`diagnostic_updater`](#) , [`velodyne_msgs`](#velodyne) , [`rostest`](#) , [`tf`](#) , [`nodelet`](#)  |
-| [`velodyne`](apt://ros-kinetic-velodyne): _Basic ROS support for the Velodyne 3D LIDARs._ | Jack O'Quin | Jack O'Quin | BSD | [`catkin`](#) , [`velodyne_msgs`](#velodyne) , [`velodyne_pointcloud`](#velodyne) , [`velodyne_driver`](#velodyne)  |
+| [`ouster_client`](apt://ros-kinetic-ouster-client): _The os1_client package_ | Serhan Cosar |  | BSD | [`catkin`](#) , [`roscpp`](#)  |
+| [`ouster_ros`](apt://ros-kinetic-ouster-ros): _OS1 example ROS client_ | Serhan Cosar |  | BSD | [`tf2_geometry_msgs`](#) , [`ouster_client`](#ouster) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`geometry_msgs`](#) , [`tf2_ros`](#) , [`message_generation`](#) , [`pcl_conversions`](#) , [`tf2`](#) , [`pcl_ros`](#)  |
 ---
 
 # [rasberry](https://github.com/LCAS/RASberry.git)
@@ -1716,25 +1710,4 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [`acado`](apt://ros-kinetic-acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 | [`catkin`](#)  |
----
-
-# [ouster](https://github.com/LCAS/ouster_example.git)
-Source Code: https://github.com/LCAS/ouster_example.git (branch: master)
-
-
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: ouster
-    uri: https://github.com/LCAS/ouster_example.git
-    version: master
-```
-
-__included packages:__
-
-| package | maintainer | authors | licence | depends on |
-| ------- | ---------- | ------- | ------- | ---------- |
-| [`ouster_client`](apt://ros-kinetic-ouster-client): _The os1_client package_ | Serhan Cosar |  | BSD | [`catkin`](#) , [`roscpp`](#)  |
-| [`ouster_ros`](apt://ros-kinetic-ouster-ros): _OS1 example ROS client_ | Serhan Cosar |  | BSD | [`tf2_geometry_msgs`](#) , [`ouster_client`](#ouster) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`geometry_msgs`](#) , [`tf2_ros`](#) , [`message_generation`](#) , [`pcl_conversions`](#) , [`tf2`](#) , [`pcl_ros`](#)  |
 
