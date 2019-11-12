@@ -1,8 +1,8 @@
 # The L-CAS build farm
 
-The [L-CAS](https://lcas.lincoln.ac.uk/wp) build farm generates and provides Ubuntu packages for Ubuntu 14.04 (ROS Indigo, *deprecated*) and Ubuntu 16.04 (ROS Kinetic), both for 64 bit architectures (`amd64`).
+The [L-CAS](https://lcas.lincoln.ac.uk/wp) build farm generates and provides Ubuntu packages for Ubuntu 16.04 (ROS Kinetic) and Ubuntu 18.04 (ROS Melodic), both for 64 bit architectures (`amd64`).
 
-It also offers Continuous integrations for software developed by [L-CAS](https://lcas.lincoln.ac.uk/wp) and affiliated projects.
+It also offers Continuous Integration services for software developed by [L-CAS](https://lcas.lincoln.ac.uk/wp) and affiliated partners and industries.
 
 ## batch install
 
