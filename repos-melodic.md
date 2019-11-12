@@ -23,8 +23,8 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
 
 ```
 - git:
-    local-name: sandbox
-    uri: https://github.com/LCAS/sandbox.git
+    local-name: bayes_tracking
+    uri: https://github.com/LCAS/bayestracking.git
     version: master
 - git:
     local-name: rosduct
@@ -34,21 +34,25 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     local-name: thorvald
     uri: https://github.com/LCAS/Thorvald.git
     version: melodic-devel
+- git:
+    local-name: sandbox
+    uri: https://github.com/LCAS/sandbox.git
+    version: master
 
 ```
 
 ---
 
-# [sandbox](https://github.com/LCAS/sandbox.git)
-Source Code: https://github.com/LCAS/sandbox.git (branch: master)
+# [bayes_tracking](https://github.com/LCAS/bayestracking.git)
+Source Code: https://github.com/LCAS/bayestracking.git (branch: master)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: sandbox
-    uri: https://github.com/LCAS/sandbox.git
+    local-name: bayes_tracking
+    uri: https://github.com/LCAS/bayestracking.git
     version: master
 ```
 
@@ -56,7 +60,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`catkin_test_pkg`](apt://ros-melodic-catkin-test-pkg): _The catkin_test_pkg package_ | marc |  | TODO | [`catkin`](#)  |
+| [`bayes_tracking`](apt://ros-melodic-bayes-tracking): _The bayestracking package uses extended or unscented Kalman filters to track movement. The constant velocity model has been designed to track the movement of people in cartesian space in particular._ | Christian Dondrup, Marc Hanheide | Nicola Bellotto | MIT | [`catkin`](#) , [`cv_bridge`](#) , [`roscpp`](#)  |
 ---
 
 # [rosduct](https://github.com/LCAS/rosduct.git)
@@ -109,4 +113,24 @@ __included packages:__
 | [`thorvald_gazebo_plugins`](apt://ros-melodic-thorvald-gazebo-plugins): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`thorvald_base`](#thorvald) , [`std_msgs`](#) , [`geometry_msgs`](#) , [`gazebo_plugins`](#) , [`tf`](#) , [`std_srvs`](#) , [`gazebo_ros`](#)  |
 | [`thorvald_twist_mux`](apt://ros-melodic-thorvald-twist-mux): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO | [`catkin`](#) , [`rospy`](#) , [`roscpp`](#) , [`twist_mux`](#)  |
 | [`thorvald_example_robots`](apt://ros-melodic-thorvald-example-robots): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary | [`catkin`](#) , [`thorvald_bringup`](#thorvald)  |
+---
+
+# [sandbox](https://github.com/LCAS/sandbox.git)
+Source Code: https://github.com/LCAS/sandbox.git (branch: master)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: sandbox
+    uri: https://github.com/LCAS/sandbox.git
+    version: master
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [`catkin_test_pkg`](apt://ros-melodic-catkin-test-pkg): _The catkin_test_pkg package_ | marc |  | TODO | [`catkin`](#)  |
 
