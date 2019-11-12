@@ -14,4 +14,4 @@ This page describes the few steps to compile some software in a clean environmen
     1. `catkin_make_isolated -C .. --install` (this is doing catkin in each found package individually, getting as close to an actual release situation as possible
     1. If things don't work, fix them, and run them again
 
-**Make sure you don't leave the container without storing you changes in it (should you have made any), They will be lost!**
+**Make sure you don't leave the container without storing your changes (should you have made any). They will be lost if you leave the container.**
