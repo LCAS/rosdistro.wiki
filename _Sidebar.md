@@ -1,4 +1,5 @@
 * [Home](https://github.com/LCAS/rosdistro/wiki)
+* [batch install of L-CAS distribution on a fresh machine](https://github.com/LCAS/rosdistro/wiki#batch-install)
 * ROS Kinetic (on Ubuntu 16.04LTS)
   * [Overview of L-CAS' released repositories and packages for ROS kinetic](repos-kinetic)
   * [All known ROS kinetic packages, including L-CAS'](https://lcas.lincoln.ac.uk/status_page/ros_kinetic_default.html)
