@@ -35,9 +35,21 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/LCAS/Thorvald.git
     version: melodic-devel
 - git:
+    local-name: realsense_ros
+    uri: https://github.com/LCAS/realsense.git
+    version: development
+- git:
     local-name: sandbox
     uri: https://github.com/LCAS/sandbox.git
     version: master
+- git:
+    local-name: catkin_simple
+    uri: https://github.com/LCAS/catkin_simple.git
+    version: master
+- git:
+    local-name: acado
+    uri: https://github.com/LCAS/acado.git
+    version: stable
 
 ```
 
@@ -115,6 +127,27 @@ __included packages:__
 | [`thorvald_example_robots`](apt://ros-melodic-thorvald-example-robots): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary | [`catkin`](#) , [`thorvald_bringup`](#thorvald)  |
 ---
 
+# [realsense_ros](https://github.com/LCAS/realsense.git)
+Source Code: https://github.com/LCAS/realsense.git (branch: development)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: realsense_ros
+    uri: https://github.com/LCAS/realsense.git
+    version: development
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [`ddynamic_reconfigure`](apt://ros-melodic-ddynamic-reconfigure): _The ddynamic_reconfigure package_ | Raymond Kirk | Noam Dori | BSD | [`dynamic_reconfigure`](#) , [`rostest`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_generation`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
+| [`realsense2_camera`](apt://ros-melodic-realsense2-camera): _RealSense Camera package allowing access to Intel 3D D400 cameras_ | Raymond Kirk | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 | [`nav_msgs`](#) , [`genmsg`](#) , [`catkin`](#) , [`roscpp`](#) , [`cv_bridge`](#) , [`sensor_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`image_transport`](#) , [`diagnostic_updater`](#) , [`ddynamic_reconfigure`](#realsense_ros) , [`tf`](#) , [`nodelet`](#)  |
+---
+
 # [sandbox](https://github.com/LCAS/sandbox.git)
 Source Code: https://github.com/LCAS/sandbox.git (branch: master)
 
@@ -133,4 +166,44 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [`catkin_test_pkg`](apt://ros-melodic-catkin-test-pkg): _The catkin_test_pkg package_ | marc |  | TODO | [`catkin`](#)  |
+---
+
+# [catkin_simple](https://github.com/LCAS/catkin_simple.git)
+Source Code: https://github.com/LCAS/catkin_simple.git (branch: master)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: catkin_simple
+    uri: https://github.com/LCAS/catkin_simple.git
+    version: master
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [`catkin_simple`](apt://ros-melodic-catkin-simple): _catkin, simpler_ | Marc Hanheide | William Woodall, Dirk Thomas | BSD | [`catkin`](#)  |
+---
+
+# [acado](https://github.com/LCAS/acado.git)
+Source Code: https://github.com/LCAS/acado.git (branch: stable)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: acado
+    uri: https://github.com/LCAS/acado.git
+    version: stable
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [`acado`](apt://ros-melodic-acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 | [`catkin`](#)  |
 
