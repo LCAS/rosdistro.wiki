@@ -37,7 +37,7 @@ __included packages:__
 ---
 
 # bayes_tracking
-Source Code: https://github.com/LCAS/bayestracking.git (branch: `master`)
+Source Code: https://github.com/LCAS/bayestracking.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__bayes_tracking__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__bayes_tracking__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -59,7 +59,7 @@ __included packages:__
 ---
 
 # catkin_simple
-Source Code: https://github.com/LCAS/catkin_simple.git (branch: `master`)
+Source Code: https://github.com/LCAS/catkin_simple.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__catkin_simple__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__catkin_simple__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -109,7 +109,7 @@ __included packages:__
 ---
 
 # depth_sensors
-Source Code: https://github.com/LCAS/depth_sensors.git (branch: `master`)
+Source Code: https://github.com/LCAS/depth_sensors.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__depth_sensors__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__depth_sensors__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -162,7 +162,7 @@ __included packages:__
 ---
 
 # franka_ros_lcas
-Source Code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`)
+Source Code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__franka_ros_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__franka_ros_lcas__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -199,7 +199,7 @@ __included packages:__
 ---
 
 # fremen
-Source Code: https://github.com/strands-project/fremen.git (branch: `master`)
+Source Code: https://github.com/strands-project/fremen.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__fremen__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__fremen__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -231,7 +231,7 @@ __included packages:__
 ---
 
 # gazebo_contact_monitor
-Source Code: https://github.com/LCAS/gazebo-contactMonitor.git (branch: `master`)
+Source Code: https://github.com/LCAS/gazebo-contactMonitor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__gazebo_contact_monitor__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__gazebo_contact_monitor__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -253,16 +253,14 @@ __included packages:__
 ---
 
 # genjava
-Source Code: https://github.com/LCAS/genjava.git (branch: `kinetic`)
-
 
 __`rosinstall` definition:__
 
 ```
 - git:
     local-name: genjava
-    uri: https://github.com/LCAS/genjava.git
-    version: kinetic
+    uri: None
+    version: master
 ```
 
 
@@ -305,7 +303,7 @@ __included packages:__
 ---
 
 # graspberry
-Source Code: https://github.com/LCAS/GRASPberry.git (branch: `master`)
+Source Code: https://github.com/LCAS/GRASPberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -333,7 +331,7 @@ __included packages:__
 ---
 
 # iai_kinect2
-Source Code: https://github.com/LCAS/iai_kinect2.git (branch: `master`)
+Source Code: https://github.com/LCAS/iai_kinect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iai_kinect2__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iai_kinect2__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -363,7 +361,7 @@ __included packages:__
 ---
 
 # iliad_distribution
-Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (branch: `master`)
+Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_distribution__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_distribution__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -390,7 +388,7 @@ __included packages:__
 ---
 
 # iliad_execution
-Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git (branch: `master`)
+Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_execution__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_execution__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -446,7 +444,7 @@ __included packages:__
 ---
 
 # iliad_sandbox
-Source Code: https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git (branch: `master`)
+Source Code: https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_sandbox__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_sandbox__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -468,7 +466,7 @@ __included packages:__
 ---
 
 # iliad_smp
-Source Code: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git (branch: `master`)
+Source Code: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -553,7 +551,7 @@ __included packages:__
 ---
 
 # lcas_iliad
-Source Code: https://github.com/LCAS/iliad.git (branch: `master`)
+Source Code: https://github.com/LCAS/iliad.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -584,7 +582,7 @@ __included packages:__
 ---
 
 # lcas_iliad_experiments
-Source Code: https://github.com/LCAS/iliad_experimental.git (branch: `master`)
+Source Code: https://github.com/LCAS/iliad_experimental.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad_experiments__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad_experiments__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -619,7 +617,7 @@ __included packages:__
 ---
 
 # lcas_nav_branch
-Source Code: https://github.com/strands-project/navigation.git (branch: `han_dwa_only_kinetic`)
+Source Code: https://github.com/strands-project/navigation.git (branch: `han_dwa_only_kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_nav_branch__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_nav_branch__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -641,7 +639,7 @@ __included packages:__
 ---
 
 # lcas_teaching
-Source Code: https://github.com/LCAS/teaching.git (branch: `kinetic`)
+Source Code: https://github.com/LCAS/teaching.git (branch: `kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -671,7 +669,7 @@ __included packages:__
 ---
 
 # libfranka_lcas
-Source Code: https://github.com/LCAS/libfranka.git (branch: `0.5.0-aysnc`)
+Source Code: https://github.com/LCAS/libfranka.git (branch: `0.5.0-aysnc`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfranka_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfranka_lcas__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -693,7 +691,7 @@ __included packages:__
 ---
 
 # libfreenect2
-Source Code: https://github.com/LCAS/libfreenect2.git (branch: `master`)
+Source Code: https://github.com/LCAS/libfreenect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -715,7 +713,7 @@ __included packages:__
 ---
 
 # lidar_object_detection
-Source Code: https://github.com/LCAS/lidar_object_detection_release.git (branch: `master`)
+Source Code: https://github.com/LCAS/lidar_object_detection_release.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lidar_object_detection__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lidar_object_detection__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -737,7 +735,7 @@ __included packages:__
 ---
 
 # lindimp
-Source Code: https://github.com/LCAS/LindIMP.git (branch: `master`)
+Source Code: https://github.com/LCAS/LindIMP.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lindimp__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lindimp__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -791,7 +789,7 @@ __included packages:__
 ---
 
 # mapping_msgs
-Source Code: https://gitsvn-nt.oru.se/iliad/software/mapping_msgs.git (branch: `master`)
+Source Code: https://gitsvn-nt.oru.se/iliad/software/mapping_msgs.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mapping_msgs__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mapping_msgs__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -813,7 +811,7 @@ __included packages:__
 ---
 
 # marvelmind_nav_lcas
-Source Code: https://github.com/LCAS/ros_marvelmind_package.git (branch: `master`)
+Source Code: https://github.com/LCAS/ros_marvelmind_package.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__marvelmind_nav_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__marvelmind_nav_lcas__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -863,7 +861,7 @@ __included packages:__
 ---
 
 # mongodb_store
-Source Code: https://github.com/strands-project/mongodb_store.git (branch: `kinetic-devel`)
+Source Code: https://github.com/strands-project/mongodb_store.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mongodb_store__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mongodb_store__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -888,7 +886,7 @@ __included packages:__
 ---
 
 # ncnr_uol
-Source Code: https://github.com/LCAS/ncnr.git (branch: `master`)
+Source Code: https://github.com/LCAS/ncnr.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -931,7 +929,7 @@ __included packages:__
 ---
 
 # ndt_core
-Source Code: https://gitsvn-nt.oru.se/software/ndt_core.git (branch: `master`)
+Source Code: https://gitsvn-nt.oru.se/software/ndt_core.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -962,7 +960,7 @@ __included packages:__
 ---
 
 # ndt_tools
-Source Code: https://gitsvn-nt.oru.se/software/ndt_tools.git (branch: `master`)
+Source Code: https://gitsvn-nt.oru.se/software/ndt_tools.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -993,7 +991,7 @@ __included packages:__
 ---
 
 # ompl_planners
-Source Code: https://github.com/ksatyaki/ompl_planners.git (branch: `master`)
+Source Code: https://github.com/ksatyaki/ompl_planners.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1040,7 +1038,7 @@ __included packages:__
 ---
 
 # optis_drivers
-Source Code: https://github.com/LCAS/optris_drivers.git (branch: `kinetic-devel`)
+Source Code: https://github.com/LCAS/optris_drivers.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__optis_drivers__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__optis_drivers__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1062,7 +1060,7 @@ __included packages:__
 ---
 
 # oru_navigation
-Source Code: https://github.com/OrebroUniversity/navigation_oru-release.git (branch: `master`)
+Source Code: https://github.com/OrebroUniversity/navigation_oru-release.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__oru_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__oru_navigation__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1117,7 +1115,7 @@ __included packages:__
 ---
 
 # ouster
-Source Code: https://github.com/LCAS/ouster_example.git (branch: `master`)
+Source Code: https://github.com/LCAS/ouster_example.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ouster__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ouster__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1140,7 +1138,7 @@ __included packages:__
 ---
 
 # pcl_catkin_c11
-Source Code: https://github.com/LCAS/pcl_catkin.git (branch: `lcas_c11`)
+Source Code: https://github.com/LCAS/pcl_catkin.git (branch: `lcas_c11`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_catkin_c11__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_catkin_c11__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1190,7 +1188,7 @@ __included packages:__
 ---
 
 # pcl_detector
-Source Code: https://github.com/LCAS/pcl_detector.git (branch: `master`)
+Source Code: https://github.com/LCAS/pcl_detector.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_detector__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_detector__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1212,7 +1210,7 @@ __included packages:__
 ---
 
 # people_detection
-Source Code: https://github.com/LCAS/people_detection.git (branch: `kinetic-devel`)
+Source Code: https://github.com/LCAS/people_detection.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1272,7 +1270,7 @@ __included packages:__
 ---
 
 # persistent_topics
-Source Code: https://github.com/marc-hanheide/persistent_topics.git (branch: `develop`)
+Source Code: https://github.com/marc-hanheide/persistent_topics.git (branch: `develop`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__persistent_topics__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__persistent_topics__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1326,7 +1324,7 @@ __included packages:__
 ---
 
 # rasberry
-Source Code: https://github.com/LCAS/RASberry.git (branch: `master`)
+Source Code: https://github.com/LCAS/RASberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1378,7 +1376,7 @@ __included packages:__
 ---
 
 # realsense_ros
-Source Code: https://github.com/LCAS/realsense.git (branch: `development`)
+Source Code: https://github.com/LCAS/realsense.git (branch: `development`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__realsense_ros__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__realsense_ros__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1401,7 +1399,7 @@ __included packages:__
 ---
 
 # rgbd_gpu_detector
-Source Code: https://gitsvn-nt.oru.se/linder/rgbd_gpu_detector.git (branch: `iliad-master`)
+Source Code: https://gitsvn-nt.oru.se/linder/rgbd_gpu_detector.git (branch: `iliad-master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rgbd_gpu_detector__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rgbd_gpu_detector__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1453,7 +1451,7 @@ __included packages:__
 ---
 
 # robot_blockly
-Source Code: https://github.com/LCAS/robot_blockly.git (branch: `master`)
+Source Code: https://github.com/LCAS/robot_blockly.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robot_blockly__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robot_blockly__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1475,7 +1473,7 @@ __included packages:__
 ---
 
 # ros_web_apis
-Source Code: https://github.com/LCAS/ros_web_apis.git (branch: `master`)
+Source Code: https://github.com/LCAS/ros_web_apis.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ros_web_apis__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ros_web_apis__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1497,7 +1495,7 @@ __included packages:__
 ---
 
 # rosbridge_suite_lcas
-Source Code: https://github.com/LCAS/rosbridge_suite.git (branch: `develop`)
+Source Code: https://github.com/LCAS/rosbridge_suite.git (branch: `develop`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosbridge_suite_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosbridge_suite_lcas__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1523,7 +1521,7 @@ __included packages:__
 ---
 
 # rosduct
-Source Code: https://github.com/LCAS/rosduct.git (branch: `master`)
+Source Code: https://github.com/LCAS/rosduct.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosduct__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosduct__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1545,7 +1543,7 @@ __included packages:__
 ---
 
 # sandbox
-Source Code: https://github.com/LCAS/sandbox.git (branch: `master`)
+Source Code: https://github.com/LCAS/sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sandbox__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sandbox__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1679,7 +1677,7 @@ __included packages:__
 ---
 
 # sentor
-Source Code: https://github.com/LCAS/sentor.git (branch: `master`)
+Source Code: https://github.com/LCAS/sentor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1841,7 +1839,7 @@ __included packages:__
 ---
 
 # strands_apps
-Source Code: https://github.com/strands-project/strands_apps.git (branch: `kinetic-devel`)
+Source Code: https://github.com/strands-project/strands_apps.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_apps__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_apps__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1881,7 +1879,7 @@ __included packages:__
 ---
 
 # strands_executive
-Source Code: https://github.com/strands-project/strands_executive.git (branch: `kinetic-devel`)
+Source Code: https://github.com/strands-project/strands_executive.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1917,7 +1915,7 @@ __included packages:__
 ---
 
 # strands_executive_behaviours
-Source Code: https://github.com/strands-project/strands_executive_behaviours.git (branch: `hydro-devel`)
+Source Code: https://github.com/strands-project/strands_executive_behaviours.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive_behaviours__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive_behaviours__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1947,7 +1945,7 @@ __included packages:__
 ---
 
 # strands_hri
-Source Code: https://github.com/strands-project/strands_hri.git (branch: `kinetic-devel`)
+Source Code: https://github.com/strands-project/strands_hri.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_hri__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_hri__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -1993,7 +1991,7 @@ __included packages:__
 ---
 
 # strands_morse
-Source Code: https://github.com/strands-project/strands_morse.git (branch: `kinetic-devel`)
+Source Code: https://github.com/strands-project/strands_morse.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_morse__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_morse__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2023,7 +2021,7 @@ __included packages:__
 ---
 
 # strands_movebase
-Source Code: https://github.com/strands-project/strands_movebase.git (branch: `indigo-devel`)
+Source Code: https://github.com/strands-project/strands_movebase.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_movebase__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_movebase__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2054,7 +2052,7 @@ __included packages:__
 ---
 
 # strands_navigation
-Source Code: https://github.com/strands-project/strands_navigation.git (branch: `indigo-devel`)
+Source Code: https://github.com/strands-project/strands_navigation.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_navigation__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2096,7 +2094,7 @@ __included packages:__
 ---
 
 # strands_perception_people
-Source Code: https://github.com/strands-project/strands_perception_people.git (branch: `kinetic-devel`)
+Source Code: https://github.com/strands-project/strands_perception_people.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2139,7 +2137,7 @@ __included packages:__
 ---
 
 # strands_qsr_lib
-Source Code: https://github.com/strands-project/strands_qsr_lib.git (branch: `master`)
+Source Code: https://github.com/strands-project/strands_qsr_lib.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_qsr_lib__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_qsr_lib__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2163,7 +2161,7 @@ __included packages:__
 ---
 
 # strands_recovery_behaviours
-Source Code: https://github.com/strands-project/strands_recovery_behaviours.git (branch: `hydro-devel`)
+Source Code: https://github.com/strands-project/strands_recovery_behaviours.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_recovery_behaviours__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_recovery_behaviours__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2199,7 +2197,7 @@ __included packages:__
 ---
 
 # strands_social
-Source Code: https://github.com/strands-project/strands_social.git (branch: `hydro-devel`)
+Source Code: https://github.com/strands-project/strands_social.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_social__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_social__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2230,7 +2228,7 @@ __included packages:__
 ---
 
 # strands_ui
-Source Code: https://github.com/strands-project/strands_ui.git (branch: `hydro-devel`)
+Source Code: https://github.com/strands-project/strands_ui.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_ui__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_ui__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2293,7 +2291,7 @@ __included packages:__
 ---
 
 # tf_bag
-Source Code: https://github.com/LCAS/tf_bag.git (branch: `master`)
+Source Code: https://github.com/LCAS/tf_bag.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tf_bag__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tf_bag__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2337,7 +2335,7 @@ __included packages:__
 ---
 
 # thorvald
-Source Code: https://github.com/LCAS/Thorvald.git (branch: `kinetic-devel`)
+Source Code: https://github.com/LCAS/Thorvald.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2376,7 +2374,7 @@ __included packages:__
 ---
 
 # tradr_uol
-Source Code: https://github.com/LCAS/tradr_uol.git (branch: `master`)
+Source Code: https://github.com/LCAS/tradr_uol.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tradr_uol__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tradr_uol__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2422,7 +2420,7 @@ __included packages:__
 ---
 
 # turtlebot_apps
-Source Code: https://github.com/LCAS/turtlebot_apps.git (branch: `indigo`)
+Source Code: https://github.com/LCAS/turtlebot_apps.git (branch: `indigo`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_apps__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_apps__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2449,7 +2447,7 @@ __included packages:__
 ---
 
 # turtlebot_simulator
-Source Code: https://github.com/LCAS/turtlebot_simulator.git (branch: `indigo`)
+Source Code: https://github.com/LCAS/turtlebot_simulator.git (branch: `indigo`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_simulator__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_simulator__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2478,7 +2476,7 @@ __included packages:__
 ---
 
 # twitter_bootstrap
-Source Code: https://github.com/strands-project/twitter_bootstrap.git (branch: `master`)
+Source Code: https://github.com/strands-project/twitter_bootstrap.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__twitter_bootstrap__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__twitter_bootstrap__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2500,7 +2498,7 @@ __included packages:__
 ---
 
 # um7
-Source Code: https://github.com/LCAS/um7.git (branch: `indigo-devel`)
+Source Code: https://github.com/LCAS/um7.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__um7__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__um7__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2522,7 +2520,7 @@ __included packages:__
 ---
 
 # uol_cmp9767m
-Source Code: https://github.com/LCAS/CMP9767M.git (branch: `master`)
+Source Code: https://github.com/LCAS/CMP9767M.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2552,7 +2550,7 @@ __included packages:__
 ---
 
 # v4r
-Source Code: https://github.com/strands-project/v4r.git (branch: `master`)
+Source Code: https://github.com/strands-project/v4r.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2574,7 +2572,7 @@ __included packages:__
 ---
 
 # velodyne_oru
-Source Code: https://github.com/dan11003/velodyne_pointcloud_oru (branch: `master`)
+Source Code: https://github.com/dan11003/velodyne_pointcloud_oru (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
@@ -2596,7 +2594,7 @@ __included packages:__
 ---
 
 # velodyne_simulator8
-Source Code: https://github.com/LCAS/velodyne_simulator.git (branch: `gazebo8`)
+Source Code: https://github.com/LCAS/velodyne_simulator.git (branch: `gazebo8`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_simulator8__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_simulator8__ubuntu_xenial_amd64/)
 
 
 __`rosinstall` definition:__
