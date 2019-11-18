@@ -2109,7 +2109,7 @@ repositories:
       strands_webtools: null
     requires_repositories: !!set {}
     status: released
-    type: git
+    type: null
     url: null
     version: master
   rosduct:

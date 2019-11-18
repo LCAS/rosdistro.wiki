@@ -9151,7 +9151,7 @@ repositories:
       strands_morse: null
     requires_repositories: !!set {}
     status: released
-    type: git
+    type: null
     url: null
     version: master
   optis_drivers:
@@ -9326,7 +9326,7 @@ repositories:
     requires_repositories: !!set
       pcl_catkin_c11: null
     status: released
-    type: git
+    type: null
     url: null
     version: master
   pcl_detector:
@@ -9455,7 +9455,7 @@ repositories:
       pcl_catkin_c11: null
       pcl_conversions_c11: null
     status: released
-    type: git
+    type: null
     url: null
     version: master
   persistent_topics:
