@@ -1875,7 +1875,7 @@ repositories:
     external_dependencies: !!set
       catkin: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__acado__ubuntu_bionic_amd64/
+    jenkins_job: null
     packages:
       acado: *id001
     required_by_repositories: !!set {}
@@ -2318,7 +2318,7 @@ repositories:
       tf_conversions: null
       visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__spencer_people_tracking__ubuntu_bionic_amd64/
+    jenkins_job: null
     packages:
       pcl_people_detector: *id049
       rwth_ground_hog: *id050
@@ -2369,7 +2369,7 @@ repositories:
       tf: null
       visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__steering_functions__ubuntu_bionic_amd64/
+    jenkins_job: null
     packages:
       steering_functions: *id080
     required_by_repositories: !!set {}

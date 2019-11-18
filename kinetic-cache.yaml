@@ -8024,7 +8024,7 @@ repositories:
     external_dependencies: !!set
       catkin: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__acado__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       acado: *id001
     required_by_repositories: !!set
@@ -8040,7 +8040,7 @@ repositories:
       cv_bridge: null
       roscpp: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__bayes_tracking__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       bayes_tracking: *id002
     required_by_repositories: !!set
@@ -8054,7 +8054,7 @@ repositories:
     external_dependencies: !!set
       catkin: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__catkin_simple__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       catkin_simple: *id003
     required_by_repositories: !!set
@@ -8076,7 +8076,7 @@ repositories:
       coordination_oru_msgs: null
       genjava: null
       orunav_msgs: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__coordination_oru_ros__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       coordination_oru_msgs: *id004
       coordination_oru_ros: *id005
@@ -8094,7 +8094,7 @@ repositories:
       controller_manager: null
       turtlebot_description: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__depth_sensors__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       asus_description: *id006
       depth_sensors: *id007
@@ -8126,7 +8126,7 @@ repositories:
       std_msgs: null
       std_srvs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__executive_smach_strands__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       executive_smach: *id013
       smach: *id014
@@ -8177,7 +8177,7 @@ repositories:
       franka_hw: null
       franka_msgs: null
       libfranka: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__franka_ros_lcas__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       franka_control: *id017
       franka_description: *id018
@@ -8218,7 +8218,7 @@ repositories:
     internal_dependencies: !!set
       fremenserver: null
       mongodb_store: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__fremen__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       fremen2dgrid: *id025
       fremenarray: *id026
@@ -8241,7 +8241,7 @@ repositories:
       roscpp: null
       std_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__gazebo_contact_monitor__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       contact_monitor: *id032
     required_by_repositories: !!set
@@ -8259,7 +8259,7 @@ repositories:
       rosjava_bootstrap: null
       rosjava_build_tools: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__genjava__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       genjava: *id033
     required_by_repositories: !!set
@@ -8297,7 +8297,7 @@ repositories:
       ndt_registration: null
       ndt_rviz: null
       ndt_visualisation: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graph_map__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       graph_localization: *id034
       graph_map: *id035
@@ -8326,7 +8326,7 @@ repositories:
       graspberry_description: null
       thorvald_description: null
       thorvald_gazebo_plugins: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       graspberry_description: *id038
       graspberry_gazebo: *id039
@@ -8357,7 +8357,7 @@ repositories:
     internal_dependencies: !!set
       kinect2_registration: null
       libfreenect2: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iai_kinect2__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       iai_kinect2: *id041
       kinect2_bridge: *id042
@@ -8377,7 +8377,7 @@ repositories:
     internal_dependencies: !!set
       persistent_topics: null
       rosduct: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_distribution__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       iliad_launch_system: *id046
     required_by_repositories: !!set {}
@@ -8400,7 +8400,7 @@ repositories:
       topological_navigation: null
       topological_rviz_tools: null
       topological_utils: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_execution__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       iliad_executive: *id047
       iliad_topological: *id048
@@ -8436,7 +8436,7 @@ repositories:
       spencer_tracking_utils: null
       srl_laser_segmentation: null
       srl_nearest_neighbor_tracker: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_human_perception__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       iliad_human_perception_launch: *id049
       iliad_leg_tracker: *id050
@@ -8451,7 +8451,7 @@ repositories:
   iliad_sandbox:
     external_dependencies: !!set {}
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_sandbox__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       iliad_sandbox: *id051
     required_by_repositories: !!set {}
@@ -8487,7 +8487,7 @@ repositories:
       orunav_msgs: null
       orunav_rviz: null
       steering_functions: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       iliad_smp_global_planner: *id052
     required_by_repositories: !!set {}
@@ -8515,7 +8515,7 @@ repositories:
       trajectory_msgs: null
     internal_dependencies: !!set
       spencer_tracking_msgs: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smu_package__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       smu_pkg: *id053
     required_by_repositories: !!set {}
@@ -8543,7 +8543,7 @@ repositories:
       orunav_generic: null
       orunav_msgs: null
       orunav_rviz: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__kmo_interfaces__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       kmo_cpi_interface: *id054
       kmo_fork_control: *id055
@@ -8585,7 +8585,7 @@ repositories:
       orunav_generic: null
       orunav_geometry: null
       orunav_msgs: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       gazebo_plugin_actor_collision: *id059
       iliad_base_simulation: *id060
@@ -8655,7 +8655,7 @@ repositories:
       spencer_tracking_rviz_plugin: null
       spencer_tracking_utils: null
       spencer_vision_msgs: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad_experiments__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       constrain_maps: *id064
       gazebo_plugin_binary_contact: *id065
@@ -8688,7 +8688,7 @@ repositories:
       roscpp: null
       tf: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_nav_branch__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       dwa_local_planner_constraint: *id071
     required_by_repositories: !!set {}
@@ -8716,7 +8716,7 @@ repositories:
       turtlebot_apps: null
       turtlebot_gazebo: null
       turtlebot_stdr: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       uol_cmp3103m: *id072
       uol_rpi_tbot: *id073
@@ -8736,7 +8736,7 @@ repositories:
       eigen: null
       libpoco-dev: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfranka_lcas__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       libfranka: *id076
     required_by_repositories: !!set
@@ -8750,7 +8750,7 @@ repositories:
   libfreenect2:
     external_dependencies: !!set {}
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       libfreenect2: *id077
     required_by_repositories: !!set
@@ -8777,7 +8777,7 @@ repositories:
       tf_conversions: null
       visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lidar_object_detection__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       lidar_object_detection: *id078
     required_by_repositories: !!set {}
@@ -8819,7 +8819,7 @@ repositories:
       strands_webserver: null
       strands_webtools: null
       topological_logging_manager: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lindimp__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       describe_exhibit: *id079
       email_logger: *id080
@@ -8867,7 +8867,7 @@ repositories:
       shape_msgs: null
       std_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mapping_msgs__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       mapping_msgs: *id101
     required_by_repositories: !!set {}
@@ -8886,7 +8886,7 @@ repositories:
       std_msgs: null
       visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__marvelmind_nav_lcas__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       marvelmind_nav: *id102
     required_by_repositories: !!set
@@ -8908,7 +8908,7 @@ repositories:
       std_msgs: null
       tf: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mod_ros__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       cliffmap_ros: *id103
       cliffmap_rviz_plugin: *id104
@@ -8945,7 +8945,7 @@ repositories:
       tf: null
       topic_tools: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mongodb_store__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       libmongocxx_ros: *id110
       mongodb_log: *id111
@@ -9001,7 +9001,7 @@ repositories:
       tradr_trajectory_control: null
       velodyne_description8: null
       velodyne_gazebo_plugins8: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       ncnr_description: *id114
       ncnr_gazebo: *id115
@@ -9044,7 +9044,7 @@ repositories:
       ndt_generic: null
       ndt_map: null
       velodyne_pointcloud_oru: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       ndt_core: *id119
       ndt_generic: *id120
@@ -9090,7 +9090,7 @@ repositories:
       ndt_rviz: null
       ndt_visualisation: null
       velodyne_pointcloud_oru: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       ndt_feature_finder: *id125
       ndt_fuser: *id126
@@ -9120,7 +9120,7 @@ repositories:
       gmmtmap_ros: null
       ompl_mod_objectives: null
       stefmap_ros: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       ompl_mod_objectives: *id130
       ompl_planners_ros: *id131
@@ -9167,7 +9167,7 @@ repositories:
       std_msgs: null
       std_srvs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__optis_drivers__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       optris_drivers: *id133
     required_by_repositories: !!set {}
@@ -9218,7 +9218,7 @@ repositories:
       orunav_rviz: null
       orunav_trajectory_processor: null
       velodyne_description8: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__oru_navigation__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       cititruck_description: *id134
       cititruck_gazebo: *id135
@@ -9278,7 +9278,7 @@ repositories:
       tf2_geometry_msgs: null
       tf2_ros: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ouster__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       ouster_client: *id162
       ouster_ros: *id163
@@ -9294,7 +9294,7 @@ repositories:
       roscpp: null
     internal_dependencies: !!set
       catkin_simple: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_catkin_c11__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       pcl_catkin_c11: *id164
     required_by_repositories: !!set
@@ -9339,7 +9339,7 @@ repositories:
       sensor_msgs: null
       visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_detector__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       object3d_detector: *id166
     required_by_repositories: !!set {}
@@ -9374,7 +9374,7 @@ repositories:
       leg_detector: null
       people_msgs: null
       people_tracking_filter: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       face_detector:
         authors:
@@ -9463,7 +9463,7 @@ repositories:
       catkin: null
       rospy: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__persistent_topics__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       persistent_topics: *id173
     required_by_repositories: !!set
@@ -9492,7 +9492,7 @@ repositories:
       std_msgs: null
       tf: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pnp_ros__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       jarp: *id174
       pnp: *id175
@@ -9582,7 +9582,7 @@ repositories:
       thorvald_twist_mux: null
       topological_navigation: null
       um7: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       polytunnel_navigation_actions: *id185
       rasberry: *id186
@@ -9637,7 +9637,7 @@ repositories:
       std_msgs: null
       tf: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__realsense_ros__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       ddynamic_reconfigure: *id200
       realsense2_camera: *id201
@@ -9664,7 +9664,7 @@ repositories:
     internal_dependencies: !!set
       spencer_tracking_msgs: null
       spencer_vision_msgs: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rgbd_gpu_detector__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       rgbd_gpu_person_detector: *id202
     required_by_repositories: !!set {}
@@ -9688,7 +9688,7 @@ repositories:
       scons: null
     internal_dependencies: !!set
       mongodb_store: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robomongo_ros__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       robomongo: *id203
     required_by_repositories: !!set {}
@@ -9706,7 +9706,7 @@ repositories:
       rospy: null
       std_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robot_blockly__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       robot_blockly: *id204
     required_by_repositories: !!set {}
@@ -9726,7 +9726,7 @@ repositories:
       sensor_msgs: null
       std_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ros_web_apis__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       ms_face_api: *id205
     required_by_repositories: !!set {}
@@ -9761,7 +9761,7 @@ repositories:
       trajectory_msgs: null
       visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosbridge_suite_lcas__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       rosapi: *id206
       rosbridge_library: *id207
@@ -9785,7 +9785,7 @@ repositories:
       rospy: null
       std_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosduct__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       rosduct: *id211
     required_by_repositories: !!set
@@ -9800,7 +9800,7 @@ repositories:
     external_dependencies: !!set
       catkin: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sandbox__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       catkin_test_pkg: *id212
     required_by_repositories: !!set {}
@@ -9969,7 +9969,7 @@ repositories:
       rospy: null
       rostopic: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       sentor: *id230
     required_by_repositories: !!set
@@ -10053,7 +10053,7 @@ repositories:
       tf_conversions: null
       visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__spencer_people_tracking__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       pcl_people_detector: *id233
       rwth_ground_hog: *id234
@@ -10162,7 +10162,7 @@ repositories:
       mary_tts: null
       mongodb_store: null
       robot_talk: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_apps__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       door_pass: *id266
       marathon_reporter: *id267
@@ -10217,7 +10217,7 @@ repositories:
       topological_navigation: null
       topological_utils: null
       wait_action: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       gcal_routine: *id280
       mdp_plan_exec: *id281
@@ -10252,7 +10252,7 @@ repositories:
       strands_executive_msgs: null
       strands_navigation_msgs: null
       task_executor: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive_behaviours__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       automated_routine: *id289
       routine_behaviours: *id290
@@ -10306,7 +10306,7 @@ repositories:
       strands_gazing: null
       strands_human_aware_navigation: null
       strands_navigation_msgs: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_hri__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       han_action_dispatcher: *id291
       hrsi_launch: *id292
@@ -10355,7 +10355,7 @@ repositories:
       scitos_ptu: null
       strands_movebase: null
       topic_republisher: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_morse__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       strands_morse: *id304
     required_by_repositories: !!set
@@ -10400,7 +10400,7 @@ repositories:
       visualization_msgs: null
     internal_dependencies: !!set
       mongodb_store: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_movebase__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       calibrate_chest: *id305
       movebase_state_service: *id306
@@ -10454,7 +10454,7 @@ repositories:
       strands_morse: null
       strands_navigation_msgs: null
       topological_navigation: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_navigation__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       emergency_behaviours: *id311
       joy_map_saver: *id312
@@ -10529,7 +10529,7 @@ repositories:
       strands_navigation_msgs: null
       topological_logging_manager: null
       upper_body_detector: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       bayes_people_tracker: *id322
       bayes_people_tracker_logging: *id323
@@ -10571,7 +10571,7 @@ repositories:
       std_msgs: null
       std_srvs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_qsr_lib__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       qsr_lib: *id337
       qsr_prob_rep: *id338
@@ -10619,7 +10619,7 @@ repositories:
       strands_tweets: null
       strands_webserver: null
       walking_group_recovery: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_recovery_behaviours__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       backoff_behaviour: *id340
       backtrack_behaviour: *id341
@@ -10658,7 +10658,7 @@ repositories:
       std_srvs: null
     internal_dependencies: !!set
       scitos_msgs: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_social__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       card_image_tweet: *id346
       fake_camera_effects: *id347
@@ -10698,7 +10698,7 @@ repositories:
       strands_webserver: null
       strands_webtools: null
       twitter_bootstrap: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_ui__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       mary_tts: *id352
       mongodb_media_server: *id353
@@ -10734,7 +10734,7 @@ repositories:
       rosbridge_library: null
       rosbridge_server: null
       scitos_description: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_webtools__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       strands_webtools: *id360
     required_by_repositories: !!set
@@ -10755,7 +10755,7 @@ repositories:
       std_msgs: null
       tf: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tf_bag__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       tf_bag: *id361
     required_by_repositories: !!set {}
@@ -10778,7 +10778,7 @@ repositories:
       std_srvs: null
       tf: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thin_navigation__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       thin_navigation: *id362
     required_by_repositories: !!set {}
@@ -10826,7 +10826,7 @@ repositories:
     internal_dependencies: !!set
       kinect2_description: null
       velodyne_description8: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       thorvald: *id363
       thorvald_2dnav: *id364
@@ -10902,7 +10902,7 @@ repositories:
       tradr_path_planner: null
       tradr_trajectory_control_msgs: null
       wireless_network_msgs: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tradr_uol__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       exploration_msgs: *id376
       ms_octomap_mapping: *id377
@@ -10971,7 +10971,7 @@ repositories:
       warehouse_ros: null
       world_canvas_server: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_apps__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       turtlebot_actions: *id395
       turtlebot_apps: *id396
@@ -11010,7 +11010,7 @@ repositories:
       yocs_virtual_sensor: null
     internal_dependencies: !!set
       turtlebot_navigation: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_simulator__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       turtlebot_gazebo: *id401
       turtlebot_simulator: *id402
@@ -11028,7 +11028,7 @@ repositories:
     external_dependencies: !!set
       catkin: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__twitter_bootstrap__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       twitter_bootstrap: *id405
     required_by_repositories: !!set
@@ -11052,7 +11052,7 @@ repositories:
       tf: null
       tf2_geometry_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__um7__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       um7: *id406
     required_by_repositories: !!set
@@ -11088,7 +11088,7 @@ repositories:
       uol_cmp9767m_base: null
       velodyne_description8: null
       velodyne_gazebo_plugins8: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       uol_cmp9767m_base: *id407
       uol_cmp9767m_tutorial: *id408
@@ -11124,7 +11124,7 @@ repositories:
       libxrandr: null
       suitesparse: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       v4r: *id409
     required_by_repositories: !!set {}
@@ -11153,7 +11153,7 @@ repositories:
       velodyne_driver: null
       velodyne_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       velodyne_pointcloud_oru: *id410
     required_by_repositories: !!set
@@ -11173,7 +11173,7 @@ repositories:
       urdf: null
       xacro: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_simulator8__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       velodyne_description8: *id411
       velodyne_gazebo_plugins8: *id412
@@ -11191,7 +11191,7 @@ repositories:
   whycon:
     external_dependencies: !!set {}
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__whycon__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages: {}
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
