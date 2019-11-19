@@ -8425,6 +8425,37 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
+  whycon_ros: &id414
+    authors:
+    - Tom Krajnik
+    deps: !!set
+      cv_bridge: null
+      dynamic_reconfigure: null
+      geometry_msgs: null
+      image_transport: null
+      libmagick: null
+      libncurses-dev: null
+      message_generation: null
+      message_runtime: null
+      roscpp: null
+      sdl: null
+      sdl-ttf: null
+      std_msgs: null
+      tf: null
+      visualization_msgs: null
+    description: !!python/unicode 'Implementats the WhyCon localisation system into
+      ROS.'
+    license: MIT
+    maintainers:
+    - Marc Hanheide
+    name: whycon_ros
+    repository: whycon
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/gestom/whycon-orig
   wireless_network_msgs: &id394
     authors:
     - Ramviyas Parasuraman
@@ -11731,7 +11762,7 @@ repositories:
       libxrandr: null
       suitesparse: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64/
+    jenkins_job: null
     packages:
       v4r: *id409
     release_url: null
@@ -11802,10 +11833,25 @@ repositories:
     url: https://github.com/LCAS/velodyne_simulator.git
     version: gazebo8
   whycon:
-    external_dependencies: !!set {}
+    external_dependencies: !!set
+      cv_bridge: null
+      dynamic_reconfigure: null
+      geometry_msgs: null
+      image_transport: null
+      libmagick: null
+      libncurses-dev: null
+      message_generation: null
+      message_runtime: null
+      roscpp: null
+      sdl: null
+      sdl-ttf: null
+      std_msgs: null
+      tf: null
+      visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: null
-    packages: {}
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__whycon__ubuntu_xenial_amd64/
+    packages:
+      whycon_ros: *id414
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -11813,4 +11859,4 @@ repositories:
     status: source
     type: git
     url: https://github.com/LCAS/whycon.git
-    version: master
+    version: snapcart

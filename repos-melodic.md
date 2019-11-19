@@ -380,7 +380,14 @@ Install using `apt install ros-melodic-sicks300`.
     local-name: snap_cart
     uri: https://github.com/LCAS/snap_cart.git
     version: melodic-devel
+- git:
+    local-name: whycon
+    uri: https://github.com/LCAS/whycon.git
+    version: snapcart
 ```
+
+## Repository dependencies
+depends on these other repositories: [`whycon`](#whycon)
 
 
 
@@ -477,8 +484,8 @@ Install using `apt install ros-melodic-steering-functions`.
 | [`steering_functions`](): _The steering_functions package_ | Marc Hanheide | Holger Banzhaf | Apache-2.0 |
 ---
 
-# strands_webtools
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_webtools.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/)
+# strands_ui
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_ui.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -487,14 +494,10 @@ Install using `apt install ros-melodic-steering-functions`.
 
 ```
 - git:
-    local-name: strands_webtools
-    uri: https://github.com/strands-project/strands_webtools.git
-    version: kinetic-devel
+    local-name: strands_ui
+    uri: https://github.com/strands-project/strands_ui.git
+    version: hydro-devel
 ```
-
-## Repository dependencies
-depends on these other repositories: [`scitos_common`](#scitos_common)
-, [`robot_pose_publisher`](#robot_pose_publisher)
 
 
 
@@ -502,7 +505,14 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`strands_webtools`](): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD |
+| [`pygame_managed_player`](https://github.com/strands-project/strands_ui): _This implements a pygame based player class that can (and should) be instantiated in any sound playing nodes (e.g. Mary, Music player of the walking group, sample playing for navigation feedback, etc.) It uses some negotiation between different instances of this class using a shared ROS topic and priorities to control the volume. E.g. speech output should be set to a high priority (1.0), ensuring that it always take preference over e.g. music (by assigning a music playing node a priority of 0.8). The volume is controlled by min_vol and max_vol, being floats between 0.0 (muted) and 1.0 (max volume). The player sets the volume to min_vol when another player with higher priority starts playing and sets it back to max_vol when that other component stops. Furthermore, the class wraps the strange pygame event handling into an event-driven framework, where programmers can register a stop_callback to be called whenever the playing ends. Also, optionally, play methods can be used blocking to wait for a tune to finish playing._ | Marc Hanheide | Marc Hanheide | MIT |
+| [`mary_tts`](https://github.com/strands-project/strands_ui): _The mary-tts package_ | Marc Hanheide |  | MARY License |
+| [`music_player`](https://github.com/strands-project/strands_deployment): _The media player for AAF, working with general mp3 folders_ | Nils Bore | Nils Bore | BSD |
+| [`sound_player_server`](https://github.com/strands-project/strands_deployment): _The media player for AAF, working with general mp3 folders_ | Nils Bore | Nils Bore | BSD |
+| [`strands_webserver`](): _A webserver which responds to ROS service calls to display content._ | Nick Hawes, Chris Burbridge | Nick Hawes, Chris Burbridge | MIT |
+| [`mongodb_media_server`](): _The mongodb_media_server package provides a web based interface for storing and retrieving media files in a mongodb database._ | Chris Burbridge |  | MIT |
+| [`strands_ui`](https://github.com/strands-project/strands_ui): _The strands_ui metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`robot_talk`](): _The robot_talk package_ | Lars Kunze |  | BSD |
 ---
 
 # thorvald
@@ -535,54 +545,6 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 ---
 
-# twitter_bootstrap
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/twitter_bootstrap.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__twitter_bootstrap__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__twitter_bootstrap__ubuntu_bionic_amd64/)
-
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: twitter_bootstrap
-    uri: https://github.com/strands-project/twitter_bootstrap.git
-    version: master
-```
-
-
-
-## Included packages
-
-| package | maintainer | authors | licence |
-| ------- | ---------- | ------- | ------- |
-| [`twitter_bootstrap`](http://getbootstrap.com): _This package contains the source for Bootstrap and exposes it to catkin in a way that makes it useable within ROS nodes which create webpages. All code under bootstrap is licensed and authored according to the original documentation of that package._ | Nick Hawes |  | MIT |
----
-
-# um7
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/um7.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__um7__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__um7__ubuntu_bionic_amd64/)
-
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: um7
-    uri: https://github.com/LCAS/um7.git
-    version: indigo-devel
-```
-
-
-
-## Included packages
-
-| package | maintainer | authors | licence |
-| ------- | ---------- | ------- | ------- |
-| [`um7`](): _The um7 package provides a C++ implementation of the CH Robotics serial protocol, and a corresponding ROS node for publishing standard ROS orientation topics from a UM7._ | Daniel Miller, Tony Baltovski | Mike Purvis, Alex Brown | BSD |
----
-
 # velodyne_oru
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-velodyne-pointcloud-oru`.
@@ -599,4 +561,28 @@ Install using `apt install ros-melodic-velodyne-pointcloud-oru`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`velodyne_pointcloud_oru`](https://github.com/dan11003/velodyne_pointcloud_oru): _Copy of velodyne_pointcloud - Point cloud conversions for Velodyne 3D LIDARs._ | Daniel Adolfsson |  | BSD |
+---
+
+# whycon
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/whycon.git (branch: `snapcart`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: whycon
+    uri: https://github.com/LCAS/whycon.git
+    version: snapcart
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`whycon_ros`](https://github.com/gestom/whycon-orig): _Implementats the WhyCon localisation system into ROS._ | Marc Hanheide | Tom Krajnik | MIT |
 

@@ -3376,10 +3376,12 @@
 </g>
 <!-- whycon -->
 <g id="node92" class="node"><title>whycon</title>
-<g id="a_node92"><a xlink:href="https://github.com/LCAS/whycon.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="6553.49,-1942 6550.49,-1946 6529.49,-1946 6526.49,-1942 6476.49,-1942 6476.49,-1906 6553.49,-1906 6553.49,-1942"/>
-<text text-anchor="start" x="6484.49" y="-1924.8" font-family="Times,serif" font-weight="bold" font-size="14.00">whycon</text>
-<text text-anchor="start" x="6512.99" y="-1915.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node92"><a xlink:href="https://github.com/LCAS/whycon.git" xlink:title="externals dependencies: cv_bridge, dynamic_reconfigure, geometry_msgs, image_transport, libmagick, libncurses&#45;dev, message_generation, message_runtime, roscpp, sdl, sdl&#45;ttf, std_msgs, tf, visualization_msgs">
+<polygon fill="none" stroke="#aa0000" points="6553.49,-1943 6550.49,-1947 6529.49,-1947 6526.49,-1943 6476.49,-1943 6476.49,-1905 6553.49,-1905 6553.49,-1943"/>
+<text text-anchor="start" x="6484.49" y="-1928.8" font-family="Times,serif" font-weight="bold" font-size="14.00">whycon</text>
+<text text-anchor="start" x="6484.49" y="-1919.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="6491.49" y="-1919.6" font-family="Times,serif" font-style="italic" font-size="8.00">whycon_ros</text>
+<text text-anchor="start" x="6512.99" y="-1911.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>

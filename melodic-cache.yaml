@@ -656,6 +656,48 @@ pkgs:
     repository: marvelmind_nav_lcas
     status: released
     url: http://marvelmind.com
+  mary_tts: &id081
+    authors: []
+    deps: !!set
+      actionlib: null
+      actionlib_msgs: null
+      java: null
+      message_generation: null
+      message_runtime: null
+      pygame_managed_player: null
+      python-flask: null
+      roslib: null
+      rospy: null
+      std_msgs: null
+    description: !!python/unicode 'The mary-tts package'
+    license: MARY License
+    maintainers:
+    - Marc Hanheide
+    name: mary_tts
+    repository: strands_ui
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_ui
+  mongodb_media_server: &id082
+    authors: []
+    deps: !!set
+      mongodb: null
+      mongodb_store: null
+      python-pymongo: null
+      python-webpy: null
+      rospy: null
+    description: !!python/unicode "The mongodb_media_server package provides a web\
+      \ based interface for \n  storing and retrieving media files in a mongodb database."
+    license: MIT
+    maintainers:
+    - Chris Burbridge
+    name: mongodb_media_server
+    repository: strands_ui
+    status: source
+    url: null
   mqtt_bridge: &id041
     authors:
     - Junya Hayashi
@@ -675,6 +717,29 @@ pkgs:
       - null
       - type: website
         url: http://www.ros.org/wiki/mqtt_bridge
+  music_player: &id083
+    authors:
+    - Nils Bore
+    deps: !!set
+      actionlib: null
+      actionlib_msgs: null
+      mongodb_media_server: null
+      pygame_managed_player: null
+      python-pygame: null
+      rospy: null
+    description: !!python/unicode 'The media player for AAF, working with general
+      mp3 folders'
+    license: BSD
+    maintainers:
+    - Nils Bore
+    name: music_player
+    repository: strands_ui
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_deployment
   obstacle_avoidance: &id042
     authors: []
     deps: !!set
@@ -783,6 +848,42 @@ pkgs:
     repository: persistent_topics
     status: released
     url: https://github.com/marc-hanheide/persistent_topics
+  pygame_managed_player: &id084
+    authors:
+    - Marc Hanheide
+    deps: !!set
+      message_runtime: null
+      python-pygame: null
+      rospy: null
+      rostest: null
+      std_msgs: null
+      std_srvs: null
+    description: !!python/unicode 'This implements a pygame based player class that
+      can (and should) be instantiated in any sound playing nodes (e.g. Mary, Music
+      player of the walking group, sample playing for navigation feedback, etc.)
+
+      It uses some negotiation between different instances of this class using a shared
+      ROS topic and priorities to control the volume. E.g. speech output should be
+      set to a high priority (1.0), ensuring that it always take preference over e.g.
+      music (by assigning a music playing node a priority of 0.8). The volume is controlled
+      by min_vol and max_vol, being floats between 0.0 (muted) and 1.0 (max volume).
+      The player sets the volume to min_vol when another player with higher priority
+      starts playing and sets it back to max_vol when that other component stops.
+      Furthermore, the class wraps the strange pygame event handling into an event-driven
+      framework, where programmers can register a stop_callback to be called whenever
+      the playing ends. Also, optionally, play methods can be used blocking to wait
+      for a tune to finish playing.'
+    license: MIT
+    maintainers:
+    - Marc Hanheide
+    name: pygame_managed_player
+    repository: strands_ui
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_ui
   realsense2_camera: &id024
     authors:
     - Sergey Dorodnicov
@@ -826,6 +927,21 @@ pkgs:
     repository: robot_pose_publisher
     status: released
     url: http://ros.org/wiki/robot_pose_publisher
+  robot_talk: &id085
+    authors: []
+    deps: !!set
+      mary_tts: null
+      message_generation: null
+      mongodb_store: null
+      rospy: null
+    description: !!python/unicode 'The robot_talk package'
+    license: BSD
+    maintainers:
+    - Lars Kunze
+    name: robot_talk
+    repository: strands_ui
+    status: source
+    url: null
   rosduct: &id026
     authors:
     - Sammy Pfeiffer
@@ -1089,6 +1205,28 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
+  sound_player_server: &id086
+    authors:
+    - Nils Bore
+    deps: !!set
+      message_generation: null
+      message_runtime: null
+      mongodb_media_server: null
+      pygame_managed_player: null
+      rospy: null
+    description: !!python/unicode 'The media player for AAF, working with general
+      mp3 folders'
+    license: BSD
+    maintainers:
+    - Nils Bore
+    name: sound_player_server
+    repository: strands_ui
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_deployment
   spencer_bagfile_tools: &id054
     authors: []
     deps: !!set
@@ -1631,29 +1769,55 @@ pkgs:
     repository: steering_functions
     status: released
     url: null
-  strands_webtools: &id081
+  strands_ui: &id087
     authors:
-    - Lars Kunze
-    - Nick Hawes
-    - Marc Hanheide
+    - Christian Dondrup
     deps: !!set
-      robot_pose_publisher: null
-      rosapi: null
-      rosauth: null
-      rosbridge_library: null
+      mary_tts: null
+      mongodb_media_server: null
+      music_player: null
+      pygame_managed_player: null
       rosbridge_server: null
-      scitos_description: null
+      sound_player_server: null
+      strands_webserver: null
       tf2_web_republisher: null
-      web_video_server: null
-    description: !!python/unicode 'Remote control our robots via a browser'
-    license: BSD
+    description: !!python/unicode 'The strands_ui metapackage'
+    license: MIT
     maintainers:
-    - Lars Kunze
-    name: strands_webtools
-    repository: strands_webtools
+    - Christian Dondrup
+    name: strands_ui
+    repository: strands_ui
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_ui
+  strands_webserver: &id088
+    authors:
+    - Nick Hawes
+    - Chris Burbridge
+    deps: !!set
+      actionlib: null
+      actionlib_msgs: null
+      python-webpy: null
+      rosbridge_server: null
+      rospy: null
+      std_msgs: null
+      std_srvs: null
+      strands_webtools: null
+      twitter_bootstrap: null
+    description: !!python/unicode 'A webserver which responds to ROS service calls
+      to display content.'
+    license: MIT
+    maintainers:
+    - Nick Hawes
+    - Chris Burbridge
+    name: strands_webserver
+    repository: strands_ui
     status: source
     url: null
-  thorvald: &id082
+  thorvald: &id089
     authors: ''
     deps: !!set
       catkin: null
@@ -1674,7 +1838,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_2dnav: &id083
+  thorvald_2dnav: &id090
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1695,7 +1859,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_base: &id084
+  thorvald_base: &id091
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1731,7 +1895,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_bringup: &id085
+  thorvald_bringup: &id092
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1752,7 +1916,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_can_devices: &id086
+  thorvald_can_devices: &id093
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1770,7 +1934,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_description: &id087
+  thorvald_description: &id094
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1789,7 +1953,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_example_robots: &id088
+  thorvald_example_robots: &id095
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1803,7 +1967,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gazebo_plugins: &id089
+  thorvald_gazebo_plugins: &id096
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1826,7 +1990,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gui: &id090
+  thorvald_gui: &id097
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1845,7 +2009,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_msgs: &id091
+  thorvald_msgs: &id098
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1862,7 +2026,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_simulator: &id092
+  thorvald_simulator: &id099
     authors: ''
     deps: !!set
       catkin: null
@@ -1876,7 +2040,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_teleop: &id093
+  thorvald_teleop: &id100
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1897,7 +2061,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_twist_mux: &id094
+  thorvald_twist_mux: &id101
     authors: ''
     deps: !!set
       catkin: null
@@ -1934,45 +2098,6 @@ pkgs:
     repository: spencer_people_tracking
     status: source
     url: null
-  twitter_bootstrap: &id095
-    authors: []
-    deps: !!set {}
-    description: !!python/unicode 'This package contains the source for Bootstrap
-      and exposes it to catkin in a way that makes it useable within ROS nodes which
-      create webpages. All code under bootstrap is licensed and authored according
-      to the original documentation of that package.'
-    license: MIT
-    maintainers:
-    - Nick Hawes
-    name: twitter_bootstrap
-    repository: twitter_bootstrap
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://getbootstrap.com
-  um7: &id096
-    authors:
-    - Mike Purvis
-    - Alex Brown
-    deps: !!set
-      message_generation: null
-      message_runtime: null
-      roscpp: null
-      sensor_msgs: null
-      serial: null
-    description: !!python/unicode "The um7 package provides a C++ implementation of\
-      \ the CH Robotics serial protocol, and a\n    corresponding ROS node for publishing\
-      \ standard ROS orientation topics from a UM7."
-    license: BSD
-    maintainers:
-    - Daniel Miller
-    - Tony Baltovski
-    name: um7
-    repository: um7
-    status: source
-    url: null
   usb_cam: &id047
     authors:
     - Benjamin Pitzer
@@ -1998,7 +2123,7 @@ pkgs:
       - null
       - type: website
         url: http://wiki.ros.org/usb_cam
-  velodyne_pointcloud_oru: &id097
+  velodyne_pointcloud_oru: &id102
     authors: ''
     deps: !!set
       angles: null
@@ -2059,6 +2184,37 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
+  whycon_ros: &id103
+    authors:
+    - Tom Krajnik
+    deps: !!set
+      cv_bridge: null
+      dynamic_reconfigure: null
+      geometry_msgs: null
+      image_transport: null
+      libmagick: null
+      libncurses-dev: null
+      message_generation: null
+      message_runtime: null
+      roscpp: null
+      sdl: null
+      sdl-ttf: null
+      std_msgs: null
+      tf: null
+      visualization_msgs: null
+    description: !!python/unicode 'Implementats the WhyCon localisation system into
+      ROS.'
+    license: MIT
+    maintainers:
+    - Marc Hanheide
+    name: whycon_ros
+    repository: whycon
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/gestom/whycon-orig
 repositories:
   acado:
     external_dependencies: !!set
@@ -2317,7 +2473,6 @@ repositories:
     release_version: 0.2.4-1
     required_by_repositories: !!set
       scitos_common: null
-      strands_webtools: null
     requires_repositories: !!set {}
     status: released
     type: null
@@ -2373,8 +2528,7 @@ repositories:
       scitos_msgs: *id030
     release_url: https://github.com/strands-project-releases/scitos_common.git
     release_version: 0.1.12-1
-    required_by_repositories: !!set
-      strands_webtools: null
+    required_by_repositories: !!set {}
     requires_repositories: !!set
       robot_pose_publisher: null
     status: released
@@ -2469,10 +2623,10 @@ repositories:
       tf: null
       urdf: null
       v4l-utils: null
-      whycon_ros: null
       xacro: null
       yocs_cmd_vel_mux: null
-    internal_dependencies: !!set {}
+    internal_dependencies: !!set
+      whycon_ros: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__snap_cart__ubuntu_bionic_amd64/
     packages:
       cart_ros_driver: *id034
@@ -2493,7 +2647,8 @@ repositories:
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
-    requires_repositories: !!set {}
+    requires_repositories: !!set
+      whycon: null
     status: source
     type: git
     url: https://github.com/LCAS/snap_cart.git
@@ -2607,30 +2762,47 @@ repositories:
     type: git
     url: https://github.com/iliad-project/steering_functions.git
     version: iliad
-  strands_webtools:
+  strands_ui:
     external_dependencies: !!set
-      rosapi: null
-      rosauth: null
-      rosbridge_library: null
+      actionlib: null
+      actionlib_msgs: null
+      java: null
+      message_generation: null
+      message_runtime: null
+      mongodb: null
+      mongodb_store: null
+      python-flask: null
+      python-pygame: null
+      python-pymongo: null
+      python-webpy: null
       rosbridge_server: null
+      roslib: null
+      rospy: null
+      rostest: null
+      std_msgs: null
+      std_srvs: null
+      strands_webtools: null
       tf2_web_republisher: null
-      web_video_server: null
-    internal_dependencies: !!set
-      robot_pose_publisher: null
-      scitos_description: null
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/
+      twitter_bootstrap: null
+    internal_dependencies: !!set {}
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64/
     packages:
-      strands_webtools: *id081
+      mary_tts: *id081
+      mongodb_media_server: *id082
+      music_player: *id083
+      pygame_managed_player: *id084
+      robot_talk: *id085
+      sound_player_server: *id086
+      strands_ui: *id087
+      strands_webserver: *id088
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
-    requires_repositories: !!set
-      robot_pose_publisher: null
-      scitos_common: null
+    requires_repositories: !!set {}
     status: source
     type: git
-    url: https://github.com/strands-project/strands_webtools.git
-    version: kinetic-devel
+    url: https://github.com/strands-project/strands_ui.git
+    version: hydro-devel
   thorvald:
     external_dependencies: !!set
       actionlib_msgs: null
@@ -2672,19 +2844,19 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/
     packages:
-      thorvald: *id082
-      thorvald_2dnav: *id083
-      thorvald_base: *id084
-      thorvald_bringup: *id085
-      thorvald_can_devices: *id086
-      thorvald_description: *id087
-      thorvald_example_robots: *id088
-      thorvald_gazebo_plugins: *id089
-      thorvald_gui: *id090
-      thorvald_msgs: *id091
-      thorvald_simulator: *id092
-      thorvald_teleop: *id093
-      thorvald_twist_mux: *id094
+      thorvald: *id089
+      thorvald_2dnav: *id090
+      thorvald_base: *id091
+      thorvald_bringup: *id092
+      thorvald_can_devices: *id093
+      thorvald_description: *id094
+      thorvald_example_robots: *id095
+      thorvald_gazebo_plugins: *id096
+      thorvald_gui: *id097
+      thorvald_msgs: *id098
+      thorvald_simulator: *id099
+      thorvald_teleop: *id100
+      thorvald_twist_mux: *id101
     release_url: https://github.com/LCAS/thorvald-releases.git
     release_version: 1.3.0-1
     required_by_repositories: !!set {}
@@ -2693,39 +2865,6 @@ repositories:
     type: git
     url: https://github.com/LCAS/Thorvald.git
     version: melodic-devel
-  twitter_bootstrap:
-    external_dependencies: !!set {}
-    internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__twitter_bootstrap__ubuntu_bionic_amd64/
-    packages:
-      twitter_bootstrap: *id095
-    release_url: null
-    release_version: null
-    required_by_repositories: !!set {}
-    requires_repositories: !!set {}
-    status: source
-    type: git
-    url: https://github.com/strands-project/twitter_bootstrap.git
-    version: master
-  um7:
-    external_dependencies: !!set
-      message_generation: null
-      message_runtime: null
-      roscpp: null
-      sensor_msgs: null
-      serial: null
-    internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__um7__ubuntu_bionic_amd64/
-    packages:
-      um7: *id096
-    release_url: null
-    release_version: null
-    required_by_repositories: !!set {}
-    requires_repositories: !!set {}
-    status: source
-    type: git
-    url: https://github.com/LCAS/um7.git
-    version: indigo-devel
   velodyne_oru:
     external_dependencies: !!set
       angles: null
@@ -2748,7 +2887,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/
     packages:
-      velodyne_pointcloud_oru: *id097
+      velodyne_pointcloud_oru: *id102
     release_url: https://github.com/LCAS/velodyne-release.git
     release_version: 1.5.5-1
     required_by_repositories: !!set {}
@@ -2757,3 +2896,32 @@ repositories:
     type: git
     url: https://github.com/dan11003/velodyne_pointcloud_oru
     version: master
+  whycon:
+    external_dependencies: !!set
+      cv_bridge: null
+      dynamic_reconfigure: null
+      geometry_msgs: null
+      image_transport: null
+      libmagick: null
+      libncurses-dev: null
+      message_generation: null
+      message_runtime: null
+      roscpp: null
+      sdl: null
+      sdl-ttf: null
+      std_msgs: null
+      tf: null
+      visualization_msgs: null
+    internal_dependencies: !!set {}
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/
+    packages:
+      whycon_ros: *id103
+    release_url: null
+    release_version: null
+    required_by_repositories: !!set
+      snap_cart: null
+    requires_repositories: !!set {}
+    status: source
+    type: git
+    url: https://github.com/LCAS/whycon.git
+    version: snapcart

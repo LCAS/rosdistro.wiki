@@ -2234,7 +2234,7 @@ depends on these other repositories: [`velodyne_simulator8`](#velodyne_simulator
 ---
 
 # v4r
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/v4r.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/v4r.git (branch: `master`)
 
 
 ## Install from source
@@ -2296,7 +2296,7 @@ Install using `apt install ros-kinetic-velodyne-simulator8 ros-kinetic-velodyne-
 ---
 
 # whycon
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/whycon.git (branch: `master`)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/whycon.git (branch: `snapcart`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__whycon__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__whycon__ubuntu_xenial_amd64/)
 
 
 ## Install from source
@@ -2307,7 +2307,7 @@ Install using `apt install ros-kinetic-velodyne-simulator8 ros-kinetic-velodyne-
 - git:
     local-name: whycon
     uri: https://github.com/LCAS/whycon.git
-    version: master
+    version: snapcart
 ```
 
 
@@ -2316,4 +2316,5 @@ Install using `apt install ros-kinetic-velodyne-simulator8 ros-kinetic-velodyne-
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`whycon_ros`](https://github.com/gestom/whycon-orig): _Implementats the WhyCon localisation system into ROS._ | Marc Hanheide | Tom Krajnik | MIT |
 
