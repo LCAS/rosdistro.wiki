@@ -15,76 +15,66 @@ after having enabled the repositories.
 ---
 
 # acado
-Source Code: https://github.com/LCAS/acado.git (branch: `stable`)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-acado`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.3-1`** (via release repository: https://github.com/LCAS/acado_release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: acado
-    uri: https://github.com/LCAS/acado.git
-    version: stable
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/acado.git (branch: `stable`)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`acado`](apt://ros-melodic-acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 |
+| [`acado`](https://github.com/acado/acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 |
 ---
 
 # bayes_tracking
-Source Code: https://github.com/LCAS/bayestracking.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bayes_tracking__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bayes_tracking__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-bayes-tracking`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.4.0-1`** (via release repository: https://github.com/lcas-releases/bayestracking.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: bayes_tracking
-    uri: https://github.com/LCAS/bayestracking.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bayestracking.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bayes_tracking__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bayes_tracking__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`bayes_tracking`](apt://ros-melodic-bayes-tracking): _The bayestracking package uses extended or unscented Kalman filters to track movement. The constant velocity model has been designed to track the movement of people in cartesian space in particular._ | Christian Dondrup, Marc Hanheide | Nicola Bellotto | MIT |
+| [`bayes_tracking`](https://github.com/LCAS/bayestracking): _The bayestracking package uses extended or unscented Kalman filters to track movement. The constant velocity model has been designed to track the movement of people in cartesian space in particular._ | Christian Dondrup, Marc Hanheide | Nicola Bellotto | MIT |
 ---
 
 # catkin_simple
-Source Code: https://github.com/LCAS/catkin_simple.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__catkin_simple__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__catkin_simple__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-catkin-simple`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-1`** (via release repository: https://github.com/lcas-releases/catkin_simple.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: catkin_simple
-    uri: https://github.com/LCAS/catkin_simple.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/catkin_simple.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__catkin_simple__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__catkin_simple__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`catkin_simple`](apt://ros-melodic-catkin-simple): _catkin, simpler_ | Marc Hanheide | William Woodall, Dirk Thomas | BSD |
+| [`catkin_simple`](): _catkin, simpler_ | Marc Hanheide | William Woodall, Dirk Thomas | BSD |
 ---
 
 # franka_ros_lcas
-Source Code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -95,25 +85,27 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `franka_ros`: _franka_ros is a metapackage for all Franka Emika ROS packages_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| `franka_example_controllers`: _franka_example_controllers provides example code for controlling Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| `franka_visualization`: _This package contains visualization tools for Franka Emika._ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| `franka_description`: _franka_description contains URDF files and meshes of Franka Emika robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| `franka_hw`: _franka_hw provides hardware interfaces for using Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| `franka_control`: _franka_control provides a hardware node to control a Franka Emika research robot_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| `franka_msgs`: _franka_msgs provides messages specific to Franka Emika research robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| `franka_gripper`: _This package implements the franka gripper of type Franka Hand for the use in ros_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_ros`](http://wiki.ros.org/franka_ros): _franka_ros is a metapackage for all Franka Emika ROS packages_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_example_controllers`](http://wiki.ros.org/franka_example_controllers): _franka_example_controllers provides example code for controlling Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_visualization`](http://wiki.ros.org/franka_visualization): _This package contains visualization tools for Franka Emika._ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_description`](http://wiki.ros.org/franka_description): _franka_description contains URDF files and meshes of Franka Emika robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_hw`](http://wiki.ros.org/franka_hw): _franka_hw provides hardware interfaces for using Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_control`](http://wiki.ros.org/franka_control): _franka_control provides a hardware node to control a Franka Emika research robot_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_msgs`](http://wiki.ros.org/franka_msgs): _franka_msgs provides messages specific to Franka Emika research robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_gripper`](http://wiki.ros.org/franka_gripper): _This package implements the franka gripper of type Franka Hand for the use in ros_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
 ---
 
 # fremen
-Source Code: https://github.com/strands-project/fremen.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__fremen__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__fremen__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/fremen.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__fremen__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__fremen__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -124,24 +116,26 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `fremengrid`: _Frequency Map Enhanced 3D occupancy grid - non uniform Fourier transform version_ | Tom Krajnik | Tom Krajnik | MIT |
-| `frongo`: _The frongo package_ | Jaime Pulido Fentanes |  | MIT |
-| `fremen2dgrid`: _Fremen2dgrid is a tool for prediction of cells' occupancy of 2d grids based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
-| `fremenarray`: _FremenArray is a tool for prediction of large arrays of binary states based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
-| `fremenserver`: _FremenServer is a tool for prediction of binary states based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
-| `frongoweb`: _The frongoweb package_ | Marc Hanheide |  | MIT |
-| `froctomap`: _The FrOctoMap (Frequency Enhanced OctoMap) method allows for efficient volumetric representation of dynamic three-dimensional environments over long periods of time. It is based on combination of a well-established 3D mapping framework called Octomaps and an idea to model environment dynamics by its frequency spectrum (FreMeN) [3]. The proposed method allows not only for efficient representation, but also reliable prediction of the future states of dynamic three-dimensional environments._ | Tom Krajnik | Tom Krajnik | MIT |
+| [`fremengrid`](): _Frequency Map Enhanced 3D occupancy grid - non uniform Fourier transform version_ | Tom Krajnik | Tom Krajnik | MIT |
+| [`frongo`](): _The frongo package_ | Jaime Pulido Fentanes |  | MIT |
+| [`fremen2dgrid`](): _Fremen2dgrid is a tool for prediction of cells' occupancy of 2d grids based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
+| [`fremenarray`](): _FremenArray is a tool for prediction of large arrays of binary states based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
+| [`fremenserver`](): _FremenServer is a tool for prediction of binary states based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
+| [`frongoweb`](): _The frongoweb package_ | Marc Hanheide |  | MIT |
+| [`froctomap`](): _The FrOctoMap (Frequency Enhanced OctoMap) method allows for efficient volumetric representation of dynamic three-dimensional environments over long periods of time. It is based on combination of a well-established 3D mapping framework called Octomaps and an idea to model environment dynamics by its frequency spectrum (FreMeN) [3]. The proposed method allows not only for efficient representation, but also reliable prediction of the future states of dynamic three-dimensional environments._ | Tom Krajnik | Tom Krajnik | MIT |
 ---
 
 # iliad_sandbox
-Source Code: https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iliad_sandbox__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iliad_sandbox__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iliad_sandbox__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iliad_sandbox__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -152,18 +146,20 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `iliad_sandbox`: _The iliad_sandbox package_ | marc |  | TODO |
+| [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
 # libfreenect2
-Source Code: https://github.com/LCAS/libfreenect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__libfreenect2__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__libfreenect2__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/libfreenect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__libfreenect2__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__libfreenect2__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -174,221 +170,186 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `libfreenect2`: _libfreenect2 as a ros package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`libfreenect2`](): _libfreenect2 as a ros package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
 ---
 
 # marvelmind_nav_lcas
-Source Code: https://github.com/LCAS/ros_marvelmind_package.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__marvelmind_nav_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__marvelmind_nav_lcas__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-marvelmind-nav`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.9-1`** (via release repository: https://github.com/lcas-releases/ros_marvelmind_package.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: marvelmind_nav_lcas
-    uri: https://github.com/LCAS/ros_marvelmind_package.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ros_marvelmind_package.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__marvelmind_nav_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__marvelmind_nav_lcas__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`marvelmind_nav`](apt://ros-melodic-marvelmind-nav): _Marvelmind local navigation system_ | Marc Hanheide | smoker77 | BSD |
+| [`marvelmind_nav`](http://marvelmind.com): _Marvelmind local navigation system_ | Marc Hanheide | smoker77 | BSD |
 ---
 
 # persistent_topics
-Source Code: https://github.com/marc-hanheide/persistent_topics.git (branch: `develop`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__persistent_topics__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__persistent_topics__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-persistent-topics`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.5.2-1`** (via release repository: https://github.com/lcas-releases/persistent_topics.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: persistent_topics
-    uri: https://github.com/marc-hanheide/persistent_topics.git
-    version: develop
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/marc-hanheide/persistent_topics.git (branch: `develop`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__persistent_topics__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__persistent_topics__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`persistent_topics`](apt://ros-melodic-persistent-topics): _Persists the contents of specific latched topics between roscore invocations_ | Marc Hanheide | Benjamin Pelletier | MIT |
+| [`persistent_topics`](https://github.com/marc-hanheide/persistent_topics): _Persists the contents of specific latched topics between roscore invocations_ | Marc Hanheide | Benjamin Pelletier | MIT |
 ---
 
 # realsense_ros
-Source Code: https://github.com/LCAS/realsense.git (branch: `development`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_ros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_ros__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-ddynamic-reconfigure ros-melodic-realsense2-camera`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`2.3.0-1`** (via release repository: https://github.com/lcas-releases/realsense.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: realsense_ros
-    uri: https://github.com/LCAS/realsense.git
-    version: development
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense.git (branch: `development`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_ros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_ros__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`ddynamic_reconfigure`](apt://ros-melodic-ddynamic-reconfigure): _The ddynamic_reconfigure package_ | Raymond Kirk | Noam Dori | BSD |
-| [`realsense2_camera`](apt://ros-melodic-realsense2-camera): _RealSense Camera package allowing access to Intel 3D D400 cameras_ | Raymond Kirk | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
+| [`ddynamic_reconfigure`](): _The ddynamic_reconfigure package_ | Raymond Kirk | Noam Dori | BSD |
+| [`realsense2_camera`](http://www.ros.org/wiki/RealSense): _RealSense Camera package allowing access to Intel 3D D400 cameras_ | Raymond Kirk | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
 ---
 
 # robot_pose_publisher
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-robot-pose-publisher`.
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: robot_pose_publisher
-    uri: None
-    version: master
-```
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.4-1`** (via release repository: https://github.com/lcas-releases/robot_pose_publiser.git)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`robot_pose_publisher`](apt://ros-melodic-robot-pose-publisher): _A Simple Node to Publish the Robot's Position Relative to the Map using TFs_ | Russell Toris | Russell Toris | BSD |
+| [`robot_pose_publisher`](http://ros.org/wiki/robot_pose_publisher): _A Simple Node to Publish the Robot's Position Relative to the Map using TFs_ | Russell Toris | Russell Toris | BSD |
 ---
 
 # rosduct
-Source Code: https://github.com/LCAS/rosduct.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rosduct__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rosduct__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-rosduct`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.6-1`** (via release repository: https://github.com/lcas-releases/rosduct.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: rosduct
-    uri: https://github.com/LCAS/rosduct.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/rosduct.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rosduct__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rosduct__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`rosduct`](apt://ros-melodic-rosduct): _ROSduct, the duct of ROS messages. ROSduct acts as a proxy to expose ROS topics, services and parameters from a remote roscore into a local roscore via the [rosbridge protocol](https://github.com/RobotWebTools/rosbridge_suite/blob/develop/ROSBRIDGE_PROTOCOL.md)._ | Marc Hanheide | Sammy Pfeiffer | BSD |
+| [`rosduct`](): _ROSduct, the duct of ROS messages. ROSduct acts as a proxy to expose ROS topics, services and parameters from a remote roscore into a local roscore via the [rosbridge protocol](https://github.com/RobotWebTools/rosbridge_suite/blob/develop/ROSBRIDGE_PROTOCOL.md)._ | Marc Hanheide | Sammy Pfeiffer | BSD |
 ---
 
 # sandbox
-Source Code: https://github.com/LCAS/sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sandbox__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sandbox__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-catkin-test-pkg`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.14-1`** (via release repository: https://github.com/LCAS/sandbox-release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: sandbox
-    uri: https://github.com/LCAS/sandbox.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sandbox__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sandbox__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`catkin_test_pkg`](apt://ros-melodic-catkin-test-pkg): _The catkin_test_pkg package_ | marc |  | TODO |
+| [`catkin_test_pkg`](): _The catkin_test_pkg package_ | marc |  | TODO |
 ---
 
 # scitos_common
-Source Code: https://github.com/strands-project/scitos_common.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_common__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_common__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-scitos-common ros-melodic-scitos-description ros-melodic-scitos-msgs`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.12-1`** (via release repository: https://github.com/strands-project-releases/scitos_common.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_common.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_common__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_common__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: scitos_common
-    uri: https://github.com/strands-project/scitos_common.git
-    version: indigo-devel
-```
-
-__depends on the following repositories:__
-
-[`robot_pose_publisher`](#robot_pose_publisher)
+## Repository dependencies
+depends on these other repositories: [`robot_pose_publisher`](#robot_pose_publisher)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`scitos_common`](apt://ros-melodic-scitos-common): _This package contains robot-specific definitions of the SCITOS robot such as the URDF description of the robot's kinematics and dynamics and 3D models of robot components._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
-| [`scitos_description`](apt://ros-melodic-scitos-description): _The scitos_description package contains the description (mechanical, kinematic, visual, etc.) of the SCITOS robot._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
-| [`scitos_msgs`](apt://ros-melodic-scitos-msgs): _Messages for the Scitos-G5 using the MIRA framework._ | cburbridge | cburbridge, Tom Krajnik | MIT |
+| [`scitos_common`](http://github.com/strands-project/scitos_common): _This package contains robot-specific definitions of the SCITOS robot such as the URDF description of the robot's kinematics and dynamics and 3D models of robot components._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
+| [`scitos_description`](http://github.com/strands-project/scitos_common): _The scitos_description package contains the description (mechanical, kinematic, visual, etc.) of the SCITOS robot._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
+| [`scitos_msgs`](): _Messages for the Scitos-G5 using the MIRA framework._ | cburbridge | cburbridge, Tom Krajnik | MIT |
 ---
 
 # sentor
-Source Code: https://github.com/LCAS/sentor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sentor__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sentor__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-sentor`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.3-1`** (via release repository: https://github.com/lcas-releases/sentor.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: sentor
-    uri: https://github.com/LCAS/sentor.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sentor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sentor__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sentor__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`sentor`](apt://ros-melodic-sentor): _The sentor package, to check that sensor messages get published_ | Francesco Del Duchetto, Marc Hanheide | Francesco Del Duchetto | MIT |
+| [`sentor`](): _The sentor package, to check that sensor messages get published_ | Francesco Del Duchetto, Marc Hanheide | Francesco Del Duchetto | MIT |
 ---
 
 # sicks300
-Source Code: https://github.com/strands-project/sicks300.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sicks300__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sicks300__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-sicks300`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.1-1`** (via release repository: https://github.com/strands-project-releases/sicks300.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: sicks300
-    uri: https://github.com/strands-project/sicks300.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/sicks300.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sicks300__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sicks300__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`sicks300`](apt://ros-melodic-sicks300): _Driver for the SICK S300 Professional laser scanner. ROS package for reading continuous data output of the SICK S300 Professional laser scanner via RS-422. Note that it supports both the old (v.1.02) and the new (v.1.03) protocol. Please note that this is an extension of the original "fuerte" driver that was developed by the Autonomous Intelligent Systems Department at Bonn University._ | Marc Hanheide | Dimitri Bohlender | GPL |
+| [`sicks300`](http://www.ros.org/wiki/sicks300/): _Driver for the SICK S300 Professional laser scanner. ROS package for reading continuous data output of the SICK S300 Professional laser scanner via RS-422. Note that it supports both the old (v.1.02) and the new (v.1.03) protocol. Please note that this is an extension of the original "fuerte" driver that was developed by the Autonomous Intelligent Systems Department at Bonn University._ | Marc Hanheide | Dimitri Bohlender | GPL |
 ---
 
 # slackeros
-Source Code: https://github.com/marc-hanheide/slackeros.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__slackeros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__slackeros__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/marc-hanheide/slackeros.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__slackeros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__slackeros__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -399,18 +360,20 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `slackeros`: _The slackeros package_ | Marc Hanheide |  | MIT |
+| [`slackeros`](): _The slackeros package_ | Marc Hanheide |  | MIT |
 ---
 
 # snap_cart
-Source Code: https://github.com/LCAS/snap_cart.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__snap_cart__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__snap_cart__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/snap_cart.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__snap_cart__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__snap_cart__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -421,32 +384,34 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `kobuki_description`: _Description of the Kobuki model. Provides the model description of Kobuki for simulation and visualisation. The files in this package are parsed and used by a variety of other components. Most users will not interact directly with this package. WARNING: This package is disabled because it cannot be catkinized by now, as xacro dependency is not catkin still. In the interim we use a unary pre-catkin stack named kobuki_description._ | Marc Hanheide | Daniel Stonier, Marcus Liebhardt, Younghun Ju | BSD |
-| `obstacle_avoidance`: _The obstacle_avoidance package_ | Marc Hanheide |  | TODO |
-| `kobuki_gazebo_plugins`: _Kobuki-specific ROS plugins for Gazebo_ | Marc Hanheide | Marcus Liebhardt | BSD |
-| `whycon_loc`: _The whycon_loc package_ | Marc Hanheide | Marc Hanheide | TODO |
-| `mqtt_bridge`: _The mqtt_bridge package_ | Marc Hanheide | Junya Hayashi | MIT |
-| `usb_cam`: _A ROS Driver for V4L USB Cameras_ | Marc Hanheide, Marc Hanheide | Benjamin Pitzer | BSD |
-| `cart_ros_driver`: _The cart_ros_driver package_ | Marc Hanheide |  | TODO |
-| `snap_teleop`: _The snap_teleop package_ | Marc Hanheide |  | TODO |
-| `kobuki_dashboard`: _The Kobuki dashboard is a RQT-based plug-in for visualising data from Kobuki and giving easy access to basic functionalities._ | Marc Hanheide | Ze'ev Klapow, Marcus Liebhardt | BSD |
-| `obstacle_detection`: _The obstacle_detection package_ | Marc Hanheide |  | TODO |
-| `snap_simulation`: _The snap_simulation package_ | Marc Hanheide |  | TODO |
-| `p2os_urdf`: _URDF file descriptions for P2OS/ARCOS robot_ | Marc Hanheide | Hunter L. Allen, David Feil-Seifer, Brian Gerkey, Kasper Stoy, Richard Vaughan, Andrew Howard, Tucker Hermans, ActivMedia Robotics LLC, MobileRobots Inc. | BSD |
-| `kobuki_rviz_launchers`: _The kobuki_rviz_launchers package_ | Marc Hanheide | Marcus Liebhardt | BSD |
-| `kobuki_desktop`: _Visualisation and simulation tools for Kobuki_ | Marc Hanheide | Marcus Liebhardt | BSD |
-| `kobuki_gazebo`: _Kobuki simulation for Gazebo_ | Marc Hanheide | Marcus Liebhardt | BSD |
+| [`kobuki_description`](https://github.com/yujinrobot/kobuki/issues): _Description of the Kobuki model. Provides the model description of Kobuki for simulation and visualisation. The files in this package are parsed and used by a variety of other components. Most users will not interact directly with this package. WARNING: This package is disabled because it cannot be catkinized by now, as xacro dependency is not catkin still. In the interim we use a unary pre-catkin stack named kobuki_description._ | Marc Hanheide | Daniel Stonier, Marcus Liebhardt, Younghun Ju | BSD |
+| [`obstacle_avoidance`](): _The obstacle_avoidance package_ | Marc Hanheide |  | TODO |
+| [`kobuki_gazebo_plugins`](http://ros.org/wiki/kobuki_gazebo_plugins): _Kobuki-specific ROS plugins for Gazebo_ | Marc Hanheide | Marcus Liebhardt | BSD |
+| [`whycon_loc`](): _The whycon_loc package_ | Marc Hanheide | Marc Hanheide | TODO |
+| [`mqtt_bridge`](http://www.ros.org/wiki/mqtt_bridge): _The mqtt_bridge package_ | Marc Hanheide | Junya Hayashi | MIT |
+| [`usb_cam`](http://wiki.ros.org/usb_cam): _A ROS Driver for V4L USB Cameras_ | Marc Hanheide, Marc Hanheide | Benjamin Pitzer | BSD |
+| [`cart_ros_driver`](): _The cart_ros_driver package_ | Marc Hanheide |  | TODO |
+| [`snap_teleop`](): _The snap_teleop package_ | Marc Hanheide |  | TODO |
+| [`kobuki_dashboard`](http://ros.org/wiki/kobuki_dashboard): _The Kobuki dashboard is a RQT-based plug-in for visualising data from Kobuki and giving easy access to basic functionalities._ | Marc Hanheide | Ze'ev Klapow, Marcus Liebhardt | BSD |
+| [`obstacle_detection`](): _The obstacle_detection package_ | Marc Hanheide |  | TODO |
+| [`snap_simulation`](): _The snap_simulation package_ | Marc Hanheide |  | TODO |
+| [`p2os_urdf`](http://ros.org/wiki/p2os-purdue): _URDF file descriptions for P2OS/ARCOS robot_ | Marc Hanheide | Hunter L. Allen, David Feil-Seifer, Brian Gerkey, Kasper Stoy, Richard Vaughan, Andrew Howard, Tucker Hermans, ActivMedia Robotics LLC, MobileRobots Inc. | BSD |
+| [`kobuki_rviz_launchers`](https://github.com/yujinrobot/kobuki_desktop/issues): _The kobuki_rviz_launchers package_ | Marc Hanheide | Marcus Liebhardt | BSD |
+| [`kobuki_desktop`](http://ros.org/wiki/kobuki_desktop): _Visualisation and simulation tools for Kobuki_ | Marc Hanheide | Marcus Liebhardt | BSD |
+| [`kobuki_gazebo`](http://ros.org/wiki/kobuki_gazebo): _Kobuki simulation for Gazebo_ | Marc Hanheide | Marcus Liebhardt | BSD |
 ---
 
 # spencer_people_tracking
-Source Code: https://github.com/LCAS/spencer_people_tracking.git (branch: `master`)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/spencer_people_tracking.git (branch: `master`)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -457,70 +422,68 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `spencer_perception_mocks`: _Perception Mock components for SPENCER_ | Dr. Mock |  | BSD |
-| `spencer_control_msgs`: _Messages used for controlling the SPENCER robot platform._ | Timm Linder | Timm Linder | BSD |
-| `spencer_tracking_utils`: _Utilities for filtering spencer_tracking_msgs/TrackedPersons output of a person tracker_ | Timm Linder |  | BSD |
-| `srl_tracking_exporter`: _Various exporters e.g. for SVG renderings_ | Timm Linder | Timm Linder | BSD |
-| `spencer_people_tracking_full`: _A metapackage which depends on all subpackages of the SPENCER People Tracking Framework._ | Timm Linder |  | BSD |
-| `pcl_people_detector`: _ROS wrapper for the ground-based people detector from the PCL library, based upon the implementation provided by M. Munaro, F. Basso and E. Menegatti. &quot;Tracking people within groups with RGB-D data&quot;. In Proceedings of the International Conference on Intelligent Robots and Systems (IROS) 2012, Vilamoura (Portugal), 2012._ | Timm Linder | Matteo Munaro, Timm Linder, Timm Linder | BSD |
-| `spencer_leg_detector_wrapper`: _Wrapper that integrates the leg_detector from wg-perception into the SPENCER people tracking framework. The leg_detector needs to be installed separately from https://github.com/wg-perception/people._ | Timm Linder | Timm Linder | BSD |
-| `srl_tracking_logfile_import`: _Imports old CARMEN logfiles containing laser scans and annotations, and allows to publish them as ROS topics_ | Timm Linder | Timm Linder | BSD |
-| `spencer_group_tracking`: _SPENCER components for tracking groups of persons_ | Timm Linder | Timm Linder | BSD |
-| `spencer_tracking_msgs`: _Messages used for Person Detection and Tracking_ | Timm Linder, Stefan Breuers, Lucas Beyer | Timm Linder, Stefan Breuers, Lucas Beyer | BSD |
-| `spencer_detected_person_conversion`: _Converter scripts for converting geometry_msgs/PoseArray or people_msgs/PositionMeasurementArray to spencer_tracking_msgs/DetectedPersons, and vice versa._ | Timm Linder |  | BSD |
-| `spencer_people_tracking_launch`: _Launch files for multi-modal people tracking on the SPENCER robot platform_ | Timm Linder | Timm Linder, Stefan Breuers | BSD |
-| `rwth_ground_hog`: _The ground_hog package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | GPLv3 |
-| `srl_nearest_neighbor_tracker`: _Nearest-neighbor person tracker_ | Timm Linder | Timm Linder, Fabian Girrbach | BSD |
-| `spencer_bagfile_tools`: _spencer_bagfile_tools_ | Timm Linder |  | BSD |
-| `spencer_social_relation_msgs`: _Messages used for Social Activity Detection and Social Relation Analysis_ | Timm Linder | Timm Linder | BSD |
-| `spencer_tracking_rviz_plugin`: _RViz plugin for visualizing tracked and detected persons and groups_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
-| `rwth_ground_plane`: _The rwth_ground_plane package_ | Dennis Mitzel, Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
-| `spencer_tracking_metrics`: _Wrappers for CLEAR MOT and OSPA (multi-object tracking) metrics which use the SPENCER message definitions_ | Timm Linder | Timm Linder, Fabian Girrbach, Other authors (for actual CLEAR MOT and OSPA implementations) | For research use only (PyMot licensing is unclear) |
-| `spencer_social_relations`: _Calculates various kinds of spencer_social_relation_msgs/SocialRelations from spencer_tracking_msgs/TrackedPersons_ | Timm Linder |  | BSD |
-| `srl_laser_segmentation`: _Messages and algorithms + ROS nodes for segmentation and annotation of laserscans_ | Timm Linder | Matthias Luber, Timm Linder | BSD |
-| `video_to_bagfile`: _Converts video files (e.g. *.mov, *.avi) into ROS bagfiles._ | Timm Linder |  | BSD |
-| `spencer_diagnostics`: _Easy-to-use diagnostic tools (e.g. MonitoredPublisher) that publish diagnostic_msgs/DiagnosticArray messages which can be processed by diagnostic_aggregator and displayed by rqt_runtime_monitor or rqt_robot_monitor._ | Timm Linder | Timm Linder | BSD |
-| `srl_laser_detectors`: _Person detectors for laser range data_ | Timm Linder | Matthias Luber, Kai O. Arras, Timm Linder | BSD |
-| `srl_laser_features`: _Features that can be calculated on segments of laser range data, based upon the features described in Matthias Luber's PhD thesis_ | Timm Linder | Kai O. Arras, Matthias Luber, Timm Linder | BSD |
-| `track_annotation_tool`: _Standalone tool and supplementary RViz plugin for annotating person tracks_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
-| `spencer_vision_msgs`: _Messages used for Vision-related tasks in SPENCER_ | Lucas Beyer, Stefan Breuers, Timm Linder | Timm Linder, Stefan Breuers, Lucas Beyer | BSD |
-| `spencer_human_attribute_msgs`: _Messages used for Human Attribute Recognition_ | Timm Linder | Timm Linder | BSD |
-| `rwth_perception_people_msgs`: _The rwth_perception_people_msgs package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
-| `spencer_detected_person_association`: _Provides C++ nodelets for fusing spencer_tracking_msgs/DetectedPersons messages output by different detectors, associating detected persons with tracked persons, and associating persons detected by a single detector with fused detections in the form of spencer_tracking_msgs/CompositeDetectedPersons messages._ | Timm Linder |  | BSD |
-| `rwth_upper_body_detector`: _The upper_body_detector package_ | Stefan Breuers | Christian Dondrup, Dennis Mitzel | Academic/research use only |
+| [`spencer_perception_mocks`](): _Perception Mock components for SPENCER_ | Dr. Mock |  | BSD |
+| [`spencer_control_msgs`](): _Messages used for controlling the SPENCER robot platform._ | Timm Linder | Timm Linder | BSD |
+| [`spencer_tracking_utils`](): _Utilities for filtering spencer_tracking_msgs/TrackedPersons output of a person tracker_ | Timm Linder |  | BSD |
+| [`srl_tracking_exporter`](): _Various exporters e.g. for SVG renderings_ | Timm Linder | Timm Linder | BSD |
+| [`spencer_people_tracking_full`](): _A metapackage which depends on all subpackages of the SPENCER People Tracking Framework._ | Timm Linder |  | BSD |
+| [`pcl_people_detector`](http://view.pointclouds.org/documentation/tutorials/ground_based_rgbd_people_detection.php#ground-based-rgbd-people-detection): _ROS wrapper for the ground-based people detector from the PCL library, based upon the implementation provided by M. Munaro, F. Basso and E. Menegatti. &quot;Tracking people within groups with RGB-D data&quot;. In Proceedings of the International Conference on Intelligent Robots and Systems (IROS) 2012, Vilamoura (Portugal), 2012._ | Timm Linder | Matteo Munaro, Timm Linder, Timm Linder | BSD |
+| [`spencer_leg_detector_wrapper`](): _Wrapper that integrates the leg_detector from wg-perception into the SPENCER people tracking framework. The leg_detector needs to be installed separately from https://github.com/wg-perception/people._ | Timm Linder | Timm Linder | BSD |
+| [`srl_tracking_logfile_import`](): _Imports old CARMEN logfiles containing laser scans and annotations, and allows to publish them as ROS topics_ | Timm Linder | Timm Linder | BSD |
+| [`spencer_group_tracking`](): _SPENCER components for tracking groups of persons_ | Timm Linder | Timm Linder | BSD |
+| [`spencer_tracking_msgs`](): _Messages used for Person Detection and Tracking_ | Timm Linder, Stefan Breuers, Lucas Beyer | Timm Linder, Stefan Breuers, Lucas Beyer | BSD |
+| [`spencer_detected_person_conversion`](): _Converter scripts for converting geometry_msgs/PoseArray or people_msgs/PositionMeasurementArray to spencer_tracking_msgs/DetectedPersons, and vice versa._ | Timm Linder |  | BSD |
+| [`spencer_people_tracking_launch`](): _Launch files for multi-modal people tracking on the SPENCER robot platform_ | Timm Linder | Timm Linder, Stefan Breuers | BSD |
+| [`rwth_ground_hog`](http://www.vision.rwth-aachen.de/): _The ground_hog package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | GPLv3 |
+| [`srl_nearest_neighbor_tracker`](): _Nearest-neighbor person tracker_ | Timm Linder | Timm Linder, Fabian Girrbach | BSD |
+| [`spencer_bagfile_tools`](): _spencer_bagfile_tools_ | Timm Linder |  | BSD |
+| [`spencer_social_relation_msgs`](): _Messages used for Social Activity Detection and Social Relation Analysis_ | Timm Linder | Timm Linder | BSD |
+| [`spencer_tracking_rviz_plugin`](): _RViz plugin for visualizing tracked and detected persons and groups_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
+| [`rwth_ground_plane`](http://www.vision.rwth-aachen.de/): _The rwth_ground_plane package_ | Dennis Mitzel, Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
+| [`spencer_tracking_metrics`](): _Wrappers for CLEAR MOT and OSPA (multi-object tracking) metrics which use the SPENCER message definitions_ | Timm Linder | Timm Linder, Fabian Girrbach, Other authors (for actual CLEAR MOT and OSPA implementations) | For research use only (PyMot licensing is unclear) |
+| [`spencer_social_relations`](): _Calculates various kinds of spencer_social_relation_msgs/SocialRelations from spencer_tracking_msgs/TrackedPersons_ | Timm Linder |  | BSD |
+| [`srl_laser_segmentation`](): _Messages and algorithms + ROS nodes for segmentation and annotation of laserscans_ | Timm Linder | Matthias Luber, Timm Linder | BSD |
+| [`video_to_bagfile`](): _Converts video files (e.g. *.mov, *.avi) into ROS bagfiles._ | Timm Linder |  | BSD |
+| [`spencer_diagnostics`](): _Easy-to-use diagnostic tools (e.g. MonitoredPublisher) that publish diagnostic_msgs/DiagnosticArray messages which can be processed by diagnostic_aggregator and displayed by rqt_runtime_monitor or rqt_robot_monitor._ | Timm Linder | Timm Linder | BSD |
+| [`srl_laser_detectors`](): _Person detectors for laser range data_ | Timm Linder | Matthias Luber, Kai O. Arras, Timm Linder | BSD |
+| [`srl_laser_features`](): _Features that can be calculated on segments of laser range data, based upon the features described in Matthias Luber's PhD thesis_ | Timm Linder | Kai O. Arras, Matthias Luber, Timm Linder | BSD |
+| [`track_annotation_tool`](): _Standalone tool and supplementary RViz plugin for annotating person tracks_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
+| [`spencer_vision_msgs`](): _Messages used for Vision-related tasks in SPENCER_ | Lucas Beyer, Stefan Breuers, Timm Linder | Timm Linder, Stefan Breuers, Lucas Beyer | BSD |
+| [`spencer_human_attribute_msgs`](): _Messages used for Human Attribute Recognition_ | Timm Linder | Timm Linder | BSD |
+| [`rwth_perception_people_msgs`](http://www.vision.rwth-aachen.de/): _The rwth_perception_people_msgs package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
+| [`spencer_detected_person_association`](): _Provides C++ nodelets for fusing spencer_tracking_msgs/DetectedPersons messages output by different detectors, associating detected persons with tracked persons, and associating persons detected by a single detector with fused detections in the form of spencer_tracking_msgs/CompositeDetectedPersons messages._ | Timm Linder |  | BSD |
+| [`rwth_upper_body_detector`](http://www.vision.rwth-aachen.de/): _The upper_body_detector package_ | Stefan Breuers | Christian Dondrup, Dennis Mitzel | Academic/research use only |
 ---
 
 # steering_functions
-Source Code: https://github.com/iliad-project/steering_functions.git (branch: `iliad`)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-steering-functions`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.5-1`** (via release repository: https://github.com/lcas-releases/steering_functions.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: steering_functions
-    uri: https://github.com/iliad-project/steering_functions.git
-    version: iliad
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/iliad-project/steering_functions.git (branch: `iliad`)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`steering_functions`](apt://ros-melodic-steering-functions): _The steering_functions package_ | Marc Hanheide | Holger Banzhaf | Apache-2.0 |
+| [`steering_functions`](): _The steering_functions package_ | Marc Hanheide | Holger Banzhaf | Apache-2.0 |
 ---
 
 # strands_webtools
-Source Code: https://github.com/strands-project/strands_webtools.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_webtools.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -529,59 +492,56 @@ __`rosinstall` definition:__
     version: kinetic-devel
 ```
 
-__depends on the following repositories:__
-
-[`scitos_common`](#scitos_common)
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
 , [`robot_pose_publisher`](#robot_pose_publisher)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `strands_webtools`: _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD |
+| [`strands_webtools`](): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD |
 ---
 
 # thorvald
-Source Code: https://github.com/LCAS/Thorvald.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-twist-mux ros-melodic-thorvald-can-devices ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.3.0-1`** (via release repository: https://github.com/LCAS/thorvald-releases.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: thorvald
-    uri: https://github.com/LCAS/Thorvald.git
-    version: melodic-devel
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/Thorvald.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`thorvald_msgs`](apt://ros-melodic-thorvald-msgs): _The thorvald_msgs package_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_base`](apt://ros-melodic-thorvald-base): _This package handles communication between ros and the robot's CANopen network. CAN communication is by means of a PCAN-USB adapter and the excellent cob_generic_can package_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_teleop`](apt://ros-melodic-thorvald-teleop): _This package converts joy messages into velocity commands for the Thorvald robotic platform_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_gui`](apt://ros-melodic-thorvald-gui): _GUIs for the Thorvald II robot_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_description`](apt://ros-melodic-thorvald-description): _A package for generating Thorvald II model descriptions_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald`](apt://ros-melodic-thorvald): _Metapackage for Thorvald II software_ | Lars Grimstad |  | TODO |
-| [`thorvald_twist_mux`](apt://ros-melodic-thorvald-twist-mux): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO |
-| [`thorvald_can_devices`](apt://ros-melodic-thorvald-can-devices): _This package provide an interface for motor drives (and soon also one for batteries) connected to a CAN network._ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_example_robots`](apt://ros-melodic-thorvald-example-robots): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_bringup`](apt://ros-melodic-thorvald-bringup): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_gazebo_plugins`](apt://ros-melodic-thorvald-gazebo-plugins): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_simulator`](apt://ros-melodic-thorvald-simulator): _Metapackage for Thorvald II simulation software_ | Lars Grimstad |  | TODO |
-| [`thorvald_2dnav`](apt://ros-melodic-thorvald-2dnav): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_msgs`](): _The thorvald_msgs package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_base`](): _This package handles communication between ros and the robot's CANopen network. CAN communication is by means of a PCAN-USB adapter and the excellent cob_generic_can package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_teleop`](): _This package converts joy messages into velocity commands for the Thorvald robotic platform_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_gui`](): _GUIs for the Thorvald II robot_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_description`](): _A package for generating Thorvald II model descriptions_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald`](): _Metapackage for Thorvald II software_ | Lars Grimstad |  | TODO |
+| [`thorvald_twist_mux`](): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO |
+| [`thorvald_can_devices`](): _This package provide an interface for motor drives (and soon also one for batteries) connected to a CAN network._ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_example_robots`](): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_bringup`](): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_gazebo_plugins`](): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_simulator`](): _Metapackage for Thorvald II simulation software_ | Lars Grimstad |  | TODO |
+| [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 ---
 
 # twitter_bootstrap
-Source Code: https://github.com/strands-project/twitter_bootstrap.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__twitter_bootstrap__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__twitter_bootstrap__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/twitter_bootstrap.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__twitter_bootstrap__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__twitter_bootstrap__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -592,18 +552,20 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `twitter_bootstrap`: _This package contains the source for Bootstrap and exposes it to catkin in a way that makes it useable within ROS nodes which create webpages. All code under bootstrap is licensed and authored according to the original documentation of that package._ | Nick Hawes |  | MIT |
+| [`twitter_bootstrap`](http://getbootstrap.com): _This package contains the source for Bootstrap and exposes it to catkin in a way that makes it useable within ROS nodes which create webpages. All code under bootstrap is licensed and authored according to the original documentation of that package._ | Nick Hawes |  | MIT |
 ---
 
 # um7
-Source Code: https://github.com/LCAS/um7.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__um7__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__um7__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/um7.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__um7__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__um7__ubuntu_bionic_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -614,31 +576,27 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `um7`: _The um7 package provides a C++ implementation of the CH Robotics serial protocol, and a corresponding ROS node for publishing standard ROS orientation topics from a UM7._ | Daniel Miller, Tony Baltovski | Mike Purvis, Alex Brown | BSD |
+| [`um7`](): _The um7 package provides a C++ implementation of the CH Robotics serial protocol, and a corresponding ROS node for publishing standard ROS orientation topics from a UM7._ | Daniel Miller, Tony Baltovski | Mike Purvis, Alex Brown | BSD |
 ---
 
 # velodyne_oru
-Source Code: https://github.com/dan11003/velodyne_pointcloud_oru (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-velodyne-pointcloud-oru`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.5.5-1`** (via release repository: https://github.com/LCAS/velodyne-release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: velodyne_oru
-    uri: https://github.com/dan11003/velodyne_pointcloud_oru
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/dan11003/velodyne_pointcloud_oru (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`velodyne_pointcloud_oru`](apt://ros-melodic-velodyne-pointcloud-oru): _Copy of velodyne_pointcloud - Point cloud conversions for Velodyne 3D LIDARs._ | Daniel Adolfsson |  | BSD |
+| [`velodyne_pointcloud_oru`](https://github.com/dan11003/velodyne_pointcloud_oru): _Copy of velodyne_pointcloud - Point cloud conversions for Velodyne 3D LIDARs._ | Daniel Adolfsson |  | BSD |
 

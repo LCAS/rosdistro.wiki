@@ -15,298 +15,248 @@ after having enabled the repositories.
 ---
 
 # acado
-Source Code: https://github.com/LCAS/acado.git (branch: `stable`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-acado`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.3-0`** (via release repository: https://github.com/LCAS/acado_release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: acado
-    uri: https://github.com/LCAS/acado.git
-    version: stable
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/acado.git (branch: `stable`)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`acado`](apt://ros-kinetic-acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 |
+| [`acado`](https://github.com/acado/acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 |
 ---
 
 # bayes_tracking
-Source Code: https://github.com/LCAS/bayestracking.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__bayes_tracking__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__bayes_tracking__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-bayes-tracking`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.4.0-0`** (via release repository: https://github.com/lcas-releases/bayestracking.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: bayes_tracking
-    uri: https://github.com/LCAS/bayestracking.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bayestracking.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__bayes_tracking__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__bayes_tracking__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`bayes_tracking`](apt://ros-kinetic-bayes-tracking): _The bayestracking package uses extended or unscented Kalman filters to track movement. The constant velocity model has been designed to track the movement of people in cartesian space in particular._ | Christian Dondrup, Marc Hanheide | Nicola Bellotto | MIT |
+| [`bayes_tracking`](https://github.com/LCAS/bayestracking): _The bayestracking package uses extended or unscented Kalman filters to track movement. The constant velocity model has been designed to track the movement of people in cartesian space in particular._ | Christian Dondrup, Marc Hanheide | Nicola Bellotto | MIT |
 ---
 
 # catkin_simple
-Source Code: https://github.com/LCAS/catkin_simple.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__catkin_simple__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__catkin_simple__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-catkin-simple`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-0`** (via release repository: https://github.com/lcas-releases/catkin_simple.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: catkin_simple
-    uri: https://github.com/LCAS/catkin_simple.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/catkin_simple.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__catkin_simple__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__catkin_simple__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`catkin_simple`](apt://ros-kinetic-catkin-simple): _catkin, simpler_ | Marc Hanheide | William Woodall, Dirk Thomas | BSD |
+| [`catkin_simple`](): _catkin, simpler_ | Marc Hanheide | William Woodall, Dirk Thomas | BSD |
 ---
 
 # coordination_oru_ros
-Source Code: https://github.com/FedericoPecora/coordination_oru_ros.git (branch: `master`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-coordination-oru-msgs ros-kinetic-coordination-oru-ros`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.5.0-0`** (via release repository: https://github.com/iliad-project/coordination_oru-release.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/FedericoPecora/coordination_oru_ros.git (branch: `master`)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: coordination_oru_ros
-    uri: https://github.com/FedericoPecora/coordination_oru_ros.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`genjava`](#genjava)
+## Repository dependencies
+depends on these other repositories: [`genjava`](#genjava)
 , [`oru_navigation`](#oru_navigation)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`coordination_oru_msgs`](apt://ros-kinetic-coordination-oru-msgs): _The coordination_oru_msgs package_ | Marc Hanheide |  | TODO |
-| [`coordination_oru_ros`](apt://ros-kinetic-coordination-oru-ros): _The coordination_oru_ros package_ | Federico Pecora |  | GPLv3 |
+| [`coordination_oru_msgs`](): _The coordination_oru_msgs package_ | Marc Hanheide |  | TODO |
+| [`coordination_oru_ros`](): _The coordination_oru_ros package_ | Federico Pecora |  | GPLv3 |
 ---
 
 # depth_sensors
-Source Code: https://github.com/LCAS/depth_sensors.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__depth_sensors__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__depth_sensors__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-depth-sensors ros-kinetic-kinect-control ros-kinetic-kinect2-description ros-kinetic-kinect-description ros-kinetic-senz3d-description ros-kinetic-simple-description ros-kinetic-asus-description`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.4-0`** (via release repository: https://github.com/lcas-releases/depth_sensors.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: depth_sensors
-    uri: https://github.com/LCAS/depth_sensors.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/depth_sensors.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__depth_sensors__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__depth_sensors__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`depth_sensors`](apt://ros-kinetic-depth-sensors): _URDF and meshes describing the Kinect V2 and Senz3d depth sensors._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
-| [`kinect_control`](apt://ros-kinetic-kinect-control): _Publishes the state information for the Kinect stand._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
-| [`kinect2_description`](apt://ros-kinetic-kinect2-description): _Description of Kinect V2 sensor on a stand. This package contains the URDF and meshes describing the Kinect V2._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
-| [`kinect_description`](apt://ros-kinetic-kinect-description): _Description of Kinect V2 sensor on a stand. This package contains the URDF and meshes describing the Kinect V2 sensor and a stand to place it on._ | Marvin Ludersdorfer | Marvin Ludersdorfer | BSD |
-| [`senz3d_description`](apt://ros-kinetic-senz3d-description): _Description of Senz3d sensor. This package contains the URDF and meshes describing the Senz3d web camera._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
-| [`simple_description`](apt://ros-kinetic-simple-description): _Description of a very simple color camera for debugging purposes. This package contains the URDF describing a simple RGB camera._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
-| [`asus_description`](apt://ros-kinetic-asus-description): _Description of Asus xtion pro live sensor._ | Manuel Fernandez | Manuel Fernandez | BSD |
+| [`depth_sensors`](https://github.com/brml/depth_sensors): _URDF and meshes describing the Kinect V2 and Senz3d depth sensors._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`kinect_control`](https://github.com/brml/depth_sensors): _Publishes the state information for the Kinect stand._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`kinect2_description`](): _Description of Kinect V2 sensor on a stand. This package contains the URDF and meshes describing the Kinect V2._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`kinect_description`](https://github.com/brml/depth_sensors): _Description of Kinect V2 sensor on a stand. This package contains the URDF and meshes describing the Kinect V2 sensor and a stand to place it on._ | Marvin Ludersdorfer | Marvin Ludersdorfer | BSD |
+| [`senz3d_description`](https://github.com/brml/depth_sensors): _Description of Senz3d sensor. This package contains the URDF and meshes describing the Senz3d web camera._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`simple_description`](https://github.com/brml/depth_sensors): _Description of a very simple color camera for debugging purposes. This package contains the URDF describing a simple RGB camera._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`asus_description`](): _Description of Asus xtion pro live sensor._ | Manuel Fernandez | Manuel Fernandez | BSD |
 ---
 
 # executive_smach_strands
-Source Code: https://github.com/strands-project/executive_smach.git (branch: `indigo-devel`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-smach-ros ros-kinetic-smach ros-kinetic-executive-smach ros-kinetic-smach-msgs`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`3.0.0-0`** (via release repository: https://github.com/strands-project-releases/executive_smach.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: executive_smach_strands
-    uri: https://github.com/strands-project/executive_smach.git
-    version: indigo-devel
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/executive_smach.git (branch: `indigo-devel`)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`smach_ros`](apt://ros-kinetic-smach-ros): _The smach_ros package contains extensions for the SMACH library to integrate it tightly with ROS. For example, SMACH-ROS can call ROS services, listen to ROS topics, and integrate with_ | Marc Hanheide | Jonathan Bohren | BSD |
-| [`smach`](apt://ros-kinetic-smach): _SMACH is a task-level architecture for rapidly creating complex robot behavior. At its core, SMACH is a ROS-independent Python library to build hierarchical state machines. SMACH is a new library that takes advantage of very old concepts in order to quickly create robust robot behavior with maintainable and modular code._ | Marc Hanheide | Jonathan Bohren | BSD |
-| [`executive_smach`](apt://ros-kinetic-executive-smach): _This metapackage depends on the SMACH library and ROS SMACH integration packages._ | Marc Hanheide | Jonathan Bohren, Wim Meeussen | BSD |
-| [`smach_msgs`](apt://ros-kinetic-smach-msgs): _this package contains a set of messages that are used by the introspection interfaces for smach._ | Marc Hanheide | Jonathan Bohren | BSD |
+| [`smach_ros`](): _The smach_ros package contains extensions for the SMACH library to integrate it tightly with ROS. For example, SMACH-ROS can call ROS services, listen to ROS topics, and integrate with_ | Marc Hanheide | Jonathan Bohren | BSD |
+| [`smach`](): _SMACH is a task-level architecture for rapidly creating complex robot behavior. At its core, SMACH is a ROS-independent Python library to build hierarchical state machines. SMACH is a new library that takes advantage of very old concepts in order to quickly create robust robot behavior with maintainable and modular code._ | Marc Hanheide | Jonathan Bohren | BSD |
+| [`executive_smach`](http://ros.org/wiki/smach): _This metapackage depends on the SMACH library and ROS SMACH integration packages._ | Marc Hanheide | Jonathan Bohren, Wim Meeussen | BSD |
+| [`smach_msgs`](): _this package contains a set of messages that are used by the introspection interfaces for smach._ | Marc Hanheide | Jonathan Bohren | BSD |
 ---
 
 # franka_ros_lcas
-Source Code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__franka_ros_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__franka_ros_lcas__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-franka-ros ros-kinetic-franka-example-controllers ros-kinetic-franka-visualization ros-kinetic-franka-description ros-kinetic-franka-hw ros-kinetic-franka-control ros-kinetic-franka-msgs ros-kinetic-franka-gripper`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.8.0-1`** (via release repository: https://github.com/lcas-releases/franka_ros.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__franka_ros_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__franka_ros_lcas__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: franka_ros_lcas
-    uri: https://github.com/LCAS/franka_ros.git
-    version: kinetic-devel
-- git:
-    local-name: libfranka_lcas
-    uri: https://github.com/LCAS/libfranka.git
-    version: 0.5.0-aysnc
-```
-
-__depends on the following repositories:__
-
-[`libfranka_lcas`](#libfranka_lcas)
+## Repository dependencies
+depends on these other repositories: [`libfranka_lcas`](#libfranka_lcas)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`franka_ros`](apt://ros-kinetic-franka-ros): _franka_ros is a metapackage for all Franka Emika ROS packages_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_example_controllers`](apt://ros-kinetic-franka-example-controllers): _franka_example_controllers provides example code for controlling Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_visualization`](apt://ros-kinetic-franka-visualization): _This package contains visualization tools for Franka Emika._ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_description`](apt://ros-kinetic-franka-description): _franka_description contains URDF files and meshes of Franka Emika robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_hw`](apt://ros-kinetic-franka-hw): _franka_hw provides hardware interfaces for using Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_control`](apt://ros-kinetic-franka-control): _franka_control provides a hardware node to control a Franka Emika research robot_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_msgs`](apt://ros-kinetic-franka-msgs): _franka_msgs provides messages specific to Franka Emika research robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_gripper`](apt://ros-kinetic-franka-gripper): _This package implements the franka gripper of type Franka Hand for the use in ros_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_ros`](http://wiki.ros.org/franka_ros): _franka_ros is a metapackage for all Franka Emika ROS packages_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_example_controllers`](http://wiki.ros.org/franka_example_controllers): _franka_example_controllers provides example code for controlling Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_visualization`](http://wiki.ros.org/franka_visualization): _This package contains visualization tools for Franka Emika._ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_description`](http://wiki.ros.org/franka_description): _franka_description contains URDF files and meshes of Franka Emika robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_hw`](http://wiki.ros.org/franka_hw): _franka_hw provides hardware interfaces for using Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_control`](http://wiki.ros.org/franka_control): _franka_control provides a hardware node to control a Franka Emika research robot_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_msgs`](http://wiki.ros.org/franka_msgs): _franka_msgs provides messages specific to Franka Emika research robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_gripper`](http://wiki.ros.org/franka_gripper): _This package implements the franka gripper of type Franka Hand for the use in ros_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
 ---
 
 # fremen
-Source Code: https://github.com/strands-project/fremen.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__fremen__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__fremen__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-fremengrid ros-kinetic-frongo ros-kinetic-fremen2dgrid ros-kinetic-fremenarray ros-kinetic-fremenserver ros-kinetic-frongoweb ros-kinetic-froctomap`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.3.1-0`** (via release repository: https://github.com/strands-project-releases/fremen.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/fremen.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__fremen__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__fremen__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: fremen
-    uri: https://github.com/strands-project/fremen.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`mongodb_store`](#mongodb_store)
+## Repository dependencies
+depends on these other repositories: [`mongodb_store`](#mongodb_store)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`fremengrid`](apt://ros-kinetic-fremengrid): _Frequency Map Enhanced 3D occupancy grid - non uniform Fourier transform version_ | Tom Krajnik | Tom Krajnik | MIT |
-| [`frongo`](apt://ros-kinetic-frongo): _The frongo package_ | Jaime Pulido Fentanes |  | MIT |
-| [`fremen2dgrid`](apt://ros-kinetic-fremen2dgrid): _Fremen2dgrid is a tool for prediction of cells' occupancy of 2d grids based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
-| [`fremenarray`](apt://ros-kinetic-fremenarray): _FremenArray is a tool for prediction of large arrays of binary states based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
-| [`fremenserver`](apt://ros-kinetic-fremenserver): _FremenServer is a tool for prediction of binary states based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
-| [`frongoweb`](apt://ros-kinetic-frongoweb): _The frongoweb package_ | Marc Hanheide |  | MIT |
-| [`froctomap`](apt://ros-kinetic-froctomap): _The FrOctoMap (Frequency Enhanced OctoMap) method allows for efficient volumetric representation of dynamic three-dimensional environments over long periods of time. It is based on combination of a well-established 3D mapping framework called Octomaps and an idea to model environment dynamics by its frequency spectrum (FreMeN) [3]. The proposed method allows not only for efficient representation, but also reliable prediction of the future states of dynamic three-dimensional environments._ | Tom Krajnik | Tom Krajnik | MIT |
+| [`fremengrid`](): _Frequency Map Enhanced 3D occupancy grid - non uniform Fourier transform version_ | Tom Krajnik | Tom Krajnik | MIT |
+| [`frongo`](): _The frongo package_ | Jaime Pulido Fentanes |  | MIT |
+| [`fremen2dgrid`](): _Fremen2dgrid is a tool for prediction of cells' occupancy of 2d grids based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
+| [`fremenarray`](): _FremenArray is a tool for prediction of large arrays of binary states based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
+| [`fremenserver`](): _FremenServer is a tool for prediction of binary states based on non-uniform Fourier Transform. It uses the frequency spectrum analysis to identify reoccuring patterns in temporal sequences of binary states and represents the probability of these states in an analythical form as a combination of harmonic functions. This allows to learn long-term dynamics of the environment and use the learned experience to predict states of the world models used in mobile robotics. This ability is beneficial for tasks like self-localization, object search, path planning, anomaly detection and exploration._ | Tom Krajnik | Tom Krajnik | MIT |
+| [`frongoweb`](): _The frongoweb package_ | Marc Hanheide |  | MIT |
+| [`froctomap`](): _The FrOctoMap (Frequency Enhanced OctoMap) method allows for efficient volumetric representation of dynamic three-dimensional environments over long periods of time. It is based on combination of a well-established 3D mapping framework called Octomaps and an idea to model environment dynamics by its frequency spectrum (FreMeN) [3]. The proposed method allows not only for efficient representation, but also reliable prediction of the future states of dynamic three-dimensional environments._ | Tom Krajnik | Tom Krajnik | MIT |
 ---
 
 # gazebo_contact_monitor
-Source Code: https://github.com/LCAS/gazebo-contactMonitor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__gazebo_contact_monitor__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__gazebo_contact_monitor__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-contact-monitor`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.1.1-0`** (via release repository: https://github.com/lcas-releases/gazebo-contactMonitor.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: gazebo_contact_monitor
-    uri: https://github.com/LCAS/gazebo-contactMonitor.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/gazebo-contactMonitor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__gazebo_contact_monitor__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__gazebo_contact_monitor__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`contact_monitor`](apt://ros-kinetic-contact-monitor): _Monitors collisions in gazebo by checking (gazebo) topic /gazebo/default/physics/contacts" and then republishes into ROS the collision timestamp. To check that two models are colliding we provide a keyword for each models name. See launchfile for params_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`contact_monitor`](): _Monitors collisions in gazebo by checking (gazebo) topic /gazebo/default/physics/contacts" and then republishes into ROS the collision timestamp. To check that two models are colliding we provide a keyword for each models name. See launchfile for params_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 ---
 
 # genjava
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-genjava`.
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: genjava
-    uri: None
-    version: master
-```
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.0-0`** (via release repository: https://github.com/lcas-releases/genjava.git)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`genjava`](apt://ros-kinetic-genjava): _Java ROS message and service generators._ | Marc Hanheide | Daniel Stonier | BSD |
+| [`genjava`](http://www.ros.org/wiki/genjava): _Java ROS message and service generators._ | Marc Hanheide | Daniel Stonier | BSD |
 ---
 
 # graph_map
-Source Code: https://gitsvn-nt.oru.se/iliad/software/graph_map.git (branch: `master`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-ndt-evaluation ros-kinetic-ndt-calibration ros-kinetic-graph-map ros-kinetic-graph-localization`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-0`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/graph_map-release.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/graph_map.git (branch: `master`)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: graph_map
-    uri: https://gitsvn-nt.oru.se/iliad/software/graph_map.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`ndt_tools`](#ndt_tools)
+## Repository dependencies
+depends on these other repositories: [`ndt_tools`](#ndt_tools)
 , [`ndt_core`](#ndt_core)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`ndt_evaluation`](apt://ros-kinetic-ndt-evaluation): _The ndt_evaluation package_ | Henrik Andreasson |  | TODO |
-| [`ndt_calibration`](apt://ros-kinetic-ndt-calibration): _The ndt_calibration package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | BSD |
-| [`graph_map`](apt://ros-kinetic-graph-map): _The graph_map package_ | Daniel Adolfsson | Daniel Adolfsson, Henrik Andreasson | TODO |
-| [`graph_localization`](apt://ros-kinetic-graph-localization): _The graph_localization package_ | Daniel Adolfsson |  | TODO |
+| [`ndt_evaluation`](): _The ndt_evaluation package_ | Henrik Andreasson |  | TODO |
+| [`ndt_calibration`](): _The ndt_calibration package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | BSD |
+| [`graph_map`](): _The graph_map package_ | Daniel Adolfsson | Daniel Adolfsson, Henrik Andreasson | TODO |
+| [`graph_localization`](): _The graph_localization package_ | Daniel Adolfsson |  | TODO |
 ---
 
 # graspberry
-Source Code: https://github.com/LCAS/GRASPberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/GRASPberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -315,139 +265,120 @@ __`rosinstall` definition:__
     version: master
 ```
 
-__depends on the following repositories:__
-
-[`thorvald`](#thorvald)
-
+## Repository dependencies
+depends on these other repositories: [`thorvald`](#thorvald)
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `graspberry_gazebo`: _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
-| `graspberry_description`: _The graspberry_description package_ | Sariah Mghames |  | TODO |
-| `graspberry_robot`: _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
+| [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
+| [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
+| [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
 ---
 
 # iai_kinect2
-Source Code: https://github.com/LCAS/iai_kinect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iai_kinect2__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iai_kinect2__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-kinect2-calibration ros-kinetic-kinect2-viewer ros-kinetic-kinect2-registration ros-kinetic-iai-kinect2 ros-kinetic-kinect2-bridge`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.9-0`** (via release repository: https://github.com/lcas-releases/iai_kinect2.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/iai_kinect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iai_kinect2__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iai_kinect2__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: iai_kinect2
-    uri: https://github.com/LCAS/iai_kinect2.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`libfreenect2`](#libfreenect2)
+## Repository dependencies
+depends on these other repositories: [`libfreenect2`](#libfreenect2)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`kinect2_calibration`](apt://ros-kinetic-kinect2-calibration): _The kinect2_calibration package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
-| [`kinect2_viewer`](apt://ros-kinetic-kinect2-viewer): _The kinect2_viewer package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
-| [`kinect2_registration`](apt://ros-kinetic-kinect2-registration): _The kinect2_registration package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
-| [`iai_kinect2`](apt://ros-kinetic-iai-kinect2): _The iai_kinect2 metapackage_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
-| [`kinect2_bridge`](apt://ros-kinetic-kinect2-bridge): _The kinect2_bridge package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`kinect2_calibration`](): _The kinect2_calibration package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`kinect2_viewer`](): _The kinect2_viewer package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`kinect2_registration`](): _The kinect2_registration package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`iai_kinect2`](): _The iai_kinect2 metapackage_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`kinect2_bridge`](): _The kinect2_bridge package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
 ---
 
 # iliad_distribution
-Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_distribution__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_distribution__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-iliad-launch-system`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-2`** (via release repository: https://github.com/lcas-releases/iliad_distribution.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_distribution__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_distribution__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: iliad_distribution
-    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`rosduct`](#rosduct)
+## Repository dependencies
+depends on these other repositories: [`rosduct`](#rosduct)
 , [`persistent_topics`](#persistent_topics)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_launch_system`](apt://ros-kinetic-iliad-launch-system): _The iliad_launch_system package_ | Marc Hanheide |  | BSD |
+| [`iliad_launch_system`](): _The iliad_launch_system package_ | Marc Hanheide |  | BSD |
 ---
 
 # iliad_execution
-Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_execution__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_execution__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-iliad-topological ros-kinetic-iliad-executive`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.1-0`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/iliad_execution-releases.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_execution__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_execution__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: iliad_execution
-    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`strands_navigation`](#strands_navigation)
+## Repository dependencies
+depends on these other repositories: [`strands_navigation`](#strands_navigation)
 , [`strands_executive`](#strands_executive)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_topological`](apt://ros-kinetic-iliad-topological): _The iliad_topological package_ | marc |  | TODO |
-| [`iliad_executive`](apt://ros-kinetic-iliad-executive): _The iliad_executive package_ | marc |  | TODO |
+| [`iliad_topological`](): _The iliad_topological package_ | marc |  | TODO |
+| [`iliad_executive`](): _The iliad_executive package_ | marc |  | TODO |
 ---
 
 # iliad_human_perception
-Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git (branch: `master`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-iliad-human-perception-launch ros-kinetic-iliad-leg-tracker`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.18-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception_release.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git (branch: `master`)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: iliad_human_perception
-    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`spencer_people_tracking`](#spencer_people_tracking)
+## Repository dependencies
+depends on these other repositories: [`spencer_people_tracking`](#spencer_people_tracking)
 , [`oru_navigation`](#oru_navigation)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_human_perception_launch`](apt://ros-kinetic-iliad-human-perception-launch): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only |
-| [`iliad_leg_tracker`](apt://ros-kinetic-iliad-leg-tracker): _The iliad_leg_tracker package_ | Timm Linder |  | TODO |
+| [`iliad_human_perception_launch`](): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only |
+| [`iliad_leg_tracker`](): _The iliad_leg_tracker package_ | Timm Linder |  | TODO |
 ---
 
 # iliad_sandbox
-Source Code: https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_sandbox__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_sandbox__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_sandbox__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_sandbox__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -458,47 +389,44 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `iliad_sandbox`: _The iliad_sandbox package_ | marc |  | TODO |
+| [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
 # iliad_smp
-Source Code: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-iliad-smp-global-planner`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.3.1-1`** (via release repository: https://github.com/LCAS/restricted-releases.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: iliad_smp
-    uri: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`ompl_planners`](#ompl_planners)
+## Repository dependencies
+depends on these other repositories: [`ompl_planners`](#ompl_planners)
 , [`steering_functions`](#steering_functions)
 , [`mod_ros`](#mod_ros)
 , [`oru_navigation`](#oru_navigation)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_smp_global_planner`](apt://ros-kinetic-iliad-smp-global-planner): _The iliad_smp_global_planner package_ | Luigi.Palmieri |  | Proprietary |
+| [`iliad_smp_global_planner`](): _The iliad_smp_global_planner package_ | Luigi.Palmieri |  | Proprietary |
 ---
 
 # iliad_smu_package
-Source Code: https://gitsvn-nt.oru.se/mazin_hamad/iliad_smu_package.git (branch: `master`)
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/mazin_hamad/iliad_smu_package.git (branch: `master`)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -507,54 +435,50 @@ __`rosinstall` definition:__
     version: master
 ```
 
-__depends on the following repositories:__
-
-[`spencer_people_tracking`](#spencer_people_tracking)
-
+## Repository dependencies
+depends on these other repositories: [`spencer_people_tracking`](#spencer_people_tracking)
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `smu_pkg`: _The smu_pkg package_ | Mazin Hamad |  | BSD |
+| [`smu_pkg`](): _The smu_pkg package_ | Mazin Hamad |  | BSD |
 ---
 
 # kmo_interfaces
-Source Code: https://gitsvn-nt.oru.se/marc-hanheide/kmo_interfaces.git (branch: `master`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-kmo-cpi-interface ros-kinetic-kmo-fork-control ros-kinetic-kmo-navserver ros-kinetic-vmc-navserver ros-kinetic-sick-s3x`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/iliad-project/kmo_interfaces-release.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/marc-hanheide/kmo_interfaces.git (branch: `master`)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: kmo_interfaces
-    uri: https://gitsvn-nt.oru.se/marc-hanheide/kmo_interfaces.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`oru_navigation`](#oru_navigation)
+## Repository dependencies
+depends on these other repositories: [`oru_navigation`](#oru_navigation)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`kmo_cpi_interface`](apt://ros-kinetic-kmo-cpi-interface): _The kmo_cpi_interface package, will use the CPI socket to communicate with the VMC500/CVC600 unit._ | Henrik Andreasson |  | BSD |
-| [`kmo_fork_control`](apt://ros-kinetic-kmo-fork-control): _The kmo_fork_control package_ | Henrik Andreasson |  | TODO |
-| [`kmo_navserver`](apt://ros-kinetic-kmo-navserver): _A ROS driver for the VMC500/CVC600 unit._ | Henrik Andreasson |  | BSD |
-| [`vmc_navserver`](apt://ros-kinetic-vmc-navserver): _Old message types from the 'old' vmc_navserver package._ | Henrik Andreasson |  | BSD |
-| [`sick_s3x`](apt://ros-kinetic-sick-s3x): _The sick_s3x package - origin from the university of Bonn. Don't recall why we have our own version_ | Henrik Andreasson |  | TODO |
+| [`kmo_cpi_interface`](): _The kmo_cpi_interface package, will use the CPI socket to communicate with the VMC500/CVC600 unit._ | Henrik Andreasson |  | BSD |
+| [`kmo_fork_control`](): _The kmo_fork_control package_ | Henrik Andreasson |  | TODO |
+| [`kmo_navserver`](): _A ROS driver for the VMC500/CVC600 unit._ | Henrik Andreasson |  | BSD |
+| [`vmc_navserver`](): _Old message types from the 'old' vmc_navserver package._ | Henrik Andreasson |  | BSD |
+| [`sick_s3x`](): _The sick_s3x package - origin from the university of Bonn. Don't recall why we have our own version_ | Henrik Andreasson |  | TODO |
 ---
 
 # lcas_iliad
-Source Code: https://github.com/LCAS/iliad.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/iliad.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -563,29 +487,30 @@ __`rosinstall` definition:__
     version: master
 ```
 
-__depends on the following repositories:__
-
-[`gazebo_contact_monitor`](#gazebo_contact_monitor)
+## Repository dependencies
+depends on these other repositories: [`gazebo_contact_monitor`](#gazebo_contact_monitor)
 , [`oru_navigation`](#oru_navigation)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `iliad_base_simulation`: _Gazebo world configurations and simulated forklifts used in other packages._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| `iliad_oru_local_planner`: _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| `iliad_dynamic_constraints`: _Contains several works regarding local alterations of speeds or constraints. dynamic_constraints_node.py captures trajectories from the execution node to the controller node and changes spatial and speed constraints. QSR2constraints_node.py analyzes and plots in rviz current qtc state and publishes speed restrictions based on those. QTCplot.py forks QSR2constraints_node state calculus and plotting._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| `gazebo_plugin_actor_collision`: _Gazebo plugin based on actor_collisions example in gazebo repo. See https://bitbucket.org/osrf/gazebo/src/56a38a853d94a21529218f094786ac1ad3b398a6/examples/plugins/actor_collisions/?at=gazebo8_8.6.0_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| `iliad_citi_controller`: _cititruck driver for manual control_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`iliad_base_simulation`](): _Gazebo world configurations and simulated forklifts used in other packages._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`iliad_dynamic_constraints`](): _Contains several works regarding local alterations of speeds or constraints. dynamic_constraints_node.py captures trajectories from the execution node to the controller node and changes spatial and speed constraints. QSR2constraints_node.py analyzes and plots in rviz current qtc state and publishes speed restrictions based on those. QTCplot.py forks QSR2constraints_node state calculus and plotting._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`gazebo_plugin_actor_collision`](): _Gazebo plugin based on actor_collisions example in gazebo repo. See https://bitbucket.org/osrf/gazebo/src/56a38a853d94a21529218f094786ac1ad3b398a6/examples/plugins/actor_collisions/?at=gazebo8_8.6.0_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`iliad_citi_controller`](): _cititruck driver for manual control_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 ---
 
 # lcas_iliad_experiments
-Source Code: https://github.com/LCAS/iliad_experimental.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad_experiments__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad_experiments__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/iliad_experimental.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad_experiments__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_iliad_experiments__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -594,85 +519,77 @@ __`rosinstall` definition:__
     version: master
 ```
 
-__depends on the following repositories:__
-
-[`oru_navigation`](#oru_navigation)
+## Repository dependencies
+depends on these other repositories: [`oru_navigation`](#oru_navigation)
 , [`spencer_people_tracking`](#spencer_people_tracking)
 , [`strands_perception_people`](#strands_perception_people)
 , [`strands_qsr_lib`](#strands_qsr_lib)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `iliad_human_local_navigation`: _The iliad_human_local_navigation package_ | Tejas Parekh |  | TODO |
-| `nav_simulation`: _Iliad simulations with different navigation stacks_ | Manuel |  | TODO |
-| `gazebo_plugin_binary_contact`: _Gazebo basic binary contact sensor._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| `constrain_maps`: _The constrain_maps package_ | mfernandezcarmona |  | TODO |
-| `iliad_global_planner`: _A simple planner based on iliad_smp-planner that embeds iliad_smp into a ROS global Planner._ | Manuel F. Carmona |  | BSD |
-| `taros19_experiments`: _Collection of launchers for TAROS19 experiments_ | Manuel |  | TODO |
-| `hri_simulation`: _Simulations to test strands HRI navigation using spencer trackers on iliad_ | Manuel |  | TODO |
+| [`iliad_human_local_navigation`](): _The iliad_human_local_navigation package_ | Tejas Parekh |  | TODO |
+| [`nav_simulation`](): _Iliad simulations with different navigation stacks_ | Manuel |  | TODO |
+| [`gazebo_plugin_binary_contact`](): _Gazebo basic binary contact sensor._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`constrain_maps`](): _The constrain_maps package_ | mfernandezcarmona |  | TODO |
+| [`iliad_global_planner`](): _A simple planner based on iliad_smp-planner that embeds iliad_smp into a ROS global Planner._ | Manuel F. Carmona |  | BSD |
+| [`taros19_experiments`](): _Collection of launchers for TAROS19 experiments_ | Manuel |  | TODO |
+| [`hri_simulation`](): _Simulations to test strands HRI navigation using spencer trackers on iliad_ | Manuel |  | TODO |
 ---
 
 # lcas_nav_branch
-Source Code: https://github.com/strands-project/navigation.git (branch: `han_dwa_only_kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_nav_branch__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_nav_branch__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-dwa-local-planner-constraint`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-0`** (via release repository: https://github.com/strands-project-releases/navigation-additions.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: lcas_nav_branch
-    uri: https://github.com/strands-project/navigation.git
-    version: han_dwa_only_kinetic
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/navigation.git (branch: `han_dwa_only_kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_nav_branch__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_nav_branch__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`dwa_local_planner_constraint`](apt://ros-kinetic-dwa-local-planner-constraint): _This package provides an implementation of the Dynamic Window Approach to local robot navigation on a plane. Given a global plan to follow and a costmap, the local planner produces velocity commands to send to a mobile base. This package supports any robot who's footprint can be represented as a convex polygon or cicrle, and exposes its configuration as ROS parameters that can be set in a launch file. The parameters for this planner are also dynamically reconfigurable. This package's ROS wrapper adheres to the BaseLocalPlanner interface specified in the_ | Marc Hanheide | Eitan Marder-Eppstein, contradict@gmail.com | BSD |
+| [`dwa_local_planner_constraint`](http://wiki.ros.org/dwa_local_planner_constraint): _This package provides an implementation of the Dynamic Window Approach to local robot navigation on a plane. Given a global plan to follow and a costmap, the local planner produces velocity commands to send to a mobile base. This package supports any robot who's footprint can be represented as a convex polygon or cicrle, and exposes its configuration as ROS parameters that can be set in a launch file. The parameters for this planner are also dynamically reconfigurable. This package's ROS wrapper adheres to the BaseLocalPlanner interface specified in the_ | Marc Hanheide | Eitan Marder-Eppstein, contradict@gmail.com | BSD |
 ---
 
 # lcas_teaching
-Source Code: https://github.com/LCAS/teaching.git (branch: `kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-uol-turtlebot-common ros-kinetic-uol-turtlebot-simulator ros-kinetic-uol-rpi-tbot ros-kinetic-uol-cmp3103m`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-0`** (via release repository: https://github.com/strands-project-releases/lcas_teaching.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/teaching.git (branch: `kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: lcas_teaching
-    uri: https://github.com/LCAS/teaching.git
-    version: kinetic
-```
-
-__depends on the following repositories:__
-
-[`turtlebot_simulator`](#turtlebot_simulator)
+## Repository dependencies
+depends on these other repositories: [`turtlebot_simulator`](#turtlebot_simulator)
 , [`turtlebot_apps`](#turtlebot_apps)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`uol_turtlebot_common`](apt://ros-kinetic-uol-turtlebot-common): _The uol_turtlebot_common package_ | cdondrup |  | MIT |
-| [`uol_turtlebot_simulator`](apt://ros-kinetic-uol-turtlebot-simulator): _The uol_turtlebot_simulator package_ | Christian Dondrup | Christian Dondrup | TODO |
-| [`uol_rpi_tbot`](apt://ros-kinetic-uol-rpi-tbot): _The uol_rpi_tbot package_ | Marc Hanheide |  | MIT |
-| [`uol_cmp3103m`](apt://ros-kinetic-uol-cmp3103m): _The uol_cmp3103m package_ | Marc Hanheide |  | MIT |
+| [`uol_turtlebot_common`](): _The uol_turtlebot_common package_ | cdondrup |  | MIT |
+| [`uol_turtlebot_simulator`](https://github.com/LCAS/teaching): _The uol_turtlebot_simulator package_ | Christian Dondrup | Christian Dondrup | TODO |
+| [`uol_rpi_tbot`](): _The uol_rpi_tbot package_ | Marc Hanheide |  | MIT |
+| [`uol_cmp3103m`](): _The uol_cmp3103m package_ | Marc Hanheide |  | MIT |
 ---
 
 # libfranka_lcas
-Source Code: https://github.com/LCAS/libfranka.git (branch: `0.5.0-aysnc`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfranka_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfranka_lcas__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/libfranka.git (branch: `0.5.0-aysnc`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfranka_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfranka_lcas__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -683,62 +600,56 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `libfranka`: _libfranka is a C++ library for Franka Emika research robots_ | Marc Hanheide, Aravinda Srinivasan | Franka Emika GmbH | Apache 2.0 |
+| [`libfranka`](https://frankaemika.github.io): _libfranka is a C++ library for Franka Emika research robots_ | Marc Hanheide, Aravinda Srinivasan | Franka Emika GmbH | Apache 2.0 |
 ---
 
 # libfreenect2
-Source Code: https://github.com/LCAS/libfreenect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-libfreenect2`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.9-0`** (via release repository: https://github.com/lcas-releases/libfreenect2.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: libfreenect2
-    uri: https://github.com/LCAS/libfreenect2.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/libfreenect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`libfreenect2`](apt://ros-kinetic-libfreenect2): _libfreenect2 as a ros package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`libfreenect2`](): _libfreenect2 as a ros package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
 ---
 
 # lidar_object_detection
-Source Code: https://github.com/LCAS/lidar_object_detection_release.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lidar_object_detection__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lidar_object_detection__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-lidar-object-detection`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-0`** (via release repository: https://github.com/lcas-releases/lidar_object_detection_release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: lidar_object_detection
-    uri: https://github.com/LCAS/lidar_object_detection_release.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/lidar_object_detection_release.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lidar_object_detection__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lidar_object_detection__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`lidar_object_detection`](apt://ros-kinetic-lidar-object-detection): _Light-weight real-time high-accuracy point cloud clustering._ | Zhi Yan, Li Sun |  | BSD |
+| [`lidar_object_detection`](): _Light-weight real-time high-accuracy point cloud clustering._ | Zhi Yan, Li Sun |  | BSD |
 ---
 
 # lindimp
-Source Code: https://github.com/LCAS/LindIMP.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lindimp__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lindimp__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/LindIMP.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lindimp__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lindimp__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -747,9 +658,8 @@ __`rosinstall` definition:__
     version: master
 ```
 
-__depends on the following repositories:__
-
-[`mongodb_store`](#mongodb_store)
+## Repository dependencies
+depends on these other repositories: [`mongodb_store`](#mongodb_store)
 , [`scitos_common`](#scitos_common)
 , [`scitos_drivers`](#scitos_drivers)
 , [`strands_webtools`](#strands_webtools)
@@ -760,39 +670,41 @@ __depends on the following repositories:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `lindimp_control_ui`: _The lindimp_control_ui package_ | Marc Hanheide | Marc Hanheide | MIT |
-| `describe_exhibit`: _The describe_exhibit package_ | fdelduchetto |  | MIT |
-| `people_identification`: _The people_identification package_ | robpin |  | TODO, TODO |
-| `lindimp_infremen`: _._ | Marc Hanheide | Tom Krajnik | MIT |
-| `tasks_utils`: _A package for lindimp tasks utilities._ | fdelduchetto | fdelduchetto | MIT |
-| `guided_tour`: _The guided_tour package_ | fdelduchetto |  | MIT |
-| `lindimp_ui`: _The lindimp_ui package_ | robpin, Francesco Del Duchetto |  | TODO |
-| `tour_guide_activation`: _The tour_guide_activation package_ | fdelduchetto |  | MIT |
-| `face_detector`: _The face_detector package_ | robpin |  | TODO, TODO |
-| `lindimp_roam_bringup`: _The lindimp_roam_bringup package_ | Marc Hanheide |  | MIT |
-| `email_logger`: _The email_logger package_ | fdelduchetto |  | MIT |
-| `robust_charging`: _The robust_charging package_ | fdelduchetto |  | MIT |
-| `lindimp_museum_content`: _The lindimp_museum_content package_ | Francesco Del Duchetto |  | TODO |
-| `lindimp_navigation`: _The lindimp_navigation package_ | Francesco Del Duchetto |  | TODO |
-| `lindimp_fulfillments`: _The lindimp_fulfilments package_ | marc, Francesco Del Duchetto |  | TODO |
-| `goto_and_describe`: _The goto_and_describe package_ | fdelduchetto |  | MIT |
-| `lindimp_stt`: _The speech-to-text package_ | Francesco Del Duchetto |  | TODO |
-| `lindimp_bringup`: _The lindimp_bringup package_ | Marc Hanheide, Francesco Del Duchetto |  | TODO |
-| `lindimp_logging`: _The lindimp_logging package_ | cdondrup |  | MIT |
-| `roam_task`: _The roam_task package_ | Marc Hanheide |  | MIT |
-| `scitos_virtual_bumper`: _Puts robot on free run whenever pushed_ | gestom | gestom | WTFPL |
-| `image_tracker`: _The image_tracker package_ | robpin |  | TODO, TODO |
+| [`lindimp_control_ui`](): _The lindimp_control_ui package_ | Marc Hanheide | Marc Hanheide | MIT |
+| [`describe_exhibit`](): _The describe_exhibit package_ | fdelduchetto |  | MIT |
+| [`people_identification`](): _The people_identification package_ | robpin |  | TODO, TODO |
+| [`lindimp_infremen`](): _._ | Marc Hanheide | Tom Krajnik | MIT |
+| [`tasks_utils`](): _A package for lindimp tasks utilities._ | fdelduchetto | fdelduchetto | MIT |
+| [`guided_tour`](): _The guided_tour package_ | fdelduchetto |  | MIT |
+| [`lindimp_ui`](): _The lindimp_ui package_ | robpin, Francesco Del Duchetto |  | TODO |
+| [`tour_guide_activation`](): _The tour_guide_activation package_ | fdelduchetto |  | MIT |
+| [`face_detector`](): _The face_detector package_ | robpin |  | TODO, TODO |
+| [`lindimp_roam_bringup`](): _The lindimp_roam_bringup package_ | Marc Hanheide |  | MIT |
+| [`email_logger`](): _The email_logger package_ | fdelduchetto |  | MIT |
+| [`robust_charging`](): _The robust_charging package_ | fdelduchetto |  | MIT |
+| [`lindimp_museum_content`](): _The lindimp_museum_content package_ | Francesco Del Duchetto |  | TODO |
+| [`lindimp_navigation`](): _The lindimp_navigation package_ | Francesco Del Duchetto |  | TODO |
+| [`lindimp_fulfillments`](): _The lindimp_fulfilments package_ | marc, Francesco Del Duchetto |  | TODO |
+| [`goto_and_describe`](): _The goto_and_describe package_ | fdelduchetto |  | MIT |
+| [`lindimp_stt`](): _The speech-to-text package_ | Francesco Del Duchetto |  | TODO |
+| [`lindimp_bringup`](): _The lindimp_bringup package_ | Marc Hanheide, Francesco Del Duchetto |  | TODO |
+| [`lindimp_logging`](): _The lindimp_logging package_ | cdondrup |  | MIT |
+| [`roam_task`](): _The roam_task package_ | Marc Hanheide |  | MIT |
+| [`scitos_virtual_bumper`](https://github.com/strands-project/scitos_apps): _Puts robot on free run whenever pushed_ | gestom | gestom | WTFPL |
+| [`image_tracker`](): _The image_tracker package_ | robpin |  | TODO, TODO |
 ---
 
 # mapping_msgs
-Source Code: https://gitsvn-nt.oru.se/iliad/software/mapping_msgs.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mapping_msgs__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mapping_msgs__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/mapping_msgs.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mapping_msgs__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mapping_msgs__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -803,93 +715,83 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `mapping_msgs`: _The ILIAD mapping_msgs package_ | Martin Magnusson |  | TODO |
+| [`mapping_msgs`](): _The ILIAD mapping_msgs package_ | Martin Magnusson |  | TODO |
 ---
 
 # marvelmind_nav_lcas
-Source Code: https://github.com/LCAS/ros_marvelmind_package.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__marvelmind_nav_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__marvelmind_nav_lcas__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-marvelmind-nav`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.9-0`** (via release repository: https://github.com/lcas-releases/ros_marvelmind_package.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: marvelmind_nav_lcas
-    uri: https://github.com/LCAS/ros_marvelmind_package.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ros_marvelmind_package.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__marvelmind_nav_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__marvelmind_nav_lcas__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`marvelmind_nav`](apt://ros-kinetic-marvelmind-nav): _Marvelmind local navigation system_ | Marc Hanheide | smoker77 | BSD |
+| [`marvelmind_nav`](http://marvelmind.com): _Marvelmind local navigation system_ | Marc Hanheide | smoker77 | BSD |
 ---
 
 # mod_ros
-Source Code: https://github.com/ksatyaki/mod_ros.git (branch: `master`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-gmmtmap-ros ros-kinetic-cliffmap-rviz-plugin ros-kinetic-cliffmap-ros ros-kinetic-stefmap-ros ros-kinetic-stefmap-rviz-plugin ros-kinetic-gmmtmap-rviz-plugin ros-kinetic-pedsim-scenarios`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: mod_ros
-    uri: https://github.com/ksatyaki/mod_ros.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/ksatyaki/mod_ros.git (branch: `master`)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`gmmtmap_ros`](apt://ros-kinetic-gmmtmap-ros): _Implementation of GMMT-maps and ros interfaces_ | Chittaranjan Swaminathan |  | LGPLv3 |
-| [`cliffmap_rviz_plugin`](apt://ros-kinetic-cliffmap-rviz-plugin): _Provides an RViz plugin for cliffmaps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
-| [`cliffmap_ros`](apt://ros-kinetic-cliffmap-ros): _The cliffmap_ros package_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
-| [`stefmap_ros`](apt://ros-kinetic-stefmap-ros): _The stefmap_ros package_ | sergi |  | TODO |
-| [`stefmap_rviz_plugin`](apt://ros-kinetic-stefmap-rviz-plugin): _Provides an RViz plugin for stefmaps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
-| [`gmmtmap_rviz_plugin`](apt://ros-kinetic-gmmtmap-rviz-plugin): _Provides an RViz plugin for GMMT-maps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
-| [`pedsim_scenarios`](apt://ros-kinetic-pedsim-scenarios): _Some simulation scenarios for pedsim_ | Chittaranjan Swaminathan |  | LGPLv3 |
+| [`gmmtmap_ros`](): _Implementation of GMMT-maps and ros interfaces_ | Chittaranjan Swaminathan |  | LGPLv3 |
+| [`cliffmap_rviz_plugin`](): _Provides an RViz plugin for cliffmaps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
+| [`cliffmap_ros`](): _The cliffmap_ros package_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
+| [`stefmap_ros`](): _The stefmap_ros package_ | sergi |  | TODO |
+| [`stefmap_rviz_plugin`](): _Provides an RViz plugin for stefmaps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
+| [`gmmtmap_rviz_plugin`](): _Provides an RViz plugin for GMMT-maps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
+| [`pedsim_scenarios`](): _Some simulation scenarios for pedsim_ | Chittaranjan Swaminathan |  | LGPLv3 |
 ---
 
 # mongodb_store
-Source Code: https://github.com/strands-project/mongodb_store.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mongodb_store__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mongodb_store__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-mongodb-store-msgs ros-kinetic-libmongocxx-ros ros-kinetic-mongodb-store ros-kinetic-mongodb-log`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.4.2-1`** (via release repository: https://github.com/strands-project-releases/mongodb_store.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: mongodb_store
-    uri: https://github.com/strands-project/mongodb_store.git
-    version: kinetic-devel
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/mongodb_store.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mongodb_store__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__mongodb_store__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`mongodb_store_msgs`](apt://ros-kinetic-mongodb-store-msgs): _The mongodb_store_msgs package_ | Nick Hawes | Nick Hawes | MIT |
-| [`libmongocxx_ros`](apt://ros-kinetic-libmongocxx-ros): _A wrapper for the libmongocxx for mongodb_store_ | Marc Hanheide |  | Apache |
-| [`mongodb_store`](apt://ros-kinetic-mongodb-store): _A package to support MongoDB-based storage and analysis for data from a ROS system, eg. saved messages, configurations etc_ | Nick Hawes | Chris Burbridge, Nick Hawes | MIT |
-| [`mongodb_log`](apt://ros-kinetic-mongodb-log): _The mongodb_log package_ | Marc Hanheide | Tim Niemueller | GPLv2 |
+| [`mongodb_store_msgs`](): _The mongodb_store_msgs package_ | Nick Hawes | Nick Hawes | MIT |
+| [`libmongocxx_ros`](https://github.com/mongodb/mongo-cxx-driver): _A wrapper for the libmongocxx for mongodb_store_ | Marc Hanheide |  | Apache |
+| [`mongodb_store`](http://www.ros.org/wiki/mongodb_store): _A package to support MongoDB-based storage and analysis for data from a ROS system, eg. saved messages, configurations etc_ | Nick Hawes | Chris Burbridge, Nick Hawes | MIT |
+| [`mongodb_log`](http://ros.org/wiki/mongodb_log): _The mongodb_log package_ | Marc Hanheide | Tim Niemueller | GPLv2 |
 ---
 
 # ncnr_uol
-Source Code: https://github.com/LCAS/ncnr.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ncnr.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -906,9 +808,8 @@ __`rosinstall` definition:__
     version: master
 ```
 
-__depends on the following repositories:__
-
-[`depth_sensors`](#depth_sensors)
+## Repository dependencies
+depends on these other repositories: [`depth_sensors`](#depth_sensors)
 , [`thorvald`](#thorvald)
 , [`libfranka_lcas`](#libfranka_lcas)
 , [`velodyne_simulator8`](#velodyne_simulator8)
@@ -917,385 +818,323 @@ __depends on the following repositories:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `sl_lcas`: _The sl_lcas package_ | Marc Hanheide |  | TODO |
-| `ncnr_navigation`: _The ncnr_navigation package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
-| `ncnr_gazebo`: _The ncnr_gazebo package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
-| `ncnr_description`: _The ncnr_description package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
-| `ncnr_logging`: _The ncnr_logging package_ | Riccardo Polvara |  | MIT |
+| [`sl_lcas`](): _The sl_lcas package_ | Marc Hanheide |  | TODO |
+| [`ncnr_navigation`](): _The ncnr_navigation package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+| [`ncnr_gazebo`](): _The ncnr_gazebo package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+| [`ncnr_description`](): _The ncnr_description package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+| [`ncnr_logging`](): _The ncnr_logging package_ | Riccardo Polvara |  | MIT |
 ---
 
 # ndt_core
-Source Code: https://gitsvn-nt.oru.se/software/ndt_core.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-ndt-map ros-kinetic-ndt-generic ros-kinetic-ndt-rviz ros-kinetic-ndt-core ros-kinetic-ndt-visualisation ros-kinetic-ndt-registration`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`2.3.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ndt_core-release.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/software/ndt_core.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: ndt_core
-    uri: https://gitsvn-nt.oru.se/software/ndt_core.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`velodyne_oru`](#velodyne_oru)
+## Repository dependencies
+depends on these other repositories: [`velodyne_oru`](#velodyne_oru)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`ndt_map`](apt://ros-kinetic-ndt-map): _Contains the definitions of the 3D Normal Distributions Transform data structures, used for mapping, registration, etc._ | Todor Stoyanov, Henrik Andreasson, Martin Magnusson, Tomasz Kucner | Todor Stoyanov, Jari Saarinen, Henrik Andreasson | CC BY-SA 4.0 |
-| [`ndt_generic`](apt://ros-kinetic-ndt-generic): _The ndt_generic package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | CC BY-SA 4.0 |
-| [`ndt_rviz`](apt://ros-kinetic-ndt-rviz): _The ndt_rviz package_ | Tomasz Kucner, Todor Stoyanov | Tomasz Kucner | CC BY-SA 4.0 |
-| [`ndt_core`](apt://ros-kinetic-ndt-core): _The ndt_core package_ | Tomasz Kucner, Henrik Andreasson, Todor Stoyanov, Martin Magnusson | Henrik Andreasson, Todor Stoyanov, Jari Saarinen, Tomasz Kucner | CC BY-SA 4.0 |
-| [`ndt_visualisation`](apt://ros-kinetic-ndt-visualisation): _Contains classes for creating an ndt visualization window. Initial implementation on top of mrpt._ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson, Todor Stoyanov | CC BY-SA 4.0 |
-| [`ndt_registration`](apt://ros-kinetic-ndt-registration): _Contains a new implementation of 3D NDT registration. Used to find the relative positions of two point clouds._ | Todor Stoyanov, Henrik Andreasson, Martin Magnusson | Todor Stoyanov, Jari Saarinen, Henrik Andreasson | CC BY-SA 4.0 |
+| [`ndt_map`](http://ros.org/wiki/ndt_map): _Contains the definitions of the 3D Normal Distributions Transform data structures, used for mapping, registration, etc._ | Todor Stoyanov, Henrik Andreasson, Martin Magnusson, Tomasz Kucner | Todor Stoyanov, Jari Saarinen, Henrik Andreasson | CC BY-SA 4.0 |
+| [`ndt_generic`](): _The ndt_generic package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | CC BY-SA 4.0 |
+| [`ndt_rviz`](): _The ndt_rviz package_ | Tomasz Kucner, Todor Stoyanov | Tomasz Kucner | CC BY-SA 4.0 |
+| [`ndt_core`](): _The ndt_core package_ | Tomasz Kucner, Henrik Andreasson, Todor Stoyanov, Martin Magnusson | Henrik Andreasson, Todor Stoyanov, Jari Saarinen, Tomasz Kucner | CC BY-SA 4.0 |
+| [`ndt_visualisation`](http://ros.org/wiki/ndt_visualization): _Contains classes for creating an ndt visualization window. Initial implementation on top of mrpt._ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson, Todor Stoyanov | CC BY-SA 4.0 |
+| [`ndt_registration`](http://ros.org/wiki/ndt_registration): _Contains a new implementation of 3D NDT registration. Used to find the relative positions of two point clouds._ | Todor Stoyanov, Henrik Andreasson, Martin Magnusson | Todor Stoyanov, Jari Saarinen, Henrik Andreasson | CC BY-SA 4.0 |
 ---
 
 # ndt_tools
-Source Code: https://gitsvn-nt.oru.se/software/ndt_tools.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-ndt-fuser ros-kinetic-ndt-localization ros-kinetic-ndt-tools ros-kinetic-ndt-feature-finder ros-kinetic-ndt-offline`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.2-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ndt_tools-release.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/software/ndt_tools.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: ndt_tools
-    uri: https://gitsvn-nt.oru.se/software/ndt_tools.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`velodyne_oru`](#velodyne_oru)
+## Repository dependencies
+depends on these other repositories: [`velodyne_oru`](#velodyne_oru)
 , [`ndt_core`](#ndt_core)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`ndt_fuser`](apt://ros-kinetic-ndt-fuser): _ndt_fuser_ | Todor Stoyanov, Henrik Andreasson, Tomasz Kucner, Malcolm Mielle, Daniel Adolfsson | Todor Stoyanov, Jari Saarinen, Henrik Andreasson | CC BY-SA 4.0 |
-| [`ndt_localization`](apt://ros-kinetic-ndt-localization): _The ndt_localization package_ | Tomasz Kucner, Todor Stoyanov | Tomasz Kucner | CC BY-SA 4.0 |
-| [`ndt_tools`](apt://ros-kinetic-ndt-tools): _The ndt_tools package_ | Tomasz Kucner, Henrik Andreasson, Todor Stoyanov, Martin Magnusson | Henrik Andreasson, Todor Stoyanov, Jari Saarinen, Tomasz Kucner | CC BY-SA 4.0 |
-| [`ndt_feature_finder`](apt://ros-kinetic-ndt-feature-finder): _The ndt_feature_finder package_ | MalcolmMielle | MalcolmMielle | CC BY-SA 4.0 |
-| [`ndt_offline`](apt://ros-kinetic-ndt-offline): _The ndt_offline package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | CC BY-SA 4.0 |
+| [`ndt_fuser`](http://ros.org/wiki/ndt_fuser): _ndt_fuser_ | Todor Stoyanov, Henrik Andreasson, Tomasz Kucner, Malcolm Mielle, Daniel Adolfsson | Todor Stoyanov, Jari Saarinen, Henrik Andreasson | CC BY-SA 4.0 |
+| [`ndt_localization`](): _The ndt_localization package_ | Tomasz Kucner, Todor Stoyanov | Tomasz Kucner | CC BY-SA 4.0 |
+| [`ndt_tools`](): _The ndt_tools package_ | Tomasz Kucner, Henrik Andreasson, Todor Stoyanov, Martin Magnusson | Henrik Andreasson, Todor Stoyanov, Jari Saarinen, Tomasz Kucner | CC BY-SA 4.0 |
+| [`ndt_feature_finder`](): _The ndt_feature_finder package_ | MalcolmMielle | MalcolmMielle | CC BY-SA 4.0 |
+| [`ndt_offline`](): _The ndt_offline package_ | Henrik Andreasson, Todor Stoyanov | Henrik Andreasson | CC BY-SA 4.0 |
 ---
 
 # ompl_planners
-Source Code: https://github.com/ksatyaki/ompl_planners.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-ompl-planners-ros ros-kinetic-ompl-mod-objectives`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ompl_planners.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/ksatyaki/ompl_planners.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: ompl_planners
-    uri: https://github.com/ksatyaki/ompl_planners.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`mod_ros`](#mod_ros)
+## Repository dependencies
+depends on these other repositories: [`mod_ros`](#mod_ros)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`ompl_planners_ros`](apt://ros-kinetic-ompl-planners-ros): _The ompl_planners_ros package_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
-| [`ompl_mod_objectives`](apt://ros-kinetic-ompl-mod-objectives): _This package defines optimization objectives for planning over Maps of Dynamics_ | Chittaranjan Swaminathan | Chittaranjan Swaminathan | LGPLv3 |
+| [`ompl_planners_ros`](): _The ompl_planners_ros package_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
+| [`ompl_mod_objectives`](): _This package defines optimization objectives for planning over Maps of Dynamics_ | Chittaranjan Swaminathan | Chittaranjan Swaminathan | LGPLv3 |
 ---
 
 # openni_wrapper
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-openni-wrapper`.
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: openni_wrapper
-    uri: None
-    version: master
-```
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.11-0`** (via release repository: https://github.com/strands-project-releases/openni_wrapper.git)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`openni_wrapper`](apt://ros-kinetic-openni-wrapper): _The openniWrapper package_ | Rares Ambrus |  | Apache License Version 2.0 |
+| [`openni_wrapper`](): _The openniWrapper package_ | Rares Ambrus |  | Apache License Version 2.0 |
 ---
 
 # optis_drivers
-Source Code: https://github.com/LCAS/optris_drivers.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__optis_drivers__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__optis_drivers__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-optris-drivers`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.1.2-1`** (via release repository: https://github.com/lcas-releases/optis_drivers.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: optis_drivers
-    uri: https://github.com/LCAS/optris_drivers.git
-    version: kinetic-devel
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/optris_drivers.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__optis_drivers__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__optis_drivers__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`optris_drivers`](apt://ros-kinetic-optris-drivers): _ROS nodes wrapping the binary driver for Optris thermal imager devices._ | Marc Hanheide | Stefan May (Nuremberg Institute of Technology Georg Simon Ohm - www.th-nuernberg.de), 64-Bit platform supported by Fraunhofer IPA (www.ipa.fraunhofer.de), Support for ROS hydro migration by Christopher-Eyk Hrabia (DAI-Labor, Technische Universität Berlin) | BSD |
+| [`optris_drivers`](http://ros.org/wiki/optris_drivers): _ROS nodes wrapping the binary driver for Optris thermal imager devices._ | Marc Hanheide | Stefan May (Nuremberg Institute of Technology Georg Simon Ohm - www.th-nuernberg.de), 64-Bit platform supported by Fraunhofer IPA (www.ipa.fraunhofer.de), Support for ROS hydro migration by Christopher-Eyk Hrabia (DAI-Labor, Technische Universität Berlin) | BSD |
 ---
 
 # oru_navigation
-Source Code: https://github.com/OrebroUniversity/navigation_oru-release.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__oru_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__oru_navigation__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-orunav-constraint-extract ros-kinetic-cititruck-description ros-kinetic-orunav-params ros-kinetic-orunav-msgs ros-kinetic-orunav-debug ros-kinetic-orunav-motion-planner ros-kinetic-orunav-launch ros-kinetic-orunav-conversions ros-kinetic-orunav-pallet-detection-sdf ros-kinetic-orunav-trajectory-processor ros-kinetic-orunav-path-pool ros-kinetic-gazebo-plugins-oru ros-kinetic-orunav-geometry ros-kinetic-orunav-rviz ros-kinetic-navigation-oru ros-kinetic-orunav-rosbag-tools ros-kinetic-orunav-mpc ros-kinetic-gazebo-models-oru ros-kinetic-cititruck-teleop ros-kinetic-orunav-node-utils ros-kinetic-gazebo-worlds-oru ros-kinetic-euro-pallet ros-kinetic-orunav-path-smoother ros-kinetic-orunav-coordinator-fake ros-kinetic-orunav-generic ros-kinetic-orunav-vehicle-execution ros-kinetic-orunav-fork-control ros-kinetic-cititruck-gazebo`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.4.0-0`** (via release repository: https://github.com/LCAS/oru_navigation_release.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/OrebroUniversity/navigation_oru-release.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__oru_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__oru_navigation__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: oru_navigation
-    uri: https://github.com/OrebroUniversity/navigation_oru-release.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`velodyne_simulator8`](#velodyne_simulator8)
+## Repository dependencies
+depends on these other repositories: [`velodyne_simulator8`](#velodyne_simulator8)
 , [`depth_sensors`](#depth_sensors)
 , [`acado`](#acado)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`orunav_constraint_extract`](apt://ros-kinetic-orunav-constraint-extract): _The orunav_constraint_extract package_ | Henrik Andreasson |  | TODO |
-| [`cititruck_description`](apt://ros-kinetic-cititruck-description): _The cititruck_description package_ | Henrik Andreasson |  | TODO |
-| [`orunav_params`](apt://ros-kinetic-orunav-params): _The orunav_params package_ | Henrik Andreasson |  | TODO |
-| [`orunav_msgs`](apt://ros-kinetic-orunav-msgs): _The orunav_msgs package_ | Henrik Andreasson, Federico Pecora |  | TODO |
-| [`orunav_debug`](apt://ros-kinetic-orunav-debug): _The orunav_debug package_ | Henrik Andreasson |  | TODO |
-| [`orunav_motion_planner`](apt://ros-kinetic-orunav-motion-planner): _The orunav_motion_planner package, the core was developped by Marcello Cirillo_ | Henrik Andreasson |  | TODO |
-| [`orunav_launch`](apt://ros-kinetic-orunav-launch): _The orunav_launch package_ | Henrik Andreasson |  | TODO |
-| [`orunav_conversions`](apt://ros-kinetic-orunav-conversions): _The orunav_conversions package_ | Henrik Andreasson |  | TODO |
-| [`orunav_pallet_detection_sdf`](apt://ros-kinetic-orunav-pallet-detection-sdf): _The orunav_pallet_detection_sdf package, based on the SDF implementation by Daniel Canelhas_ | Henrik Andreasson |  | TODO |
-| [`orunav_trajectory_processor`](apt://ros-kinetic-orunav-trajectory-processor): _The orunav_trajectory_processor package_ | Henrik Andreasson |  | TODO |
-| [`orunav_path_pool`](apt://ros-kinetic-orunav-path-pool): _The orunav_path_pool package - utilize .wef files (file format that the drawing layout tool exports) - see the README.txt_ | Henrik Andreasson |  | TODO |
-| [`gazebo_plugins_oru`](apt://ros-kinetic-gazebo-plugins-oru): _The gazebo_plugins_oru package_ | Henrik Andreasson |  | TODO |
-| [`orunav_geometry`](apt://ros-kinetic-orunav-geometry): _The orunav_geometry package_ | Henrik Andreasson |  | TODO |
-| [`orunav_rviz`](apt://ros-kinetic-orunav-rviz): _The orunav_rviz package_ | Henrik Andreasson |  | TODO |
-| [`navigation_oru`](apt://ros-kinetic-navigation-oru): _The navigation_oru package, AASS, Orebro University_ | Henrik Andreasson | Henrik Andreasson, Federico Pecora, Todor Stoyanov, Marcello Cirillo, Daniel Canelhas, Alexander Sherikov, Dimitar Dimitrov | TODO |
-| [`orunav_rosbag_tools`](apt://ros-kinetic-orunav-rosbag-tools): _The orunav_rosbag_tools package_ | Henrik Andreasson |  | TODO |
-| [`orunav_mpc`](apt://ros-kinetic-orunav-mpc): _The orunav_mpc package, originally implemented by Alexander Sherikov_ | Henrik Andreasson |  | TODO |
-| [`gazebo_models_oru`](apt://ros-kinetic-gazebo-models-oru): _gazebo_models_oru_ | Henrik Andreasson |  | TODO |
-| [`cititruck_teleop`](apt://ros-kinetic-cititruck-teleop): _The cititruck_teleop package_ | Henrik Andreasson |  | TODO |
-| [`orunav_node_utils`](apt://ros-kinetic-orunav-node-utils): _The orunav_node_utils package_ | Henrik Andreasson |  | TODO |
-| [`gazebo_worlds_oru`](apt://ros-kinetic-gazebo-worlds-oru): _The gazebo_worlds_oru package_ | Henrik Andreasson |  | TODO |
-| [`euro_pallet`](apt://ros-kinetic-euro-pallet): _The euro_pallet package_ | Henrik Andreasson |  | TODO |
-| [`orunav_path_smoother`](apt://ros-kinetic-orunav-path-smoother): _The orunav_path_smoother package_ | Henrik Andreasson |  | TODO |
-| [`orunav_coordinator_fake`](apt://ros-kinetic-orunav-coordinator-fake): _The orunav_coordinator_fake package_ | Henrik Andreasson |  | TODO |
-| [`orunav_generic`](apt://ros-kinetic-orunav-generic): _The orunav_generic package_ | Henrik Andreasson |  | TODO |
-| [`orunav_vehicle_execution`](apt://ros-kinetic-orunav-vehicle-execution): _The orunav_vehicle_execution package_ | Henrik Andreasson, Federico Pecora |  | TODO |
-| [`orunav_fork_control`](apt://ros-kinetic-orunav-fork-control): _The orunav_fork_control package_ | Henrik Andreasson |  | TODO |
-| [`cititruck_gazebo`](apt://ros-kinetic-cititruck-gazebo): _The cititruck_gazebo package_ | Henrik Andreasson |  | TODO |
+| [`orunav_constraint_extract`](): _The orunav_constraint_extract package_ | Henrik Andreasson |  | TODO |
+| [`cititruck_description`](): _The cititruck_description package_ | Henrik Andreasson |  | TODO |
+| [`orunav_params`](): _The orunav_params package_ | Henrik Andreasson |  | TODO |
+| [`orunav_msgs`](): _The orunav_msgs package_ | Henrik Andreasson, Federico Pecora |  | TODO |
+| [`orunav_debug`](): _The orunav_debug package_ | Henrik Andreasson |  | TODO |
+| [`orunav_motion_planner`](): _The orunav_motion_planner package, the core was developped by Marcello Cirillo_ | Henrik Andreasson |  | TODO |
+| [`orunav_launch`](): _The orunav_launch package_ | Henrik Andreasson |  | TODO |
+| [`orunav_conversions`](): _The orunav_conversions package_ | Henrik Andreasson |  | TODO |
+| [`orunav_pallet_detection_sdf`](): _The orunav_pallet_detection_sdf package, based on the SDF implementation by Daniel Canelhas_ | Henrik Andreasson |  | TODO |
+| [`orunav_trajectory_processor`](): _The orunav_trajectory_processor package_ | Henrik Andreasson |  | TODO |
+| [`orunav_path_pool`](): _The orunav_path_pool package - utilize .wef files (file format that the drawing layout tool exports) - see the README.txt_ | Henrik Andreasson |  | TODO |
+| [`gazebo_plugins_oru`](): _The gazebo_plugins_oru package_ | Henrik Andreasson |  | TODO |
+| [`orunav_geometry`](): _The orunav_geometry package_ | Henrik Andreasson |  | TODO |
+| [`orunav_rviz`](): _The orunav_rviz package_ | Henrik Andreasson |  | TODO |
+| [`navigation_oru`](): _The navigation_oru package, AASS, Orebro University_ | Henrik Andreasson | Henrik Andreasson, Federico Pecora, Todor Stoyanov, Marcello Cirillo, Daniel Canelhas, Alexander Sherikov, Dimitar Dimitrov | TODO |
+| [`orunav_rosbag_tools`](): _The orunav_rosbag_tools package_ | Henrik Andreasson |  | TODO |
+| [`orunav_mpc`](): _The orunav_mpc package, originally implemented by Alexander Sherikov_ | Henrik Andreasson |  | TODO |
+| [`gazebo_models_oru`](): _gazebo_models_oru_ | Henrik Andreasson |  | TODO |
+| [`cititruck_teleop`](): _The cititruck_teleop package_ | Henrik Andreasson |  | TODO |
+| [`orunav_node_utils`](): _The orunav_node_utils package_ | Henrik Andreasson |  | TODO |
+| [`gazebo_worlds_oru`](): _The gazebo_worlds_oru package_ | Henrik Andreasson |  | TODO |
+| [`euro_pallet`](): _The euro_pallet package_ | Henrik Andreasson |  | TODO |
+| [`orunav_path_smoother`](): _The orunav_path_smoother package_ | Henrik Andreasson |  | TODO |
+| [`orunav_coordinator_fake`](): _The orunav_coordinator_fake package_ | Henrik Andreasson |  | TODO |
+| [`orunav_generic`](): _The orunav_generic package_ | Henrik Andreasson |  | TODO |
+| [`orunav_vehicle_execution`](): _The orunav_vehicle_execution package_ | Henrik Andreasson, Federico Pecora |  | TODO |
+| [`orunav_fork_control`](): _The orunav_fork_control package_ | Henrik Andreasson |  | TODO |
+| [`cititruck_gazebo`](): _The cititruck_gazebo package_ | Henrik Andreasson |  | TODO |
 ---
 
 # ouster
-Source Code: https://github.com/LCAS/ouster_example.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ouster__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ouster__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-ouster-client ros-kinetic-ouster-ros`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.6-1`** (via release repository: https://github.com/lcas-releases/ouster.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: ouster
-    uri: https://github.com/LCAS/ouster_example.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ouster_example.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ouster__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ouster__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`ouster_client`](apt://ros-kinetic-ouster-client): _The os1_client package_ | Serhan Cosar |  | BSD |
-| [`ouster_ros`](apt://ros-kinetic-ouster-ros): _OS1 example ROS client_ | Serhan Cosar |  | BSD |
+| [`ouster_client`](): _The os1_client package_ | Serhan Cosar |  | BSD |
+| [`ouster_ros`](): _OS1 example ROS client_ | Serhan Cosar |  | BSD |
 ---
 
 # pcl_catkin_c11
-Source Code: https://github.com/LCAS/pcl_catkin.git (branch: `lcas_c11`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_catkin_c11__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_catkin_c11__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-pcl-catkin-c11`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.8.3-3`** (via release repository: https://github.com/lcas-releases/pcl_catkin.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/pcl_catkin.git (branch: `lcas_c11`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_catkin_c11__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_catkin_c11__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: pcl_catkin_c11
-    uri: https://github.com/LCAS/pcl_catkin.git
-    version: lcas_c11
-```
-
-__depends on the following repositories:__
-
-[`catkin_simple`](#catkin_simple)
+## Repository dependencies
+depends on these other repositories: [`catkin_simple`](#catkin_simple)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`pcl_catkin_c11`](apt://ros-kinetic-pcl-catkin-c11): _A catkin wrapper of the Point Cloud Library (PCL)._ | Marc Hanheide | Fadri Furrer | New BSD |
+| [`pcl_catkin_c11`](): _A catkin wrapper of the Point Cloud Library (PCL)._ | Marc Hanheide | Fadri Furrer | New BSD |
 ---
 
 # pcl_conversions_c11
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-pcl-conversions-c11`.
 
-__`rosinstall` definition:__
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.3-0`** (via release repository: https://github.com/lcas-releases/pcl_conversions.git)
 
-```
-- git:
-    local-name: pcl_conversions_c11
-    uri: None
-    version: master
-```
 
-__depends on the following repositories:__
-
-[`pcl_catkin_c11`](#pcl_catkin_c11)
+## Repository dependencies
+depends on these other repositories: [`pcl_catkin_c11`](#pcl_catkin_c11)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`pcl_conversions_c11`](apt://ros-kinetic-pcl-conversions-c11): _Provides conversions from PCL data types and ROS message types_ | Marc Hanheide | William Woodall | BSD |
+| [`pcl_conversions_c11`](http://wiki.ros.org/pcl_conversions): _Provides conversions from PCL data types and ROS message types_ | Marc Hanheide | William Woodall | BSD |
 ---
 
 # pcl_detector
-Source Code: https://github.com/LCAS/pcl_detector.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_detector__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_detector__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-object3d-detector`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.3-2`** (via release repository: https://github.com/lcas-releases/pcl_detector.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: pcl_detector
-    uri: https://github.com/LCAS/pcl_detector.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/pcl_detector.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_detector__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__pcl_detector__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`object3d_detector`](apt://ros-kinetic-object3d-detector): _3D object detection in scenes scanned by 3D LiDAR._ | Marc Hanheide | Zhi Yan | BSD |
+| [`object3d_detector`](): _3D object detection in scenes scanned by 3D LiDAR._ | Marc Hanheide | Zhi Yan | BSD |
 ---
 
 # people_detection
-Source Code: https://github.com/LCAS/people_detection.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-face-detector ros-kinetic-people-msgs ros-kinetic-leg-detector ros-kinetic-people-tracking-filter ros-kinetic-people`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.12-0`** (via release repository: https://github.com/lcas-releases/people_detection.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/people_detection.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: people_detection
-    uri: https://github.com/LCAS/people_detection.git
-    version: kinetic-devel
-- git:
-    local-name: lindimp
-    uri: https://github.com/LCAS/LindIMP.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`lindimp`](#lindimp)
+## Repository dependencies
+depends on these other repositories: [`lindimp`](#lindimp)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`face_detector`](apt://ros-kinetic-face-detector): _Face detection in images._ | Marc Hanheide | Caroline Pantofaru | BSD |
-| [`people_msgs`](apt://ros-kinetic-people-msgs): _Messages used by nodes in the people stack._ | Marc Hanheide | Caroline Pantofaru | BSD |
-| [`leg_detector`](apt://ros-kinetic-leg-detector): _Leg Detector using a machine learning approach to find leg-like patterns of laser scanner readings._ | Marc Hanheide | Caroline Pantofaru | BSD |
-| [`people_tracking_filter`](apt://ros-kinetic-people-tracking-filter): _A collection of filtering tools for tracking people's locations_ | Marc Hanheide | Caroline Pantofaru | BSD |
-| [`people`](apt://ros-kinetic-people): _The people stack holds algorithms for perceiving people from a number of sensors._ | Marc Hanheide | Caroline Pantofaru | BSD |
+| [`face_detector`](http://ros.org/wiki/face_detector): _Face detection in images._ | Marc Hanheide | Caroline Pantofaru | BSD |
+| [`people_msgs`](http://ros.org/wiki/people_msgs): _Messages used by nodes in the people stack._ | Marc Hanheide | Caroline Pantofaru | BSD |
+| [`leg_detector`](http://ros.org/wiki/leg_detector): _Leg Detector using a machine learning approach to find leg-like patterns of laser scanner readings._ | Marc Hanheide | Caroline Pantofaru | BSD |
+| [`people_tracking_filter`](http://ros.org/wiki/people_tracking_filter): _A collection of filtering tools for tracking people's locations_ | Marc Hanheide | Caroline Pantofaru | BSD |
+| [`people`](http://ros.org/wiki/people): _The people stack holds algorithms for perceiving people from a number of sensors._ | Marc Hanheide | Caroline Pantofaru | BSD |
 ---
 
 # perception_pcl_c11
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-pcl-ros-c11 ros-kinetic-perception-pcl-c11`.
 
-__`rosinstall` definition:__
+<img src="ubuntu.svg" height="12px"/> released version: **`1.4.6-0`** (via release repository: https://github.com/lcas-releases/perception_pcl_c11.git)
 
-```
-- git:
-    local-name: perception_pcl_c11
-    uri: None
-    version: master
-```
 
-__depends on the following repositories:__
-
-[`pcl_catkin_c11`](#pcl_catkin_c11)
+## Repository dependencies
+depends on these other repositories: [`pcl_catkin_c11`](#pcl_catkin_c11)
 , [`pcl_conversions_c11`](#pcl_conversions_c11)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`pcl_ros_c11`](apt://ros-kinetic-pcl-ros-c11): _PCL (Point Cloud Library) ROS interface stack. PCL-ROS is the preferred bridge for 3D applications involving n-D Point Clouds and 3D geometry processing in ROS._ | Marc Hanheide | Open Perception, Julius Kammerl, William Woodall | BSD |
-| [`perception_pcl_c11`](apt://ros-kinetic-perception-pcl-c11): _PCL (Point Cloud Library) ROS interface stack. PCL-ROS is the preferred bridge for 3D applications involving n-D Point Clouds and 3D geometry processing in ROS._ | Marc Hanheide | Open Perception, William Woodall, Julius Kammerl | BSD |
+| [`pcl_ros_c11`](http://ros.org/wiki/perception_pcl): _PCL (Point Cloud Library) ROS interface stack. PCL-ROS is the preferred bridge for 3D applications involving n-D Point Clouds and 3D geometry processing in ROS._ | Marc Hanheide | Open Perception, Julius Kammerl, William Woodall | BSD |
+| [`perception_pcl_c11`](http://ros.org/wiki/perception_pcl): _PCL (Point Cloud Library) ROS interface stack. PCL-ROS is the preferred bridge for 3D applications involving n-D Point Clouds and 3D geometry processing in ROS._ | Marc Hanheide | Open Perception, William Woodall, Julius Kammerl | BSD |
 ---
 
 # persistent_topics
-Source Code: https://github.com/marc-hanheide/persistent_topics.git (branch: `develop`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__persistent_topics__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__persistent_topics__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-persistent-topics`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.5.2-0`** (via release repository: https://github.com/lcas-releases/persistent_topics.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: persistent_topics
-    uri: https://github.com/marc-hanheide/persistent_topics.git
-    version: develop
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/marc-hanheide/persistent_topics.git (branch: `develop`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__persistent_topics__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__persistent_topics__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`persistent_topics`](apt://ros-kinetic-persistent-topics): _Persists the contents of specific latched topics between roscore invocations_ | Marc Hanheide | Benjamin Pelletier | MIT |
+| [`persistent_topics`](https://github.com/marc-hanheide/persistent_topics): _Persists the contents of specific latched topics between roscore invocations_ | Marc Hanheide | Benjamin Pelletier | MIT |
 ---
 
 # pnp_ros
-Source Code: https://github.com/marc-hanheide/PetriNetPlans.git (branch: `catkinised`)
+<img src="git.svg" height="12px"/> source code: https://github.com/marc-hanheide/PetriNetPlans.git (branch: `catkinised`)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -1306,28 +1145,30 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `pnp_ros`: _The PNP ros package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
-| `pnpgen`: _The PNPgen package_ | Marc Hanheide | Luca Iocchi | BSD |
-| `tug_example_pnp_server`: _The tug_example_pnp_server package_ | jnitsch | Luca Iocchi | TODO |
-| `tug_example_msgs`: _The tug_example_msgs package_ | jnitsch | Luca Iocchi | TODO |
-| `pnp`: _The PNP package_ | Marc Hanheide | Luca Iocchi | BSD |
-| `rp_action_msgs`: _The rp_action_msgs package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
-| `tug_example_actions`: _The tug_example_actions package_ | jnitsch | Luca Iocchi | TODO |
-| `rp_action`: _The rp_action package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
-| `jarp`: _The JARP package_ | Marc Hanheide |  | GPLv2 |
-| `pnp_rosplan`: _The PNP-ROSPlan package_ | valerio |  | TODO |
-| `pnp_msgs`: _The pnp_msgs package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
+| [`pnp_ros`](): _The PNP ros package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
+| [`pnpgen`](): _The PNPgen package_ | Marc Hanheide | Luca Iocchi | BSD |
+| [`tug_example_pnp_server`](): _The tug_example_pnp_server package_ | jnitsch | Luca Iocchi | TODO |
+| [`tug_example_msgs`](): _The tug_example_msgs package_ | jnitsch | Luca Iocchi | TODO |
+| [`pnp`](): _The PNP package_ | Marc Hanheide | Luca Iocchi | BSD |
+| [`rp_action_msgs`](): _The rp_action_msgs package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
+| [`tug_example_actions`](): _The tug_example_actions package_ | jnitsch | Luca Iocchi | TODO |
+| [`rp_action`](): _The rp_action package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
+| [`jarp`](): _The JARP package_ | Marc Hanheide |  | GPLv2 |
+| [`pnp_rosplan`](): _The PNP-ROSPlan package_ | valerio |  | TODO |
+| [`pnp_msgs`](): _The pnp_msgs package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
 ---
 
 # rasberry
-Source Code: https://github.com/LCAS/RASberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -1336,9 +1177,8 @@ __`rosinstall` definition:__
     version: master
 ```
 
-__depends on the following repositories:__
-
-[`um7`](#um7)
+## Repository dependencies
+depends on these other repositories: [`um7`](#um7)
 , [`rosduct`](#rosduct)
 , [`mongodb_store`](#mongodb_store)
 , [`gazebo_contact_monitor`](#gazebo_contact_monitor)
@@ -1354,81 +1194,74 @@ __depends on the following repositories:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `rasberry_optimise`: _The rasberry_optimise package_ | adam |  | TODO |
-| `polytunnel_navigation_actions`: _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | MIT |
-| `rasberry_topological_utils`: _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
-| `rasberry_des`: _The rasberry_des package_ | gpdas | gpdas | TODO |
-| `rasberry_people_perception`: _The rasberry_people_perception package_ | vicky |  | TODO |
-| `rasberry_navigation`: _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
-| `rasberry_gazebo`: _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
-| `rasberry_han`: _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
-| `rasberry_compliance`: _The rasberry_compliance package_ | pratik |  | TODO |
-| `rasberry_move_base`: _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| `toc`: _The toc package_ | Marc Hanheide |  | MIT |
-| `rasberry_uv`: _The rasberry_uv package_ | marc-hanheide | gpdas | TODO |
-| `rasberry_bringup`: _The rasberry_bringup package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
-| `rasberry_coordination`: _The rasberry_coordination package_ | marc | gpdas | TODO |
-| `rasberry`: _The rasberry package_ | Marc Hanheide |  | TODO |
+| [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
+| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | MIT |
+| [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
+| [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
+| [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
+| [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
+| [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
+| [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
+| [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
+| [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`toc`](): _The toc package_ | Marc Hanheide |  | MIT |
+| [`rasberry_uv`](): _The rasberry_uv package_ | marc-hanheide | gpdas | TODO |
+| [`rasberry_bringup`](): _The rasberry_bringup package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
+| [`rasberry_coordination`](): _The rasberry_coordination package_ | marc | gpdas | TODO |
+| [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
 ---
 
 # realsense_ros
-Source Code: https://github.com/LCAS/realsense.git (branch: `development`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__realsense_ros__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__realsense_ros__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-ddynamic-reconfigure ros-kinetic-realsense2-camera`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`2.3.0-1`** (via release repository: https://github.com/lcas-releases/realsense.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: realsense_ros
-    uri: https://github.com/LCAS/realsense.git
-    version: development
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense.git (branch: `development`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__realsense_ros__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__realsense_ros__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`ddynamic_reconfigure`](apt://ros-kinetic-ddynamic-reconfigure): _The ddynamic_reconfigure package_ | Raymond Kirk | Noam Dori | BSD |
-| [`realsense2_camera`](apt://ros-kinetic-realsense2-camera): _RealSense Camera package allowing access to Intel 3D D400 cameras_ | Raymond Kirk | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
+| [`ddynamic_reconfigure`](): _The ddynamic_reconfigure package_ | Raymond Kirk | Noam Dori | BSD |
+| [`realsense2_camera`](http://www.ros.org/wiki/RealSense): _RealSense Camera package allowing access to Intel 3D D400 cameras_ | Raymond Kirk | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
 ---
 
 # rgbd_gpu_detector
-Source Code: https://gitsvn-nt.oru.se/linder/rgbd_gpu_detector.git (branch: `iliad-master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rgbd_gpu_detector__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rgbd_gpu_detector__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-rgbd-gpu-person-detector`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.5-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/rgbd_gpu_detector.git)
+
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/linder/rgbd_gpu_detector.git (branch: `iliad-master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rgbd_gpu_detector__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rgbd_gpu_detector__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: rgbd_gpu_detector
-    uri: https://gitsvn-nt.oru.se/linder/rgbd_gpu_detector.git
-    version: iliad-master
-```
-
-__depends on the following repositories:__
-
-[`spencer_people_tracking`](#spencer_people_tracking)
+## Repository dependencies
+depends on these other repositories: [`spencer_people_tracking`](#spencer_people_tracking)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`rgbd_gpu_person_detector`](apt://ros-kinetic-rgbd-gpu-person-detector): _GPU-accelerated person detector for RGB-D sensors_ | Linder Timm (CR/AER) |  | Proprietary |
+| [`rgbd_gpu_person_detector`](): _GPU-accelerated person detector for RGB-D sensors_ | Linder Timm (CR/AER) |  | Proprietary |
 ---
 
 # robomongo_ros
-Source Code: https://github.com/strands-project/robomongo.git (branch: `master`)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/robomongo.git (branch: `master`)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -1437,46 +1270,43 @@ __`rosinstall` definition:__
     version: master
 ```
 
-__depends on the following repositories:__
-
-[`mongodb_store`](#mongodb_store)
-
+## Repository dependencies
+depends on these other repositories: [`mongodb_store`](#mongodb_store)
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `robomongo`: _Robomongo Interface for MongoDB with support for visualizing serialized ROS messages_ | Nils Bore |  | BSD |
+| [`robomongo`](): _Robomongo Interface for MongoDB with support for visualizing serialized ROS messages_ | Nils Bore |  | BSD |
 ---
 
 # robot_blockly
-Source Code: https://github.com/LCAS/robot_blockly.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robot_blockly__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robot_blockly__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-robot-blockly`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.2-0`** (via release repository: https://github.com/strands-project-releases/robot_blockly.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: robot_blockly
-    uri: https://github.com/LCAS/robot_blockly.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/robot_blockly.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robot_blockly__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robot_blockly__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`robot_blockly`](apt://ros-kinetic-robot-blockly): _A ROS package that simplifies robot interaction using web interfaces_ | Marc Hanheide, Paul Baxter | Marc Hanheide, Paul Baxter, Alejandro Hernández Cordero, Víctor Mayoral Vilches | GPLv3 |
+| [`robot_blockly`](): _A ROS package that simplifies robot interaction using web interfaces_ | Marc Hanheide, Paul Baxter | Marc Hanheide, Paul Baxter, Alejandro Hernández Cordero, Víctor Mayoral Vilches | GPLv3 |
 ---
 
 # ros_web_apis
-Source Code: https://github.com/LCAS/ros_web_apis.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ros_web_apis__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ros_web_apis__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ros_web_apis.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ros_web_apis__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ros_web_apis__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -1487,88 +1317,78 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `ms_face_api`: _The ms_face_api package_ | Marc Hanheide | Marc Hanheide, Xuan Hu | MIT |
+| [`ms_face_api`](): _The ms_face_api package_ | Marc Hanheide | Marc Hanheide, Xuan Hu | MIT |
 ---
 
 # rosbridge_suite_lcas
-Source Code: https://github.com/LCAS/rosbridge_suite.git (branch: `develop`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosbridge_suite_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosbridge_suite_lcas__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-rosbridge-suite ros-kinetic-rosbridge-library ros-kinetic-rosbridge-server ros-kinetic-rosbridge-msgs ros-kinetic-rosapi`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.12.0-1`** (via release repository: https://github.com/lcas-releases/rosbridge_suite.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: rosbridge_suite_lcas
-    uri: https://github.com/LCAS/rosbridge_suite.git
-    version: develop
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/rosbridge_suite.git (branch: `develop`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosbridge_suite_lcas__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosbridge_suite_lcas__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`rosbridge_suite`](apt://ros-kinetic-rosbridge-suite): _Rosbridge provides a JSON API to ROS functionality for non-ROS programs. There are a variety of front ends that interface with rosbridge, including a WebSocket server for web browsers to interact with. Rosbridge_suite is a meta-package containing rosbridge, various front end packages for rosbridge like a WebSocket package, and helper packages._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD |
-| [`rosbridge_library`](apt://ros-kinetic-rosbridge-library): _The core rosbridge package, repsonsible for interpreting JSON andperforming the appropriate ROS action, like subscribe, publish, call service, and interact with params._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD |
-| [`rosbridge_server`](apt://ros-kinetic-rosbridge-server): _A WebSocket interface to rosbridge._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD |
-| [`rosbridge_msgs`](apt://ros-kinetic-rosbridge-msgs): _Package containing message files_ | Marc Hanheide | Hans-Joachim Krauch | BSD |
-| [`rosapi`](apt://ros-kinetic-rosapi): _Provides service calls for getting ros meta-information, like list of topics, services, params, etc._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD |
+| [`rosbridge_suite`](http://ros.org/wiki/rosbridge_suite): _Rosbridge provides a JSON API to ROS functionality for non-ROS programs. There are a variety of front ends that interface with rosbridge, including a WebSocket server for web browsers to interact with. Rosbridge_suite is a meta-package containing rosbridge, various front end packages for rosbridge like a WebSocket package, and helper packages._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD |
+| [`rosbridge_library`](http://ros.org/wiki/rosbridge_library): _The core rosbridge package, repsonsible for interpreting JSON andperforming the appropriate ROS action, like subscribe, publish, call service, and interact with params._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD |
+| [`rosbridge_server`](http://ros.org/wiki/rosbridge_server): _A WebSocket interface to rosbridge._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD |
+| [`rosbridge_msgs`](): _Package containing message files_ | Marc Hanheide | Hans-Joachim Krauch | BSD |
+| [`rosapi`](http://ros.org/wiki/rosapi): _Provides service calls for getting ros meta-information, like list of topics, services, params, etc._ | Marc Hanheide, Marc Hanheide | Jonathan Mace | BSD |
 ---
 
 # rosduct
-Source Code: https://github.com/LCAS/rosduct.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosduct__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosduct__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-rosduct`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.6-0`** (via release repository: https://github.com/lcas-releases/rosduct.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: rosduct
-    uri: https://github.com/LCAS/rosduct.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/rosduct.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosduct__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosduct__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`rosduct`](apt://ros-kinetic-rosduct): _ROSduct, the duct of ROS messages. ROSduct acts as a proxy to expose ROS topics, services and parameters from a remote roscore into a local roscore via the [rosbridge protocol](https://github.com/RobotWebTools/rosbridge_suite/blob/develop/ROSBRIDGE_PROTOCOL.md)._ | Marc Hanheide | Sammy Pfeiffer | BSD |
+| [`rosduct`](): _ROSduct, the duct of ROS messages. ROSduct acts as a proxy to expose ROS topics, services and parameters from a remote roscore into a local roscore via the [rosbridge protocol](https://github.com/RobotWebTools/rosbridge_suite/blob/develop/ROSBRIDGE_PROTOCOL.md)._ | Marc Hanheide | Sammy Pfeiffer | BSD |
 ---
 
 # sandbox
-Source Code: https://github.com/LCAS/sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sandbox__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sandbox__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-catkin-test-pkg`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.5-0`** (via release repository: https://github.com/LCAS/sandbox-release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: sandbox
-    uri: https://github.com/LCAS/sandbox.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sandbox__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sandbox__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`catkin_test_pkg`](apt://ros-kinetic-catkin-test-pkg): _The catkin_test_pkg package_ | marc |  | TODO |
+| [`catkin_test_pkg`](): _The catkin_test_pkg package_ | marc |  | TODO |
 ---
 
 # scitos_2d_navigation
-Source Code: https://github.com/strands-project/scitos_2d_navigation.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_2d_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_2d_navigation__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_2d_navigation.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_2d_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_2d_navigation__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -1579,346 +1399,300 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `scitos_2d_navigation`: _This package contains components for using the ROS move base together with the Scitos G5 robot._ | nbore | Nils Bore, Bruno Lacerda | BSD |
+| [`scitos_2d_navigation`](http://github.com/strands-project/scitos_2d_navigation): _This package contains components for using the ROS move base together with the Scitos G5 robot._ | nbore | Nils Bore, Bruno Lacerda | BSD |
 ---
 
 # scitos_apps
-Source Code: https://github.com/strands-project/scitos_apps.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_apps__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_apps__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-scitos-teleop ros-kinetic-scitos-touch ros-kinetic-scitos-dashboard ros-kinetic-scitos-apps ros-kinetic-scitos-cmd-vel-mux ros-kinetic-ptu-follow-frame ros-kinetic-scitos-ptu ros-kinetic-scitos-docking ros-kinetic-scitos-virtual-bumper`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-0`** (via release repository: https://github.com/strands-project-releases/scitos_apps.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_apps.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_apps__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_apps__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: scitos_apps
-    uri: https://github.com/strands-project/scitos_apps.git
-    version: hydro-devel
-```
-
-__depends on the following repositories:__
-
-[`scitos_common`](#scitos_common)
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
 , [`mongodb_store`](#mongodb_store)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`scitos_teleop`](apt://ros-kinetic-scitos-teleop): _The scitos teleoperation package_ | Christian Dondrup | Nick Hawes, Christian Dondrup | MIT |
-| [`scitos_touch`](apt://ros-kinetic-scitos-touch): _Package containing nodes to meant to run on the touch screen of a Scitos A5 robot._ | Christian Dondrup | Christian Dondrup | MIT |
-| [`scitos_dashboard`](apt://ros-kinetic-scitos-dashboard): _The scitos_dashboard package providing and rqt interface for the scitos robot._ | chris burbridge | chris burbridge | GPL |
-| [`scitos_apps`](apt://ros-kinetic-scitos-apps): _The scitos_apps metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`scitos_cmd_vel_mux`](apt://ros-kinetic-scitos-cmd-vel-mux): _Launch and config files for the yocs_cmd_vel_mux tailored to the scitos A5 robot._ | Christian Dondrup | Christian Dondrup | MIT |
-| [`ptu_follow_frame`](apt://ros-kinetic-ptu-follow-frame): _The ptu_follow_frame package provides a node that keeps the PTU targeted at the origin of a given frame._ | Chris Burbridge | Chris Burbridge | BSD |
-| [`scitos_ptu`](apt://ros-kinetic-scitos-ptu): _The scitos_ptu package_ | Christian Dondrup |  | MIT |
-| [`scitos_docking`](apt://ros-kinetic-scitos-docking): _The charging package providing a visual charging action service for the scitos robot._ | gestom | gestom | MIT |
-| [`scitos_virtual_bumper`](apt://ros-kinetic-scitos-virtual-bumper): _Puts robot on free run whenever pushed_ | gestom | gestom | WTFPL |
+| [`scitos_teleop`](https://github.com/strands-project/scitos_apps): _The scitos teleoperation package_ | Christian Dondrup | Nick Hawes, Christian Dondrup | MIT |
+| [`scitos_touch`](): _Package containing nodes to meant to run on the touch screen of a Scitos A5 robot._ | Christian Dondrup | Christian Dondrup | MIT |
+| [`scitos_dashboard`](): _The scitos_dashboard package providing and rqt interface for the scitos robot._ | chris burbridge | chris burbridge | GPL |
+| [`scitos_apps`](http://github.com/strands-project/scitos_apps): _The scitos_apps metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`scitos_cmd_vel_mux`](https://github.com/strands-project/scitos_apps): _Launch and config files for the yocs_cmd_vel_mux tailored to the scitos A5 robot._ | Christian Dondrup | Christian Dondrup | MIT |
+| [`ptu_follow_frame`](): _The ptu_follow_frame package provides a node that keeps the PTU targeted at the origin of a given frame._ | Chris Burbridge | Chris Burbridge | BSD |
+| [`scitos_ptu`](https://github.com/strands-project/scitos_apps): _The scitos_ptu package_ | Christian Dondrup |  | MIT |
+| [`scitos_docking`](https://github.com/strands-project/scitos_apps): _The charging package providing a visual charging action service for the scitos robot._ | gestom | gestom | MIT |
+| [`scitos_virtual_bumper`](https://github.com/strands-project/scitos_apps): _Puts robot on free run whenever pushed_ | gestom | gestom | WTFPL |
 ---
 
 # scitos_common
-Source Code: https://github.com/strands-project/scitos_common.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_common__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_common__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-scitos-common ros-kinetic-scitos-description ros-kinetic-scitos-msgs`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.12-0`** (via release repository: https://github.com/strands-project-releases/scitos_common.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: scitos_common
-    uri: https://github.com/strands-project/scitos_common.git
-    version: indigo-devel
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_common.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_common__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_common__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`scitos_common`](apt://ros-kinetic-scitos-common): _This package contains robot-specific definitions of the SCITOS robot such as the URDF description of the robot's kinematics and dynamics and 3D models of robot components._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
-| [`scitos_description`](apt://ros-kinetic-scitos-description): _The scitos_description package contains the description (mechanical, kinematic, visual, etc.) of the SCITOS robot._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
-| [`scitos_msgs`](apt://ros-kinetic-scitos-msgs): _Messages for the Scitos-G5 using the MIRA framework._ | cburbridge | cburbridge, Tom Krajnik | MIT |
+| [`scitos_common`](http://github.com/strands-project/scitos_common): _This package contains robot-specific definitions of the SCITOS robot such as the URDF description of the robot's kinematics and dynamics and 3D models of robot components._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
+| [`scitos_description`](http://github.com/strands-project/scitos_common): _The scitos_description package contains the description (mechanical, kinematic, visual, etc.) of the SCITOS robot._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
+| [`scitos_msgs`](): _Messages for the Scitos-G5 using the MIRA framework._ | cburbridge | cburbridge, Tom Krajnik | MIT |
 ---
 
 # scitos_drivers
-Source Code: https://github.com/strands-project/scitos_drivers.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_drivers__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_drivers__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-flir-pantilt-d46 ros-kinetic-scitos-pc-monitor ros-kinetic-scitos-mira ros-kinetic-scitos-drivers ros-kinetic-scitos-bringup`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-0`** (via release repository: https://github.com/strands-project-releases/scitos_drivers.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_drivers.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_drivers__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__scitos_drivers__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: scitos_drivers
-    uri: https://github.com/strands-project/scitos_drivers.git
-    version: kinetic-devel
-```
-
-__depends on the following repositories:__
-
-[`scitos_common`](#scitos_common)
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
 , [`sicks300`](#sicks300)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`flir_pantilt_d46`](apt://ros-kinetic-flir-pantilt-d46): _Driver for the FLIR ptu46 pan/tilt, forked from wu_robotics, which was forked from player._ | Marc Hanheide | Erik Karulf, David V. Lu!!, Chris Burbridge | GPL |
-| [`scitos_pc_monitor`](apt://ros-kinetic-scitos-pc-monitor): _Monitors the SCITOS embedded PC, ouputs diagnostics messages._ | Marc Hanheide | Marc Hanheide | MIT |
-| [`scitos_mira`](apt://ros-kinetic-scitos-mira): _Driver for Scitos-G5 using the MIRA framework._ | Marc Hanheide | Marc Hanheide, Tom Krajnik | GPL |
-| [`scitos_drivers`](apt://ros-kinetic-scitos-drivers): _Driver for Scitos-G5 using the MIRA framework. Includes drivers for other typical Scitos Hardware, eg laser scanner._ | Marc Hanheide | Marc Hanheide | GPL |
-| [`scitos_bringup`](apt://ros-kinetic-scitos-bringup): _The scitos_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`flir_pantilt_d46`](): _Driver for the FLIR ptu46 pan/tilt, forked from wu_robotics, which was forked from player._ | Marc Hanheide | Erik Karulf, David V. Lu!!, Chris Burbridge | GPL |
+| [`scitos_pc_monitor`](): _Monitors the SCITOS embedded PC, ouputs diagnostics messages._ | Marc Hanheide | Marc Hanheide | MIT |
+| [`scitos_mira`](): _Driver for Scitos-G5 using the MIRA framework._ | Marc Hanheide | Marc Hanheide, Tom Krajnik | GPL |
+| [`scitos_drivers`](http://github.com/strands-project/scitos_drivers): _Driver for Scitos-G5 using the MIRA framework. Includes drivers for other typical Scitos Hardware, eg laser scanner._ | Marc Hanheide | Marc Hanheide | GPL |
+| [`scitos_bringup`](): _The scitos_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 ---
 
 # sentor
-Source Code: https://github.com/LCAS/sentor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-sentor`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.3-0`** (via release repository: https://github.com/lcas-releases/sentor.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: sentor
-    uri: https://github.com/LCAS/sentor.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sentor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`sentor`](apt://ros-kinetic-sentor): _The sentor package, to check that sensor messages get published_ | Francesco Del Duchetto, Marc Hanheide | Francesco Del Duchetto | MIT |
+| [`sentor`](): _The sentor package, to check that sensor messages get published_ | Francesco Del Duchetto, Marc Hanheide | Francesco Del Duchetto | MIT |
 ---
 
 # sicks300
-Source Code: https://github.com/strands-project/sicks300.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sicks300__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sicks300__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-sicks300`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.1-0`** (via release repository: https://github.com/strands-project-releases/sicks300.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: sicks300
-    uri: https://github.com/strands-project/sicks300.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/sicks300.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sicks300__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sicks300__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`sicks300`](apt://ros-kinetic-sicks300): _Driver for the SICK S300 Professional laser scanner. ROS package for reading continuous data output of the SICK S300 Professional laser scanner via RS-422. Note that it supports both the old (v.1.02) and the new (v.1.03) protocol. Please note that this is an extension of the original "fuerte" driver that was developed by the Autonomous Intelligent Systems Department at Bonn University._ | Marc Hanheide | Dimitri Bohlender | GPL |
+| [`sicks300`](http://www.ros.org/wiki/sicks300/): _Driver for the SICK S300 Professional laser scanner. ROS package for reading continuous data output of the SICK S300 Professional laser scanner via RS-422. Note that it supports both the old (v.1.02) and the new (v.1.03) protocol. Please note that this is an extension of the original "fuerte" driver that was developed by the Autonomous Intelligent Systems Department at Bonn University._ | Marc Hanheide | Dimitri Bohlender | GPL |
 ---
 
 # slackeros
-Source Code: https://github.com/marc-hanheide/slackeros.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__slackeros__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__slackeros__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-slackeros`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.1-1`** (via release repository: https://github.com/lcas-releases/slackeros.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: slackeros
-    uri: https://github.com/marc-hanheide/slackeros.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/marc-hanheide/slackeros.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__slackeros__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__slackeros__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`slackeros`](apt://ros-kinetic-slackeros): _The slackeros package_ | Marc Hanheide |  | MIT |
+| [`slackeros`](): _The slackeros package_ | Marc Hanheide |  | MIT |
 ---
 
 # spencer_people_tracking
-Source Code: https://github.com/LCAS/spencer_people_tracking.git (branch: `master`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-spencer-perception-mocks ros-kinetic-spencer-control-msgs ros-kinetic-spencer-tracking-utils ros-kinetic-srl-tracking-exporter ros-kinetic-spencer-people-tracking-full ros-kinetic-pcl-people-detector ros-kinetic-spencer-leg-detector-wrapper ros-kinetic-srl-tracking-logfile-import ros-kinetic-spencer-group-tracking ros-kinetic-spencer-tracking-msgs ros-kinetic-spencer-detected-person-conversion ros-kinetic-spencer-people-tracking-launch ros-kinetic-rwth-ground-hog ros-kinetic-srl-nearest-neighbor-tracker ros-kinetic-spencer-social-relations ros-kinetic-spencer-social-relation-msgs ros-kinetic-spencer-tracking-rviz-plugin ros-kinetic-rwth-ground-plane ros-kinetic-spencer-tracking-metrics ros-kinetic-spencer-bagfile-tools ros-kinetic-srl-laser-segmentation ros-kinetic-video-to-bagfile ros-kinetic-spencer-diagnostics ros-kinetic-srl-laser-detectors ros-kinetic-srl-laser-features ros-kinetic-track-annotation-tool ros-kinetic-spencer-vision-msgs ros-kinetic-spencer-human-attribute-msgs ros-kinetic-rwth-perception-people-msgs ros-kinetic-spencer-detected-person-association ros-kinetic-rwth-upper-body-detector`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.10-0`** (via release repository: https://github.com/lcas-releases/spencer_people_tracking.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: spencer_people_tracking
-    uri: https://github.com/LCAS/spencer_people_tracking.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/spencer_people_tracking.git (branch: `master`)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`spencer_perception_mocks`](apt://ros-kinetic-spencer-perception-mocks): _Perception Mock components for SPENCER_ | Dr. Mock |  | BSD |
-| [`spencer_control_msgs`](apt://ros-kinetic-spencer-control-msgs): _Messages used for controlling the SPENCER robot platform._ | Timm Linder | Timm Linder | BSD |
-| [`spencer_tracking_utils`](apt://ros-kinetic-spencer-tracking-utils): _Utilities for filtering spencer_tracking_msgs/TrackedPersons output of a person tracker_ | Timm Linder |  | BSD |
-| [`srl_tracking_exporter`](apt://ros-kinetic-srl-tracking-exporter): _Various exporters e.g. for SVG renderings_ | Timm Linder | Timm Linder | BSD |
-| [`spencer_people_tracking_full`](apt://ros-kinetic-spencer-people-tracking-full): _A metapackage which depends on all subpackages of the SPENCER People Tracking Framework._ | Timm Linder |  | BSD |
-| [`pcl_people_detector`](apt://ros-kinetic-pcl-people-detector): _ROS wrapper for the ground-based people detector from the PCL library, based upon the implementation provided by M. Munaro, F. Basso and E. Menegatti. "Tracking people within groups with RGB-D data". In Proceedings of the International Conference on Intelligent Robots and Systems (IROS) 2012, Vilamoura (Portugal), 2012._ | Timm Linder | Matteo Munaro, Timm Linder, Timm Linder | BSD |
-| [`spencer_leg_detector_wrapper`](apt://ros-kinetic-spencer-leg-detector-wrapper): _Wrapper that integrates the leg_detector from wg-perception into the SPENCER people tracking framework. The leg_detector needs to be installed separately from https://github.com/wg-perception/people._ | Timm Linder | Timm Linder | BSD |
-| [`srl_tracking_logfile_import`](apt://ros-kinetic-srl-tracking-logfile-import): _Imports old CARMEN logfiles containing laser scans and annotations, and allows to publish them as ROS topics_ | Timm Linder | Timm Linder | BSD |
-| [`spencer_group_tracking`](apt://ros-kinetic-spencer-group-tracking): _SPENCER components for tracking groups of persons_ | Timm Linder | Timm Linder | BSD |
-| [`spencer_tracking_msgs`](apt://ros-kinetic-spencer-tracking-msgs): _Messages used for Person Detection and Tracking_ | Timm Linder, Stefan Breuers, Lucas Beyer | Timm Linder, Stefan Breuers, Lucas Beyer | BSD |
-| [`spencer_detected_person_conversion`](apt://ros-kinetic-spencer-detected-person-conversion): _Converter scripts for converting geometry_msgs/PoseArray or people_msgs/PositionMeasurementArray to spencer_tracking_msgs/DetectedPersons, and vice versa._ | Timm Linder |  | BSD |
-| [`spencer_people_tracking_launch`](apt://ros-kinetic-spencer-people-tracking-launch): _Launch files for multi-modal people tracking on the SPENCER robot platform_ | Timm Linder | Timm Linder, Stefan Breuers | BSD |
-| [`rwth_ground_hog`](apt://ros-kinetic-rwth-ground-hog): _The ground_hog package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | GPLv3 |
-| [`srl_nearest_neighbor_tracker`](apt://ros-kinetic-srl-nearest-neighbor-tracker): _Nearest-neighbor person tracker_ | Timm Linder | Timm Linder, Fabian Girrbach | BSD |
-| [`spencer_social_relations`](apt://ros-kinetic-spencer-social-relations): _Calculates various kinds of spencer_social_relation_msgs/SocialRelations from spencer_tracking_msgs/TrackedPersons_ | Timm Linder |  | BSD |
-| [`spencer_social_relation_msgs`](apt://ros-kinetic-spencer-social-relation-msgs): _Messages used for Social Activity Detection and Social Relation Analysis_ | Timm Linder | Timm Linder | BSD |
-| [`spencer_tracking_rviz_plugin`](apt://ros-kinetic-spencer-tracking-rviz-plugin): _RViz plugin for visualizing tracked and detected persons and groups_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
-| [`rwth_ground_plane`](apt://ros-kinetic-rwth-ground-plane): _The rwth_ground_plane package_ | Dennis Mitzel, Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
-| [`spencer_tracking_metrics`](apt://ros-kinetic-spencer-tracking-metrics): _Wrappers for CLEAR MOT and OSPA (multi-object tracking) metrics which use the SPENCER message definitions_ | Timm Linder | Timm Linder, Fabian Girrbach, Other authors (for actual CLEAR MOT and OSPA implementations) | For research use only (PyMot licensing is unclear) |
-| [`spencer_bagfile_tools`](apt://ros-kinetic-spencer-bagfile-tools): _spencer_bagfile_tools_ | Timm Linder |  | BSD |
-| [`srl_laser_segmentation`](apt://ros-kinetic-srl-laser-segmentation): _Messages and algorithms + ROS nodes for segmentation and annotation of laserscans_ | Timm Linder | Matthias Luber, Timm Linder | BSD |
-| [`video_to_bagfile`](apt://ros-kinetic-video-to-bagfile): _Converts video files (e.g. *.mov, *.avi) into ROS bagfiles._ | Timm Linder |  | BSD |
-| [`spencer_diagnostics`](apt://ros-kinetic-spencer-diagnostics): _Easy-to-use diagnostic tools (e.g. MonitoredPublisher) that publish diagnostic_msgs/DiagnosticArray messages which can be processed by diagnostic_aggregator and displayed by rqt_runtime_monitor or rqt_robot_monitor._ | Timm Linder | Timm Linder | BSD |
-| [`srl_laser_detectors`](apt://ros-kinetic-srl-laser-detectors): _Person detectors for laser range data_ | Timm Linder | Matthias Luber, Kai O. Arras, Timm Linder | BSD |
-| [`srl_laser_features`](apt://ros-kinetic-srl-laser-features): _Features that can be calculated on segments of laser range data, based upon the features described in Matthias Luber's PhD thesis_ | Timm Linder | Kai O. Arras, Matthias Luber, Timm Linder | BSD |
-| [`track_annotation_tool`](apt://ros-kinetic-track-annotation-tool): _Standalone tool and supplementary RViz plugin for annotating person tracks_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
-| [`spencer_vision_msgs`](apt://ros-kinetic-spencer-vision-msgs): _Messages used for Vision-related tasks in SPENCER_ | Lucas Beyer, Stefan Breuers, Timm Linder | Timm Linder, Stefan Breuers, Lucas Beyer | BSD |
-| [`spencer_human_attribute_msgs`](apt://ros-kinetic-spencer-human-attribute-msgs): _Messages used for Human Attribute Recognition_ | Timm Linder | Timm Linder | BSD |
-| [`rwth_perception_people_msgs`](apt://ros-kinetic-rwth-perception-people-msgs): _The rwth_perception_people_msgs package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
-| [`spencer_detected_person_association`](apt://ros-kinetic-spencer-detected-person-association): _Provides C++ nodelets for fusing spencer_tracking_msgs/DetectedPersons messages output by different detectors, associating detected persons with tracked persons, and associating persons detected by a single detector with fused detections in the form of spencer_tracking_msgs/CompositeDetectedPersons messages._ | Timm Linder |  | BSD |
-| [`rwth_upper_body_detector`](apt://ros-kinetic-rwth-upper-body-detector): _The upper_body_detector package_ | Stefan Breuers | Christian Dondrup, Dennis Mitzel | Academic/research use only |
+| [`spencer_perception_mocks`](): _Perception Mock components for SPENCER_ | Dr. Mock |  | BSD |
+| [`spencer_control_msgs`](): _Messages used for controlling the SPENCER robot platform._ | Timm Linder | Timm Linder | BSD |
+| [`spencer_tracking_utils`](): _Utilities for filtering spencer_tracking_msgs/TrackedPersons output of a person tracker_ | Timm Linder |  | BSD |
+| [`srl_tracking_exporter`](): _Various exporters e.g. for SVG renderings_ | Timm Linder | Timm Linder | BSD |
+| [`spencer_people_tracking_full`](): _A metapackage which depends on all subpackages of the SPENCER People Tracking Framework._ | Timm Linder |  | BSD |
+| [`pcl_people_detector`](http://view.pointclouds.org/documentation/tutorials/ground_based_rgbd_people_detection.php#ground-based-rgbd-people-detection): _ROS wrapper for the ground-based people detector from the PCL library, based upon the implementation provided by M. Munaro, F. Basso and E. Menegatti. "Tracking people within groups with RGB-D data". In Proceedings of the International Conference on Intelligent Robots and Systems (IROS) 2012, Vilamoura (Portugal), 2012._ | Timm Linder | Matteo Munaro, Timm Linder, Timm Linder | BSD |
+| [`spencer_leg_detector_wrapper`](): _Wrapper that integrates the leg_detector from wg-perception into the SPENCER people tracking framework. The leg_detector needs to be installed separately from https://github.com/wg-perception/people._ | Timm Linder | Timm Linder | BSD |
+| [`srl_tracking_logfile_import`](): _Imports old CARMEN logfiles containing laser scans and annotations, and allows to publish them as ROS topics_ | Timm Linder | Timm Linder | BSD |
+| [`spencer_group_tracking`](): _SPENCER components for tracking groups of persons_ | Timm Linder | Timm Linder | BSD |
+| [`spencer_tracking_msgs`](): _Messages used for Person Detection and Tracking_ | Timm Linder, Stefan Breuers, Lucas Beyer | Timm Linder, Stefan Breuers, Lucas Beyer | BSD |
+| [`spencer_detected_person_conversion`](): _Converter scripts for converting geometry_msgs/PoseArray or people_msgs/PositionMeasurementArray to spencer_tracking_msgs/DetectedPersons, and vice versa._ | Timm Linder |  | BSD |
+| [`spencer_people_tracking_launch`](): _Launch files for multi-modal people tracking on the SPENCER robot platform_ | Timm Linder | Timm Linder, Stefan Breuers | BSD |
+| [`rwth_ground_hog`](http://www.vision.rwth-aachen.de/): _The ground_hog package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | GPLv3 |
+| [`srl_nearest_neighbor_tracker`](): _Nearest-neighbor person tracker_ | Timm Linder | Timm Linder, Fabian Girrbach | BSD |
+| [`spencer_social_relations`](): _Calculates various kinds of spencer_social_relation_msgs/SocialRelations from spencer_tracking_msgs/TrackedPersons_ | Timm Linder |  | BSD |
+| [`spencer_social_relation_msgs`](): _Messages used for Social Activity Detection and Social Relation Analysis_ | Timm Linder | Timm Linder | BSD |
+| [`spencer_tracking_rviz_plugin`](): _RViz plugin for visualizing tracked and detected persons and groups_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
+| [`rwth_ground_plane`](http://www.vision.rwth-aachen.de/): _The rwth_ground_plane package_ | Dennis Mitzel, Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
+| [`spencer_tracking_metrics`](): _Wrappers for CLEAR MOT and OSPA (multi-object tracking) metrics which use the SPENCER message definitions_ | Timm Linder | Timm Linder, Fabian Girrbach, Other authors (for actual CLEAR MOT and OSPA implementations) | For research use only (PyMot licensing is unclear) |
+| [`spencer_bagfile_tools`](): _spencer_bagfile_tools_ | Timm Linder |  | BSD |
+| [`srl_laser_segmentation`](): _Messages and algorithms + ROS nodes for segmentation and annotation of laserscans_ | Timm Linder | Matthias Luber, Timm Linder | BSD |
+| [`video_to_bagfile`](): _Converts video files (e.g. *.mov, *.avi) into ROS bagfiles._ | Timm Linder |  | BSD |
+| [`spencer_diagnostics`](): _Easy-to-use diagnostic tools (e.g. MonitoredPublisher) that publish diagnostic_msgs/DiagnosticArray messages which can be processed by diagnostic_aggregator and displayed by rqt_runtime_monitor or rqt_robot_monitor._ | Timm Linder | Timm Linder | BSD |
+| [`srl_laser_detectors`](): _Person detectors for laser range data_ | Timm Linder | Matthias Luber, Kai O. Arras, Timm Linder | BSD |
+| [`srl_laser_features`](): _Features that can be calculated on segments of laser range data, based upon the features described in Matthias Luber's PhD thesis_ | Timm Linder | Kai O. Arras, Matthias Luber, Timm Linder | BSD |
+| [`track_annotation_tool`](): _Standalone tool and supplementary RViz plugin for annotating person tracks_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
+| [`spencer_vision_msgs`](): _Messages used for Vision-related tasks in SPENCER_ | Lucas Beyer, Stefan Breuers, Timm Linder | Timm Linder, Stefan Breuers, Lucas Beyer | BSD |
+| [`spencer_human_attribute_msgs`](): _Messages used for Human Attribute Recognition_ | Timm Linder | Timm Linder | BSD |
+| [`rwth_perception_people_msgs`](http://www.vision.rwth-aachen.de/): _The rwth_perception_people_msgs package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
+| [`spencer_detected_person_association`](): _Provides C++ nodelets for fusing spencer_tracking_msgs/DetectedPersons messages output by different detectors, associating detected persons with tracked persons, and associating persons detected by a single detector with fused detections in the form of spencer_tracking_msgs/CompositeDetectedPersons messages._ | Timm Linder |  | BSD |
+| [`rwth_upper_body_detector`](http://www.vision.rwth-aachen.de/): _The upper_body_detector package_ | Stefan Breuers | Christian Dondrup, Dennis Mitzel | Academic/research use only |
 ---
 
 # spqrel_navigation
-Source Code: https://github.com/LCAS/spqrel_navigation.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__spqrel_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__spqrel_navigation__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-spqrel-navigation`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-0`** (via release repository: https://github.com/lcas-releases/spqrel_navigation.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: spqrel_navigation
-    uri: https://github.com/LCAS/spqrel_navigation.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/spqrel_navigation.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__spqrel_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__spqrel_navigation__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`spqrel_navigation`](apt://ros-kinetic-spqrel-navigation): _The spqrel_navigation package_ | Marc Hanheide | Luca Iocchi, Giorgio Grisetti, Mayte Lazaro | MIT |
+| [`spqrel_navigation`](): _The spqrel_navigation package_ | Marc Hanheide | Luca Iocchi, Giorgio Grisetti, Mayte Lazaro | MIT |
 ---
 
 # steering_functions
-Source Code: https://github.com/iliad-project/steering_functions.git (branch: `iliad`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__steering_functions__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__steering_functions__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-steering-functions`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.5-0`** (via release repository: https://github.com/lcas-releases/steering_functions.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: steering_functions
-    uri: https://github.com/iliad-project/steering_functions.git
-    version: iliad
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/iliad-project/steering_functions.git (branch: `iliad`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__steering_functions__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__steering_functions__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`steering_functions`](apt://ros-kinetic-steering-functions): _The steering_functions package_ | Marc Hanheide | Holger Banzhaf | Apache-2.0 |
+| [`steering_functions`](): _The steering_functions package_ | Marc Hanheide | Holger Banzhaf | Apache-2.0 |
 ---
 
 # strands_apps
-Source Code: https://github.com/strands-project/strands_apps.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_apps__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_apps__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-topic-republisher ros-kinetic-strands-emails ros-kinetic-ramp-climb ros-kinetic-reconfigure-inflation ros-kinetic-topological-roslaunch ros-kinetic-marathon-reporter ros-kinetic-roslaunch-axserver ros-kinetic-watchdog-node ros-kinetic-static-transform-manager ros-kinetic-pose-extractor ros-kinetic-strands-apps ros-kinetic-odometry-mileage ros-kinetic-door-pass ros-kinetic-state-checker`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.6-0`** (via release repository: https://github.com/strands-project-releases/strands_apps.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_apps.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_apps__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_apps__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_apps
-    uri: https://github.com/strands-project/strands_apps.git
-    version: kinetic-devel
-```
-
-__depends on the following repositories:__
-
-[`mongodb_store`](#mongodb_store)
+## Repository dependencies
+depends on these other repositories: [`mongodb_store`](#mongodb_store)
 , [`strands_ui`](#strands_ui)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`topic_republisher`](apt://ros-kinetic-topic-republisher): _The topic_republisher package_ | Nick Hawes |  | BSD |
-| [`strands_emails`](apt://ros-kinetic-strands-emails): _The strands_emails package_ | Jaime Pulido Fentanes |  | MIT |
-| [`ramp_climb`](apt://ros-kinetic-ramp-climb): _Used to navigate through narrow corridors_ | gestom | gestom | MIT |
-| [`reconfigure_inflation`](apt://ros-kinetic-reconfigure-inflation): _The reconfigure inflation package_ | Nils Bore | Nils Bore | BSD |
-| [`topological_roslaunch`](apt://ros-kinetic-topological-roslaunch): _A package to trigger roslaunch_axserver at topological nodes._ | Nick Hawes | Nick Hawes | MIT |
-| [`marathon_reporter`](apt://ros-kinetic-marathon-reporter): _The marathon_reporter package sends mileage and runtime statistics to the STRANDS Robot Marathon server._ | Chris Burbridge |  | GPL |
-| [`roslaunch_axserver`](apt://ros-kinetic-roslaunch-axserver): _launch other ROS launch files via an actionlib interface_ | Marc Hanheide | Marc Hanheide | MIT |
-| [`watchdog_node`](apt://ros-kinetic-watchdog-node): _The watchdog_node package provides configurable watchdogs that trigger configurable actions._ | Chris Burbridge | Chris Burbridge | BSD |
-| [`static_transform_manager`](apt://ros-kinetic-static-transform-manager): _The static_transform_manager package provides a node providing services to set static transformations, similar to starting a tf/static_transform_publisher node._ | Chris Burbridge | Chris Burbridge | BSD |
-| [`pose_extractor`](apt://ros-kinetic-pose-extractor): _The pose_extractor package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`strands_apps`](apt://ros-kinetic-strands-apps): _The strands_apps metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`odometry_mileage`](apt://ros-kinetic-odometry-mileage): _The odometry_mileage package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`door_pass`](apt://ros-kinetic-door-pass): _Used to navigate through narrow doors_ | gestom, Bruno Lacerda, Nick Hawes |  | MIT |
-| [`state_checker`](apt://ros-kinetic-state-checker): _The state_checker package_ | Rares Ambrus | Rares Ambrus | MIT |
+| [`topic_republisher`](https://github.com/strands-project/scitos_apps): _The topic_republisher package_ | Nick Hawes |  | BSD |
+| [`strands_emails`](https://github.com/strands-project/strands_apps): _The strands_emails package_ | Jaime Pulido Fentanes |  | MIT |
+| [`ramp_climb`](https://github.com/strands-project/strands_apps): _Used to navigate through narrow corridors_ | gestom | gestom | MIT |
+| [`reconfigure_inflation`](https://github.com/strands-project/strands_apps): _The reconfigure inflation package_ | Nils Bore | Nils Bore | BSD |
+| [`topological_roslaunch`](): _A package to trigger roslaunch_axserver at topological nodes._ | Nick Hawes | Nick Hawes | MIT |
+| [`marathon_reporter`](): _The marathon_reporter package sends mileage and runtime statistics to the STRANDS Robot Marathon server._ | Chris Burbridge |  | GPL |
+| [`roslaunch_axserver`](): _launch other ROS launch files via an actionlib interface_ | Marc Hanheide | Marc Hanheide | MIT |
+| [`watchdog_node`](): _The watchdog_node package provides configurable watchdogs that trigger configurable actions._ | Chris Burbridge | Chris Burbridge | BSD |
+| [`static_transform_manager`](): _The static_transform_manager package provides a node providing services to set static transformations, similar to starting a tf/static_transform_publisher node._ | Chris Burbridge | Chris Burbridge | BSD |
+| [`pose_extractor`](https://github.com/strands-project/strands_apps): _The pose_extractor package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_apps`](http://github.com/strands-project/strands_apps): _The strands_apps metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`odometry_mileage`](https://github.com/strands-project/strands_apps): _The odometry_mileage package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`door_pass`](https://github.com/strands-project/strands_apps): _Used to navigate through narrow doors_ | gestom, Bruno Lacerda, Nick Hawes |  | MIT |
+| [`state_checker`](https://github.com/strands-project/strands_apps): _The state_checker package_ | Rares Ambrus | Rares Ambrus | MIT |
 ---
 
 # strands_executive
-Source Code: https://github.com/strands-project/strands_executive.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-sim-clock ros-kinetic-prism-strands ros-kinetic-strands-executive-msgs ros-kinetic-gcal-routine ros-kinetic-task-executor ros-kinetic-wait-action ros-kinetic-scheduler ros-kinetic-scipoptsuite ros-kinetic-mdp-plan-exec`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.4-0`** (via release repository: https://github.com/strands-project-releases/strands_executive.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_executive.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_executive
-    uri: https://github.com/strands-project/strands_executive.git
-    version: kinetic-devel
-```
-
-__depends on the following repositories:__
-
-[`strands_navigation`](#strands_navigation)
+## Repository dependencies
+depends on these other repositories: [`strands_navigation`](#strands_navigation)
 , [`mongodb_store`](#mongodb_store)
 , [`strands_apps`](#strands_apps)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`sim_clock`](apt://ros-kinetic-sim-clock): _A package to run rostime at a configurable rate._ | Nick Hawes | Nick Hawes | MIT |
-| [`prism_strands`](apt://ros-kinetic-prism-strands): _The PRISM model checker adapted for use in the STRANDS system. Note you require Java 8 to be set as your default runtime to use this pacakge._ | Bruno Lacerda, Nick Hawes |  | GPL |
-| [`strands_executive_msgs`](apt://ros-kinetic-strands-executive-msgs): _Messages used to interact with the STRANDS executive framework._ | Nick Hawes | Nick Hawes | MIT |
-| [`gcal_routine`](apt://ros-kinetic-gcal-routine): _The gcal_routine package_ | Marc Hanheide |  | MIT |
-| [`task_executor`](apt://ros-kinetic-task-executor): _A package for triggering and monitoring the execution of actionlib-based tasks._ | Nick Hawes | Nick Hawes | MIT |
-| [`wait_action`](apt://ros-kinetic-wait-action): _The wait_action package implements an action to wait for a configurable length of time, or until woken._ | nah | Jane Doe | MIT |
-| [`scheduler`](apt://ros-kinetic-scheduler): _A task scheduler implemented using mixed integer programming._ | Nick Hawes, Lenka Mudrova | Lenka Mudrova | MIT |
-| [`scipoptsuite`](apt://ros-kinetic-scipoptsuite): _This installs version 3.0.2 of SCIP optimisation suite._ | Nick Hawes |  | ZIB Academic License |
-| [`mdp_plan_exec`](apt://ros-kinetic-mdp-plan-exec): _The mdp_plan_exec package_ | Bruno Lacerda |  | MIT |
+| [`sim_clock`](): _A package to run rostime at a configurable rate._ | Nick Hawes | Nick Hawes | MIT |
+| [`prism_strands`](): _The PRISM model checker adapted for use in the STRANDS system. Note you require Java 8 to be set as your default runtime to use this pacakge._ | Bruno Lacerda, Nick Hawes |  | GPL |
+| [`strands_executive_msgs`](): _Messages used to interact with the STRANDS executive framework._ | Nick Hawes | Nick Hawes | MIT |
+| [`gcal_routine`](): _The gcal_routine package_ | Marc Hanheide |  | MIT |
+| [`task_executor`](): _A package for triggering and monitoring the execution of actionlib-based tasks._ | Nick Hawes | Nick Hawes | MIT |
+| [`wait_action`](): _The wait_action package implements an action to wait for a configurable length of time, or until woken._ | nah | Jane Doe | MIT |
+| [`scheduler`](http://wiki.ros.org/scheduler): _A task scheduler implemented using mixed integer programming._ | Nick Hawes, Lenka Mudrova | Lenka Mudrova | MIT |
+| [`scipoptsuite`](http://scip.zib.de): _This installs version 3.0.2 of SCIP optimisation suite._ | Nick Hawes |  | ZIB Academic License |
+| [`mdp_plan_exec`](): _The mdp_plan_exec package_ | Bruno Lacerda |  | MIT |
 ---
 
 # strands_executive_behaviours
-Source Code: https://github.com/strands-project/strands_executive_behaviours.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive_behaviours__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive_behaviours__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_executive_behaviours.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive_behaviours__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive_behaviours__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -1927,39 +1701,33 @@ __`rosinstall` definition:__
     version: hydro-devel
 ```
 
-__depends on the following repositories:__
-
-[`scitos_common`](#scitos_common)
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
 , [`strands_navigation`](#strands_navigation)
 , [`strands_executive`](#strands_executive)
 , [`mongodb_store`](#mongodb_store)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `routine_behaviours`: _Code to generate routine robot behaviours, including repsonses to idle and low charge situations._ | Nick Hawes | Nick Hawes | MIT |
-| `automated_routine`: _This package provides a way of automatically populating a routine with tasks based on a definition specified using a yaml file._ | Michal Staniaszek |  | MIT |
+| [`routine_behaviours`](): _Code to generate routine robot behaviours, including repsonses to idle and low charge situations._ | Nick Hawes | Nick Hawes | MIT |
+| [`automated_routine`](): _This package provides a way of automatically populating a routine with tasks based on a definition specified using a yaml file._ | Michal Staniaszek |  | MIT |
 ---
 
 # strands_hri
-Source Code: https://github.com/strands-project/strands_hri.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_hri__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_hri__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-hrsi-velocity-costmaps ros-kinetic-han-action-dispatcher ros-kinetic-strands-human-following ros-kinetic-strands-interaction-behaviours ros-kinetic-strands-hri ros-kinetic-strands-simple-follow-me ros-kinetic-hrsi-state-prediction ros-kinetic-strands-hri-launch ros-kinetic-hrsi-representation ros-kinetic-hrsi-launch ros-kinetic-strands-visualise-speech ros-kinetic-strands-human-aware-navigation ros-kinetic-strands-gazing`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.4-0`** (via release repository: https://github.com/strands-project-releases/strands_hri.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_hri.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_hri__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_hri__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_hri
-    uri: https://github.com/strands-project/strands_hri.git
-    version: kinetic-devel
-```
-
-__depends on the following repositories:__
-
-[`executive_smach_strands`](#executive_smach_strands)
+## Repository dependencies
+depends on these other repositories: [`executive_smach_strands`](#executive_smach_strands)
 , [`mongodb_store`](#mongodb_store)
 , [`scitos_drivers`](#scitos_drivers)
 , [`scitos_apps`](#scitos_apps)
@@ -1971,41 +1739,36 @@ __depends on the following repositories:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`hrsi_velocity_costmaps`](apt://ros-kinetic-hrsi-velocity-costmaps): _The hrsi_velocity_costmap package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`han_action_dispatcher`](apt://ros-kinetic-han-action-dispatcher): _The han_action_dispatcher package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`strands_human_following`](apt://ros-kinetic-strands-human-following): _The strands_human_following package_ | Ferdian Jovan | Ferdian Jovan | MIT |
-| [`strands_interaction_behaviours`](apt://ros-kinetic-strands-interaction-behaviours): _The strands_interaction_behaviours package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`strands_hri`](apt://ros-kinetic-strands-hri): _The strands_hri metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`strands_simple_follow_me`](apt://ros-kinetic-strands-simple-follow-me): _The strands_simple_follow_me package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`hrsi_state_prediction`](apt://ros-kinetic-hrsi-state-prediction): _The hrsi_state_prediction package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`strands_hri_launch`](apt://ros-kinetic-strands-hri-launch): _The strands_hri_launch package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`hrsi_representation`](apt://ros-kinetic-hrsi-representation): _The hrsi_representation package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`hrsi_launch`](apt://ros-kinetic-hrsi-launch): _The hrsi_launch package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`strands_visualise_speech`](apt://ros-kinetic-strands-visualise-speech): _The strands_visualise_speech package_ | Christian Dondrup | Christian Dondrup | LGPL |
-| [`strands_human_aware_navigation`](apt://ros-kinetic-strands-human-aware-navigation): _The strands_human_aware_velocity package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`strands_gazing`](apt://ros-kinetic-strands-gazing): _The strands_gazing package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`hrsi_velocity_costmaps`](https://github.com/strands-project/strands_hri): _The hrsi_velocity_costmap package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`han_action_dispatcher`](): _The han_action_dispatcher package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_human_following`](): _The strands_human_following package_ | Ferdian Jovan | Ferdian Jovan | MIT |
+| [`strands_interaction_behaviours`](https://github.com/strands-project/strands_hri): _The strands_interaction_behaviours package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_hri`](http://github.com/strands-project/strands_hri): _The strands_hri metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_simple_follow_me`](https://github.com/strands-project/strands_hri): _The strands_simple_follow_me package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`hrsi_state_prediction`](https://github.com/strands-project/strands_hri): _The hrsi_state_prediction package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_hri_launch`](https://github.com/strands-project/strands_hri): _The strands_hri_launch package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`hrsi_representation`](https://github.com/strands-project/strands_hri): _The hrsi_representation package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`hrsi_launch`](https://github.com/strands-project/strands_hri): _The hrsi_launch package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_visualise_speech`](https://github.com/strands-project/strands_hri): _The strands_visualise_speech package_ | Christian Dondrup | Christian Dondrup | LGPL |
+| [`strands_human_aware_navigation`](https://github.com/strands-project/strands_hri): _The strands_human_aware_velocity package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_gazing`](https://github.com/strands-project/strands_hri): _The strands_gazing package_ | Christian Dondrup | Christian Dondrup | MIT |
 ---
 
 # strands_morse
-Source Code: https://github.com/strands-project/strands_morse.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_morse__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_morse__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-strands-morse`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.3-0`** (via release repository: https://github.com/strands-project-releases/strands_morse.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_morse.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_morse__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_morse__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_morse
-    uri: https://github.com/strands-project/strands_morse.git
-    version: kinetic-devel
-```
-
-__depends on the following repositories:__
-
-[`scitos_common`](#scitos_common)
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
 , [`openni_wrapper`](#openni_wrapper)
 , [`strands_movebase`](#strands_movebase)
 , [`scitos_apps`](#scitos_apps)
@@ -2013,60 +1776,50 @@ __depends on the following repositories:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`strands_morse`](apt://ros-kinetic-strands-morse): _The strands_morse package_ | Marc Hanheide, Lars Kunze, Chris Burbridge | Lars Kunze, Chris Burbridge | BSD |
+| [`strands_morse`](http://www.strands-project.eu): _The strands_morse package_ | Marc Hanheide, Lars Kunze, Chris Burbridge | Lars Kunze, Chris Burbridge | BSD |
 ---
 
 # strands_movebase
-Source Code: https://github.com/strands-project/strands_movebase.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_movebase__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_movebase__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-param-loader ros-kinetic-calibrate-chest ros-kinetic-movebase-state-service ros-kinetic-strands-description ros-kinetic-strands-navfn ros-kinetic-strands-movebase`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.23-0`** (via release repository: https://github.com/strands-project-releases/strands_movebase.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_movebase.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_movebase__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_movebase__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_movebase
-    uri: https://github.com/strands-project/strands_movebase.git
-    version: indigo-devel
-```
-
-__depends on the following repositories:__
-
-[`mongodb_store`](#mongodb_store)
+## Repository dependencies
+depends on these other repositories: [`mongodb_store`](#mongodb_store)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`param_loader`](apt://ros-kinetic-param-loader): _The param_loader package_ | Bruno Lacerda |  | MIT |
-| [`calibrate_chest`](apt://ros-kinetic-calibrate-chest): _This package contains one node that calculates the angle and height between the camera publishing on topic /chest_xtion and the floor. This data is saved in the mongodb_store and published by another node when starting the robot with the scitos_bringup launch file._ | Nils Bore | Nils Bore | BSD |
-| [`movebase_state_service`](apt://ros-kinetic-movebase-state-service): _This service returns the local and global costmaps as image with the global and local plans overlaid. It also returns the last image from the camera._ | nbore | Nils Bore, Bruno Lacerda | BSD |
-| [`strands_description`](apt://ros-kinetic-strands-description): _The strands_description package contains the description of the optional chest camera of the STRANDS robot._ | Nils Bore | Nils Bore | MIT |
-| [`strands_navfn`](apt://ros-kinetic-strands-navfn): _This package is a copy of the navfn package, with a small edit to allow for setting of the goal_tolerance param at runtime. The navfn package is currently maintained by David V. Lu!! davidvlu@gmail.com and Michael Ferguson mferguson@fetchrobotics.com navfn provides a fast interpolated navigation function that can be used to create plans for a mobile base. The planner assumes a circular robot and operates on a costmap to find a minimum cost plan from a start point to an end point in a grid. The navigation function is computed with Dijkstra's algorithm, but support for an A* heuristic may also be added in the near future. navfn also provides a ROS wrapper for the navfn planner that adheres to the nav_core::BaseGlobalPlanner interface specified in_ | Bruno Lacerda | Kurt Konolige, Eitan Marder-Eppstein, contradict@gmail.com | BSD |
-| [`strands_movebase`](apt://ros-kinetic-strands-movebase): _This package contains components for using the ROS move base together with the Scitos G5 robot. There is options for running obstacle avoidance both with only laser and with an additional depth-sensing camera mounted in front. The additional nodes in the package are for processing the incoming clouds from the camera for obstacle avoidance._ | nbore | Nils Bore, Bruno Lacerda | MIT |
+| [`param_loader`](): _The param_loader package_ | Bruno Lacerda |  | MIT |
+| [`calibrate_chest`](http://github.com/strands-project/scitos_common): _This package contains one node that calculates the angle and height between the camera publishing on topic /chest_xtion and the floor. This data is saved in the mongodb_store and published by another node when starting the robot with the scitos_bringup launch file._ | Nils Bore | Nils Bore | BSD |
+| [`movebase_state_service`](http://github.com/strands-project/scitos_2d_navigation): _This service returns the local and global costmaps as image with the global and local plans overlaid. It also returns the last image from the camera._ | nbore | Nils Bore, Bruno Lacerda | BSD |
+| [`strands_description`](http://github.com/strands-project/strands_movebase): _The strands_description package contains the description of the optional chest camera of the STRANDS robot._ | Nils Bore | Nils Bore | MIT |
+| [`strands_navfn`](http://wiki.ros.org/navfn): _This package is a copy of the navfn package, with a small edit to allow for setting of the goal_tolerance param at runtime. The navfn package is currently maintained by David V. Lu!! davidvlu@gmail.com and Michael Ferguson mferguson@fetchrobotics.com navfn provides a fast interpolated navigation function that can be used to create plans for a mobile base. The planner assumes a circular robot and operates on a costmap to find a minimum cost plan from a start point to an end point in a grid. The navigation function is computed with Dijkstra's algorithm, but support for an A* heuristic may also be added in the near future. navfn also provides a ROS wrapper for the navfn planner that adheres to the nav_core::BaseGlobalPlanner interface specified in_ | Bruno Lacerda | Kurt Konolige, Eitan Marder-Eppstein, contradict@gmail.com | BSD |
+| [`strands_movebase`](http://github.com/strands-project/strands_movebase): _This package contains components for using the ROS move base together with the Scitos G5 robot. There is options for running obstacle avoidance both with only laser and with an additional depth-sensing camera mounted in front. The additional nodes in the package are for processing the incoming clouds from the camera for obstacle avoidance._ | nbore | Nils Bore, Bruno Lacerda | MIT |
 ---
 
 # strands_navigation
-Source Code: https://github.com/strands-project/strands_navigation.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_navigation__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-topological-rviz-tools ros-kinetic-monitored-navigation ros-kinetic-pose-initialiser ros-kinetic-strands-navigation ros-kinetic-strands-navigation-msgs ros-kinetic-topological-navigation ros-kinetic-emergency-behaviours ros-kinetic-nav-goals-generator ros-kinetic-topological-utils ros-kinetic-topological-logging-manager ros-kinetic-joy-map-saver`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.8-1`** (via release repository: https://github.com/strands-project-releases/strands_navigation.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_navigation.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_navigation__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_navigation
-    uri: https://github.com/strands-project/strands_navigation.git
-    version: indigo-devel
-```
-
-__depends on the following repositories:__
-
-[`fremen`](#fremen)
+## Repository dependencies
+depends on these other repositories: [`fremen`](#fremen)
 , [`executive_smach_strands`](#executive_smach_strands)
 , [`mongodb_store`](#mongodb_store)
 , [`scitos_apps`](#scitos_apps)
@@ -2076,106 +1829,92 @@ __depends on the following repositories:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`topological_rviz_tools`](apt://ros-kinetic-topological-rviz-tools): _Topological map construction for strands_ | Michal Staniaszek | Michal Staniaszek | BSD |
-| [`monitored_navigation`](apt://ros-kinetic-monitored-navigation): _The monitored_navigation package_ | Bruno Lacerda |  | MIT |
-| [`pose_initialiser`](apt://ros-kinetic-pose-initialiser): _The pose_initialiser package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`strands_navigation`](apt://ros-kinetic-strands-navigation): _The strands_navigation package_ | Bruno Lacerda |  | MIT |
-| [`strands_navigation_msgs`](apt://ros-kinetic-strands-navigation-msgs): _The strands_navigation_msgs package_ | Bruno Lacerda | Bruno Lacerda | MIT |
-| [`topological_navigation`](apt://ros-kinetic-topological-navigation): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`emergency_behaviours`](apt://ros-kinetic-emergency-behaviours): _The emergency_behaviours package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`nav_goals_generator`](apt://ros-kinetic-nav-goals-generator): _The nav_goals_generator package_ | Lars Kunze | Lars Kunze | MIT |
-| [`topological_utils`](apt://ros-kinetic-topological-utils): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
-| [`topological_logging_manager`](apt://ros-kinetic-topological-logging-manager): _The topological_logging_manager package_ | cdondrup |  | MIT |
-| [`joy_map_saver`](apt://ros-kinetic-joy-map-saver): _The map_saver package_ | Jaime Pulido Fentanes, Christian Dondrup | Christian Dondrup, Jaime Pulido Fentanes | MIT |
+| [`topological_rviz_tools`](): _Topological map construction for strands_ | Michal Staniaszek | Michal Staniaszek | BSD |
+| [`monitored_navigation`](): _The monitored_navigation package_ | Bruno Lacerda |  | MIT |
+| [`pose_initialiser`](https://github.com/strands-project/strands_navigation): _The pose_initialiser package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`strands_navigation`](): _The strands_navigation package_ | Bruno Lacerda |  | MIT |
+| [`strands_navigation_msgs`](http://www/): _The strands_navigation_msgs package_ | Bruno Lacerda | Bruno Lacerda | MIT |
+| [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`emergency_behaviours`](): _The emergency_behaviours package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`nav_goals_generator`](): _The nav_goals_generator package_ | Lars Kunze | Lars Kunze | MIT |
+| [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
+| [`topological_logging_manager`](https://github.com/strands-project/strands_navigation): _The topological_logging_manager package_ | cdondrup |  | MIT |
+| [`joy_map_saver`](https://github.com/strands-project/strands_navigation): _The map_saver package_ | Jaime Pulido Fentanes, Christian Dondrup | Christian Dondrup, Jaime Pulido Fentanes | MIT |
 ---
 
 # strands_perception_people
-Source Code: https://github.com/strands-project/strands_perception_people.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-vision-people-logging ros-kinetic-odometry-to-motion-matrix ros-kinetic-human-trajectory ros-kinetic-people-tracker-emulator ros-kinetic-visual-odometry ros-kinetic-bayes-people-tracker-logging ros-kinetic-bayes-people-tracker ros-kinetic-perception-people-launch ros-kinetic-rwth-upper-body-skeleton-random-walk ros-kinetic-detector-msg-to-pose-array ros-kinetic-ground-plane-estimation ros-kinetic-people-tracker-filter ros-kinetic-mdl-people-tracker ros-kinetic-strands-perception-people ros-kinetic-upper-body-detector`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.8.1-1`** (via release repository: https://github.com/strands-project-releases/strands_perception_people.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_perception_people.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_perception_people
-    uri: https://github.com/strands-project/strands_perception_people.git
-    version: kinetic-devel
-```
-
-__depends on the following repositories:__
-
-[`strands_navigation`](#strands_navigation)
+## Repository dependencies
+depends on these other repositories: [`strands_navigation`](#strands_navigation)
 , [`mongodb_store`](#mongodb_store)
 , [`bayes_tracking`](#bayes_tracking)
 , [`people_detection`](#people_detection)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`vision_people_logging`](apt://ros-kinetic-vision-people-logging): _The vision_people_logging package_ | Lucas Beyer | Lucas Beyer | MIT |
-| [`odometry_to_motion_matrix`](apt://ros-kinetic-odometry-to-motion-matrix): _The odometry_to_motion_matrix package_ | Marc Hanheide | Christian Dondrup | MIT |
-| [`human_trajectory`](apt://ros-kinetic-human-trajectory): _A package that stitch human poses together to create a trajectory for the human_ | Ferdian Jovan | Ferdian Jovan | MIT |
-| [`people_tracker_emulator`](apt://ros-kinetic-people-tracker-emulator): _The people_tracker_emulator package_ | Marc Hanheide | Christian Dondrup | MIT |
-| [`visual_odometry`](apt://ros-kinetic-visual-odometry): _The visual_odometry package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | GPL-3 |
-| [`bayes_people_tracker_logging`](apt://ros-kinetic-bayes-people-tracker-logging): _The bayes_people_tracker_logging package_ | Marc Hanheide | Christian Dondrup | MIT |
-| [`bayes_people_tracker`](apt://ros-kinetic-bayes-people-tracker): _The bayes_people_tracker package_ | Marc Hanheide | Christian Dondrup | MIT |
-| [`perception_people_launch`](apt://ros-kinetic-perception-people-launch): _The perception_people_launch package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | MIT |
-| [`rwth_upper_body_skeleton_random_walk`](apt://ros-kinetic-rwth-upper-body-skeleton-random-walk): _The upper_body_skeleton package_ | Umer Rafi |  | MIT |
-| [`detector_msg_to_pose_array`](apt://ros-kinetic-detector-msg-to-pose-array): _The detector_msg_to_pose_array package_ | Marc Hanheide | Christian Dondrup | MIT |
-| [`ground_plane_estimation`](apt://ros-kinetic-ground-plane-estimation): _The ground_plane_estimation package_ | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD |
-| [`people_tracker_filter`](apt://ros-kinetic-people-tracker-filter): _The people_tracker_filter package_ | Marc Hanheide | Christian Dondrup | MIT |
-| [`mdl_people_tracker`](apt://ros-kinetic-mdl-people-tracker): _The mdl_people_tracker package_ | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD |
-| [`strands_perception_people`](apt://ros-kinetic-strands-perception-people): _The strands_perception_people metapackage_ | Marc Hanheide | Christian Dondrup | MIT |
-| [`upper_body_detector`](apt://ros-kinetic-upper-body-detector): _The upper_body_detector package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | BSD |
+| [`vision_people_logging`](https://github.com/strands-project/strands_perception_people): _The vision_people_logging package_ | Lucas Beyer | Lucas Beyer | MIT |
+| [`odometry_to_motion_matrix`](https://github.com/strands-project/strands_perception_people): _The odometry_to_motion_matrix package_ | Marc Hanheide | Christian Dondrup | MIT |
+| [`human_trajectory`](https://github.com/strands-project/strands_perception_people): _A package that stitch human poses together to create a trajectory for the human_ | Ferdian Jovan | Ferdian Jovan | MIT |
+| [`people_tracker_emulator`](https://github.com/strands-project/strands_perception_people): _The people_tracker_emulator package_ | Marc Hanheide | Christian Dondrup | MIT |
+| [`visual_odometry`](https://github.com/strands-project/strands_perception_people): _The visual_odometry package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | GPL-3 |
+| [`bayes_people_tracker_logging`](https://github.com/strands-project/strands_perception_people): _The bayes_people_tracker_logging package_ | Marc Hanheide | Christian Dondrup | MIT |
+| [`bayes_people_tracker`](https://github.com/strands-project/strands_perception_people): _The bayes_people_tracker package_ | Marc Hanheide | Christian Dondrup | MIT |
+| [`perception_people_launch`](https://github.com/strands-project/strands_perception_people): _The perception_people_launch package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | MIT |
+| [`rwth_upper_body_skeleton_random_walk`](): _The upper_body_skeleton package_ | Umer Rafi |  | MIT |
+| [`detector_msg_to_pose_array`](https://github.com/strands-project/strands_perception_people): _The detector_msg_to_pose_array package_ | Marc Hanheide | Christian Dondrup | MIT |
+| [`ground_plane_estimation`](https://github.com/strands-project/strands_perception_people): _The ground_plane_estimation package_ | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD |
+| [`people_tracker_filter`](https://github.com/strands-project/strands_perception_people): _The people_tracker_filter package_ | Marc Hanheide | Christian Dondrup | MIT |
+| [`mdl_people_tracker`](https://github.com/strands-project/strands_perception_people): _The mdl_people_tracker package_ | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD |
+| [`strands_perception_people`](https://github.com/strands-project/strands_perception_people): _The strands_perception_people metapackage_ | Marc Hanheide | Christian Dondrup | MIT |
+| [`upper_body_detector`](https://github.com/strands-project/strands_perception_people): _The upper_body_detector package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | BSD |
 ---
 
 # strands_qsr_lib
-Source Code: https://github.com/strands-project/strands_qsr_lib.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_qsr_lib__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_qsr_lib__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-qsr-lib ros-kinetic-qsr-prob-rep ros-kinetic-strands-qsr-lib`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.4.1-0`** (via release repository: https://github.com/strands-project-releases/strands_qsr_lib.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_qsr_lib
-    uri: https://github.com/strands-project/strands_qsr_lib.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_qsr_lib.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_qsr_lib__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_qsr_lib__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`qsr_lib`](apt://ros-kinetic-qsr-lib): _The qsr_lib package_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT |
-| [`qsr_prob_rep`](apt://ros-kinetic-qsr-prob-rep): _The qsr_prob_rep package_ | Marc Hanheide | Christian Dondrup | GPLv2 |
-| [`strands_qsr_lib`](apt://ros-kinetic-strands-qsr-lib): _The strands_qsr_lib metapackage_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT |
+| [`qsr_lib`](https://github.com/strands-project/strands_qsr_lib): _The qsr_lib package_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT |
+| [`qsr_prob_rep`](https://github.com/strands-project/strands_qsr_lib): _The qsr_prob_rep package_ | Marc Hanheide | Christian Dondrup | GPLv2 |
+| [`strands_qsr_lib`](https://github.com/strands-project/strands_qsr_lib): _The strands_qsr_lib metapackage_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT |
 ---
 
 # strands_recovery_behaviours
-Source Code: https://github.com/strands-project/strands_recovery_behaviours.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_recovery_behaviours__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_recovery_behaviours__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-strands-recovery-behaviours ros-kinetic-backtrack-behaviour ros-kinetic-strands-monitored-nav-states ros-kinetic-strands-human-help ros-kinetic-backoff-behaviour ros-kinetic-walking-group-recovery`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-0`** (via release repository: https://github.com/strands-project-releases/strands_recovery_behaviours.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_recovery_behaviours.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_recovery_behaviours__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_recovery_behaviours__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_recovery_behaviours
-    uri: https://github.com/strands-project/strands_recovery_behaviours.git
-    version: hydro-devel
-```
-
-__depends on the following repositories:__
-
-[`executive_smach_strands`](#executive_smach_strands)
+## Repository dependencies
+depends on these other repositories: [`executive_smach_strands`](#executive_smach_strands)
 , [`strands_social`](#strands_social)
 , [`scitos_common`](#scitos_common)
 , [`scitos_apps`](#scitos_apps)
@@ -2184,376 +1923,323 @@ __depends on the following repositories:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`strands_recovery_behaviours`](apt://ros-kinetic-strands-recovery-behaviours): _The strands_recovery_behaviours_ | Bruno Lacerda | Bruno Lacerda | MIT |
-| [`backtrack_behaviour`](apt://ros-kinetic-backtrack-behaviour): _The backtrack_behaviour package_ | Nils Bore |  | MIT |
-| [`strands_monitored_nav_states`](apt://ros-kinetic-strands-monitored-nav-states): _The strands_monitored_nav_states package_ | Bruno Lacerda |  | MIT |
-| [`strands_human_help`](apt://ros-kinetic-strands-human-help): _The strands_human_help package_ | Bruno Lacerda |  | MIT |
-| [`backoff_behaviour`](apt://ros-kinetic-backoff-behaviour): _Recovery behaviour that allows to aleviate mover_base mistakes._ | gestom | Tom Krajnik | MIT |
-| [`walking_group_recovery`](apt://ros-kinetic-walking-group-recovery): _The AAF walking group monitored navigation recovery package_ | Nils Bore | Nils Bore | BSD |
+| [`strands_recovery_behaviours`](https://github.com/strands-project/strands_recovery_behaviours): _The strands_recovery_behaviours_ | Bruno Lacerda | Bruno Lacerda | MIT |
+| [`backtrack_behaviour`](): _The backtrack_behaviour package_ | Nils Bore |  | MIT |
+| [`strands_monitored_nav_states`](): _The strands_monitored_nav_states package_ | Bruno Lacerda |  | MIT |
+| [`strands_human_help`](): _The strands_human_help package_ | Bruno Lacerda |  | MIT |
+| [`backoff_behaviour`](https://github.com/strands-project/strands_apps): _Recovery behaviour that allows to aleviate mover_base mistakes._ | gestom | Tom Krajnik | MIT |
+| [`walking_group_recovery`](https://github.com/strands-project/strands_deployment): _The AAF walking group monitored navigation recovery package_ | Nils Bore | Nils Bore | BSD |
 ---
 
 # strands_social
-Source Code: https://github.com/strands-project/strands_social.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_social__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_social__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-image-branding ros-kinetic-social-card-reader ros-kinetic-strands-social ros-kinetic-strands-tweets ros-kinetic-fake-camera-effects ros-kinetic-card-image-tweet`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-0`** (via release repository: https://github.com/strands-project-releases/strands_social.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_social.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_social__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_social__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_social
-    uri: https://github.com/strands-project/strands_social.git
-    version: hydro-devel
-```
-
-__depends on the following repositories:__
-
-[`scitos_common`](#scitos_common)
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`image_branding`](apt://ros-kinetic-image-branding): _The image_branding package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`social_card_reader`](apt://ros-kinetic-social-card-reader): _Can read a limited amount of commands from cards presented to its camera_ | Tom Krajnik | Tom Krajnik | MIT |
-| [`strands_social`](apt://ros-kinetic-strands-social): _The strands_social metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`strands_tweets`](apt://ros-kinetic-strands-tweets): _The strands_tweets package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`fake_camera_effects`](apt://ros-kinetic-fake-camera-effects): _The fake_camera_effects package_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`card_image_tweet`](apt://ros-kinetic-card-image-tweet): _The card_image_tweet package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`image_branding`](https://github.com/strands-project/strands_social): _The image_branding package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`social_card_reader`](): _Can read a limited amount of commands from cards presented to its camera_ | Tom Krajnik | Tom Krajnik | MIT |
+| [`strands_social`](http://github.com/strands-project/strands_social): _The strands_social metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_tweets`](https://github.com/strands-project/strands_social): _The strands_tweets package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`fake_camera_effects`](https://github.com/strands-project/strands_social): _The fake_camera_effects package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`card_image_tweet`](https://github.com/strands-project/strands_social): _The card_image_tweet package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 ---
 
 # strands_ui
-Source Code: https://github.com/strands-project/strands_ui.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_ui__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_ui__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-pygame-managed-player ros-kinetic-mary-tts ros-kinetic-music-player ros-kinetic-sound-player-server ros-kinetic-strands-webserver ros-kinetic-mongodb-media-server ros-kinetic-strands-ui ros-kinetic-robot-talk`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.1-0`** (via release repository: https://github.com/strands-project-releases/strands_ui.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_ui.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_ui__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_ui__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_ui
-    uri: https://github.com/strands-project/strands_ui.git
-    version: hydro-devel
-```
-
-__depends on the following repositories:__
-
-[`rosbridge_suite_lcas`](#rosbridge_suite_lcas)
+## Repository dependencies
+depends on these other repositories: [`rosbridge_suite_lcas`](#rosbridge_suite_lcas)
 , [`twitter_bootstrap`](#twitter_bootstrap)
 , [`mongodb_store`](#mongodb_store)
 , [`strands_webtools`](#strands_webtools)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`pygame_managed_player`](apt://ros-kinetic-pygame-managed-player): _This implements a pygame based player class that can (and should) be instantiated in any sound playing nodes (e.g. Mary, Music player of the walking group, sample playing for navigation feedback, etc.) It uses some negotiation between different instances of this class using a shared ROS topic and priorities to control the volume. E.g. speech output should be set to a high priority (1.0), ensuring that it always take preference over e.g. music (by assigning a music playing node a priority of 0.8). The volume is controlled by min_vol and max_vol, being floats between 0.0 (muted) and 1.0 (max volume). The player sets the volume to min_vol when another player with higher priority starts playing and sets it back to max_vol when that other component stops. Furthermore, the class wraps the strange pygame event handling into an event-driven framework, where programmers can register a stop_callback to be called whenever the playing ends. Also, optionally, play methods can be used blocking to wait for a tune to finish playing._ | Marc Hanheide | Marc Hanheide | MIT |
-| [`mary_tts`](apt://ros-kinetic-mary-tts): _The mary-tts package_ | Marc Hanheide |  | MARY License |
-| [`music_player`](apt://ros-kinetic-music-player): _The media player for AAF, working with general mp3 folders_ | Nils Bore | Nils Bore | BSD |
-| [`sound_player_server`](apt://ros-kinetic-sound-player-server): _The media player for AAF, working with general mp3 folders_ | Nils Bore | Nils Bore | BSD |
-| [`strands_webserver`](apt://ros-kinetic-strands-webserver): _A webserver which responds to ROS service calls to display content._ | Nick Hawes, Chris Burbridge | Nick Hawes, Chris Burbridge | MIT |
-| [`mongodb_media_server`](apt://ros-kinetic-mongodb-media-server): _The mongodb_media_server package provides a web based interface for storing and retrieving media files in a mongodb database._ | Chris Burbridge |  | MIT |
-| [`strands_ui`](apt://ros-kinetic-strands-ui): _The strands_ui metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
-| [`robot_talk`](apt://ros-kinetic-robot-talk): _The robot_talk package_ | Lars Kunze |  | BSD |
+| [`pygame_managed_player`](https://github.com/strands-project/strands_ui): _This implements a pygame based player class that can (and should) be instantiated in any sound playing nodes (e.g. Mary, Music player of the walking group, sample playing for navigation feedback, etc.) It uses some negotiation between different instances of this class using a shared ROS topic and priorities to control the volume. E.g. speech output should be set to a high priority (1.0), ensuring that it always take preference over e.g. music (by assigning a music playing node a priority of 0.8). The volume is controlled by min_vol and max_vol, being floats between 0.0 (muted) and 1.0 (max volume). The player sets the volume to min_vol when another player with higher priority starts playing and sets it back to max_vol when that other component stops. Furthermore, the class wraps the strange pygame event handling into an event-driven framework, where programmers can register a stop_callback to be called whenever the playing ends. Also, optionally, play methods can be used blocking to wait for a tune to finish playing._ | Marc Hanheide | Marc Hanheide | MIT |
+| [`mary_tts`](https://github.com/strands-project/strands_ui): _The mary-tts package_ | Marc Hanheide |  | MARY License |
+| [`music_player`](https://github.com/strands-project/strands_deployment): _The media player for AAF, working with general mp3 folders_ | Nils Bore | Nils Bore | BSD |
+| [`sound_player_server`](https://github.com/strands-project/strands_deployment): _The media player for AAF, working with general mp3 folders_ | Nils Bore | Nils Bore | BSD |
+| [`strands_webserver`](): _A webserver which responds to ROS service calls to display content._ | Nick Hawes, Chris Burbridge | Nick Hawes, Chris Burbridge | MIT |
+| [`mongodb_media_server`](): _The mongodb_media_server package provides a web based interface for storing and retrieving media files in a mongodb database._ | Chris Burbridge |  | MIT |
+| [`strands_ui`](https://github.com/strands-project/strands_ui): _The strands_ui metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`robot_talk`](): _The robot_talk package_ | Lars Kunze |  | BSD |
 ---
 
 # strands_webtools
-Source Code: https://github.com/strands-project/strands_webtools.git (branch: `kinetic-devel`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-strands-webtools`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-0`** (via release repository: https://github.com/strands-project-releases/strands_webtools.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_webtools.git (branch: `kinetic-devel`)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: strands_webtools
-    uri: https://github.com/strands-project/strands_webtools.git
-    version: kinetic-devel
-```
-
-__depends on the following repositories:__
-
-[`scitos_common`](#scitos_common)
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
 , [`rosbridge_suite_lcas`](#rosbridge_suite_lcas)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`strands_webtools`](apt://ros-kinetic-strands-webtools): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD |
+| [`strands_webtools`](): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD |
 ---
 
 # tf_bag
-Source Code: https://github.com/LCAS/tf_bag.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tf_bag__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tf_bag__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-tf-bag`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.1-0`** (via release repository: https://github.com/lcas-releases/tf_bag.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: tf_bag
-    uri: https://github.com/LCAS/tf_bag.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/tf_bag.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tf_bag__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tf_bag__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`tf_bag`](apt://ros-kinetic-tf-bag): _Utilities to transparently use tf data recorded with rosbag_ | Manuel Fernandez-Carmona | Marco Esposito | LGPLv3 |
+| [`tf_bag`](): _Utilities to transparently use tf data recorded with rosbag_ | Manuel Fernandez-Carmona | Marco Esposito | LGPLv3 |
 ---
 
 # thin_navigation
-Source Code: https://bitbucket.org/mhanheide/thin_navigation.git (branch: `master`)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-thin-navigation`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.3-0`** (via release repository: https://github.com/LCAS/thin_navigation_release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: thin_navigation
-    uri: https://bitbucket.org/mhanheide/thin_navigation.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://bitbucket.org/mhanheide/thin_navigation.git (branch: `master`)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`thin_navigation`](apt://ros-kinetic-thin-navigation): _The thin_navigation package_ | Marc Hanheide | Giorgio Grisetti | TODO |
+| [`thin_navigation`](): _The thin_navigation package_ | Marc Hanheide | Giorgio Grisetti | TODO |
 ---
 
 # thorvald
-Source Code: https://github.com/LCAS/Thorvald.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-thorvald-msgs ros-kinetic-thorvald-base ros-kinetic-thorvald-teleop ros-kinetic-thorvald-gui ros-kinetic-thorvald-description ros-kinetic-thorvald ros-kinetic-thorvald-twist-mux ros-kinetic-thorvald-can-devices ros-kinetic-thorvald-example-robots ros-kinetic-thorvald-bringup ros-kinetic-thorvald-gazebo-plugins ros-kinetic-thorvald-simulator ros-kinetic-thorvald-2dnav`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.1-1`** (via release repository: https://github.com/LCAS/thorvald-releases.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/Thorvald.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: thorvald
-    uri: https://github.com/LCAS/Thorvald.git
-    version: kinetic-devel
-```
-
-__depends on the following repositories:__
-
-[`velodyne_simulator8`](#velodyne_simulator8)
+## Repository dependencies
+depends on these other repositories: [`velodyne_simulator8`](#velodyne_simulator8)
 , [`depth_sensors`](#depth_sensors)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`thorvald_msgs`](apt://ros-kinetic-thorvald-msgs): _The thorvald_msgs package_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_base`](apt://ros-kinetic-thorvald-base): _This package handles communication between ros and the robot's CANopen network. CAN communication is by means of a PCAN-USB adapter and the excellent cob_generic_can package_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_teleop`](apt://ros-kinetic-thorvald-teleop): _This package converts joy messages into velocity commands for the Thorvald robotic platform_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_gui`](apt://ros-kinetic-thorvald-gui): _GUIs for the Thorvald II robot_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_description`](apt://ros-kinetic-thorvald-description): _A package for generating Thorvald II model descriptions_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald`](apt://ros-kinetic-thorvald): _Metapackage for Thorvald II software_ | Lars Grimstad |  | TODO |
-| [`thorvald_twist_mux`](apt://ros-kinetic-thorvald-twist-mux): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO |
-| [`thorvald_can_devices`](apt://ros-kinetic-thorvald-can-devices): _This package provide an interface for motor drives (and soon also one for batteries) connected to a CAN network._ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_example_robots`](apt://ros-kinetic-thorvald-example-robots): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_bringup`](apt://ros-kinetic-thorvald-bringup): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_gazebo_plugins`](apt://ros-kinetic-thorvald-gazebo-plugins): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_simulator`](apt://ros-kinetic-thorvald-simulator): _Metapackage for Thorvald II simulation software_ | Lars Grimstad |  | TODO |
-| [`thorvald_2dnav`](apt://ros-kinetic-thorvald-2dnav): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_msgs`](): _The thorvald_msgs package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_base`](): _This package handles communication between ros and the robot's CANopen network. CAN communication is by means of a PCAN-USB adapter and the excellent cob_generic_can package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_teleop`](): _This package converts joy messages into velocity commands for the Thorvald robotic platform_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_gui`](): _GUIs for the Thorvald II robot_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_description`](): _A package for generating Thorvald II model descriptions_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald`](): _Metapackage for Thorvald II software_ | Lars Grimstad |  | TODO |
+| [`thorvald_twist_mux`](): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO |
+| [`thorvald_can_devices`](): _This package provide an interface for motor drives (and soon also one for batteries) connected to a CAN network._ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_example_robots`](): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_bringup`](): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_gazebo_plugins`](): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_simulator`](): _Metapackage for Thorvald II simulation software_ | Lars Grimstad |  | TODO |
+| [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 ---
 
 # tradr_uol
-Source Code: https://github.com/LCAS/tradr_uol.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tradr_uol__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tradr_uol__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-nifti-teleop ros-kinetic-nifti-robot-driver-msgs ros-kinetic-vrep-ugv-simulation ros-kinetic-vrep-common ros-kinetic-robot-trajectory-saver-msgs ros-kinetic-patrolling-build-graph-msgs ros-kinetic-tradr-trajectory-control ros-kinetic-tradr-path-planner-rviz-wp-plugin ros-kinetic-exploration-msgs ros-kinetic-networkanalysis-msgs ros-kinetic-nifti-robot-description ros-kinetic-ms-octomap-mapping ros-kinetic-tradr-path-planner ros-kinetic-ms-octomap-server ros-kinetic-stamped-msgs ros-kinetic-tradr-trajectory-control-msgs ros-kinetic-wireless-network-msgs ros-kinetic-vrep-ugv-plugin ros-kinetic-nifti-launchers`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.11-0`** (via release repository: https://github.com/lcas-releases/tradr_uol.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/tradr_uol.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tradr_uol__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tradr_uol__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: tradr_uol
-    uri: https://github.com/LCAS/tradr_uol.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`pcl_conversions_c11`](#pcl_conversions_c11)
+## Repository dependencies
+depends on these other repositories: [`pcl_conversions_c11`](#pcl_conversions_c11)
 , [`pcl_catkin_c11`](#pcl_catkin_c11)
 , [`perception_pcl_c11`](#perception_pcl_c11)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`nifti_teleop`](apt://ros-kinetic-nifti-teleop): _The nifti_teleop package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas, Renaud Dubé, Abel Gawel, Martin Pecka | BSD |
-| [`nifti_robot_driver_msgs`](apt://ros-kinetic-nifti-robot-driver-msgs): _The nifti_robot_driver_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas | BSD |
-| [`vrep_ugv_simulation`](apt://ros-kinetic-vrep-ugv-simulation): _The VREP UGV simulation package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Luigi Freda and Mario Gianni | BSD |
-| [`vrep_common`](apt://ros-kinetic-vrep-common): _Common messages_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Marc | GPLv3 |
-| [`robot_trajectory_saver_msgs`](apt://ros-kinetic-robot-trajectory-saver-msgs): _The robot_trajectory_saver_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`patrolling_build_graph_msgs`](apt://ros-kinetic-patrolling-build-graph-msgs): _The patrolling_build_graph_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`tradr_trajectory_control`](apt://ros-kinetic-tradr-trajectory-control): _The trajectory control package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`tradr_path_planner_rviz_wp_plugin`](apt://ros-kinetic-tradr-path-planner-rviz-wp-plugin): _The tradr_path_planner_rviz_wp_plugin package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`exploration_msgs`](apt://ros-kinetic-exploration-msgs): _The exploration_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`networkanalysis_msgs`](apt://ros-kinetic-networkanalysis-msgs): _Network analysis package in ROS, messages. Developed for TRADR-TJEX_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`nifti_robot_description`](apt://ros-kinetic-nifti-robot-description): _The package containing the NIFTI robot 3D model data which can be loaded in Rviz._ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`ms_octomap_mapping`](apt://ros-kinetic-ms-octomap-mapping): _Mapping tools to be used with the_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
-| [`tradr_path_planner`](apt://ros-kinetic-tradr-path-planner): _The tradr_path_planner package - path planner_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`ms_octomap_server`](apt://ros-kinetic-ms-octomap-server): _octomap_server loads a 3D map (as Octree-based OctoMap) and distributes it to other nodes in a compact binary format. It also allows to incrementally build 3D OctoMaps, and provides map saving in the node octomap_saver._ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
-| [`stamped_msgs`](apt://ros-kinetic-stamped-msgs): _std_msgs with headers (timestamps)._ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | TRADR |
-| [`tradr_trajectory_control_msgs`](apt://ros-kinetic-tradr-trajectory-control-msgs): _The tradr_trajectory_control_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`wireless_network_msgs`](apt://ros-kinetic-wireless-network-msgs): _A set of useful messages for the TRADR project related to Wireless network monitoring, mapping and predictions_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Ramviyas Parasuraman, Sergio Caccamo | BSD |
-| [`vrep_ugv_plugin`](apt://ros-kinetic-vrep-ugv-plugin): _V-REP plugin for ROS interface - modified by Alcor for enabling track_vel_cmd messages for the ugv_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Marc | GPLv3 |
-| [`nifti_launchers`](apt://ros-kinetic-nifti-launchers): _Global launchers and configuration files_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas | BSD |
+| [`nifti_teleop`](): _The nifti_teleop package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas, Renaud Dubé, Abel Gawel, Martin Pecka | BSD |
+| [`nifti_robot_driver_msgs`](): _The nifti_robot_driver_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas | BSD |
+| [`vrep_ugv_simulation`](): _The VREP UGV simulation package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Luigi Freda and Mario Gianni | BSD |
+| [`vrep_common`](http://www.coppeliarobotics.com): _Common messages_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Marc | GPLv3 |
+| [`robot_trajectory_saver_msgs`](): _The robot_trajectory_saver_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`patrolling_build_graph_msgs`](): _The patrolling_build_graph_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`tradr_trajectory_control`](): _The trajectory control package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`tradr_path_planner_rviz_wp_plugin`](): _The tradr_path_planner_rviz_wp_plugin package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`exploration_msgs`](): _The exploration_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`networkanalysis_msgs`](): _Network analysis package in ROS, messages. Developed for TRADR-TJEX_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`nifti_robot_description`](): _The package containing the NIFTI robot 3D model data which can be loaded in Rviz._ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`ms_octomap_mapping`](http://ros.org/wiki/octomap_mapping): _Mapping tools to be used with the_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
+| [`tradr_path_planner`](): _The tradr_path_planner package - path planner_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`ms_octomap_server`](http://www.ros.org/wiki/octomap_server): _octomap_server loads a 3D map (as Octree-based OctoMap) and distributes it to other nodes in a compact binary format. It also allows to incrementally build 3D OctoMaps, and provides map saving in the node octomap_saver._ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
+| [`stamped_msgs`](): _std_msgs with headers (timestamps)._ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | TRADR |
+| [`tradr_trajectory_control_msgs`](): _The tradr_trajectory_control_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`wireless_network_msgs`](): _A set of useful messages for the TRADR project related to Wireless network monitoring, mapping and predictions_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Ramviyas Parasuraman, Sergio Caccamo | BSD |
+| [`vrep_ugv_plugin`](http://www.coppeliarobotics.com): _V-REP plugin for ROS interface - modified by Alcor for enabling track_vel_cmd messages for the ugv_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Marc | GPLv3 |
+| [`nifti_launchers`](): _Global launchers and configuration files_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas | BSD |
 ---
 
 # turtlebot_apps
-Source Code: https://github.com/LCAS/turtlebot_apps.git (branch: `indigo`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_apps__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_apps__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-follower ros-kinetic-turtlebot-rapps ros-kinetic-turtlebot-calibration ros-kinetic-turtlebot-navigation ros-kinetic-turtlebot-actions`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`2.3.9-0`** (via release repository: https://github.com/lcas-releases/turtlebot_apps.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: turtlebot_apps
-    uri: https://github.com/LCAS/turtlebot_apps.git
-    version: indigo
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/turtlebot_apps.git (branch: `indigo`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_apps__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_apps__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`turtlebot_apps`](apt://ros-kinetic-turtlebot-apps): _turtlebot_apps is a group of simple demos and exmaples to run on your TurtleBot to help you get started with ROS and TurtleBot._ | Marc Hanheide |  | BSD |
-| [`turtlebot_follower`](apt://ros-kinetic-turtlebot-follower): _Follower for the turtlebot. Follows humans and robots around by following the centroid of a box points in front of the turtlebot._ | Marc Hanheide | Tony Pratkanis | BSD |
-| [`turtlebot_rapps`](apt://ros-kinetic-turtlebot-rapps): _The core set of turtlebot 'app manager' apps are defined in this package._ | Marc Hanheide |  | BSD |
-| [`turtlebot_calibration`](apt://ros-kinetic-turtlebot-calibration): _turtlebot_calibration_ | Marc Hanheide | Wim Meeussen | BSD |
-| [`turtlebot_navigation`](apt://ros-kinetic-turtlebot-navigation): _turtlebot_navigation_ | Marc Hanheide | Tully Foote | BSD |
-| [`turtlebot_actions`](apt://ros-kinetic-turtlebot-actions): _turtlebot_actions provides several basic actionlib actions for the TurtleBot._ | Marc Hanheide | Helen Oleynikova, Melonee Wise | BSD |
+| [`turtlebot_apps`](http://ros.org/wiki/turtlebot_apps): _turtlebot_apps is a group of simple demos and exmaples to run on your TurtleBot to help you get started with ROS and TurtleBot._ | Marc Hanheide |  | BSD |
+| [`turtlebot_follower`](http://ros.org/wiki/turtlebot_apps): _Follower for the turtlebot. Follows humans and robots around by following the centroid of a box points in front of the turtlebot._ | Marc Hanheide | Tony Pratkanis | BSD |
+| [`turtlebot_rapps`](http://ros.org/wiki/turtlebot_rapps): _The core set of turtlebot 'app manager' apps are defined in this package._ | Marc Hanheide |  | BSD |
+| [`turtlebot_calibration`](http://ros.org/wiki/turtlebot_calibration): _turtlebot_calibration_ | Marc Hanheide | Wim Meeussen | BSD |
+| [`turtlebot_navigation`](http://ros.org/wiki/turtlebot_navigation): _turtlebot_navigation_ | Marc Hanheide | Tully Foote | BSD |
+| [`turtlebot_actions`](http://ros.org/wiki/turtlebot_actions): _turtlebot_actions provides several basic actionlib actions for the TurtleBot._ | Marc Hanheide | Helen Oleynikova, Melonee Wise | BSD |
 ---
 
 # turtlebot_simulator
-Source Code: https://github.com/LCAS/turtlebot_simulator.git (branch: `indigo`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_simulator__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_simulator__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-turtlebot-simulator ros-kinetic-turtlebot-stdr ros-kinetic-turtlebot-gazebo ros-kinetic-turtlebot-stage`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`2.2.3-0`** (via release repository: https://github.com/lcas-releases/turtlebot_simulator.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/turtlebot_simulator.git (branch: `indigo`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_simulator__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_simulator__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: turtlebot_simulator
-    uri: https://github.com/LCAS/turtlebot_simulator.git
-    version: indigo
-```
-
-__depends on the following repositories:__
-
-[`turtlebot_apps`](#turtlebot_apps)
+## Repository dependencies
+depends on these other repositories: [`turtlebot_apps`](#turtlebot_apps)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`turtlebot_simulator`](apt://ros-kinetic-turtlebot-simulator): _Catkin metapackage for the turtlebot_simulator stack_ | Marc Hanheide | Willow | BSD |
-| [`turtlebot_stdr`](apt://ros-kinetic-turtlebot-stdr): _Stdr version of turtlebot simulation. Convenient to test 2D-navigation related stuffs_ | Marc Hanheide | Mehdi Tlili | BSD |
-| [`turtlebot_gazebo`](apt://ros-kinetic-turtlebot-gazebo): _Gazebo launchers and worlds for TurtleBot simulation_ | Marc Hanheide | Willow Garage | BSD |
-| [`turtlebot_stage`](apt://ros-kinetic-turtlebot-stage): _Stage version of turtlebot simulation. Convenient to test 2D-navigation related stuffs_ | Marc Hanheide | Jorge Santos | BSD |
+| [`turtlebot_simulator`](http://ros.org/wiki/turtlebot_simulator): _Catkin metapackage for the turtlebot_simulator stack_ | Marc Hanheide | Willow | BSD |
+| [`turtlebot_stdr`](http://wiki.ros.org/turtlebot_stdr): _Stdr version of turtlebot simulation. Convenient to test 2D-navigation related stuffs_ | Marc Hanheide | Mehdi Tlili | BSD |
+| [`turtlebot_gazebo`](http://ros.org/wiki/turtlebot_gazebo): _Gazebo launchers and worlds for TurtleBot simulation_ | Marc Hanheide | Willow Garage | BSD |
+| [`turtlebot_stage`](http://wiki.ros.org/turtlebot_stage): _Stage version of turtlebot simulation. Convenient to test 2D-navigation related stuffs_ | Marc Hanheide | Jorge Santos | BSD |
 ---
 
 # twitter_bootstrap
-Source Code: https://github.com/strands-project/twitter_bootstrap.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__twitter_bootstrap__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__twitter_bootstrap__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-twitter-bootstrap`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.3-0`** (via release repository: https://github.com/strands-project-releases/twitter_bootstrap.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: twitter_bootstrap
-    uri: https://github.com/strands-project/twitter_bootstrap.git
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/twitter_bootstrap.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__twitter_bootstrap__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__twitter_bootstrap__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`twitter_bootstrap`](apt://ros-kinetic-twitter-bootstrap): _This package contains the source for Bootstrap and exposes it to catkin in a way that makes it useable within ROS nodes which create webpages. All code under bootstrap is licensed and authored according to the original documentation of that package._ | Nick Hawes |  | MIT |
+| [`twitter_bootstrap`](http://getbootstrap.com): _This package contains the source for Bootstrap and exposes it to catkin in a way that makes it useable within ROS nodes which create webpages. All code under bootstrap is licensed and authored according to the original documentation of that package._ | Nick Hawes |  | MIT |
 ---
 
 # um7
-Source Code: https://github.com/LCAS/um7.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__um7__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__um7__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-um7`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.6-1`** (via release repository: https://github.com/lcas-releases/um7.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: um7
-    uri: https://github.com/LCAS/um7.git
-    version: indigo-devel
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/um7.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__um7__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__um7__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`um7`](apt://ros-kinetic-um7): _The um7 package provides a C++ implementation of the CH Robotics serial protocol, and a corresponding ROS node for publishing standard ROS orientation topics from a UM7._ | Michael Hutchinson, Michael Hutchinson | Mike Purvis, Alex Brown | BSD |
+| [`um7`](): _The um7 package provides a C++ implementation of the CH Robotics serial protocol, and a corresponding ROS node for publishing standard ROS orientation topics from a UM7._ | Michael Hutchinson, Michael Hutchinson | Mike Purvis, Alex Brown | BSD |
 ---
 
 # uol_cmp9767m
-Source Code: https://github.com/LCAS/CMP9767M.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-uol-cmp9767m-tutorial ros-kinetic-uol-cmp9767m-base`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.5.2-1`** (via release repository: https://github.com/lcas-releases/CMP9767M.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/CMP9767M.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: uol_cmp9767m
-    uri: https://github.com/LCAS/CMP9767M.git
-    version: master
-```
-
-__depends on the following repositories:__
-
-[`velodyne_simulator8`](#velodyne_simulator8)
+## Repository dependencies
+depends on these other repositories: [`velodyne_simulator8`](#velodyne_simulator8)
 , [`strands_navigation`](#strands_navigation)
 , [`thorvald`](#thorvald)
 , [`depth_sensors`](#depth_sensors)
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`uol_cmp9767m_tutorial`](apt://ros-kinetic-uol-cmp9767m-tutorial): _The uol_cmp9767m_tutorial package_ | mhanheide | mhanheide, gcielniak, gpdas | TODO |
-| [`uol_cmp9767m_base`](apt://ros-kinetic-uol-cmp9767m-base): _The uol_cmp9767m_base package_ | mhanheide | mhanheide, gpdas | TODO |
+| [`uol_cmp9767m_tutorial`](): _The uol_cmp9767m_tutorial package_ | mhanheide | mhanheide, gcielniak, gpdas | TODO |
+| [`uol_cmp9767m_base`](): _The uol_cmp9767m_base package_ | mhanheide | mhanheide, gpdas | TODO |
 ---
 
 # v4r
-Source Code: https://github.com/strands-project/v4r.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/v4r.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__v4r__ubuntu_xenial_amd64/)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -2564,64 +2250,58 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| `v4r`: _The Vision for Robotics Library of ACIN TUW_ | Thomas Faeulhammer, Sergey Alexandrov, Michael Zillich |  | MIT |
+| [`v4r`](https://rgit.acin.tuwien.ac.at/root/v4r): _The Vision for Robotics Library of ACIN TUW_ | Thomas Faeulhammer, Sergey Alexandrov, Michael Zillich |  | MIT |
 ---
 
 # velodyne_oru
-Source Code: https://github.com/dan11003/velodyne_pointcloud_oru (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-velodyne-pointcloud-oru`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.5.5-1`** (via release repository: https://github.com/LCAS/velodyne-release.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: velodyne_oru
-    uri: https://github.com/dan11003/velodyne_pointcloud_oru
-    version: master
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/dan11003/velodyne_pointcloud_oru (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`velodyne_pointcloud_oru`](apt://ros-kinetic-velodyne-pointcloud-oru): _Copy of velodyne_pointcloud - Point cloud conversions for Velodyne 3D LIDARs._ | Daniel Adolfsson |  | BSD |
+| [`velodyne_pointcloud_oru`](https://github.com/dan11003/velodyne_pointcloud_oru): _Copy of velodyne_pointcloud - Point cloud conversions for Velodyne 3D LIDARs._ | Daniel Adolfsson |  | BSD |
 ---
 
 # velodyne_simulator8
-Source Code: https://github.com/LCAS/velodyne_simulator.git (branch: `gazebo8`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_simulator8__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_simulator8__ubuntu_xenial_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-velodyne-simulator8 ros-kinetic-velodyne-description8 ros-kinetic-velodyne-gazebo-plugins8`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.1.5-1`** (via release repository: https://github.com/lcas-releases/velodyne_simulator.git)
 
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: velodyne_simulator8
-    uri: https://github.com/LCAS/velodyne_simulator.git
-    version: gazebo8
-```
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/velodyne_simulator.git (branch: `gazebo8`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_simulator8__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_simulator8__ubuntu_xenial_amd64/)
 
 
 
-__included packages:__
+
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`velodyne_simulator8`](apt://ros-kinetic-velodyne-simulator8): _Metapackage allowing easy installation of Velodyne simulation components._ | Manuel Fernandez-Carmona | Kevin Hallenbeck | BSD |
-| [`velodyne_description8`](apt://ros-kinetic-velodyne-description8): _URDF and meshes describing Velodyne laser scanners._ | Manuel Fernandez-Carmona | Kevin Hallenbeck | BSD |
-| [`velodyne_gazebo_plugins8`](apt://ros-kinetic-velodyne-gazebo-plugins8): _Gazebo plugin to provide simulated data from Velodyne laser scanners._ | Manuel Fernandez-Carmona | Kevin Hallenbeck | BSD |
+| [`velodyne_simulator8`](http://wiki.ros.org/velodyne_simulator): _Metapackage allowing easy installation of Velodyne simulation components._ | Manuel Fernandez-Carmona | Kevin Hallenbeck | BSD |
+| [`velodyne_description8`](http://wiki.ros.org/velodyne_description): _URDF and meshes describing Velodyne laser scanners._ | Manuel Fernandez-Carmona | Kevin Hallenbeck | BSD |
+| [`velodyne_gazebo_plugins8`](http://wiki.ros.org/velodyne_gazebo_plugins): _Gazebo plugin to provide simulated data from Velodyne laser scanners._ | Manuel Fernandez-Carmona | Kevin Hallenbeck | BSD |
 ---
 
 # whycon
-Source Code: https://github.com/LCAS/whycon.git (branch: `master`)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/whycon.git (branch: `master`)
 
 
-__`rosinstall` definition:__
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
 
 ```
 - git:
@@ -2632,7 +2312,7 @@ __`rosinstall` definition:__
 
 
 
-__included packages:__
+## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
