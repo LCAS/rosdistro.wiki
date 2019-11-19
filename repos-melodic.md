@@ -499,6 +499,10 @@ Install using `apt install ros-melodic-steering-functions`.
     version: hydro-devel
 ```
 
+## Repository dependencies
+depends on these other repositories: [`twitter_bootstrap`](#twitter_bootstrap)
+, [`strands_webtools`](#strands_webtools)
+
 
 
 ## Included packages
@@ -513,6 +517,28 @@ Install using `apt install ros-melodic-steering-functions`.
 | [`mongodb_media_server`](): _The mongodb_media_server package provides a web based interface for storing and retrieving media files in a mongodb database._ | Chris Burbridge |  | MIT |
 | [`strands_ui`](https://github.com/strands-project/strands_ui): _The strands_ui metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
 | [`robot_talk`](): _The robot_talk package_ | Lars Kunze |  | BSD |
+---
+
+# strands_webtools
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-strands-webtools`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/strands-project-releases/strands_webtools.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_webtools.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/)
+
+
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
+, [`robot_pose_publisher`](#robot_pose_publisher)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`strands_webtools`](): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD |
 ---
 
 # thorvald
@@ -543,6 +569,42 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | [`thorvald_gazebo_plugins`](): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_simulator`](): _Metapackage for Thorvald II simulation software_ | Lars Grimstad |  | TODO |
 | [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+---
+
+# twitter_bootstrap
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-twitter-bootstrap`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.3-1`** (via release repository: https://github.com/strands-project-releases/twitter_bootstrap.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/twitter_bootstrap.git (branch: `master`)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`twitter_bootstrap`](http://getbootstrap.com): _This package contains the source for Bootstrap and exposes it to catkin in a way that makes it useable within ROS nodes which create webpages. All code under bootstrap is licensed and authored according to the original documentation of that package._ | Nick Hawes |  | MIT |
+---
+
+# um7
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-um7`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.6-1`** (via release repository: https://github.com/lcas-releases/um7.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/um7.git (branch: `indigo-devel`)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`um7`](): _The um7 package provides a C++ implementation of the CH Robotics serial protocol, and a corresponding ROS node for publishing standard ROS orientation topics from a UM7._ | Michael Hutchinson, Michael Hutchinson | Mike Purvis, Alex Brown | BSD |
 ---
 
 # velodyne_oru

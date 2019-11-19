@@ -1817,7 +1817,30 @@ pkgs:
     repository: strands_ui
     status: source
     url: null
-  thorvald: &id089
+  strands_webtools: &id089
+    authors:
+    - Lars Kunze
+    - Nick Hawes
+    - Marc Hanheide
+    deps: !!set
+      catkin: null
+      robot_pose_publisher: null
+      rosapi: null
+      rosauth: null
+      rosbridge_library: null
+      rosbridge_server: null
+      scitos_description: null
+      tf2_web_republisher: null
+      web_video_server: null
+    description: Remote control our robots via a browser
+    license: BSD
+    maintainers:
+    - Lars Kunze
+    name: strands_webtools
+    repository: strands_webtools
+    status: released
+    url: null
+  thorvald: &id090
     authors: ''
     deps: !!set
       catkin: null
@@ -1838,7 +1861,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_2dnav: &id090
+  thorvald_2dnav: &id091
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1859,7 +1882,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_base: &id091
+  thorvald_base: &id092
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1895,7 +1918,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_bringup: &id092
+  thorvald_bringup: &id093
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1916,7 +1939,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_can_devices: &id093
+  thorvald_can_devices: &id094
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1934,7 +1957,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_description: &id094
+  thorvald_description: &id095
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1953,7 +1976,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_example_robots: &id095
+  thorvald_example_robots: &id096
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1967,7 +1990,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gazebo_plugins: &id096
+  thorvald_gazebo_plugins: &id097
     authors:
     - Lars Grimstad
     deps: !!set
@@ -1990,7 +2013,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gui: &id097
+  thorvald_gui: &id098
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2009,7 +2032,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_msgs: &id098
+  thorvald_msgs: &id099
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2026,7 +2049,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_simulator: &id099
+  thorvald_simulator: &id100
     authors: ''
     deps: !!set
       catkin: null
@@ -2040,7 +2063,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_teleop: &id100
+  thorvald_teleop: &id101
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2061,7 +2084,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_twist_mux: &id101
+  thorvald_twist_mux: &id102
     authors: ''
     deps: !!set
       catkin: null
@@ -2098,6 +2121,48 @@ pkgs:
     repository: spencer_people_tracking
     status: source
     url: null
+  twitter_bootstrap: &id103
+    authors: ''
+    deps: !!set
+      catkin: null
+    description: This package contains the source for Bootstrap and exposes it to
+      catkin in a way that makes it useable within ROS nodes which create webpages.
+      All code under bootstrap is licensed and authored according to the original
+      documentation of that package.
+    license: MIT
+    maintainers:
+    - Nick Hawes
+    name: twitter_bootstrap
+    repository: twitter_bootstrap
+    status: released
+    url: http://getbootstrap.com
+  um7: &id104
+    authors:
+    - Mike Purvis
+    - Alex Brown
+    deps: !!set
+      catkin: null
+      geometry_msgs: null
+      message_generation: null
+      message_runtime: null
+      roscpp: null
+      roslint: null
+      sensor_msgs: null
+      serial: null
+      std_msgs: null
+      tf: null
+      tf2_geometry_msgs: null
+    description: The um7 package provides a C++ implementation of the CH Robotics
+      serial protocol, and a corresponding ROS node for publishing standard ROS orientation
+      topics from a UM7.
+    license: BSD
+    maintainers:
+    - Michael Hutchinson
+    - Michael Hutchinson
+    name: um7
+    repository: um7
+    status: released
+    url: null
   usb_cam: &id047
     authors:
     - Benjamin Pitzer
@@ -2123,7 +2188,7 @@ pkgs:
       - null
       - type: website
         url: http://wiki.ros.org/usb_cam
-  velodyne_pointcloud_oru: &id102
+  velodyne_pointcloud_oru: &id105
     authors: ''
     deps: !!set
       angles: null
@@ -2184,7 +2249,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  whycon_ros: &id103
+  whycon_ros: &id106
     authors:
     - Tom Krajnik
     deps: !!set
@@ -2473,6 +2538,7 @@ repositories:
     release_version: 0.2.4-1
     required_by_repositories: !!set
       scitos_common: null
+      strands_webtools: null
     requires_repositories: !!set {}
     status: released
     type: null
@@ -2528,7 +2594,8 @@ repositories:
       scitos_msgs: *id030
     release_url: https://github.com/strands-project-releases/scitos_common.git
     release_version: 0.1.12-1
-    required_by_repositories: !!set {}
+    required_by_repositories: !!set
+      strands_webtools: null
     requires_repositories: !!set
       robot_pose_publisher: null
     status: released
@@ -2781,10 +2848,10 @@ repositories:
       rostest: null
       std_msgs: null
       std_srvs: null
-      strands_webtools: null
       tf2_web_republisher: null
+    internal_dependencies: !!set
+      strands_webtools: null
       twitter_bootstrap: null
-    internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64/
     packages:
       mary_tts: *id081
@@ -2798,11 +2865,39 @@ repositories:
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
-    requires_repositories: !!set {}
+    requires_repositories: !!set
+      strands_webtools: null
+      twitter_bootstrap: null
     status: source
     type: git
     url: https://github.com/strands-project/strands_ui.git
     version: hydro-devel
+  strands_webtools:
+    external_dependencies: !!set
+      catkin: null
+      rosapi: null
+      rosauth: null
+      rosbridge_library: null
+      rosbridge_server: null
+      tf2_web_republisher: null
+      web_video_server: null
+    internal_dependencies: !!set
+      robot_pose_publisher: null
+      scitos_description: null
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/
+    packages:
+      strands_webtools: *id089
+    release_url: https://github.com/strands-project-releases/strands_webtools.git
+    release_version: 0.1.0-1
+    required_by_repositories: !!set
+      strands_ui: null
+    requires_repositories: !!set
+      robot_pose_publisher: null
+      scitos_common: null
+    status: released
+    type: git
+    url: https://github.com/strands-project/strands_webtools.git
+    version: kinetic-devel
   thorvald:
     external_dependencies: !!set
       actionlib_msgs: null
@@ -2844,19 +2939,19 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/
     packages:
-      thorvald: *id089
-      thorvald_2dnav: *id090
-      thorvald_base: *id091
-      thorvald_bringup: *id092
-      thorvald_can_devices: *id093
-      thorvald_description: *id094
-      thorvald_example_robots: *id095
-      thorvald_gazebo_plugins: *id096
-      thorvald_gui: *id097
-      thorvald_msgs: *id098
-      thorvald_simulator: *id099
-      thorvald_teleop: *id100
-      thorvald_twist_mux: *id101
+      thorvald: *id090
+      thorvald_2dnav: *id091
+      thorvald_base: *id092
+      thorvald_bringup: *id093
+      thorvald_can_devices: *id094
+      thorvald_description: *id095
+      thorvald_example_robots: *id096
+      thorvald_gazebo_plugins: *id097
+      thorvald_gui: *id098
+      thorvald_msgs: *id099
+      thorvald_simulator: *id100
+      thorvald_teleop: *id101
+      thorvald_twist_mux: *id102
     release_url: https://github.com/LCAS/thorvald-releases.git
     release_version: 1.3.0-1
     required_by_repositories: !!set {}
@@ -2865,6 +2960,47 @@ repositories:
     type: git
     url: https://github.com/LCAS/Thorvald.git
     version: melodic-devel
+  twitter_bootstrap:
+    external_dependencies: !!set
+      catkin: null
+    internal_dependencies: !!set {}
+    jenkins_job: null
+    packages:
+      twitter_bootstrap: *id103
+    release_url: https://github.com/strands-project-releases/twitter_bootstrap.git
+    release_version: 0.0.3-1
+    required_by_repositories: !!set
+      strands_ui: null
+    requires_repositories: !!set {}
+    status: released
+    type: git
+    url: https://github.com/strands-project/twitter_bootstrap.git
+    version: master
+  um7:
+    external_dependencies: !!set
+      catkin: null
+      geometry_msgs: null
+      message_generation: null
+      message_runtime: null
+      roscpp: null
+      roslint: null
+      sensor_msgs: null
+      serial: null
+      std_msgs: null
+      tf: null
+      tf2_geometry_msgs: null
+    internal_dependencies: !!set {}
+    jenkins_job: null
+    packages:
+      um7: *id104
+    release_url: https://github.com/lcas-releases/um7.git
+    release_version: 0.0.6-1
+    required_by_repositories: !!set {}
+    requires_repositories: !!set {}
+    status: released
+    type: git
+    url: https://github.com/LCAS/um7.git
+    version: indigo-devel
   velodyne_oru:
     external_dependencies: !!set
       angles: null
@@ -2887,7 +3023,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/
     packages:
-      velodyne_pointcloud_oru: *id102
+      velodyne_pointcloud_oru: *id105
     release_url: https://github.com/LCAS/velodyne-release.git
     release_version: 1.5.5-1
     required_by_repositories: !!set {}
@@ -2915,7 +3051,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/
     packages:
-      whycon_ros: *id103
+      whycon_ros: *id106
     release_url: null
     release_version: null
     required_by_repositories: !!set
