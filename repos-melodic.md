@@ -284,6 +284,41 @@ Install using `apt install ros-melodic-catkin-test-pkg`.
 | [`catkin_test_pkg`](): _The catkin_test_pkg package_ | marc |  | TODO |
 ---
 
+# scitos_apps
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_apps.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_apps__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_apps__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: scitos_apps
+    uri: https://github.com/strands-project/scitos_apps.git
+    version: hydro-devel
+```
+
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`scitos_teleop`](https://github.com/strands-project/scitos_apps): _The scitos teleoperation package_ | Christian Dondrup | Nick Hawes, Christian Dondrup | MIT |
+| [`scitos_touch`](): _Package containing nodes to meant to run on the touch screen of a Scitos A5 robot._ | Christian Dondrup | Christian Dondrup | MIT |
+| [`scitos_dashboard`](): _The scitos_dashboard package providing and rqt interface for the scitos robot._ | chris burbridge | chris burbridge | GPL |
+| [`scitos_apps`](http://github.com/strands-project/scitos_apps): _The scitos_apps metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`scitos_cmd_vel_mux`](https://github.com/strands-project/scitos_apps): _Launch and config files for the yocs_cmd_vel_mux tailored to the scitos A5 robot._ | Christian Dondrup | Christian Dondrup | MIT |
+| [`ptu_follow_frame`](): _The ptu_follow_frame package provides a node that keeps the PTU targeted at the origin of a given frame._ | Chris Burbridge | Chris Burbridge | BSD |
+| [`scitos_ptu`](https://github.com/strands-project/scitos_apps): _The scitos_ptu package_ | Christian Dondrup |  | MIT |
+| [`scitos_docking`](https://github.com/strands-project/scitos_apps): _The charging package providing a visual charging action service for the scitos robot._ | gestom | gestom | MIT |
+| [`scitos_virtual_bumper`](https://github.com/strands-project/scitos_apps): _Puts robot on free run whenever pushed_ | gestom | gestom | WTFPL |
+---
+
 # scitos_common
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-scitos-common ros-melodic-scitos-description ros-melodic-scitos-msgs`.
@@ -305,6 +340,38 @@ depends on these other repositories: [`robot_pose_publisher`](#robot_pose_publis
 | [`scitos_common`](http://github.com/strands-project/scitos_common): _This package contains robot-specific definitions of the SCITOS robot such as the URDF description of the robot's kinematics and dynamics and 3D models of robot components._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
 | [`scitos_description`](http://github.com/strands-project/scitos_common): _The scitos_description package contains the description (mechanical, kinematic, visual, etc.) of the SCITOS robot._ | Lars Kunze | Lars Kunze, Nils Bore | BSD |
 | [`scitos_msgs`](): _Messages for the Scitos-G5 using the MIRA framework._ | cburbridge | cburbridge, Tom Krajnik | MIT |
+---
+
+# scitos_drivers
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_drivers.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_drivers__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_drivers__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: scitos_drivers
+    uri: https://github.com/strands-project/scitos_drivers.git
+    version: kinetic-devel
+```
+
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
+, [`sicks300`](#sicks300)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`flir_pantilt_d46`](): _Driver for the FLIR ptu46 pan/tilt, forked from wu_robotics, which was forked from player._ | Marc Hanheide | Erik Karulf, David V. Lu!!, Chris Burbridge | GPL |
+| [`scitos_pc_monitor`](): _Monitors the SCITOS embedded PC, ouputs diagnostics messages._ | Marc Hanheide | Chris Burbridge | MIT |
+| [`scitos_mira`](): _Driver for Scitos-G5 using the MIRA framework._ | Marc Hanheide | Marc Hanheide, Chris Burbridge, Tom Krajnik | GPL |
+| [`scitos_drivers`](http://github.com/strands-project/scitos_drivers): _Driver for Scitos-G5 using the MIRA framework. Includes drivers for other typical Scitos Hardware, eg laser scanner._ | Marc Hanheide | Chris Burbridge | GPL |
+| [`scitos_bringup`](): _The scitos_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 ---
 
 # sentor
@@ -413,7 +480,7 @@ depends on these other repositories: [`whycon`](#whycon)
 ---
 
 # spencer_people_tracking
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/spencer_people_tracking.git (branch: `master`)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/spencer_people_tracking.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__spencer_people_tracking__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__spencer_people_tracking__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -484,8 +551,8 @@ Install using `apt install ros-melodic-steering-functions`.
 | [`steering_functions`](): _The steering_functions package_ | Marc Hanheide | Holger Banzhaf | Apache-2.0 |
 ---
 
-# strands_ui
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_ui.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64/)
+# strands_apps
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_apps.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_apps__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_apps__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -494,10 +561,73 @@ Install using `apt install ros-melodic-steering-functions`.
 
 ```
 - git:
-    local-name: strands_ui
-    uri: https://github.com/strands-project/strands_ui.git
-    version: hydro-devel
+    local-name: strands_apps
+    uri: https://github.com/strands-project/strands_apps.git
+    version: kinetic-devel
 ```
+
+## Repository dependencies
+depends on these other repositories: [`strands_ui`](#strands_ui)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`topic_republisher`](https://github.com/strands-project/scitos_apps): _The topic_republisher package_ | Nick Hawes |  | BSD |
+| [`strands_emails`](https://github.com/strands-project/strands_apps): _The strands_emails package_ | Jaime Pulido Fentanes |  | MIT |
+| [`ramp_climb`](https://github.com/strands-project/strands_apps): _Used to navigate through narrow corridors_ | gestom | gestom | MIT |
+| [`reconfigure_inflation`](https://github.com/strands-project/strands_apps): _The reconfigure inflation package_ | Nils Bore | Nils Bore | BSD |
+| [`topological_roslaunch`](): _A package to trigger roslaunch_axserver at topological nodes._ | Nick Hawes | Nick Hawes | MIT |
+| [`marathon_reporter`](): _The marathon_reporter package sends mileage and runtime statistics to the STRANDS Robot Marathon server._ | Chris Burbridge |  | GPL |
+| [`roslaunch_axserver`](): _launch other ROS launch files via an actionlib interface_ | Marc Hanheide | Marc Hanheide | MIT |
+| [`watchdog_node`](): _The watchdog_node package provides configurable watchdogs that trigger configurable actions._ | Chris Burbridge | Chris Burbridge | BSD |
+| [`static_transform_manager`](): _The static_transform_manager package provides a node providing services to set static transformations, similar to starting a tf/static_transform_publisher node._ | Chris Burbridge | Chris Burbridge | BSD |
+| [`pose_extractor`](https://github.com/strands-project/strands_apps): _The pose_extractor package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`strands_apps`](http://github.com/strands-project/strands_apps): _The strands_apps metapackage_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`odometry_mileage`](https://github.com/strands-project/strands_apps): _The odometry_mileage package_ | Christian Dondrup | Christian Dondrup | MIT |
+| [`door_pass`](https://github.com/strands-project/strands_apps): _Used to navigate through narrow doors_ | gestom, Bruno Lacerda, Nick Hawes |  | MIT |
+| [`state_checker`](https://github.com/strands-project/strands_apps): _The state_checker package_ | Rares Ambrus | Rares Ambrus | MIT |
+---
+
+# strands_movebase
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_movebase.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: strands_movebase
+    uri: https://github.com/strands-project/strands_movebase.git
+    version: indigo-devel
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`param_loader`](): _The param_loader package_ | Bruno Lacerda |  | MIT |
+| [`calibrate_chest`](http://github.com/strands-project/scitos_common): _This package contains one node that calculates the angle and height between the camera publishing on topic /chest_xtion and the floor. This data is saved in the mongodb_store and published by another node when starting the robot with the scitos_bringup launch file._ | Nils Bore | Nils Bore | BSD |
+| [`movebase_state_service`](http://github.com/strands-project/scitos_2d_navigation): _This service returns the local and global costmaps as image with the global and local plans overlaid. It also returns the last image from the camera._ | nbore | Nils Bore, Bruno Lacerda | BSD |
+| [`strands_description`](http://github.com/strands-project/strands_movebase): _The strands_description package contains the description of the optional chest camera of the STRANDS robot._ | Nils Bore | Nils Bore | MIT |
+| [`strands_navfn`](http://wiki.ros.org/navfn): _This package is a copy of the navfn package, with a small edit to allow for setting of the goal_tolerance param at runtime. The navfn package is currently maintained by David V. Lu!! davidvlu@gmail.com and Michael Ferguson mferguson@fetchrobotics.com navfn provides a fast interpolated navigation function that can be used to create plans for a mobile base. The planner assumes a circular robot and operates on a costmap to find a minimum cost plan from a start point to an end point in a grid. The navigation function is computed with Dijkstra's algorithm, but support for an A* heuristic may also be added in the near future. navfn also provides a ROS wrapper for the navfn planner that adheres to the nav_core::BaseGlobalPlanner interface specified in <a href="http://wiki.ros.org/nav_core">nav_core</a>._ | Bruno Lacerda | Kurt Konolige, Eitan Marder-Eppstein, contradict@gmail.com | BSD |
+| [`strands_movebase`](http://github.com/strands-project/strands_movebase): _This package contains components for using the ROS move base together with the Scitos G5 robot. There is options for running obstacle avoidance both with only laser and with an additional depth-sensing camera mounted in front. The additional nodes in the package are for processing the incoming clouds from the camera for obstacle avoidance._ | nbore | Nils Bore, Bruno Lacerda | MIT |
+---
+
+# strands_ui
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-pygame-managed-player ros-melodic-mary-tts ros-melodic-music-player ros-melodic-sound-player-server ros-melodic-strands-webserver ros-melodic-mongodb-media-server ros-melodic-strands-ui ros-melodic-robot-talk`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.1-1`** (via release repository: https://github.com/strands-project-releases/strands_ui.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_ui.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64/)
+
 
 ## Repository dependencies
 depends on these other repositories: [`twitter_bootstrap`](#twitter_bootstrap)
