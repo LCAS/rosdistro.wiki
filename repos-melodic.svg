@@ -243,8 +243,8 @@
 </g>
 <!-- scitos_drivers -->
 <g id="node16" class="node"><title>scitos_drivers</title>
-<g id="a_node16"><a xlink:href="https://github.com/strands-project/scitos_drivers.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, diagnostic_msgs, diagnostic_updater, dynamic_reconfigure, geometry_msgs, libqt4&#45;dev, lm&#45;sensors, mira&#45;scitos, nav_msgs, roscpp, rospy, sensor_msgs, std_msgs, std_srvs, sysstat, tf">
-<polygon fill="none" stroke="#aa0000" points="1186,-269 1183,-273 1162,-273 1159,-269 1058,-269 1058,-199 1186,-199 1186,-269"/>
+<g id="a_node16"><a xlink:href="https://github.com/strands-project/scitos_drivers.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, catkin, diagnostic_msgs, diagnostic_updater, dynamic_reconfigure, geometry_msgs, nav_msgs, roscpp, rospy, sensor_msgs, std_msgs, std_srvs, tf">
+<polygon fill="none" stroke="#00aa00" points="1186,-269 1183,-273 1162,-273 1159,-269 1058,-269 1058,-199 1186,-199 1186,-269"/>
 <text text-anchor="start" x="1066" y="-254.8" font-family="Times,serif" font-weight="bold" font-size="14.00">scitos_drivers</text>
 <text text-anchor="start" x="1066" y="-245.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="1073" y="-245.6" font-family="Times,serif" font-style="italic" font-size="8.00">flir_pantilt_d46</text>
@@ -315,40 +315,38 @@
 </g>
 <!-- snap_cart -->
 <g id="node20" class="node"><title>snap_cart</title>
-<g id="a_node20"><a xlink:href="https://github.com/LCAS/snap_cart.git" xlink:title="externals dependencies: actionlib_msgs, boost, camera_info_manager, diagnostic_updater, ffmpeg, fiducial_slam, gazebo_plugins, gazebo_ros, geometry_msgs, image_transport, joy, kdl_parser, kobuki_msgs, message_generation, message_runtime, nav_msgs, p2os_driver, p2os_msgs, robot_state_publisher, rosbridge_library, roscpp, rospy, rqt_robot_dashboard, rviz, sensor_msgs, std_msgs, std_srvs, tf, urdf, v4l&#45;utils, xacro, yocs_cmd_vel_mux">
-<polygon fill="none" stroke="#aa0000" points="2116,-665 2113,-669 2092,-669 2089,-665 1992,-665 1992,-515 2116,-515 2116,-665"/>
-<text text-anchor="start" x="2000" y="-650.8" font-family="Times,serif" font-weight="bold" font-size="14.00">snap_cart</text>
-<text text-anchor="start" x="2000" y="-641.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-641.6" font-family="Times,serif" font-style="italic" font-size="8.00">cart_ros_driver</text>
-<text text-anchor="start" x="2000" y="-633.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-633.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_dashboard</text>
-<text text-anchor="start" x="2000" y="-625.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-625.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_description</text>
-<text text-anchor="start" x="2000" y="-617.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-617.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_desktop</text>
-<text text-anchor="start" x="2000" y="-609.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-609.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_gazebo</text>
-<text text-anchor="start" x="2000" y="-601.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-601.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_gazebo_plugins</text>
-<text text-anchor="start" x="2000" y="-593.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-593.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_rviz_launchers</text>
-<text text-anchor="start" x="2000" y="-585.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-585.6" font-family="Times,serif" font-style="italic" font-size="8.00">mqtt_bridge</text>
-<text text-anchor="start" x="2000" y="-577.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-577.6" font-family="Times,serif" font-style="italic" font-size="8.00">obstacle_avoidance</text>
-<text text-anchor="start" x="2000" y="-569.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-569.6" font-family="Times,serif" font-style="italic" font-size="8.00">obstacle_detection</text>
-<text text-anchor="start" x="2000" y="-561.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-561.6" font-family="Times,serif" font-style="italic" font-size="8.00">p2os_urdf</text>
-<text text-anchor="start" x="2000" y="-553.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-553.6" font-family="Times,serif" font-style="italic" font-size="8.00">snap_simulation</text>
-<text text-anchor="start" x="2000" y="-545.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-545.6" font-family="Times,serif" font-style="italic" font-size="8.00">snap_teleop</text>
-<text text-anchor="start" x="2000" y="-537.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-537.6" font-family="Times,serif" font-style="italic" font-size="8.00">usb_cam</text>
-<text text-anchor="start" x="2000" y="-529.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2007" y="-529.6" font-family="Times,serif" font-style="italic" font-size="8.00">whycon_loc</text>
-<text text-anchor="start" x="2052" y="-521.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node20"><a xlink:href="https://github.com/LCAS/snap_cart.git" xlink:title="externals dependencies: actionlib_msgs, boost, camera_info_manager, diagnostic_updater, ffmpeg, fiducial_slam, gazebo_plugins, gazebo_ros, geometry_msgs, image_transport, joy, kobuki_msgs, message_generation, message_runtime, nav_msgs, robot_state_publisher, rosbridge_library, roscpp, rospy, rqt_robot_dashboard, rviz, sensor_msgs, std_msgs, std_srvs, tf, urdf, v4l&#45;utils, xacro, yocs_cmd_vel_mux">
+<polygon fill="none" stroke="#aa0000" points="2116,-661 2113,-665 2092,-665 2089,-661 1992,-661 1992,-519 2116,-519 2116,-661"/>
+<text text-anchor="start" x="2000" y="-646.8" font-family="Times,serif" font-weight="bold" font-size="14.00">snap_cart</text>
+<text text-anchor="start" x="2000" y="-637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-637.6" font-family="Times,serif" font-style="italic" font-size="8.00">cart_ros_driver</text>
+<text text-anchor="start" x="2000" y="-629.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-629.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_dashboard</text>
+<text text-anchor="start" x="2000" y="-621.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-621.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_description</text>
+<text text-anchor="start" x="2000" y="-613.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-613.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_desktop</text>
+<text text-anchor="start" x="2000" y="-605.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-605.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_gazebo</text>
+<text text-anchor="start" x="2000" y="-597.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-597.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_gazebo_plugins</text>
+<text text-anchor="start" x="2000" y="-589.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-589.6" font-family="Times,serif" font-style="italic" font-size="8.00">kobuki_rviz_launchers</text>
+<text text-anchor="start" x="2000" y="-581.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-581.6" font-family="Times,serif" font-style="italic" font-size="8.00">mqtt_bridge</text>
+<text text-anchor="start" x="2000" y="-573.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-573.6" font-family="Times,serif" font-style="italic" font-size="8.00">obstacle_avoidance</text>
+<text text-anchor="start" x="2000" y="-565.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-565.6" font-family="Times,serif" font-style="italic" font-size="8.00">obstacle_detection</text>
+<text text-anchor="start" x="2000" y="-557.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-557.6" font-family="Times,serif" font-style="italic" font-size="8.00">snap_simulation</text>
+<text text-anchor="start" x="2000" y="-549.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-549.6" font-family="Times,serif" font-style="italic" font-size="8.00">snap_teleop</text>
+<text text-anchor="start" x="2000" y="-541.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-541.6" font-family="Times,serif" font-style="italic" font-size="8.00">usb_cam</text>
+<text text-anchor="start" x="2000" y="-533.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2007" y="-533.6" font-family="Times,serif" font-style="italic" font-size="8.00">whycon_loc</text>
+<text text-anchor="start" x="2052" y="-525.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -367,8 +365,8 @@
 <g id="edge5" class="edge"><title>snap_cart&#45;&gt;whycon</title>
 <g id="a_edge5"><a xlink:href="https://github.com/LCAS/whycon.git" xlink:title="&quot;snap_cart&quot; requires:
  &#160;whycon">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M2054,-514.82C2054,-474.38 2054,-426.69 2054,-397.15"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2057.5,-397.13 2054,-387.13 2050.5,-397.13 2057.5,-397.13"/>
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M2054,-518.79C2054,-477.79 2054,-428.29 2054,-397.72"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2057.5,-397.37 2054,-387.37 2050.5,-397.37 2057.5,-397.37"/>
 </a>
 </g>
 </g>

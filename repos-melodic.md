@@ -343,19 +343,13 @@ depends on these other repositories: [`robot_pose_publisher`](#robot_pose_publis
 ---
 
 # scitos_drivers
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-flir-pantilt-d46 ros-melodic-scitos-pc-monitor ros-melodic-scitos-mira ros-melodic-scitos-drivers ros-melodic-scitos-bringup`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-1`** (via release repository: https://github.com/strands-project-releases/scitos_drivers.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_drivers.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_drivers__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_drivers__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: scitos_drivers
-    uri: https://github.com/strands-project/scitos_drivers.git
-    version: kinetic-devel
-```
 
 ## Repository dependencies
 depends on these other repositories: [`scitos_common`](#scitos_common)
@@ -368,9 +362,9 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`flir_pantilt_d46`](): _Driver for the FLIR ptu46 pan/tilt, forked from wu_robotics, which was forked from player._ | Marc Hanheide | Erik Karulf, David V. Lu!!, Chris Burbridge | GPL |
-| [`scitos_pc_monitor`](): _Monitors the SCITOS embedded PC, ouputs diagnostics messages._ | Marc Hanheide | Chris Burbridge | MIT |
-| [`scitos_mira`](): _Driver for Scitos-G5 using the MIRA framework._ | Marc Hanheide | Marc Hanheide, Chris Burbridge, Tom Krajnik | GPL |
-| [`scitos_drivers`](http://github.com/strands-project/scitos_drivers): _Driver for Scitos-G5 using the MIRA framework. Includes drivers for other typical Scitos Hardware, eg laser scanner._ | Marc Hanheide | Chris Burbridge | GPL |
+| [`scitos_pc_monitor`](): _Monitors the SCITOS embedded PC, ouputs diagnostics messages._ | Marc Hanheide | Marc Hanheide | MIT |
+| [`scitos_mira`](): _Driver for Scitos-G5 using the MIRA framework._ | Marc Hanheide | Marc Hanheide, Tom Krajnik | GPL |
+| [`scitos_drivers`](http://github.com/strands-project/scitos_drivers): _Driver for Scitos-G5 using the MIRA framework. Includes drivers for other typical Scitos Hardware, eg laser scanner._ | Marc Hanheide | Marc Hanheide | GPL |
 | [`scitos_bringup`](): _The scitos_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 ---
 
@@ -469,11 +463,10 @@ depends on these other repositories: [`whycon`](#whycon)
 | [`mqtt_bridge`](http://www.ros.org/wiki/mqtt_bridge): _The mqtt_bridge package_ | Marc Hanheide | Junya Hayashi | MIT |
 | [`usb_cam`](http://wiki.ros.org/usb_cam): _A ROS Driver for V4L USB Cameras_ | Marc Hanheide, Marc Hanheide | Benjamin Pitzer | BSD |
 | [`cart_ros_driver`](): _The cart_ros_driver package_ | Marc Hanheide |  | TODO |
-| [`snap_teleop`](): _The snap_teleop package_ | Marc Hanheide |  | TODO |
 | [`kobuki_dashboard`](http://ros.org/wiki/kobuki_dashboard): _The Kobuki dashboard is a RQT-based plug-in for visualising data from Kobuki and giving easy access to basic functionalities._ | Marc Hanheide | Ze'ev Klapow, Marcus Liebhardt | BSD |
 | [`obstacle_detection`](): _The obstacle_detection package_ | Marc Hanheide |  | TODO |
+| [`snap_teleop`](): _The snap_teleop package_ | Marc Hanheide |  | TODO |
 | [`snap_simulation`](): _The snap_simulation package_ | Marc Hanheide |  | TODO |
-| [`p2os_urdf`](http://ros.org/wiki/p2os-purdue): _URDF file descriptions for P2OS/ARCOS robot_ | Marc Hanheide | Hunter L. Allen, David Feil-Seifer, Brian Gerkey, Kasper Stoy, Richard Vaughan, Andrew Howard, Tucker Hermans, ActivMedia Robotics LLC, MobileRobots Inc. | BSD |
 | [`kobuki_rviz_launchers`](https://github.com/yujinrobot/kobuki_desktop/issues): _The kobuki_rviz_launchers package_ | Marc Hanheide | Marcus Liebhardt | BSD |
 | [`kobuki_desktop`](http://ros.org/wiki/kobuki_desktop): _Visualisation and simulation tools for Kobuki_ | Marc Hanheide | Marcus Liebhardt | BSD |
 | [`kobuki_gazebo`](http://ros.org/wiki/kobuki_gazebo): _Kobuki simulation for Gazebo_ | Marc Hanheide | Marcus Liebhardt | BSD |
