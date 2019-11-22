@@ -748,7 +748,7 @@ Install using `apt install ros-melodic-velodyne-pointcloud-oru`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-whycon-ros`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.2.4-1`** (via release repository: https://github.com/strands-project-releases/whycon.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.3.0-1`** (via release repository: https://github.com/strands-project-releases/whycon.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/whycon.git (branch: `snapcart`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/)
 
