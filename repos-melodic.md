@@ -441,10 +441,6 @@ Install using `apt install ros-melodic-sicks300`.
     local-name: snap_cart
     uri: https://github.com/LCAS/snap_cart.git
     version: melodic-devel
-- git:
-    local-name: whycon
-    uri: https://github.com/LCAS/whycon.git
-    version: snapcart
 ```
 
 ## Repository dependencies
@@ -749,19 +745,13 @@ Install using `apt install ros-melodic-velodyne-pointcloud-oru`.
 ---
 
 # whycon
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-whycon-ros`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.4-1`** (via release repository: https://github.com/strands-project-releases/whycon.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/whycon.git (branch: `snapcart`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: whycon
-    uri: https://github.com/LCAS/whycon.git
-    version: snapcart
-```
 
 
 

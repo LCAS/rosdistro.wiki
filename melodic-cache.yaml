@@ -2963,33 +2963,25 @@ pkgs:
     authors:
     - Tom Krajnik
     deps: !!set
+      catkin: null
       cv_bridge: null
       dynamic_reconfigure: null
       geometry_msgs: null
       image_transport: null
-      libmagick: null
-      libncurses-dev: null
       message_generation: null
       message_runtime: null
       roscpp: null
-      sdl: null
-      sdl-ttf: null
       std_msgs: null
       tf: null
       visualization_msgs: null
-    description: !!python/unicode 'Implementats the WhyCon localisation system into
-      ROS.'
+    description: Implementats the WhyCon localisation system into ROS.
     license: MIT
     maintainers:
     - Marc Hanheide
     name: whycon_ros
     repository: whycon
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/gestom/whycon-orig
+    status: released
+    url: https://github.com/gestom/whycon-orig
 repositories:
   acado:
     external_dependencies: !!set
@@ -3929,17 +3921,14 @@ repositories:
     version: master
   whycon:
     external_dependencies: !!set
+      catkin: null
       cv_bridge: null
       dynamic_reconfigure: null
       geometry_msgs: null
       image_transport: null
-      libmagick: null
-      libncurses-dev: null
       message_generation: null
       message_runtime: null
       roscpp: null
-      sdl: null
-      sdl-ttf: null
       std_msgs: null
       tf: null
       visualization_msgs: null
@@ -3947,12 +3936,12 @@ repositories:
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/
     packages:
       whycon_ros: *id139
-    release_url: null
-    release_version: null
+    release_url: https://github.com/strands-project-releases/whycon.git
+    release_version: 0.2.4-1
     required_by_repositories: !!set
       snap_cart: null
     requires_repositories: !!set {}
-    status: source
+    status: released
     type: git
     url: https://github.com/LCAS/whycon.git
     version: snapcart
