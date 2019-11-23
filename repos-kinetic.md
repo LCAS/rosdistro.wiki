@@ -2296,19 +2296,13 @@ Install using `apt install ros-kinetic-velodyne-simulator8 ros-kinetic-velodyne-
 ---
 
 # whycon
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-whycon-ros`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`2.3.0-1`** (via release repository: https://github.com/strands-project-releases/whycon.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/whycon.git (branch: `snapcart`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__whycon__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__whycon__ubuntu_xenial_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: whycon
-    uri: https://github.com/LCAS/whycon.git
-    version: snapcart
-```
 
 
 
