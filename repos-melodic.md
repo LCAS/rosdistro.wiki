@@ -129,6 +129,66 @@ Install using `apt install ros-melodic-catkin-simple`.
 | [`froctomap`](): _The FrOctoMap (Frequency Enhanced OctoMap) method allows for efficient volumetric representation of dynamic three-dimensional environments over long periods of time. It is based on combination of a well-established 3D mapping framework called Octomaps and an idea to model environment dynamics by its frequency spectrum (FreMeN) [3]. The proposed method allows not only for efficient representation, but also reliable prediction of the future states of dynamic three-dimensional environments._ | Tom Krajnik | Tom Krajnik | MIT |
 ---
 
+# graspberry
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/GRASPberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__graspberry__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__graspberry__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: graspberry
+    uri: https://github.com/LCAS/GRASPberry.git
+    version: master
+```
+
+## Repository dependencies
+depends on these other repositories: [`thorvald`](#thorvald)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
+| [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
+| [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
+---
+
+# iai_kinect2
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/iai_kinect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iai_kinect2__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iai_kinect2__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: iai_kinect2
+    uri: https://github.com/LCAS/iai_kinect2.git
+    version: master
+```
+
+## Repository dependencies
+depends on these other repositories: [`libfreenect2`](#libfreenect2)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`kinect2_calibration`](): _The kinect2_calibration package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`kinect2_viewer`](): _The kinect2_viewer package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`kinect2_registration`](): _The kinect2_registration package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`iai_kinect2`](): _The iai_kinect2 metapackage_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+| [`kinect2_bridge`](): _The kinect2_bridge package_ | Manuel Fernandez-Carmona |  | Apache 2.0 |
+---
+
 # iliad_sandbox
 <img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iliad_sandbox__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iliad_sandbox__ubuntu_bionic_amd64/)
 
@@ -154,19 +214,13 @@ Install using `apt install ros-melodic-catkin-simple`.
 ---
 
 # libfreenect2
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-libfreenect2`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/lcas-releases/libfreenect2.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/libfreenect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__libfreenect2__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__libfreenect2__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: libfreenect2
-    uri: https://github.com/LCAS/libfreenect2.git
-    version: master
-```
 
 
 
@@ -193,6 +247,30 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`marvelmind_nav`](http://marvelmind.com): _Marvelmind local navigation system_ | Marc Hanheide | smoker77 | BSD |
+---
+
+# openni_wrapper
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/openni_wrapper.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__openni_wrapper__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__openni_wrapper__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: openni_wrapper
+    uri: https://github.com/strands-project/openni_wrapper.git
+    version: indigo-devel
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`openni_wrapper`](): _The openniWrapper package_ | Rares Ambrus |  | Apache License Version 2.0 |
 ---
 
 # persistent_topics

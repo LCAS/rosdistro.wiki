@@ -611,7 +611,7 @@ depends on these other repositories: [`turtlebot_simulator`](#turtlebot_simulato
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-libfreenect2`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.9-0`** (via release repository: https://github.com/lcas-releases/libfreenect2.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/lcas-releases/libfreenect2.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/libfreenect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__libfreenect2__ubuntu_xenial_amd64/)
 
