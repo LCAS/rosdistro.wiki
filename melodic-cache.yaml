@@ -3428,7 +3428,7 @@ repositories:
     status: source
     type: git
     url: https://github.com/strands-project/openni_wrapper.git
-    version: indigo-devel
+    version: melodic-devel
   persistent_topics:
     external_dependencies: !!set
       catkin: null
@@ -3640,7 +3640,7 @@ repositories:
       scitos_mira: *id052
       scitos_pc_monitor: *id053
     release_url: https://github.com/strands-project-releases/scitos_drivers.git
-    release_version: 0.2.0-1
+    release_version: 0.2.0-2
     required_by_repositories: !!set {}
     requires_repositories: !!set
       scitos_common: null

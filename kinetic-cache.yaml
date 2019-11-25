@@ -8769,7 +8769,7 @@ repositories:
       ndt_registration: null
       ndt_rviz: null
       ndt_visualisation: null
-    jenkins_job: null
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graph_map__ubuntu_xenial_amd64/
     packages:
       graph_localization: *id034
       graph_map: *id035

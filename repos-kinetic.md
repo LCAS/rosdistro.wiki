@@ -231,7 +231,7 @@ Install using `apt install ros-kinetic-ndt-evaluation ros-kinetic-ndt-calibratio
 
 <img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-0`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/graph_map-release.git)
 
-<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/graph_map.git (branch: `master`)
+<img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/iliad/software/graph_map.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graph_map__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graph_map__ubuntu_xenial_amd64/)
 
 
 ## Repository dependencies

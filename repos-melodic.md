@@ -250,7 +250,7 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 ---
 
 # openni_wrapper
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/openni_wrapper.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__openni_wrapper__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__openni_wrapper__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/openni_wrapper.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__openni_wrapper__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__openni_wrapper__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -261,7 +261,7 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 - git:
     local-name: openni_wrapper
     uri: https://github.com/strands-project/openni_wrapper.git
-    version: indigo-devel
+    version: melodic-devel
 ```
 
 
@@ -424,7 +424,7 @@ depends on these other repositories: [`robot_pose_publisher`](#robot_pose_publis
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-flir-pantilt-d46 ros-melodic-scitos-pc-monitor ros-melodic-scitos-mira ros-melodic-scitos-drivers ros-melodic-scitos-bringup`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-1`** (via release repository: https://github.com/strands-project-releases/scitos_drivers.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-2`** (via release repository: https://github.com/strands-project-releases/scitos_drivers.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_drivers.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_drivers__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_drivers__ubuntu_bionic_amd64/)
 
