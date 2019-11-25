@@ -68,51 +68,14 @@ Install using `apt install ros-melodic-catkin-simple`.
 | [`catkin_simple`](): _catkin, simpler_ | Marc Hanheide | William Woodall, Dirk Thomas | BSD |
 ---
 
-# franka_ros_lcas
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64/)
-
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: franka_ros_lcas
-    uri: https://github.com/LCAS/franka_ros.git
-    version: kinetic-devel
-```
-
-
-
-## Included packages
-
-| package | maintainer | authors | licence |
-| ------- | ---------- | ------- | ------- |
-| [`franka_ros`](http://wiki.ros.org/franka_ros): _franka_ros is a metapackage for all Franka Emika ROS packages_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_example_controllers`](http://wiki.ros.org/franka_example_controllers): _franka_example_controllers provides example code for controlling Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_visualization`](http://wiki.ros.org/franka_visualization): _This package contains visualization tools for Franka Emika._ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_description`](http://wiki.ros.org/franka_description): _franka_description contains URDF files and meshes of Franka Emika robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_hw`](http://wiki.ros.org/franka_hw): _franka_hw provides hardware interfaces for using Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_control`](http://wiki.ros.org/franka_control): _franka_control provides a hardware node to control a Franka Emika research robot_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_msgs`](http://wiki.ros.org/franka_msgs): _franka_msgs provides messages specific to Franka Emika research robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
-| [`franka_gripper`](http://wiki.ros.org/franka_gripper): _This package implements the franka gripper of type Franka Hand for the use in ros_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
----
-
 # fremen
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-fremengrid ros-melodic-frongo ros-melodic-fremen2dgrid ros-melodic-fremenarray ros-melodic-fremenserver ros-melodic-frongoweb ros-melodic-froctomap`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.3.1-1`** (via release repository: https://github.com/strands-project-releases/fremen.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/fremen.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__fremen__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__fremen__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: fremen
-    uri: https://github.com/strands-project/fremen.git
-    version: master
-```
 
 
 
@@ -159,19 +122,13 @@ depends on these other repositories: [`thorvald`](#thorvald)
 ---
 
 # iai_kinect2
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-kinect2-calibration ros-melodic-kinect2-viewer ros-melodic-kinect2-registration ros-melodic-iai-kinect2 ros-melodic-kinect2-bridge`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.9-1`** (via release repository: https://github.com/lcas-releases/iai_kinect2.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/iai_kinect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iai_kinect2__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iai_kinect2__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: iai_kinect2
-    uri: https://github.com/LCAS/iai_kinect2.git
-    version: master
-```
 
 ## Repository dependencies
 depends on these other repositories: [`libfreenect2`](#libfreenect2)
@@ -250,19 +207,13 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 ---
 
 # openni_wrapper
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-openni-wrapper`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/strands-project-releases/openni_wrapper.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/openni_wrapper.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__openni_wrapper__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__openni_wrapper__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: openni_wrapper
-    uri: https://github.com/strands-project/openni_wrapper.git
-    version: melodic-devel
-```
 
 
 
@@ -363,19 +314,13 @@ Install using `apt install ros-melodic-catkin-test-pkg`.
 ---
 
 # scitos_apps
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-scitos-teleop ros-melodic-scitos-touch ros-melodic-scitos-dashboard ros-melodic-scitos-apps ros-melodic-scitos-cmd-vel-mux ros-melodic-ptu-follow-frame ros-melodic-scitos-ptu ros-melodic-scitos-docking ros-melodic-scitos-virtual-bumper`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-1`** (via release repository: https://github.com/strands-project-releases/scitos_apps.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/scitos_apps.git (branch: `hydro-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_apps__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__scitos_apps__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: scitos_apps
-    uri: https://github.com/strands-project/scitos_apps.git
-    version: hydro-devel
-```
 
 ## Repository dependencies
 depends on these other repositories: [`scitos_common`](#scitos_common)
@@ -619,19 +564,13 @@ Install using `apt install ros-melodic-steering-functions`.
 ---
 
 # strands_apps
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-topic-republisher ros-melodic-strands-emails ros-melodic-ramp-climb ros-melodic-reconfigure-inflation ros-melodic-topological-roslaunch ros-melodic-marathon-reporter ros-melodic-roslaunch-axserver ros-melodic-watchdog-node ros-melodic-static-transform-manager ros-melodic-pose-extractor ros-melodic-strands-apps ros-melodic-odometry-mileage ros-melodic-door-pass ros-melodic-state-checker`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.6-1`** (via release repository: https://github.com/strands-project-releases/strands_apps.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_apps.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_apps__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_apps__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: strands_apps
-    uri: https://github.com/strands-project/strands_apps.git
-    version: kinetic-devel
-```
 
 ## Repository dependencies
 depends on these other repositories: [`strands_ui`](#strands_ui)
