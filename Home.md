@@ -4,6 +4,10 @@ The [L-CAS](https://lcas.lincoln.ac.uk/wp) build farm generates and provides Ubu
 
 It also offers Continuous Integration services for software developed by [L-CAS](https://lcas.lincoln.ac.uk/wp) and affiliated partners and industries.
 
+# Using the L-CAS repository
+
+If you are just looking for an easy way to use and deploy the L-CAS software, read further
+
 ## batch install
 
 The ['lcas-rosdistro.setup.bash`](https://github.com/LCAS/rosdistro/blob/master/lcas-rosdistro-setup.sh) script is an easy way to configure a system completely very quickly (does all the steps below):
@@ -16,7 +20,7 @@ To make it simple, just copy this and paste in your shell:
 
 If the above has worked, there's no need to read any further.
 
-## Using the L-CAS repository (if you just want to use our software)
+## manual install
 
 __The recommended installation is via [batch install](#batch-install) detailed above. Here are the manual steps (but it's quick and easy nonetheless).__
 
@@ -70,7 +74,7 @@ __DISCLAIMER: If you just want to use L-CAS software, no need to read further th
 
 # Developing in the L-CAS environment
 
-We assume the previous steps of installing packages to have completed successfully here.
+We assume the previous steps of installing packages to have completed successfully here. The following is for anyone _developing_ (hacking, compiling, debugging, testing,...) software in L-CAS. To all `rosdep` to automatically resolve package names etc a few more configurations are necessary. Again, if you have run the [batch installer](#batch-install), then this is already done for you.
 
 ## One time setup on a computer (by sys admin)
 
