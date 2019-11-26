@@ -18,22 +18,29 @@ If the above has worked, there's no need to read any further.
 
 ## Using the L-CAS repository (if you just want to use our software)
 
+__The recommended installation is via [batch install](#batch-install) detailed above.__
+
 These steps are for a system administrator who wants to install L-CAS' released packages:
 
-1. Enable the generic ROS repositories (here shown for "ROS Kinectic", similar for "ROS Indigo"): Accomplish all the steps under `1. Installation` http://wiki.ros.org/kinetic/Installation/Ubuntu#Installation.
+1. Enable the generic ROS repositories: Details to be found under `1. Installation` at http://wiki.ros.org/kinetic/Installation/Ubuntu#Installation, but here the gist of it:
+
+    ```
+    sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+    curl -sSL 'http://keyserver.ubuntu.com/pks/lookup?op=get&search=0xC1CF6E31E6BADE8868B172B4F42ED6FBAB17C654' | sudo apt-key add -
+    ```   
+
 1. Enable the L-CAS public repositories:
-   1. Add the L-CAS public key to verify packages: 
 
-      ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
-   1. Add the L-CAS repository: 
+    ```
+    curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -
+    sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main
+    ```
+1. _somewhat optional:_ Add the [NVIDIA (CUDA) repositories](https://developer.nvidia.com/cuda-downloads). This is only needed for Ubuntu 18.04 and only if you intend to install packages that depend on CUDA. Safe bet if using Ubuntu 18.04 is to just enable these as well (won't hurt) and then also all packages requiring CUDA are available. Detailed instructions are [here](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork), but this will do:
 
-      ```sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main```
-   1. _somewhat optional:_ Add the [NVIDIA (CUDA) repositories](https://developer.nvidia.com/cuda-downloads). This is only needed for Ubuntu 18.04 and only if you intend to install packages that depend on CUDA. Safe bet if using Ubuntu 18.04 is to just enable these as well (won't hurt) and then also all packages requiring CUDA are available. Detailed instructions are [here](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork), but this will do:
-
-      ```
-      curl -s https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub | sudo apt-key add - 
-      sudo add-apt-repository "deb http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/ /"
-      ```
+    ```
+    curl -s https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub | sudo apt-key add - 
+    sudo add-apt-repository "deb http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/ /"
+    ```
        
       
 1. update your index: 
