@@ -29,35 +29,29 @@ pkgs:
     repository: bayes_tracking
     status: released
     url: https://github.com/LCAS/bayestracking
-  calibrate_chest: &id109
+  calibrate_chest: &id110
     authors:
     - Nils Bore
     deps: !!set
       actionlib: null
       actionlib_msgs: null
-      libpcl-all: null
-      libpcl-all-dev: null
+      catkin: null
       mongodb_store: null
       pcl_ros: null
       roscpp: null
       sensor_msgs: null
       std_msgs: null
-    description: !!python/unicode "This package contains one node that calculates\
-      \ the angle and height\n    between the camera publishing on topic /chest_xtion\
-      \ and the floor.\n    This data is saved in the mongodb_store and published\
-      \ by another\n    node when starting the robot with the scitos_bringup launch\
-      \ file."
+    description: This package contains one node that calculates the angle and height
+      between the camera publishing on topic /chest_xtion and the floor. This data
+      is saved in the mongodb_store and published by another node when starting the
+      robot with the scitos_bringup launch file.
     license: BSD
     maintainers:
     - Nils Bore
     name: calibrate_chest
     repository: strands_movebase
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://github.com/strands-project/scitos_common
+    status: released
+    url: http://github.com/strands-project/scitos_common
   cart_ros_driver: &id049
     authors: []
     deps: !!set
@@ -150,6 +144,26 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
+  emergency_behaviours: &id115
+    authors:
+    - Jaime Pulido Fentanes
+    deps: !!set
+      actionlib_msgs: null
+      mongodb_store: null
+      nav_msgs: null
+      rospy: null
+      sensor_msgs: null
+      std_msgs: null
+      strands_emails: null
+      topological_navigation: null
+    description: !!python/unicode 'The emergency_behaviours package'
+    license: MIT
+    maintainers:
+    - Jaime Pulido Fentanes
+    name: emergency_behaviours
+    repository: strands_navigation
+    status: source
+    url: null
   flir_pantilt_d46: &id041
     authors:
     - Erik Karulf
@@ -419,6 +433,29 @@ pkgs:
     repository: iliad_sandbox
     status: source
     url: null
+  joy_map_saver: &id116
+    authors:
+    - Christian Dondrup
+    - Jaime Pulido Fentanes
+    deps: !!set
+      gmapping: null
+      roscpp: null
+      rospy: null
+      sensor_msgs: null
+      std_msgs: null
+    description: !!python/unicode 'The map_saver package'
+    license: MIT
+    maintainers:
+    - Jaime Pulido Fentanes
+    - Christian Dondrup
+    name: joy_map_saver
+    repository: strands_navigation
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_navigation
   kinect2_bridge: &id015
     authors: ''
     deps: !!set
@@ -685,7 +722,7 @@ pkgs:
     repository: marvelmind_nav_lcas
     status: released
     url: http://marvelmind.com
-  mary_tts: &id114
+  mary_tts: &id129
     authors: ''
     deps: !!set
       actionlib: null
@@ -705,7 +742,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  mongodb_media_server: &id115
+  mongodb_media_server: &id130
     authors: ''
     deps: !!set
       catkin: null
@@ -720,11 +757,36 @@ pkgs:
     repository: strands_ui
     status: released
     url: null
-  movebase_state_service: &id110
+  monitored_navigation: &id117
+    authors: []
+    deps: !!set
+      actionlib: null
+      actionlib_msgs: null
+      geometry_msgs: null
+      mongodb_store: null
+      move_base_msgs: null
+      movebase_state_service: null
+      python-yaml: null
+      rospy: null
+      smach: null
+      smach_ros: null
+      std_msgs: null
+      std_srvs: null
+      strands_navigation_msgs: null
+    description: !!python/unicode 'The monitored_navigation package'
+    license: MIT
+    maintainers:
+    - Bruno Lacerda
+    name: monitored_navigation
+    repository: strands_navigation
+    status: source
+    url: null
+  movebase_state_service: &id111
     authors:
     - Nils Bore
     - Bruno Lacerda
     deps: !!set
+      catkin: null
       costmap_2d: null
       cv_bridge: null
       geometry_msgs: null
@@ -736,20 +798,16 @@ pkgs:
       sensor_msgs: null
       std_msgs: null
       tf: null
-    description: !!python/unicode "This service returns the local and global costmaps\
-      \ as image with the global and local plans overlaid.\n    It also returns the\
-      \ last image from the camera."
+    description: This service returns the local and global costmaps as image with
+      the global and local plans overlaid. It also returns the last image from the
+      camera.
     license: BSD
     maintainers:
     - nbore
     name: movebase_state_service
     repository: strands_movebase
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://github.com/strands-project/scitos_2d_navigation
+    status: released
+    url: http://github.com/strands-project/scitos_2d_navigation
   mqtt_bridge: &id056
     authors:
     - Junya Hayashi
@@ -769,7 +827,7 @@ pkgs:
       - null
       - type: website
         url: http://www.ros.org/wiki/mqtt_bridge
-  music_player: &id116
+  music_player: &id131
     authors:
     - Nils Bore
     deps: !!set
@@ -787,6 +845,25 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_deployment
+  nav_goals_generator: &id118
+    authors:
+    - Lars Kunze
+    deps: !!set
+      geometry_msgs: null
+      message_generation: null
+      nav_msgs: null
+      rospy: null
+      std_msgs: null
+      tf: null
+      visualization_msgs: null
+    description: !!python/unicode 'The nav_goals_generator package'
+    license: MIT
+    maintainers:
+    - Lars Kunze
+    name: nav_goals_generator
+    repository: strands_navigation
+    status: source
+    url: null
   obstacle_avoidance: &id057
     authors: []
     deps: !!set
@@ -854,18 +931,19 @@ pkgs:
     repository: openni_wrapper
     status: released
     url: null
-  param_loader: &id111
-    authors: []
+  param_loader: &id112
+    authors: ''
     deps: !!set
+      catkin: null
       dynamic_reconfigure: null
       rospy: null
-    description: !!python/unicode 'The param_loader package'
+    description: The param_loader package
     license: MIT
     maintainers:
     - Bruno Lacerda
     name: param_loader
     repository: strands_movebase
-    status: source
+    status: released
     url: null
   pcl_people_detector: &id063
     authors:
@@ -930,6 +1008,25 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
+  pose_initialiser: &id119
+    authors:
+    - Jaime Pulido Fentanes
+    deps: !!set
+      geometry_msgs: null
+      message_runtime: null
+      rospy: null
+    description: !!python/unicode 'The pose_initialiser package'
+    license: MIT
+    maintainers:
+    - Jaime Pulido Fentanes
+    name: pose_initialiser
+    repository: strands_navigation
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_navigation
   ptu_follow_frame: &id029
     authors:
     - Chris Burbridge
@@ -948,7 +1045,7 @@ pkgs:
     repository: scitos_apps
     status: released
     url: null
-  pygame_managed_player: &id117
+  pygame_managed_player: &id132
     authors:
     - Marc Hanheide
     deps: !!set
@@ -978,6 +1075,54 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
+  qsr_lib: &id126
+    authors: []
+    deps: !!set
+      igraph: null
+      message_generation: null
+      message_runtime: null
+      roslib: null
+      rospy: null
+      rostest: null
+      std_msgs: null
+    description: !!python/unicode 'The qsr_lib package'
+    license: MIT
+    maintainers:
+    - Yiannis Gatsoulis
+    - Marc Hanheide
+    name: qsr_lib
+    repository: strands_qsr_lib
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_qsr_lib
+  qsr_prob_rep: &id127
+    authors:
+    - Christian Dondrup
+    deps: !!set
+      ghmm: null
+      message_generation: null
+      message_runtime: null
+      pybayes: null
+      roslib: null
+      rospy: null
+      rostest: null
+      std_msgs: null
+      std_srvs: null
+    description: !!python/unicode 'The qsr_prob_rep package'
+    license: GPLv2
+    maintainers:
+    - Marc Hanheide
+    name: qsr_prob_rep
+    repository: strands_qsr_lib
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: github
+        url: https://github.com/strands-project/strands_qsr_lib
   ramp_climb: &id099
     authors:
     - gestom
@@ -1063,7 +1208,7 @@ pkgs:
     repository: robot_pose_publisher
     status: released
     url: http://ros.org/wiki/robot_pose_publisher
-  robot_talk: &id118
+  robot_talk: &id133
     authors: ''
     deps: !!set
       catkin: null
@@ -1601,7 +1746,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  sound_player_server: &id119
+  sound_player_server: &id134
     authors:
     - Nils Bore
     deps: !!set
@@ -2222,24 +2367,21 @@ pkgs:
     repository: strands_apps
     status: released
     url: http://github.com/strands-project/strands_apps
-  strands_description: &id112
+  strands_description: &id113
     authors:
     - Nils Bore
     deps: !!set
       calibrate_chest: null
-    description: !!python/unicode "The strands_description package contains the description\n\
-      \    of the optional chest camera of the STRANDS robot."
+      catkin: null
+    description: The strands_description package contains the description of the optional
+      chest camera of the STRANDS robot.
     license: MIT
     maintainers:
     - Nils Bore
     name: strands_description
     repository: strands_movebase
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://github.com/strands-project/strands_movebase
+    status: released
+    url: http://github.com/strands-project/strands_movebase
   strands_emails: &id105
     authors: ''
     deps: !!set
@@ -2257,15 +2399,52 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  strands_movebase: &id113
+  strands_morse: &id109
+    authors:
+    - Lars Kunze
+    - Chris Burbridge
+    deps: !!set
+      cv_bridge: null
+      libopencv-dev: null
+      libpcl-all: null
+      libpcl-all-dev: null
+      message_filters: null
+      openni_wrapper: null
+      pcl_ros: null
+      python-opencv: null
+      roscpp: null
+      rospy: null
+      scitos_description: null
+      scitos_msgs: null
+      scitos_ptu: null
+      sensor_msgs: null
+      std_msgs: null
+      strands-morse-simulator: null
+      strands_movebase: null
+      tf: null
+      topic_republisher: null
+    description: !!python/unicode 'The strands_morse package'
+    license: BSD
+    maintainers:
+    - Marc Hanheide
+    - Lars Kunze
+    - Chris Burbridge
+    name: strands_morse
+    repository: strands_morse
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: http://www.strands-project.eu
+  strands_movebase: &id114
     authors:
     - Nils Bore
     - Bruno Lacerda
     deps: !!set
       amcl: null
+      catkin: null
       dwa_local_planner: null
-      libpcl-all: null
-      libpcl-all-dev: null
       map_server: null
       movebase_state_service: null
       nodelet: null
@@ -2275,23 +2454,78 @@ pkgs:
       std_msgs: null
       strands_description: null
       tf: null
-    description: !!python/unicode "This package contains components for using the\
-      \ ROS move base together\n    with the Scitos G5 robot. There is options for\
-      \ running obstacle avoidance\n    both with only laser and with an additional\
-      \ depth-sensing camera\n    mounted in front. The additional nodes in the package\
-      \ are for processing\n    the incoming clouds from the camera for obstacle avoidance."
+    description: This package contains components for using the ROS move base together
+      with the Scitos G5 robot. There is options for running obstacle avoidance both
+      with only laser and with an additional depth-sensing camera mounted in front.
+      The additional nodes in the package are for processing the incoming clouds from
+      the camera for obstacle avoidance.
     license: MIT
     maintainers:
     - nbore
     name: strands_movebase
     repository: strands_movebase
+    status: released
+    url: http://github.com/strands-project/strands_movebase
+  strands_navigation: &id120
+    authors: []
+    deps: !!set
+      emergency_behaviours: null
+      joy_map_saver: null
+      monitored_navigation: null
+      nav_goals_generator: null
+      strands_navigation_msgs: null
+      topological_logging_manager: null
+      topological_navigation: null
+      topological_utils: null
+    description: !!python/unicode 'The strands_navigation package'
+    license: MIT
+    maintainers:
+    - Bruno Lacerda
+    name: strands_navigation
+    repository: strands_navigation
+    status: source
+    url: null
+  strands_navigation_msgs: &id121
+    authors:
+    - Bruno Lacerda
+    deps: !!set
+      actionlib: null
+      actionlib_msgs: null
+      geometry_msgs: null
+      message_generation: null
+      sensor_msgs: null
+      std_msgs: null
+    description: !!python/unicode 'The strands_navigation_msgs package'
+    license: MIT
+    maintainers:
+    - Bruno Lacerda
+    name: strands_navigation_msgs
+    repository: strands_navigation
     status: source
     url: !!python/object/new:catkin_pkg.package.Url
       state: !!python/tuple
       - null
       - type: website
-        url: http://github.com/strands-project/strands_movebase
-  strands_ui: &id120
+        url: http://www/
+  strands_qsr_lib: &id128
+    authors: []
+    deps: !!set
+      qsr_lib: null
+      qsr_prob_rep: null
+    description: !!python/unicode 'The strands_qsr_lib metapackage'
+    license: MIT
+    maintainers:
+    - Yiannis Gatsoulis
+    - Marc Hanheide
+    name: strands_qsr_lib
+    repository: strands_qsr_lib
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_qsr_lib
+  strands_ui: &id135
     authors:
     - Christian Dondrup
     deps: !!set
@@ -2312,7 +2546,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  strands_webserver: &id121
+  strands_webserver: &id136
     authors:
     - Nick Hawes
     - Chris Burbridge
@@ -2335,7 +2569,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: null
-  strands_webtools: &id122
+  strands_webtools: &id137
     authors:
     - Lars Kunze
     - Nick Hawes
@@ -2358,7 +2592,7 @@ pkgs:
     repository: strands_webtools
     status: released
     url: null
-  thorvald: &id123
+  thorvald: &id138
     authors: ''
     deps: !!set
       catkin: null
@@ -2379,7 +2613,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_2dnav: &id124
+  thorvald_2dnav: &id139
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2400,7 +2634,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_base: &id125
+  thorvald_base: &id140
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2436,7 +2670,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_bringup: &id126
+  thorvald_bringup: &id141
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2457,7 +2691,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_can_devices: &id127
+  thorvald_can_devices: &id142
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2475,7 +2709,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_description: &id128
+  thorvald_description: &id143
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2494,7 +2728,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_example_robots: &id129
+  thorvald_example_robots: &id144
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2508,7 +2742,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gazebo_plugins: &id130
+  thorvald_gazebo_plugins: &id145
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2531,7 +2765,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gui: &id131
+  thorvald_gui: &id146
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2550,7 +2784,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_msgs: &id132
+  thorvald_msgs: &id147
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2567,7 +2801,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_simulator: &id133
+  thorvald_simulator: &id148
     authors: ''
     deps: !!set
       catkin: null
@@ -2581,7 +2815,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_teleop: &id134
+  thorvald_teleop: &id149
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2602,7 +2836,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_twist_mux: &id135
+  thorvald_twist_mux: &id150
     authors: ''
     deps: !!set
       catkin: null
@@ -2632,6 +2866,55 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/scitos_apps
+  topological_logging_manager: &id122
+    authors: []
+    deps: !!set
+      message_generation: null
+      message_runtime: null
+      rosparam: null
+      rospy: null
+      std_msgs: null
+      strands_navigation_msgs: null
+    description: !!python/unicode 'The topological_logging_manager package'
+    license: MIT
+    maintainers:
+    - cdondrup
+    name: topological_logging_manager
+    repository: strands_navigation
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: github
+        url: https://github.com/strands-project/strands_navigation
+  topological_navigation: &id123
+    authors:
+    - Jaime Pulido Fentanes
+    deps: !!set
+      actionlib: null
+      actionlib_msgs: null
+      dwa_local_planner: null
+      fremenserver: null
+      geometry_msgs: null
+      message_generation: null
+      message_runtime: null
+      mongodb_store: null
+      monitored_navigation: null
+      move_base: null
+      nav_msgs: null
+      rospy: null
+      sensor_msgs: null
+      std_msgs: null
+      strands_navigation_msgs: null
+      visualization_msgs: null
+    description: !!python/unicode 'The topological_navigation package'
+    license: MIT
+    maintainers:
+    - Jaime Pulido Fentanes
+    name: topological_navigation
+    repository: strands_navigation
+    status: source
+    url: null
   topological_roslaunch: &id107
     authors:
     - Nick Hawes
@@ -2650,6 +2933,54 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
+  topological_rviz_tools: &id124
+    authors:
+    - Michal Staniaszek
+    deps: !!set
+      geometry_msgs: null
+      libqt5-core: null
+      libqt5-gui: null
+      libqt5-widgets: null
+      message_generation: null
+      message_runtime: null
+      qtbase5-dev: null
+      roscpp: null
+      rviz: null
+      std_msgs: null
+      strands_navigation_msgs: null
+    description: !!python/unicode 'Topological map construction for strands'
+    license: BSD
+    maintainers:
+    - Michal Staniaszek
+    name: topological_rviz_tools
+    repository: strands_navigation
+    status: source
+    url: null
+  topological_utils: &id125
+    authors:
+    - Jaime Pulido Fentanes
+    - gpdas
+    deps: !!set
+      geometry_msgs: null
+      message_generation: null
+      message_runtime: null
+      mongodb_store: null
+      rospy: null
+      strands_navigation_msgs: null
+      topological_navigation: null
+      visualization_msgs: null
+    description: !!python/unicode 'The topological_utils package'
+    license: MIT
+    maintainers:
+    - Jaime Pulido Fentanes
+    name: topological_utils
+    repository: strands_navigation
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: https://github.com/strands-project/strands_navigation
   track_annotation_tool: &id092
     authors:
     - Timm Linder
@@ -2672,7 +3003,7 @@ pkgs:
     repository: spencer_people_tracking
     status: source
     url: null
-  twitter_bootstrap: &id136
+  twitter_bootstrap: &id151
     authors: ''
     deps: !!set
       catkin: null
@@ -2687,7 +3018,7 @@ pkgs:
     repository: twitter_bootstrap
     status: released
     url: http://getbootstrap.com
-  um7: &id137
+  um7: &id152
     authors:
     - Mike Purvis
     - Alex Brown
@@ -2739,7 +3070,7 @@ pkgs:
       - null
       - type: website
         url: http://wiki.ros.org/usb_cam
-  velodyne_pointcloud_oru: &id138
+  velodyne_pointcloud_oru: &id153
     authors: ''
     deps: !!set
       angles: null
@@ -2817,7 +3148,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  whycon_ros: &id139
+  whycon_ros: &id154
     authors:
     - Tom Krajnik
     deps: !!set
@@ -2922,7 +3253,8 @@ repositories:
       frongoweb: *id010
     release_url: https://github.com/strands-project-releases/fremen.git
     release_version: 0.3.1-1
-    required_by_repositories: !!set {}
+    required_by_repositories: !!set
+      strands_navigation: null
     requires_repositories: !!set {}
     status: released
     type: git
@@ -2984,7 +3316,7 @@ repositories:
       kinect2_registration: *id017
       kinect2_viewer: *id018
     release_url: https://github.com/lcas-releases/iai_kinect2.git
-    release_version: 0.0.9-1
+    release_version: 0.0.10-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       libfreenect2: null
@@ -3059,7 +3391,8 @@ repositories:
       openni_wrapper: *id022
     release_url: https://github.com/strands-project-releases/openni_wrapper.git
     release_version: 0.1.0-1
-    required_by_repositories: !!set {}
+    required_by_repositories: !!set
+      strands_morse: null
     requires_repositories: !!set {}
     status: released
     type: git
@@ -3206,7 +3539,8 @@ repositories:
       scitos_virtual_bumper: *id037
     release_url: https://github.com/strands-project-releases/scitos_apps.git
     release_version: 0.2.0-1
-    required_by_repositories: !!set {}
+    required_by_repositories: !!set
+      strands_morse: null
     requires_repositories: !!set
       scitos_common: null
     status: released
@@ -3232,6 +3566,7 @@ repositories:
     required_by_repositories: !!set
       scitos_apps: null
       scitos_drivers: null
+      strands_morse: null
       strands_webtools: null
     requires_repositories: !!set
       robot_pose_publisher: null
@@ -3544,25 +3879,64 @@ repositories:
       watchdog_node: *id108
     release_url: https://github.com/strands-project-releases/strands_apps.git
     release_version: 0.2.6-1
-    required_by_repositories: !!set {}
+    required_by_repositories: !!set
+      strands_morse: null
+      strands_navigation: null
     requires_repositories: !!set
       strands_ui: null
     status: released
     type: git
     url: https://github.com/strands-project/strands_apps.git
     version: kinetic-devel
+  strands_morse:
+    external_dependencies: !!set
+      cv_bridge: null
+      libopencv-dev: null
+      libpcl-all: null
+      libpcl-all-dev: null
+      message_filters: null
+      pcl_ros: null
+      python-opencv: null
+      roscpp: null
+      rospy: null
+      sensor_msgs: null
+      std_msgs: null
+      strands-morse-simulator: null
+      tf: null
+    internal_dependencies: !!set
+      openni_wrapper: null
+      scitos_description: null
+      scitos_msgs: null
+      scitos_ptu: null
+      strands_movebase: null
+      topic_republisher: null
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64/
+    packages:
+      strands_morse: *id109
+    release_url: null
+    release_version: null
+    required_by_repositories: !!set {}
+    requires_repositories: !!set
+      openni_wrapper: null
+      scitos_apps: null
+      scitos_common: null
+      strands_apps: null
+      strands_movebase: null
+    status: source
+    type: git
+    url: https://github.com/strands-project/strands_morse.git
+    version: kinetic-devel
   strands_movebase:
     external_dependencies: !!set
       actionlib: null
       actionlib_msgs: null
       amcl: null
+      catkin: null
       costmap_2d: null
       cv_bridge: null
       dwa_local_planner: null
       dynamic_reconfigure: null
       geometry_msgs: null
-      libpcl-all: null
-      libpcl-all-dev: null
       map_server: null
       message_runtime: null
       mongodb_store: null
@@ -3579,19 +3953,107 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64/
     packages:
-      calibrate_chest: *id109
-      movebase_state_service: *id110
-      param_loader: *id111
-      strands_description: *id112
-      strands_movebase: *id113
+      calibrate_chest: *id110
+      movebase_state_service: *id111
+      param_loader: *id112
+      strands_description: *id113
+      strands_movebase: *id114
+    release_url: https://github.com/strands-project-releases/strands_movebase.git
+    release_version: 1.0.0-1
+    required_by_repositories: !!set
+      strands_morse: null
+      strands_navigation: null
+    requires_repositories: !!set {}
+    status: released
+    type: git
+    url: https://github.com/strands-project/strands_movebase.git
+    version: melodic-devel
+  strands_navigation:
+    external_dependencies: !!set
+      actionlib: null
+      actionlib_msgs: null
+      dwa_local_planner: null
+      geometry_msgs: null
+      gmapping: null
+      libqt5-core: null
+      libqt5-gui: null
+      libqt5-widgets: null
+      message_generation: null
+      message_runtime: null
+      mongodb_store: null
+      move_base: null
+      move_base_msgs: null
+      nav_msgs: null
+      python-yaml: null
+      qtbase5-dev: null
+      roscpp: null
+      rosparam: null
+      rospy: null
+      rviz: null
+      sensor_msgs: null
+      smach: null
+      smach_ros: null
+      std_msgs: null
+      std_srvs: null
+      tf: null
+      visualization_msgs: null
+    internal_dependencies: !!set
+      fremenserver: null
+      monitored_navigation: null
+      movebase_state_service: null
+      strands_emails: null
+      strands_navigation_msgs: null
+      topological_navigation: null
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64/
+    packages:
+      emergency_behaviours: *id115
+      joy_map_saver: *id116
+      monitored_navigation: *id117
+      nav_goals_generator: *id118
+      pose_initialiser: *id119
+      strands_navigation: *id120
+      strands_navigation_msgs: *id121
+      topological_logging_manager: *id122
+      topological_navigation: *id123
+      topological_rviz_tools: *id124
+      topological_utils: *id125
+    release_url: null
+    release_version: null
+    required_by_repositories: !!set {}
+    requires_repositories: !!set
+      fremen: null
+      strands_apps: null
+      strands_movebase: null
+    status: source
+    type: git
+    url: https://github.com/strands-project/strands_navigation.git
+    version: indigo-devel
+  strands_qsr_lib:
+    external_dependencies: !!set
+      ghmm: null
+      igraph: null
+      message_generation: null
+      message_runtime: null
+      pybayes: null
+      roslib: null
+      rospy: null
+      rostest: null
+      std_msgs: null
+      std_srvs: null
+    internal_dependencies: !!set {}
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_qsr_lib__ubuntu_bionic_amd64/
+    packages:
+      qsr_lib: *id126
+      qsr_prob_rep: *id127
+      strands_qsr_lib: *id128
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
     status: source
     type: git
-    url: https://github.com/strands-project/strands_movebase.git
-    version: melodic-devel
+    url: https://github.com/strands-project/strands_qsr_lib.git
+    version: master
   strands_ui:
     external_dependencies: !!set
       actionlib: null
@@ -3612,14 +4074,14 @@ repositories:
       twitter_bootstrap: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64/
     packages:
-      mary_tts: *id114
-      mongodb_media_server: *id115
-      music_player: *id116
-      pygame_managed_player: *id117
-      robot_talk: *id118
-      sound_player_server: *id119
-      strands_ui: *id120
-      strands_webserver: *id121
+      mary_tts: *id129
+      mongodb_media_server: *id130
+      music_player: *id131
+      pygame_managed_player: *id132
+      robot_talk: *id133
+      sound_player_server: *id134
+      strands_ui: *id135
+      strands_webserver: *id136
     release_url: https://github.com/strands-project-releases/strands_ui.git
     release_version: 0.2.1-1
     required_by_repositories: !!set
@@ -3645,7 +4107,7 @@ repositories:
       scitos_description: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/
     packages:
-      strands_webtools: *id122
+      strands_webtools: *id137
     release_url: https://github.com/strands-project-releases/strands_webtools.git
     release_version: 0.1.0-1
     required_by_repositories: !!set
@@ -3698,19 +4160,19 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/
     packages:
-      thorvald: *id123
-      thorvald_2dnav: *id124
-      thorvald_base: *id125
-      thorvald_bringup: *id126
-      thorvald_can_devices: *id127
-      thorvald_description: *id128
-      thorvald_example_robots: *id129
-      thorvald_gazebo_plugins: *id130
-      thorvald_gui: *id131
-      thorvald_msgs: *id132
-      thorvald_simulator: *id133
-      thorvald_teleop: *id134
-      thorvald_twist_mux: *id135
+      thorvald: *id138
+      thorvald_2dnav: *id139
+      thorvald_base: *id140
+      thorvald_bringup: *id141
+      thorvald_can_devices: *id142
+      thorvald_description: *id143
+      thorvald_example_robots: *id144
+      thorvald_gazebo_plugins: *id145
+      thorvald_gui: *id146
+      thorvald_msgs: *id147
+      thorvald_simulator: *id148
+      thorvald_teleop: *id149
+      thorvald_twist_mux: *id150
     release_url: https://github.com/LCAS/thorvald-releases.git
     release_version: 1.3.0-1
     required_by_repositories: !!set
@@ -3726,7 +4188,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      twitter_bootstrap: *id136
+      twitter_bootstrap: *id151
     release_url: https://github.com/strands-project-releases/twitter_bootstrap.git
     release_version: 0.0.3-1
     required_by_repositories: !!set
@@ -3752,7 +4214,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      um7: *id137
+      um7: *id152
     release_url: https://github.com/lcas-releases/um7.git
     release_version: 0.0.6-1
     required_by_repositories: !!set {}
@@ -3783,7 +4245,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/
     packages:
-      velodyne_pointcloud_oru: *id138
+      velodyne_pointcloud_oru: *id153
     release_url: https://github.com/LCAS/velodyne-release.git
     release_version: 1.5.5-1
     required_by_repositories: !!set {}
@@ -3808,7 +4270,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/
     packages:
-      whycon_ros: *id139
+      whycon_ros: *id154
     release_url: https://github.com/strands-project-releases/whycon.git
     release_version: 2.3.0-1
     required_by_repositories: !!set

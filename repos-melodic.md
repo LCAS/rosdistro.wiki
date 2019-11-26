@@ -125,7 +125,7 @@ depends on these other repositories: [`thorvald`](#thorvald)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-kinect2-calibration ros-melodic-kinect2-viewer ros-melodic-kinect2-registration ros-melodic-iai-kinect2 ros-melodic-kinect2-bridge`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.9-1`** (via release repository: https://github.com/lcas-releases/iai_kinect2.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.10-1`** (via release repository: https://github.com/lcas-releases/iai_kinect2.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/iai_kinect2.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iai_kinect2__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__iai_kinect2__ubuntu_bionic_amd64/)
 
@@ -591,8 +591,8 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 | [`state_checker`](https://github.com/strands-project/strands_apps): _The state_checker package_ | Rares Ambrus | Rares Ambrus | MIT |
 ---
 
-# strands_movebase
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_movebase.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64/)
+# strands_morse
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_morse.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -601,10 +601,35 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 
 ```
 - git:
-    local-name: strands_movebase
-    uri: https://github.com/strands-project/strands_movebase.git
-    version: melodic-devel
+    local-name: strands_morse
+    uri: https://github.com/strands-project/strands_morse.git
+    version: kinetic-devel
 ```
+
+## Repository dependencies
+depends on these other repositories: [`scitos_common`](#scitos_common)
+, [`openni_wrapper`](#openni_wrapper)
+, [`strands_movebase`](#strands_movebase)
+, [`scitos_apps`](#scitos_apps)
+, [`strands_apps`](#strands_apps)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`strands_morse`](http://www.strands-project.eu): _The strands_morse package_ | Marc Hanheide, Lars Kunze, Chris Burbridge | Lars Kunze, Chris Burbridge | BSD |
+---
+
+# strands_movebase
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-calibrate-chest ros-melodic-param-loader ros-melodic-movebase-state-service ros-melodic-strands-movebase ros-melodic-strands-description`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.0-1`** (via release repository: https://github.com/strands-project-releases/strands_movebase.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_movebase.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64/)
+
 
 
 
@@ -617,6 +642,71 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 | [`movebase_state_service`](http://github.com/strands-project/scitos_2d_navigation): _This service returns the local and global costmaps as image with the global and local plans overlaid. It also returns the last image from the camera._ | nbore | Nils Bore, Bruno Lacerda | BSD |
 | [`strands_movebase`](http://github.com/strands-project/strands_movebase): _This package contains components for using the ROS move base together with the Scitos G5 robot. There is options for running obstacle avoidance both with only laser and with an additional depth-sensing camera mounted in front. The additional nodes in the package are for processing the incoming clouds from the camera for obstacle avoidance._ | nbore | Nils Bore, Bruno Lacerda | MIT |
 | [`strands_description`](http://github.com/strands-project/strands_movebase): _The strands_description package contains the description of the optional chest camera of the STRANDS robot._ | Nils Bore | Nils Bore | MIT |
+---
+
+# strands_navigation
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_navigation.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: strands_navigation
+    uri: https://github.com/strands-project/strands_navigation.git
+    version: indigo-devel
+```
+
+## Repository dependencies
+depends on these other repositories: [`fremen`](#fremen)
+, [`strands_movebase`](#strands_movebase)
+, [`strands_apps`](#strands_apps)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`topological_rviz_tools`](): _Topological map construction for strands_ | Michal Staniaszek | Michal Staniaszek | BSD |
+| [`monitored_navigation`](): _The monitored_navigation package_ | Bruno Lacerda |  | MIT |
+| [`pose_initialiser`](https://github.com/strands-project/strands_navigation): _The pose_initialiser package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`emergency_behaviours`](): _The emergency_behaviours package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`strands_navigation_msgs`](http://www/): _The strands_navigation_msgs package_ | Bruno Lacerda | Bruno Lacerda | MIT |
+| [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`strands_navigation`](): _The strands_navigation package_ | Bruno Lacerda |  | MIT |
+| [`nav_goals_generator`](): _The nav_goals_generator package_ | Lars Kunze | Lars Kunze | MIT |
+| [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
+| [`topological_logging_manager`](https://github.com/strands-project/strands_navigation): _The topological_logging_manager package_ | cdondrup |  | MIT |
+| [`joy_map_saver`](https://github.com/strands-project/strands_navigation): _The map_saver package_ | Jaime Pulido Fentanes, Christian Dondrup | Christian Dondrup, Jaime Pulido Fentanes | MIT |
+---
+
+# strands_qsr_lib
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_qsr_lib.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_qsr_lib__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_qsr_lib__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: strands_qsr_lib
+    uri: https://github.com/strands-project/strands_qsr_lib.git
+    version: master
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`qsr_lib`](https://github.com/strands-project/strands_qsr_lib): _The qsr_lib package_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT |
+| [`qsr_prob_rep`](https://github.com/strands-project/strands_qsr_lib): _The qsr_prob_rep package_ | Marc Hanheide | Christian Dondrup | GPLv2 |
+| [`strands_qsr_lib`](https://github.com/strands-project/strands_qsr_lib): _The strands_qsr_lib metapackage_ | Yiannis Gatsoulis, Marc Hanheide |  | MIT |
 ---
 
 # strands_ui
