@@ -18,7 +18,7 @@ If the above has worked, there's no need to read any further.
 
 ## Using the L-CAS repository (if you just want to use our software)
 
-__The recommended installation is via [batch install](#batch-install) detailed above.__
+__The recommended installation is via [batch install](#batch-install) detailed above. Here are the manual steps (but it's quick and easy nonetheless).__
 
 These steps are for a system administrator who wants to install L-CAS' released packages:
 
