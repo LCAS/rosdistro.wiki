@@ -1,4 +1,4 @@
-# The L-CAS Ubuntu/ROS disitribution
+# The L-CAS Ubuntu/ROS software distribution
 
 The [L-CAS](https://lcas.lincoln.ac.uk/wp) build farm generates and provides Ubuntu packages for Ubuntu 16.04 (ROS Kinetic) and Ubuntu 18.04 (ROS Melodic), both for 64 bit architectures (`amd64`). L-CAS hosts these Ubuntu binary  packages for general use (unless specifically available only in [_restricted_ repositories](#restricted-repositories)), but all software comes without warranties. The licenses of the respective software packages are unaffected by the availability of binaries in this repository. The L-CAS distribution is build upon LTS releases of Ubuntu and ROS respectively and directly uses them.
 
