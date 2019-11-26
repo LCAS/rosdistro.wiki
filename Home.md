@@ -40,10 +40,9 @@ These steps are for a system administrator who wants to install L-CAS' released 
 
    ```sudo apt-get update```
 
-1. install any packages you want using `sudo apt-get install <pkg-name>`, e.g.
-    * `sudo apt-get install ros-kinetic-navigation-oru` for the CitiTruck navigation stack of ILIAD project
-    * `sudo apt-get install ros-kinetic-spencer-people-tracking-full` for the person detection and tracking pipeline of SPENCER/ILIAD
-    * read about all *our* [released packages](repos), to find out what options are available. 
+1. install any packages you want using `sudo apt-get install <pkg-name>`
+    * For *our* packages available for ROS kinetic on Ubuntu 16.04LTS, see [released packages 'kinetic'](repos-kinetic)
+    * For *our* packages available for ROS melodic on Ubuntu 18.04LTS, see [released packages 'melodic'](repos-melodic)
 
 ### restricted repositories
 Some packages are *not* released publicly, but sit in their own restricted repository. That repository can be added *in addition* to the one above with:
