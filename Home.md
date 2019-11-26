@@ -1,6 +1,6 @@
-# The L-CAS build farm
+# The L-CAS Ubuntu/ROS disitribution
 
-The [L-CAS](https://lcas.lincoln.ac.uk/wp) build farm generates and provides Ubuntu packages for Ubuntu 16.04 (ROS Kinetic) and Ubuntu 18.04 (ROS Melodic), both for 64 bit architectures (`amd64`).
+The [L-CAS](https://lcas.lincoln.ac.uk/wp) build farm generates and provides Ubuntu packages for Ubuntu 16.04 (ROS Kinetic) and Ubuntu 18.04 (ROS Melodic), both for 64 bit architectures (`amd64`). L-CAS hosts these Ubuntu binary  packages for general use (unless specifically available only in [_restricted_ repositories](#restricted-repositories)), but all software comes without warranties. The licenses of the respective software packages are unaffected by the availability of binaries in this repository. The L-CAS distribution is build upon LTS releases of Ubuntu and ROS respectively and directly uses them.
 
 It also offers Continuous Integration services for software developed by [L-CAS](https://lcas.lincoln.ac.uk/wp) and affiliated partners and industries.
 
@@ -21,6 +21,8 @@ If the above has worked, there's no need to read any further.
 __The recommended installation is via [batch install](#batch-install) detailed above. Here are the manual steps (but it's quick and easy nonetheless).__
 
 These steps are for a system administrator who wants to install L-CAS' released packages:
+
+1. _probably can be skipped:_ [Install Ubuntu](https://ubuntu.com/download/desktop). Ensure you only install versions of Ubuntu supported by the L-CAS distribution. These are the LTS releases of Ubuntu for the amd64 architecture only! Currently we support Ubuntu 16.04 (ROS Kinetic) and Ubuntu 18.04 (ROS Melodic).
 
 1. Enable the generic ROS repositories: Details to be found under `1. Installation` at http://wiki.ros.org/kinetic/Installation/Ubuntu#Installation, but here the gist of it:
 
