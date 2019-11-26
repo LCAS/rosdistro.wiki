@@ -377,8 +377,8 @@
 </g>
 <!-- slackeros -->
 <g id="node22" class="node"><title>slackeros</title>
-<g id="a_node22"><a xlink:href="https://github.com/marc-hanheide/slackeros.git" xlink:title="externals dependencies: message_generation, python&#45;requests, python&#45;webpy, rospy, sensor_msgs, std_msgs, std_srvs">
-<polygon fill="none" stroke="#aa0000" points="2120,-649 2117,-653 2096,-653 2093,-649 2028,-649 2028,-611 2120,-611 2120,-649"/>
+<g id="a_node22"><a xlink:href="https://github.com/marc-hanheide/slackeros.git" xlink:title="externals dependencies: catkin, message_generation, rospy, sensor_msgs, std_msgs, std_srvs">
+<polygon fill="none" stroke="#00aa00" points="2120,-649 2117,-653 2096,-653 2093,-649 2028,-649 2028,-611 2120,-611 2120,-649"/>
 <text text-anchor="start" x="2036" y="-634.8" font-family="Times,serif" font-weight="bold" font-size="14.00">slackeros</text>
 <text text-anchor="start" x="2036" y="-625.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="2043" y="-625.6" font-family="Times,serif" font-style="italic" font-size="8.00">slackeros</text>
@@ -660,22 +660,20 @@
 </g>
 <!-- strands_movebase -->
 <g id="node31" class="node"><title>strands_movebase</title>
-<g id="a_node31"><a xlink:href="https://github.com/strands-project/strands_movebase.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, amcl, cmake_modules, costmap_2d, cv_bridge, dwa_local_planner, dynamic_reconfigure, geometry_msgs, libpcl&#45;all, libpcl&#45;all&#45;dev, map_server, message_runtime, mongodb_store, nav_core, nav_msgs, navfn, netpbm, nodelet, pcl_conversions, pcl_ros, pluginlib, rosconsole, roscpp, rospy, sensor_msgs, std_msgs, tf, visualization_msgs">
-<polygon fill="none" stroke="#aa0000" points="2863.5,-669 2860.5,-673 2839.5,-673 2836.5,-669 2700.5,-669 2700.5,-591 2863.5,-591 2863.5,-669"/>
-<text text-anchor="start" x="2708.5" y="-654.8" font-family="Times,serif" font-weight="bold" font-size="14.00">strands_movebase</text>
-<text text-anchor="start" x="2708.5" y="-645.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2715.5" y="-645.6" font-family="Times,serif" font-style="italic" font-size="8.00">calibrate_chest</text>
-<text text-anchor="start" x="2708.5" y="-637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2715.5" y="-637.6" font-family="Times,serif" font-style="italic" font-size="8.00">movebase_state_service</text>
-<text text-anchor="start" x="2708.5" y="-629.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2715.5" y="-629.6" font-family="Times,serif" font-style="italic" font-size="8.00">param_loader</text>
-<text text-anchor="start" x="2708.5" y="-621.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2715.5" y="-621.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_description</text>
-<text text-anchor="start" x="2708.5" y="-613.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2715.5" y="-613.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_movebase</text>
-<text text-anchor="start" x="2708.5" y="-605.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2715.5" y="-605.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_navfn</text>
-<text text-anchor="start" x="2780" y="-597.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node31"><a xlink:href="https://github.com/strands-project/strands_movebase.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, amcl, costmap_2d, cv_bridge, dwa_local_planner, dynamic_reconfigure, geometry_msgs, libpcl&#45;all, libpcl&#45;all&#45;dev, map_server, message_runtime, mongodb_store, nav_core, nav_msgs, navfn, nodelet, pcl_ros, roscpp, rospy, sensor_msgs, std_msgs, tf">
+<polygon fill="none" stroke="#aa0000" points="2863.5,-665 2860.5,-669 2839.5,-669 2836.5,-665 2700.5,-665 2700.5,-595 2863.5,-595 2863.5,-665"/>
+<text text-anchor="start" x="2708.5" y="-650.8" font-family="Times,serif" font-weight="bold" font-size="14.00">strands_movebase</text>
+<text text-anchor="start" x="2708.5" y="-641.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2715.5" y="-641.6" font-family="Times,serif" font-style="italic" font-size="8.00">calibrate_chest</text>
+<text text-anchor="start" x="2708.5" y="-633.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2715.5" y="-633.6" font-family="Times,serif" font-style="italic" font-size="8.00">movebase_state_service</text>
+<text text-anchor="start" x="2708.5" y="-625.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2715.5" y="-625.6" font-family="Times,serif" font-style="italic" font-size="8.00">param_loader</text>
+<text text-anchor="start" x="2708.5" y="-617.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2715.5" y="-617.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_description</text>
+<text text-anchor="start" x="2708.5" y="-609.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2715.5" y="-609.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_movebase</text>
+<text text-anchor="start" x="2780" y="-601.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>

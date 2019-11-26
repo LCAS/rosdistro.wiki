@@ -428,19 +428,13 @@ Install using `apt install ros-melodic-sicks300`.
 ---
 
 # slackeros
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-slackeros`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.1-1`** (via release repository: https://github.com/lcas-releases/slackeros.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/marc-hanheide/slackeros.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__slackeros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__slackeros__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: slackeros
-    uri: https://github.com/marc-hanheide/slackeros.git
-    version: master
-```
 
 
 
@@ -598,7 +592,7 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 ---
 
 # strands_movebase
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_movebase.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_movebase.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -609,7 +603,7 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 - git:
     local-name: strands_movebase
     uri: https://github.com/strands-project/strands_movebase.git
-    version: indigo-devel
+    version: melodic-devel
 ```
 
 
@@ -618,12 +612,11 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`param_loader`](): _The param_loader package_ | Bruno Lacerda |  | MIT |
 | [`calibrate_chest`](http://github.com/strands-project/scitos_common): _This package contains one node that calculates the angle and height between the camera publishing on topic /chest_xtion and the floor. This data is saved in the mongodb_store and published by another node when starting the robot with the scitos_bringup launch file._ | Nils Bore | Nils Bore | BSD |
+| [`param_loader`](): _The param_loader package_ | Bruno Lacerda |  | MIT |
 | [`movebase_state_service`](http://github.com/strands-project/scitos_2d_navigation): _This service returns the local and global costmaps as image with the global and local plans overlaid. It also returns the last image from the camera._ | nbore | Nils Bore, Bruno Lacerda | BSD |
-| [`strands_description`](http://github.com/strands-project/strands_movebase): _The strands_description package contains the description of the optional chest camera of the STRANDS robot._ | Nils Bore | Nils Bore | MIT |
-| [`strands_navfn`](http://wiki.ros.org/navfn): _This package is a copy of the navfn package, with a small edit to allow for setting of the goal_tolerance param at runtime. The navfn package is currently maintained by David V. Lu!! davidvlu@gmail.com and Michael Ferguson mferguson@fetchrobotics.com navfn provides a fast interpolated navigation function that can be used to create plans for a mobile base. The planner assumes a circular robot and operates on a costmap to find a minimum cost plan from a start point to an end point in a grid. The navigation function is computed with Dijkstra's algorithm, but support for an A* heuristic may also be added in the near future. navfn also provides a ROS wrapper for the navfn planner that adheres to the nav_core::BaseGlobalPlanner interface specified in <a href="http://wiki.ros.org/nav_core">nav_core</a>._ | Bruno Lacerda | Kurt Konolige, Eitan Marder-Eppstein, contradict@gmail.com | BSD |
 | [`strands_movebase`](http://github.com/strands-project/strands_movebase): _This package contains components for using the ROS move base together with the Scitos G5 robot. There is options for running obstacle avoidance both with only laser and with an additional depth-sensing camera mounted in front. The additional nodes in the package are for processing the incoming clouds from the camera for obstacle avoidance._ | nbore | Nils Bore, Bruno Lacerda | MIT |
+| [`strands_description`](http://github.com/strands-project/strands_movebase): _The strands_description package contains the description of the optional chest camera of the STRANDS robot._ | Nils Bore | Nils Bore | MIT |
 ---
 
 # strands_ui

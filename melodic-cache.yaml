@@ -685,7 +685,7 @@ pkgs:
     repository: marvelmind_nav_lcas
     status: released
     url: http://marvelmind.com
-  mary_tts: &id115
+  mary_tts: &id114
     authors: ''
     deps: !!set
       actionlib: null
@@ -705,7 +705,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  mongodb_media_server: &id116
+  mongodb_media_server: &id115
     authors: ''
     deps: !!set
       catkin: null
@@ -769,7 +769,7 @@ pkgs:
       - null
       - type: website
         url: http://www.ros.org/wiki/mqtt_bridge
-  music_player: &id117
+  music_player: &id116
     authors:
     - Nils Bore
     deps: !!set
@@ -948,7 +948,7 @@ pkgs:
     repository: scitos_apps
     status: released
     url: null
-  pygame_managed_player: &id118
+  pygame_managed_player: &id117
     authors:
     - Marc Hanheide
     deps: !!set
@@ -1063,7 +1063,7 @@ pkgs:
     repository: robot_pose_publisher
     status: released
     url: http://ros.org/wiki/robot_pose_publisher
-  robot_talk: &id119
+  robot_talk: &id118
     authors: ''
     deps: !!set
       catkin: null
@@ -1552,22 +1552,21 @@ pkgs:
     status: released
     url: http://www.ros.org/wiki/sicks300/
   slackeros: &id048
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       message_generation: null
-      python-requests: null
-      python-webpy: null
       rospy: null
       sensor_msgs: null
       std_msgs: null
       std_srvs: null
-    description: !!python/unicode 'The slackeros package'
+    description: The slackeros package
     license: MIT
     maintainers:
     - Marc Hanheide
     name: slackeros
     repository: slackeros
-    status: source
+    status: released
     url: null
   snap_simulation: &id059
     authors: []
@@ -1602,7 +1601,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  sound_player_server: &id120
+  sound_player_server: &id119
     authors:
     - Nils Bore
     deps: !!set
@@ -2275,7 +2274,6 @@ pkgs:
       sensor_msgs: null
       std_msgs: null
       strands_description: null
-      strands_navfn: null
       tf: null
     description: !!python/unicode "This package contains components for using the\
       \ ROS move base together\n    with the Scitos G5 robot. There is options for\
@@ -2293,49 +2291,7 @@ pkgs:
       - null
       - type: website
         url: http://github.com/strands-project/strands_movebase
-  strands_navfn: &id114
-    authors:
-    - Kurt Konolige
-    - Eitan Marder-Eppstein
-    - contradict@gmail.com
-    deps: !!set
-      cmake_modules: null
-      costmap_2d: null
-      geometry_msgs: null
-      nav_core: null
-      nav_msgs: null
-      netpbm: null
-      pcl_conversions: null
-      pcl_ros: null
-      pluginlib: null
-      rosconsole: null
-      roscpp: null
-      tf: null
-      visualization_msgs: null
-    description: !!python/unicode "This package is a copy of the navfn package, with\
-      \ a small edit to allow for setting of the goal_tolerance param\n        at\
-      \ runtime. The navfn package is currently maintained by David V. Lu!! davidvlu@gmail.com\
-      \ and \n        Michael Ferguson mferguson@fetchrobotics.com\n        \n   \
-      \     navfn provides a fast interpolated navigation function that can be used\
-      \ to create plans for\n        a mobile base. The planner assumes a circular\
-      \ robot and operates on a costmap to find a\n        minimum cost plan from\
-      \ a start point to an end point in a grid. The navigation function is\n    \
-      \    computed with Dijkstra's algorithm, but support for an A* heuristic may\
-      \ also be added in the\n        near future. navfn also provides a ROS wrapper\
-      \ for the navfn planner that adheres to the\n        nav_core::BaseGlobalPlanner\
-      \ interface specified in <a href=\"http://wiki.ros.org/nav_core\">nav_core</a>."
-    license: BSD
-    maintainers:
-    - Bruno Lacerda
-    name: strands_navfn
-    repository: strands_movebase
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/navfn
-  strands_ui: &id121
+  strands_ui: &id120
     authors:
     - Christian Dondrup
     deps: !!set
@@ -2356,7 +2312,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  strands_webserver: &id122
+  strands_webserver: &id121
     authors:
     - Nick Hawes
     - Chris Burbridge
@@ -2379,7 +2335,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: null
-  strands_webtools: &id123
+  strands_webtools: &id122
     authors:
     - Lars Kunze
     - Nick Hawes
@@ -2402,7 +2358,7 @@ pkgs:
     repository: strands_webtools
     status: released
     url: null
-  thorvald: &id124
+  thorvald: &id123
     authors: ''
     deps: !!set
       catkin: null
@@ -2423,7 +2379,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_2dnav: &id125
+  thorvald_2dnav: &id124
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2444,7 +2400,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_base: &id126
+  thorvald_base: &id125
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2480,7 +2436,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_bringup: &id127
+  thorvald_bringup: &id126
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2501,7 +2457,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_can_devices: &id128
+  thorvald_can_devices: &id127
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2519,7 +2475,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_description: &id129
+  thorvald_description: &id128
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2538,7 +2494,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_example_robots: &id130
+  thorvald_example_robots: &id129
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2552,7 +2508,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gazebo_plugins: &id131
+  thorvald_gazebo_plugins: &id130
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2575,7 +2531,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gui: &id132
+  thorvald_gui: &id131
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2594,7 +2550,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_msgs: &id133
+  thorvald_msgs: &id132
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2611,7 +2567,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_simulator: &id134
+  thorvald_simulator: &id133
     authors: ''
     deps: !!set
       catkin: null
@@ -2625,7 +2581,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_teleop: &id135
+  thorvald_teleop: &id134
     authors:
     - Lars Grimstad
     deps: !!set
@@ -2646,7 +2602,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_twist_mux: &id136
+  thorvald_twist_mux: &id135
     authors: ''
     deps: !!set
       catkin: null
@@ -2716,7 +2672,7 @@ pkgs:
     repository: spencer_people_tracking
     status: source
     url: null
-  twitter_bootstrap: &id137
+  twitter_bootstrap: &id136
     authors: ''
     deps: !!set
       catkin: null
@@ -2731,7 +2687,7 @@ pkgs:
     repository: twitter_bootstrap
     status: released
     url: http://getbootstrap.com
-  um7: &id138
+  um7: &id137
     authors:
     - Mike Purvis
     - Alex Brown
@@ -2783,7 +2739,7 @@ pkgs:
       - null
       - type: website
         url: http://wiki.ros.org/usb_cam
-  velodyne_pointcloud_oru: &id139
+  velodyne_pointcloud_oru: &id138
     authors: ''
     deps: !!set
       angles: null
@@ -2861,7 +2817,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  whycon_ros: &id140
+  whycon_ros: &id139
     authors:
     - Tom Krajnik
     deps: !!set
@@ -3363,9 +3319,8 @@ repositories:
     version: master
   slackeros:
     external_dependencies: !!set
+      catkin: null
       message_generation: null
-      python-requests: null
-      python-webpy: null
       rospy: null
       sensor_msgs: null
       std_msgs: null
@@ -3374,11 +3329,11 @@ repositories:
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__slackeros__ubuntu_bionic_amd64/
     packages:
       slackeros: *id048
-    release_url: null
-    release_version: null
+    release_url: https://github.com/lcas-releases/slackeros.git
+    release_version: 0.2.1-1
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
-    status: source
+    status: released
     type: git
     url: https://github.com/marc-hanheide/slackeros.git
     version: master
@@ -3601,7 +3556,6 @@ repositories:
       actionlib: null
       actionlib_msgs: null
       amcl: null
-      cmake_modules: null
       costmap_2d: null
       cv_bridge: null
       dwa_local_planner: null
@@ -3615,18 +3569,13 @@ repositories:
       nav_core: null
       nav_msgs: null
       navfn: null
-      netpbm: null
       nodelet: null
-      pcl_conversions: null
       pcl_ros: null
-      pluginlib: null
-      rosconsole: null
       roscpp: null
       rospy: null
       sensor_msgs: null
       std_msgs: null
       tf: null
-      visualization_msgs: null
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_movebase__ubuntu_bionic_amd64/
     packages:
@@ -3635,7 +3584,6 @@ repositories:
       param_loader: *id111
       strands_description: *id112
       strands_movebase: *id113
-      strands_navfn: *id114
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -3643,7 +3591,7 @@ repositories:
     status: source
     type: git
     url: https://github.com/strands-project/strands_movebase.git
-    version: indigo-devel
+    version: melodic-devel
   strands_ui:
     external_dependencies: !!set
       actionlib: null
@@ -3664,14 +3612,14 @@ repositories:
       twitter_bootstrap: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64/
     packages:
-      mary_tts: *id115
-      mongodb_media_server: *id116
-      music_player: *id117
-      pygame_managed_player: *id118
-      robot_talk: *id119
-      sound_player_server: *id120
-      strands_ui: *id121
-      strands_webserver: *id122
+      mary_tts: *id114
+      mongodb_media_server: *id115
+      music_player: *id116
+      pygame_managed_player: *id117
+      robot_talk: *id118
+      sound_player_server: *id119
+      strands_ui: *id120
+      strands_webserver: *id121
     release_url: https://github.com/strands-project-releases/strands_ui.git
     release_version: 0.2.1-1
     required_by_repositories: !!set
@@ -3697,7 +3645,7 @@ repositories:
       scitos_description: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/
     packages:
-      strands_webtools: *id123
+      strands_webtools: *id122
     release_url: https://github.com/strands-project-releases/strands_webtools.git
     release_version: 0.1.0-1
     required_by_repositories: !!set
@@ -3750,19 +3698,19 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/
     packages:
-      thorvald: *id124
-      thorvald_2dnav: *id125
-      thorvald_base: *id126
-      thorvald_bringup: *id127
-      thorvald_can_devices: *id128
-      thorvald_description: *id129
-      thorvald_example_robots: *id130
-      thorvald_gazebo_plugins: *id131
-      thorvald_gui: *id132
-      thorvald_msgs: *id133
-      thorvald_simulator: *id134
-      thorvald_teleop: *id135
-      thorvald_twist_mux: *id136
+      thorvald: *id123
+      thorvald_2dnav: *id124
+      thorvald_base: *id125
+      thorvald_bringup: *id126
+      thorvald_can_devices: *id127
+      thorvald_description: *id128
+      thorvald_example_robots: *id129
+      thorvald_gazebo_plugins: *id130
+      thorvald_gui: *id131
+      thorvald_msgs: *id132
+      thorvald_simulator: *id133
+      thorvald_teleop: *id134
+      thorvald_twist_mux: *id135
     release_url: https://github.com/LCAS/thorvald-releases.git
     release_version: 1.3.0-1
     required_by_repositories: !!set
@@ -3778,7 +3726,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      twitter_bootstrap: *id137
+      twitter_bootstrap: *id136
     release_url: https://github.com/strands-project-releases/twitter_bootstrap.git
     release_version: 0.0.3-1
     required_by_repositories: !!set
@@ -3804,7 +3752,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      um7: *id138
+      um7: *id137
     release_url: https://github.com/lcas-releases/um7.git
     release_version: 0.0.6-1
     required_by_repositories: !!set {}
@@ -3835,7 +3783,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/
     packages:
-      velodyne_pointcloud_oru: *id139
+      velodyne_pointcloud_oru: *id138
     release_url: https://github.com/LCAS/velodyne-release.git
     release_version: 1.5.5-1
     required_by_repositories: !!set {}
@@ -3860,7 +3808,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/
     packages:
-      whycon_ros: *id140
+      whycon_ros: *id139
     release_url: https://github.com/strands-project-releases/whycon.git
     release_version: 2.3.0-1
     required_by_repositories: !!set
