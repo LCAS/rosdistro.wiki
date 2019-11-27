@@ -785,22 +785,20 @@ pkgs:
     authors:
     - see AUTHORS file
     deps: !!set
-      blender: null
+      catkin: null
       cv_bridge: null
       message_filters: null
-      python3: null
-      python3-numpy: null
       roscpp: null
       rospy: null
       std_msgs: null
       tf: null
-    description: !!python/unicode 'The morse package'
+    description: The morse package
     license: BSD
     maintainers:
     - Marc Hanheide
     name: morse
     repository: lcas_morse
-    status: source
+    status: released
     url: null
   movebase_state_service: &id112
     authors:
@@ -3353,11 +3351,9 @@ repositories:
     version: master
   lcas_morse:
     external_dependencies: !!set
-      blender: null
+      catkin: null
       cv_bridge: null
       message_filters: null
-      python3: null
-      python3-numpy: null
       roscpp: null
       rospy: null
       std_msgs: null
@@ -3366,11 +3362,11 @@ repositories:
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__lcas_morse__ubuntu_bionic_amd64/
     packages:
       morse: *id020
-    release_url: null
-    release_version: null
+    release_url: https://github.com/lcas-releases/morse.git
+    release_version: 1.4.2-1
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
-    status: source
+    status: released
     type: git
     url: https://github.com/strands-project/morse.git
     version: melodic-devel

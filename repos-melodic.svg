@@ -177,8 +177,8 @@
 </g>
 <!-- lcas_morse -->
 <g id="node10" class="node"><title>lcas_morse</title>
-<g id="a_node10"><a xlink:href="https://github.com/strands-project/morse.git" xlink:title="externals dependencies: blender, cv_bridge, message_filters, python3, python3&#45;numpy, roscpp, rospy, std_msgs, tf">
-<polygon fill="none" stroke="#aa0000" points="1449.5,-763 1446.5,-767 1425.5,-767 1422.5,-763 1344.5,-763 1344.5,-725 1449.5,-725 1449.5,-763"/>
+<g id="a_node10"><a xlink:href="https://github.com/strands-project/morse.git" xlink:title="externals dependencies: catkin, cv_bridge, message_filters, roscpp, rospy, std_msgs, tf">
+<polygon fill="none" stroke="#00aa00" points="1449.5,-763 1446.5,-767 1425.5,-767 1422.5,-763 1344.5,-763 1344.5,-725 1449.5,-725 1449.5,-763"/>
 <text text-anchor="start" x="1352.5" y="-748.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_morse</text>
 <text text-anchor="start" x="1352.5" y="-739.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="1359.5" y="-739.6" font-family="Times,serif" font-style="italic" font-size="8.00">morse</text>

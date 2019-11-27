@@ -171,19 +171,13 @@ depends on these other repositories: [`libfreenect2`](#libfreenect2)
 ---
 
 # lcas_morse
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-morse`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.4.2-1`** (via release repository: https://github.com/lcas-releases/morse.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/morse.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__lcas_morse__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__lcas_morse__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: lcas_morse
-    uri: https://github.com/strands-project/morse.git
-    version: melodic-devel
-```
 
 
 
