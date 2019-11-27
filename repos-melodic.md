@@ -170,6 +170,30 @@ depends on these other repositories: [`libfreenect2`](#libfreenect2)
 | [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
+# lcas_morse
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/morse.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__lcas_morse__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__lcas_morse__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: lcas_morse
+    uri: https://github.com/strands-project/morse.git
+    version: melodic-devel
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`morse`](): _The morse package_ | Marc Hanheide | see AUTHORS file | BSD |
+---
+
 # libfreenect2
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-libfreenect2`.
@@ -592,19 +616,13 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 ---
 
 # strands_morse
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_morse.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-strands-morse`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.3-1`** (via release repository: https://github.com/strands-project-releases/strands_morse.git)
 
-## Install from source
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_morse.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64/)
 
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: strands_morse
-    uri: https://github.com/strands-project/strands_morse.git
-    version: kinetic-devel
-```
 
 ## Repository dependencies
 depends on these other repositories: [`scitos_common`](#scitos_common)
