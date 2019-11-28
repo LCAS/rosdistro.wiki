@@ -613,7 +613,7 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-strands-morse`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.2.3-1`** (via release repository: https://github.com/strands-project-releases/strands_morse.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.3-2`** (via release repository: https://github.com/strands-project-releases/strands_morse.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_morse.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_morse__ubuntu_bionic_amd64/)
 
@@ -657,24 +657,20 @@ Install using `apt install ros-melodic-calibrate-chest ros-melodic-param-loader 
 ---
 
 # strands_navigation
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-topological-rviz-tools ros-melodic-monitored-navigation ros-melodic-pose-initialiser ros-melodic-strands-navigation ros-melodic-strands-navigation-msgs ros-melodic-topological-navigation ros-melodic-emergency-behaviours ros-melodic-nav-goals-generator ros-melodic-topological-utils ros-melodic-topological-logging-manager ros-melodic-joy-map-saver`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.1.0-1`** (via release repository: https://github.com/strands-project-releases/strands_navigation.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_navigation.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64/)
 
 
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: strands_navigation
-    uri: https://github.com/strands-project/strands_navigation.git
-    version: indigo-devel
-```
-
 ## Repository dependencies
 depends on these other repositories: [`fremen`](#fremen)
-, [`strands_movebase`](#strands_movebase)
 , [`strands_apps`](#strands_apps)
+, [`scitos_apps`](#scitos_apps)
+, [`strands_movebase`](#strands_movebase)
+, [`strands_morse`](#strands_morse)
 
 
 
@@ -685,10 +681,10 @@ depends on these other repositories: [`fremen`](#fremen)
 | [`topological_rviz_tools`](): _Topological map construction for strands_ | Michal Staniaszek | Michal Staniaszek | BSD |
 | [`monitored_navigation`](): _The monitored_navigation package_ | Bruno Lacerda |  | MIT |
 | [`pose_initialiser`](https://github.com/strands-project/strands_navigation): _The pose_initialiser package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`emergency_behaviours`](): _The emergency_behaviours package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`strands_navigation`](): _The strands_navigation package_ | Bruno Lacerda |  | MIT |
 | [`strands_navigation_msgs`](http://www/): _The strands_navigation_msgs package_ | Bruno Lacerda | Bruno Lacerda | MIT |
 | [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`strands_navigation`](): _The strands_navigation package_ | Bruno Lacerda |  | MIT |
+| [`emergency_behaviours`](): _The emergency_behaviours package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`nav_goals_generator`](): _The nav_goals_generator package_ | Lars Kunze | Lars Kunze | MIT |
 | [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
 | [`topological_logging_manager`](https://github.com/strands-project/strands_navigation): _The topological_logging_manager package_ | cdondrup |  | MIT |

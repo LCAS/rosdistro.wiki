@@ -149,6 +149,7 @@ pkgs:
     - Jaime Pulido Fentanes
     deps: !!set
       actionlib_msgs: null
+      catkin: null
       mongodb_store: null
       nav_msgs: null
       rospy: null
@@ -156,13 +157,13 @@ pkgs:
       std_msgs: null
       strands_emails: null
       topological_navigation: null
-    description: !!python/unicode 'The emergency_behaviours package'
+    description: The emergency_behaviours package
     license: MIT
     maintainers:
     - Jaime Pulido Fentanes
     name: emergency_behaviours
     repository: strands_navigation
-    status: source
+    status: released
     url: null
   flir_pantilt_d46: &id042
     authors:
@@ -438,24 +439,21 @@ pkgs:
     - Christian Dondrup
     - Jaime Pulido Fentanes
     deps: !!set
+      catkin: null
       gmapping: null
       roscpp: null
       rospy: null
       sensor_msgs: null
       std_msgs: null
-    description: !!python/unicode 'The map_saver package'
+    description: The map_saver package
     license: MIT
     maintainers:
     - Jaime Pulido Fentanes
     - Christian Dondrup
     name: joy_map_saver
     repository: strands_navigation
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_navigation
+    status: released
+    url: https://github.com/strands-project/strands_navigation
   kinect2_bridge: &id015
     authors: ''
     deps: !!set
@@ -758,28 +756,28 @@ pkgs:
     status: released
     url: null
   monitored_navigation: &id118
-    authors: []
+    authors: ''
     deps: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       geometry_msgs: null
       mongodb_store: null
       move_base_msgs: null
       movebase_state_service: null
-      python-yaml: null
       rospy: null
       smach: null
       smach_ros: null
       std_msgs: null
       std_srvs: null
       strands_navigation_msgs: null
-    description: !!python/unicode 'The monitored_navigation package'
+    description: The monitored_navigation package
     license: MIT
     maintainers:
     - Bruno Lacerda
     name: monitored_navigation
     repository: strands_navigation
-    status: source
+    status: released
     url: null
   morse: &id020
     authors:
@@ -868,6 +866,7 @@ pkgs:
     authors:
     - Lars Kunze
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_generation: null
       nav_msgs: null
@@ -875,13 +874,13 @@ pkgs:
       std_msgs: null
       tf: null
       visualization_msgs: null
-    description: !!python/unicode 'The nav_goals_generator package'
+    description: The nav_goals_generator package
     license: MIT
     maintainers:
     - Lars Kunze
     name: nav_goals_generator
     repository: strands_navigation
-    status: source
+    status: released
     url: null
   obstacle_avoidance: &id058
     authors: []
@@ -1031,21 +1030,18 @@ pkgs:
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_runtime: null
       rospy: null
-    description: !!python/unicode 'The pose_initialiser package'
+    description: The pose_initialiser package
     license: MIT
     maintainers:
     - Jaime Pulido Fentanes
     name: pose_initialiser
     repository: strands_navigation
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_navigation
+    status: released
+    url: https://github.com/strands-project/strands_navigation
   ptu_follow_frame: &id030
     authors:
     - Chris Burbridge
@@ -2478,8 +2474,9 @@ pkgs:
     status: released
     url: http://github.com/strands-project/strands_movebase
   strands_navigation: &id121
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       emergency_behaviours: null
       joy_map_saver: null
       monitored_navigation: null
@@ -2488,13 +2485,13 @@ pkgs:
       topological_logging_manager: null
       topological_navigation: null
       topological_utils: null
-    description: !!python/unicode 'The strands_navigation package'
+    description: The strands_navigation package
     license: MIT
     maintainers:
     - Bruno Lacerda
     name: strands_navigation
     repository: strands_navigation
-    status: source
+    status: released
     url: null
   strands_navigation_msgs: &id122
     authors:
@@ -2502,22 +2499,19 @@ pkgs:
     deps: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       geometry_msgs: null
       message_generation: null
       sensor_msgs: null
       std_msgs: null
-    description: !!python/unicode 'The strands_navigation_msgs package'
+    description: The strands_navigation_msgs package
     license: MIT
     maintainers:
     - Bruno Lacerda
     name: strands_navigation_msgs
     repository: strands_navigation
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://www/
+    status: released
+    url: http://www/
   strands_qsr_lib: &id129
     authors: []
     deps: !!set
@@ -2878,32 +2872,30 @@ pkgs:
     status: released
     url: https://github.com/strands-project/scitos_apps
   topological_logging_manager: &id123
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       message_generation: null
       message_runtime: null
       rosparam: null
       rospy: null
       std_msgs: null
       strands_navigation_msgs: null
-    description: !!python/unicode 'The topological_logging_manager package'
+    description: The topological_logging_manager package
     license: MIT
     maintainers:
     - cdondrup
     name: topological_logging_manager
     repository: strands_navigation
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: github
-        url: https://github.com/strands-project/strands_navigation
+    status: released
+    url: https://github.com/strands-project/strands_navigation
   topological_navigation: &id124
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       dwa_local_planner: null
       fremenserver: null
       geometry_msgs: null
@@ -2913,18 +2905,25 @@ pkgs:
       monitored_navigation: null
       move_base: null
       nav_msgs: null
+      roslib: null
       rospy: null
+      rostest: null
+      rosunit: null
+      scitos_teleop: null
       sensor_msgs: null
       std_msgs: null
+      std_srvs: null
+      strands_morse: null
       strands_navigation_msgs: null
+      tf: null
       visualization_msgs: null
-    description: !!python/unicode 'The topological_navigation package'
+    description: The topological_navigation package
     license: MIT
     maintainers:
     - Jaime Pulido Fentanes
     name: topological_navigation
     repository: strands_navigation
-    status: source
+    status: released
     url: null
   topological_roslaunch: &id108
     authors:
@@ -2948,30 +2947,28 @@ pkgs:
     authors:
     - Michal Staniaszek
     deps: !!set
+      catkin: null
       geometry_msgs: null
-      libqt5-core: null
-      libqt5-gui: null
-      libqt5-widgets: null
       message_generation: null
       message_runtime: null
-      qtbase5-dev: null
       roscpp: null
       rviz: null
       std_msgs: null
       strands_navigation_msgs: null
-    description: !!python/unicode 'Topological map construction for strands'
+    description: Topological map construction for strands
     license: BSD
     maintainers:
     - Michal Staniaszek
     name: topological_rviz_tools
     repository: strands_navigation
-    status: source
+    status: released
     url: null
   topological_utils: &id126
     authors:
     - Jaime Pulido Fentanes
     - gpdas
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -2980,18 +2977,14 @@ pkgs:
       strands_navigation_msgs: null
       topological_navigation: null
       visualization_msgs: null
-    description: !!python/unicode 'The topological_utils package'
+    description: The topological_utils package
     license: MIT
     maintainers:
     - Jaime Pulido Fentanes
     name: topological_utils
     repository: strands_navigation
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_navigation
+    status: released
+    url: https://github.com/strands-project/strands_navigation
   track_annotation_tool: &id093
     authors:
     - Timm Linder
@@ -3573,6 +3566,7 @@ repositories:
     release_version: 0.2.0-1
     required_by_repositories: !!set
       strands_morse: null
+      strands_navigation: null
     requires_repositories: !!set
       scitos_common: null
     status: released
@@ -3942,8 +3936,9 @@ repositories:
     packages:
       strands_morse: *id110
     release_url: https://github.com/strands-project-releases/strands_morse.git
-    release_version: 0.2.3-1
-    required_by_repositories: !!set {}
+    release_version: 0.2.3-2
+    required_by_repositories: !!set
+      strands_navigation: null
     requires_repositories: !!set
       openni_wrapper: null
       scitos_apps: null
@@ -4000,23 +3995,22 @@ repositories:
     external_dependencies: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       dwa_local_planner: null
       geometry_msgs: null
       gmapping: null
-      libqt5-core: null
-      libqt5-gui: null
-      libqt5-widgets: null
       message_generation: null
       message_runtime: null
       mongodb_store: null
       move_base: null
       move_base_msgs: null
       nav_msgs: null
-      python-yaml: null
-      qtbase5-dev: null
       roscpp: null
+      roslib: null
       rosparam: null
       rospy: null
+      rostest: null
+      rosunit: null
       rviz: null
       sensor_msgs: null
       smach: null
@@ -4029,7 +4023,9 @@ repositories:
       fremenserver: null
       monitored_navigation: null
       movebase_state_service: null
+      scitos_teleop: null
       strands_emails: null
+      strands_morse: null
       strands_navigation_msgs: null
       topological_navigation: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64/
@@ -4045,14 +4041,16 @@ repositories:
       topological_navigation: *id124
       topological_rviz_tools: *id125
       topological_utils: *id126
-    release_url: null
-    release_version: null
+    release_url: https://github.com/strands-project-releases/strands_navigation.git
+    release_version: 1.1.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       fremen: null
+      scitos_apps: null
       strands_apps: null
+      strands_morse: null
       strands_movebase: null
-    status: source
+    status: released
     type: git
     url: https://github.com/strands-project/strands_navigation.git
     version: indigo-devel

@@ -658,12 +658,44 @@ Install using `apt install ros-kinetic-lidar-object-detection`.
     version: master
 ```
 
+## Repository dependencies
+depends on these other repositories: [`mongodb_store`](#mongodb_store)
+, [`scitos_common`](#scitos_common)
+, [`scitos_drivers`](#scitos_drivers)
+, [`strands_webtools`](#strands_webtools)
+, [`strands_navigation`](#strands_navigation)
+, [`strands_ui`](#strands_ui)
+, [`strands_hri`](#strands_hri)
+, [`strands_executive`](#strands_executive)
+
 
 
 ## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`lindimp_control_ui`](): _The lindimp_control_ui package_ | Marc Hanheide | Marc Hanheide | MIT |
+| [`describe_exhibit`](): _The describe_exhibit package_ | fdelduchetto |  | MIT |
+| [`people_identification`](): _The people_identification package_ | robpin |  | TODO, TODO |
+| [`lindimp_infremen`](): _._ | Marc Hanheide | Tom Krajnik | MIT |
+| [`tasks_utils`](): _A package for lindimp tasks utilities._ | fdelduchetto | fdelduchetto | MIT |
+| [`guided_tour`](): _The guided_tour package_ | fdelduchetto |  | MIT |
+| [`lindimp_ui`](): _The lindimp_ui package_ | robpin, Francesco Del Duchetto |  | TODO |
+| [`tour_guide_activation`](): _The tour_guide_activation package_ | fdelduchetto |  | MIT |
+| [`face_detector`](): _The face_detector package_ | robpin |  | TODO, TODO |
+| [`lindimp_roam_bringup`](): _The lindimp_roam_bringup package_ | Marc Hanheide |  | MIT |
+| [`email_logger`](): _The email_logger package_ | fdelduchetto |  | MIT |
+| [`robust_charging`](): _The robust_charging package_ | fdelduchetto |  | MIT |
+| [`lindimp_museum_content`](): _The lindimp_museum_content package_ | Francesco Del Duchetto |  | TODO |
+| [`lindimp_navigation`](): _The lindimp_navigation package_ | Francesco Del Duchetto |  | TODO |
+| [`lindimp_fulfillments`](): _The lindimp_fulfilments package_ | marc, Francesco Del Duchetto |  | TODO |
+| [`goto_and_describe`](): _The goto_and_describe package_ | fdelduchetto |  | MIT |
+| [`lindimp_stt`](): _The speech-to-text package_ | Francesco Del Duchetto |  | TODO |
+| [`lindimp_bringup`](): _The lindimp_bringup package_ | Marc Hanheide, Francesco Del Duchetto |  | TODO |
+| [`lindimp_logging`](): _The lindimp_logging package_ | cdondrup |  | MIT |
+| [`roam_task`](): _The roam_task package_ | Marc Hanheide |  | MIT |
+| [`scitos_virtual_bumper`](https://github.com/strands-project/scitos_apps): _Puts robot on free run whenever pushed_ | gestom | gestom | WTFPL |
+| [`image_tracker`](): _The image_tracker package_ | robpin |  | TODO, TODO |
 ---
 
 # mapping_msgs
@@ -1040,6 +1072,9 @@ Install using `apt install ros-kinetic-face-detector ros-kinetic-people-msgs ros
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/people_detection.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__people_detection__ubuntu_xenial_amd64/)
 
+
+## Repository dependencies
+depends on these other repositories: [`lindimp`](#lindimp)
 
 
 
