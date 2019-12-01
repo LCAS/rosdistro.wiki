@@ -1162,6 +1162,24 @@ Install using `apt install ros-kinetic-persistent-topics`.
 | [`pnp_msgs`](): _The pnp_msgs package_ | Marc Hanheide | Luca Iocchi, Julia Nitsch | BSD |
 ---
 
+# py_at_broker
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-py-at-broker`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.4-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/py_at_broker.git (branch: `catkinised`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__py_at_broker__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__py_at_broker__ubuntu_xenial_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`py_at_broker`](http://gitlab.argmax.ai/automatica/py_at_broker): _The py_at_broker package: communication framework used for empowerment robot demo at automatica 2018_ | Marc Hanheide | Felix Frank | Proprietary |
+---
+
 # rasberry
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/)
 
