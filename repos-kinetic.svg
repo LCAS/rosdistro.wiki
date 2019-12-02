@@ -3075,7 +3075,7 @@
 </g>
 <!-- sl_panda -->
 <g id="node85" class="node"><title>sl_panda</title>
-<g id="a_node85"><a xlink:href="https://github.com/LCAS/sl.git" xlink:title="externals dependencies: clang, cmake, czmq, glut, libedit&#45;dev, libncurses&#45;dev, libreadline, libxmu&#45;dev, python3&#45;setuptools, xterm">
+<g id="a_node85"><a xlink:href="https://github.com/LCAS/sl.git" xlink:title="externals dependencies: boost, clang, cmake, czmq, glut, libedit&#45;dev, libncurses&#45;dev, libreadline, libxmu&#45;dev, python3&#45;setuptools, xterm">
 <polygon fill="none" stroke="#aa0000" points="2877.72,-1943 2874.72,-1947 2853.72,-1947 2850.72,-1943 2790.72,-1943 2790.72,-1905 2877.72,-1905 2877.72,-1943"/>
 <text text-anchor="start" x="2798.72" y="-1928.8" font-family="Times,serif" font-weight="bold" font-size="14.00">sl_panda</text>
 <text text-anchor="start" x="2798.72" y="-1919.6" font-family="Times,serif" font-size="8.00"> &#160;</text>

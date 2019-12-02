@@ -2445,6 +2445,7 @@ pkgs:
     - IAS Team
     - L-CAS Team
     deps: !!set
+      boost: null
       clang: null
       cmake: null
       czmq: null
@@ -4411,7 +4412,7 @@ repositories:
     packages:
       py_at_broker: *id032
     release_url: https://github.com/LCAS/py_at_broker-release.git
-    release_version: 0.0.9-1
+    release_version: 0.0.10-1
     required_by_repositories: !!set
       sl_panda: null
     requires_repositories: !!set {}
@@ -4769,6 +4770,7 @@ repositories:
     version: master
   sl_panda:
     external_dependencies: !!set
+      boost: null
       clang: null
       cmake: null
       czmq: null
