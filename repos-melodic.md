@@ -68,6 +68,36 @@ Install using `apt install ros-melodic-catkin-simple`.
 | [`catkin_simple`](): _catkin, simpler_ | Marc Hanheide | William Woodall, Dirk Thomas | BSD |
 ---
 
+# depth_sensors
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/depth_sensors.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: depth_sensors
+    uri: https://github.com/LCAS/depth_sensors.git
+    version: master
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`depth_sensors`](https://github.com/brml/depth_sensors): _URDF and meshes describing the Kinect V2 and Senz3d depth sensors._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`kinect_control`](https://github.com/brml/depth_sensors): _Publishes the state information for the Kinect stand._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`kinect2_description`](): _Description of Kinect V2 sensor on a stand. This package contains the URDF and meshes describing the Kinect V2._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`kinect_description`](https://github.com/brml/depth_sensors): _Description of Kinect V2 sensor on a stand. This package contains the URDF and meshes describing the Kinect V2 sensor and a stand to place it on._ | Marvin Ludersdorfer | Marvin Ludersdorfer | BSD |
+| [`senz3d_description`](https://github.com/brml/depth_sensors): _Description of Senz3d sensor. This package contains the URDF and meshes describing the Senz3d web camera._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`simple_description`](https://github.com/brml/depth_sensors): _Description of a very simple color camera for debugging purposes. This package contains the URDF describing a simple RGB camera._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
+| [`asus_description`](): _Description of Asus xtion pro live sensor._ | Manuel Fernandez | Manuel Fernandez | BSD |
+---
+
 # fremen
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-fremengrid ros-melodic-frongo ros-melodic-fremen2dgrid ros-melodic-fremenarray ros-melodic-fremenserver ros-melodic-frongoweb ros-melodic-froctomap`.
@@ -264,7 +294,7 @@ Install using `apt install ros-melodic-persistent-topics`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-py-at-broker`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.4-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.9-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/py_at_broker.git (branch: `catkinised`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__py_at_broker__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__py_at_broker__ubuntu_bionic_amd64/)
 
@@ -515,6 +545,33 @@ Install using `apt install ros-melodic-sicks300`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`sicks300`](http://www.ros.org/wiki/sicks300/): _Driver for the SICK S300 Professional laser scanner. ROS package for reading continuous data output of the SICK S300 Professional laser scanner via RS-422. Note that it supports both the old (v.1.02) and the new (v.1.03) protocol. Please note that this is an extension of the original "fuerte" driver that was developed by the Autonomous Intelligent Systems Department at Bonn University._ | Marc Hanheide | Dimitri Bohlender | GPL |
+---
+
+# sl_panda
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sl.git (branch: `catkinised`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sl_panda__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sl_panda__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: sl_panda
+    uri: https://github.com/LCAS/sl.git
+    version: catkinised
+```
+
+## Repository dependencies
+depends on these other repositories: [`py_at_broker`](#py_at_broker)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`sl`](https://github.com/LCAS/sl): _The sl package: An L-CAS branch of the simulation lab for dynamic simulation and control_ | Marc Hanheide | Stefan Schaal, IAS Team, L-CAS Team | Proprietary |
 ---
 
 # slackeros
@@ -946,6 +1003,35 @@ Install using `apt install ros-melodic-um7`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`um7`](): _The um7 package provides a C++ implementation of the CH Robotics serial protocol, and a corresponding ROS node for publishing standard ROS orientation topics from a UM7._ | Michael Hutchinson, Michael Hutchinson | Mike Purvis, Alex Brown | BSD |
+---
+
+# uol_cmp9767m
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/CMP9767M.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: uol_cmp9767m
+    uri: https://github.com/LCAS/CMP9767M.git
+    version: melodic-devel
+```
+
+## Repository dependencies
+depends on these other repositories: [`strands_navigation`](#strands_navigation)
+, [`thorvald`](#thorvald)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`uol_cmp9767m_tutorial`](): _The uol_cmp9767m_tutorial package_ | mhanheide | mhanheide, gcielniak, gpdas | TODO |
+| [`uol_cmp9767m_base`](): _The uol_cmp9767m_base package_ | mhanheide | mhanheide, gpdas | TODO |
 ---
 
 # velodyne_oru

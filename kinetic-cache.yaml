@@ -26,7 +26,7 @@ pkgs:
     repository: depth_sensors
     status: released
     url: null
-  automated_routine: &id290
+  automated_routine: &id291
     authors: []
     deps: !!set {}
     description: !!python/unicode 'This package provides a way of automatically populating
@@ -38,7 +38,7 @@ pkgs:
     repository: strands_executive_behaviours
     status: source
     url: null
-  backoff_behaviour: &id341
+  backoff_behaviour: &id342
     authors:
     - Tom Krajnik
     deps: !!set
@@ -62,7 +62,7 @@ pkgs:
     repository: strands_recovery_behaviours
     status: released
     url: https://github.com/strands-project/strands_apps
-  backtrack_behaviour: &id342
+  backtrack_behaviour: &id343
     authors: ''
     deps: !!set
       actionlib: null
@@ -91,7 +91,7 @@ pkgs:
     repository: strands_recovery_behaviours
     status: released
     url: null
-  bayes_people_tracker: &id323
+  bayes_people_tracker: &id324
     authors:
     - Christian Dondrup
     deps: !!set
@@ -114,7 +114,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  bayes_people_tracker_logging: &id324
+  bayes_people_tracker_logging: &id325
     authors:
     - Christian Dondrup
     deps: !!set
@@ -155,7 +155,7 @@ pkgs:
     repository: bayes_tracking
     status: released
     url: https://github.com/LCAS/bayestracking
-  calibrate_chest: &id306
+  calibrate_chest: &id307
     authors:
     - Nils Bore
     deps: !!set
@@ -178,7 +178,7 @@ pkgs:
     repository: strands_movebase
     status: released
     url: http://github.com/strands-project/scitos_common
-  card_image_tweet: &id347
+  card_image_tweet: &id348
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -434,7 +434,7 @@ pkgs:
     repository: lindimp
     status: source
     url: null
-  detector_msg_to_pose_array: &id325
+  detector_msg_to_pose_array: &id326
     authors:
     - Christian Dondrup
     deps: !!set
@@ -452,7 +452,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  door_pass: &id267
+  door_pass: &id268
     authors: ''
     deps: !!set
       actionlib: null
@@ -525,7 +525,7 @@ pkgs:
     repository: lindimp
     status: source
     url: null
-  emergency_behaviours: &id312
+  emergency_behaviours: &id313
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -579,7 +579,7 @@ pkgs:
     repository: executive_smach_strands
     status: released
     url: http://ros.org/wiki/smach
-  exploration_msgs: &id377
+  exploration_msgs: &id378
     authors: ''
     deps: !!set
       catkin: null
@@ -616,7 +616,7 @@ pkgs:
     repository: lindimp
     status: source
     url: null
-  fake_camera_effects: &id348
+  fake_camera_effects: &id349
     authors:
     - Christian Dondrup
     deps: !!set
@@ -1101,7 +1101,7 @@ pkgs:
     repository: oru_navigation
     status: released
     url: null
-  gcal_routine: &id281
+  gcal_routine: &id282
     authors: ''
     deps: !!set
       catkin: null
@@ -1302,7 +1302,7 @@ pkgs:
     repository: graspberry
     status: source
     url: null
-  ground_plane_estimation: &id326
+  ground_plane_estimation: &id327
     authors:
     - Dennis Mitzel
     - Christian Dondrup
@@ -1343,7 +1343,7 @@ pkgs:
     repository: lindimp
     status: source
     url: null
-  han_action_dispatcher: &id292
+  han_action_dispatcher: &id293
     authors:
     - Christian Dondrup
     deps: !!set
@@ -1398,7 +1398,7 @@ pkgs:
     repository: lcas_iliad_experiments
     status: source
     url: null
-  hrsi_launch: &id293
+  hrsi_launch: &id294
     authors:
     - Christian Dondrup
     deps: !!set
@@ -1416,7 +1416,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  hrsi_representation: &id294
+  hrsi_representation: &id295
     authors:
     - Christian Dondrup
     deps: !!set
@@ -1441,7 +1441,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  hrsi_state_prediction: &id295
+  hrsi_state_prediction: &id296
     authors:
     - Christian Dondrup
     deps: !!set
@@ -1460,7 +1460,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  hrsi_velocity_costmaps: &id296
+  hrsi_velocity_costmaps: &id297
     authors:
     - Christian Dondrup
     deps: !!set
@@ -1481,7 +1481,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  human_trajectory: &id327
+  human_trajectory: &id328
     authors:
     - Ferdian Jovan
     deps: !!set
@@ -1783,7 +1783,7 @@ pkgs:
     repository: iliad_execution
     status: released
     url: null
-  image_branding: &id349
+  image_branding: &id350
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -1830,7 +1830,7 @@ pkgs:
     repository: pnp_ros
     status: source
     url: null
-  joy_map_saver: &id313
+  joy_map_saver: &id314
     authors:
     - Christian Dondrup
     - Jaime Pulido Fentanes
@@ -2301,7 +2301,7 @@ pkgs:
     repository: mapping_msgs
     status: source
     url: null
-  marathon_reporter: &id268
+  marathon_reporter: &id269
     authors: ''
     deps: !!set
       catkin: null
@@ -2339,7 +2339,7 @@ pkgs:
     repository: marvelmind_nav_lcas
     status: released
     url: http://marvelmind.com
-  mary_tts: &id353
+  mary_tts: &id354
     authors: ''
     deps: !!set
       actionlib: null
@@ -2359,7 +2359,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  mdl_people_tracker: &id328
+  mdl_people_tracker: &id329
     authors:
     - Dennis Mitzel
     - Christian Dondrup
@@ -2387,7 +2387,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  mdp_plan_exec: &id282
+  mdp_plan_exec: &id283
     authors: ''
     deps: !!set
       actionlib: null
@@ -2429,7 +2429,7 @@ pkgs:
     repository: mongodb_store
     status: released
     url: http://ros.org/wiki/mongodb_log
-  mongodb_media_server: &id354
+  mongodb_media_server: &id355
     authors: ''
     deps: !!set
       catkin: null
@@ -2486,7 +2486,7 @@ pkgs:
     repository: mongodb_store
     status: released
     url: null
-  monitored_navigation: &id314
+  monitored_navigation: &id315
     authors: ''
     deps: !!set
       actionlib: null
@@ -2510,7 +2510,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: null
-  movebase_state_service: &id307
+  movebase_state_service: &id308
     authors:
     - Nils Bore
     - Bruno Lacerda
@@ -2558,7 +2558,7 @@ pkgs:
     repository: ros_web_apis
     status: source
     url: null
-  ms_octomap_mapping: &id378
+  ms_octomap_mapping: &id379
     authors:
     - Armin Hornung
     deps: !!set
@@ -2574,7 +2574,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: http://ros.org/wiki/octomap_mapping
-  ms_octomap_server: &id379
+  ms_octomap_server: &id380
     authors:
     - Armin Hornung
     deps: !!set
@@ -2605,7 +2605,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: http://www.ros.org/wiki/octomap_server
-  music_player: &id355
+  music_player: &id356
     authors:
     - Nils Bore
     deps: !!set
@@ -2623,7 +2623,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_deployment
-  nav_goals_generator: &id315
+  nav_goals_generator: &id316
     authors:
     - Lars Kunze
     deps: !!set
@@ -3083,7 +3083,7 @@ pkgs:
     repository: ndt_core
     status: released
     url: http://ros.org/wiki/ndt_visualization
-  networkanalysis_msgs: &id380
+  networkanalysis_msgs: &id381
     authors: ''
     deps: !!set
       actionlib: null
@@ -3102,7 +3102,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_launchers: &id381
+  nifti_launchers: &id382
     authors:
     - Francis Colas
     deps: !!set
@@ -3117,7 +3117,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_robot_description: &id382
+  nifti_robot_description: &id383
     authors: ''
     deps: !!set
       catkin: null
@@ -3137,7 +3137,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_robot_driver_msgs: &id383
+  nifti_robot_driver_msgs: &id384
     authors:
     - Francis Colas
     deps: !!set
@@ -3157,7 +3157,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_teleop: &id384
+  nifti_teleop: &id385
     authors:
     - Francis Colas
     - "Renaud Dub\xE9"
@@ -3206,7 +3206,7 @@ pkgs:
     repository: pcl_detector
     status: released
     url: null
-  odometry_mileage: &id269
+  odometry_mileage: &id270
     authors:
     - Christian Dondrup
     deps: !!set
@@ -3224,7 +3224,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  odometry_to_motion_matrix: &id329
+  odometry_to_motion_matrix: &id330
     authors:
     - Christian Dondrup
     deps: !!set
@@ -3758,7 +3758,7 @@ pkgs:
     repository: ouster
     status: released
     url: null
-  param_loader: &id308
+  param_loader: &id309
     authors: ''
     deps: !!set
       catkin: null
@@ -3772,7 +3772,7 @@ pkgs:
     repository: strands_movebase
     status: released
     url: null
-  patrolling_build_graph_msgs: &id385
+  patrolling_build_graph_msgs: &id386
     authors: ''
     deps: !!set
       catkin: null
@@ -3829,7 +3829,7 @@ pkgs:
     repository: pcl_conversions_c11
     status: released
     url: http://wiki.ros.org/pcl_conversions
-  pcl_people_detector: &id234
+  pcl_people_detector: &id235
     authors:
     - Matteo Munaro
     - Timm Linder
@@ -3953,7 +3953,7 @@ pkgs:
     repository: people_detection
     status: released
     url: http://ros.org/wiki/people_msgs
-  people_tracker_emulator: &id330
+  people_tracker_emulator: &id331
     authors:
     - Christian Dondrup
     deps: !!set
@@ -3973,7 +3973,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  people_tracker_filter: &id331
+  people_tracker_filter: &id332
     authors:
     - Christian Dondrup
     deps: !!set
@@ -4036,7 +4036,7 @@ pkgs:
     repository: perception_pcl_c11
     status: released
     url: http://ros.org/wiki/perception_pcl
-  perception_people_launch: &id332
+  perception_people_launch: &id333
     authors:
     - Christian Dondrup
     - Dennis Mitzel
@@ -4181,7 +4181,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  pose_extractor: &id270
+  pose_extractor: &id271
     authors:
     - Christian Dondrup
     deps: !!set
@@ -4197,7 +4197,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  pose_initialiser: &id316
+  pose_initialiser: &id317
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -4213,7 +4213,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: https://github.com/strands-project/strands_navigation
-  prism_strands: &id283
+  prism_strands: &id284
     authors: ''
     deps: !!set
       catkin: null
@@ -4260,7 +4260,7 @@ pkgs:
     repository: py_at_broker
     status: released
     url: http://gitlab.argmax.ai/automatica/py_at_broker
-  pygame_managed_player: &id356
+  pygame_managed_player: &id357
     authors:
     - Marc Hanheide
     deps: !!set
@@ -4290,7 +4290,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  qsr_lib: &id338
+  qsr_lib: &id339
     authors: ''
     deps: !!set
       catkin: null
@@ -4310,7 +4310,7 @@ pkgs:
     repository: strands_qsr_lib
     status: released
     url: https://github.com/strands-project/strands_qsr_lib
-  qsr_prob_rep: &id339
+  qsr_prob_rep: &id340
     authors:
     - Christian Dondrup
     deps: !!set
@@ -4331,7 +4331,7 @@ pkgs:
     repository: strands_qsr_lib
     status: released
     url: https://github.com/strands-project/strands_qsr_lib
-  ramp_climb: &id271
+  ramp_climb: &id272
     authors:
     - gestom
     deps: !!set
@@ -4672,7 +4672,7 @@ pkgs:
     repository: realsense_ros
     status: released
     url: http://www.ros.org/wiki/RealSense
-  reconfigure_inflation: &id272
+  reconfigure_inflation: &id273
     authors:
     - Nils Bore
     deps: !!set
@@ -4781,7 +4781,7 @@ pkgs:
     repository: robot_blockly
     status: released
     url: null
-  robot_talk: &id357
+  robot_talk: &id358
     authors: ''
     deps: !!set
       catkin: null
@@ -4797,7 +4797,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: null
-  robot_trajectory_saver_msgs: &id386
+  robot_trajectory_saver_msgs: &id387
     authors: ''
     deps: !!set
       actionlib: null
@@ -4973,7 +4973,7 @@ pkgs:
     repository: rosduct
     status: released
     url: null
-  roslaunch_axserver: &id273
+  roslaunch_axserver: &id274
     authors:
     - Marc Hanheide
     deps: !!set
@@ -4991,7 +4991,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
-  routine_behaviours: &id291
+  routine_behaviours: &id292
     authors:
     - Nick Hawes
     deps: !!set
@@ -5049,7 +5049,7 @@ pkgs:
     repository: pnp_ros
     status: source
     url: null
-  rwth_ground_hog: &id235
+  rwth_ground_hog: &id236
     authors:
     - Christian Dondrup
     - Dennis Mitzel
@@ -5072,7 +5072,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: http://www.vision.rwth-aachen.de/
-  rwth_ground_plane: &id236
+  rwth_ground_plane: &id237
     authors:
     - Christian Dondrup
     - Dennis Mitzel
@@ -5097,7 +5097,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: http://www.vision.rwth-aachen.de/
-  rwth_perception_people_msgs: &id237
+  rwth_perception_people_msgs: &id238
     authors:
     - Christian Dondrup
     - Dennis Mitzel
@@ -5115,7 +5115,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: http://www.vision.rwth-aachen.de/
-  rwth_upper_body_detector: &id238
+  rwth_upper_body_detector: &id239
     authors:
     - Christian Dondrup
     - Dennis Mitzel
@@ -5139,7 +5139,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: http://www.vision.rwth-aachen.de/
-  rwth_upper_body_skeleton_random_walk: &id333
+  rwth_upper_body_skeleton_random_walk: &id334
     authors: ''
     deps: !!set
       catkin: null
@@ -5160,7 +5160,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: null
-  scheduler: &id284
+  scheduler: &id285
     authors:
     - Lenka Mudrova
     deps: !!set
@@ -5179,7 +5179,7 @@ pkgs:
     repository: strands_executive
     status: released
     url: http://wiki.ros.org/scheduler
-  scipoptsuite: &id285
+  scipoptsuite: &id286
     authors: ''
     deps: !!set
       catkin: null
@@ -5574,7 +5574,7 @@ pkgs:
     repository: sicks300
     status: released
     url: http://www.ros.org/wiki/sicks300/
-  sim_clock: &id286
+  sim_clock: &id287
     authors:
     - Nick Hawes
     deps: !!set
@@ -5603,6 +5603,37 @@ pkgs:
     repository: depth_sensors
     status: released
     url: https://github.com/brml/depth_sensors
+  sl: &id233
+    authors:
+    - Stefan Schaal
+    - IAS Team
+    - L-CAS Team
+    deps: !!set
+      clang: null
+      cmake: null
+      czmq: null
+      glut: null
+      libedit-dev: null
+      libfranka: null
+      libncurses-dev: null
+      libreadline: null
+      libxmu-dev: null
+      py_at_broker: null
+      python3-setuptools: null
+      xterm: null
+    description: !!python/unicode 'The sl package: An L-CAS branch of the simulation
+      lab for dynamic simulation and control'
+    license: Proprietary
+    maintainers:
+    - Marc Hanheide
+    name: sl
+    repository: sl_panda
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: repository
+        url: https://github.com/LCAS/sl
   sl_lcas: &id118
     authors: []
     deps: !!set
@@ -5624,7 +5655,7 @@ pkgs:
     repository: ncnr_uol
     status: source
     url: null
-  slackeros: &id233
+  slackeros: &id234
     authors: ''
     deps: !!set
       catkin: null
@@ -5722,7 +5753,7 @@ pkgs:
     repository: iliad_smu_package
     status: source
     url: null
-  social_card_reader: &id350
+  social_card_reader: &id351
     authors:
     - Tom Krajnik
     deps: !!set
@@ -5741,7 +5772,7 @@ pkgs:
     repository: strands_social
     status: released
     url: null
-  sound_player_server: &id358
+  sound_player_server: &id359
     authors:
     - Nils Bore
     deps: !!set
@@ -5759,7 +5790,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_deployment
-  spencer_bagfile_tools: &id239
+  spencer_bagfile_tools: &id240
     authors: ''
     deps: !!set
       camera_calibration_parsers: null
@@ -5788,7 +5819,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_control_msgs: &id240
+  spencer_control_msgs: &id241
     authors:
     - Timm Linder
     deps: !!set
@@ -5806,7 +5837,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_detected_person_association: &id241
+  spencer_detected_person_association: &id242
     authors: ''
     deps: !!set
       catkin: null
@@ -5833,7 +5864,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_detected_person_conversion: &id242
+  spencer_detected_person_conversion: &id243
     authors: ''
     deps: !!set
       catkin: null
@@ -5849,7 +5880,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_diagnostics: &id243
+  spencer_diagnostics: &id244
     authors:
     - Timm Linder
     deps: !!set
@@ -5870,7 +5901,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_group_tracking: &id244
+  spencer_group_tracking: &id245
     authors:
     - Timm Linder
     deps: !!set
@@ -5889,7 +5920,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_human_attribute_msgs: &id245
+  spencer_human_attribute_msgs: &id246
     authors:
     - Timm Linder
     deps: !!set
@@ -5907,7 +5938,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_leg_detector_wrapper: &id246
+  spencer_leg_detector_wrapper: &id247
     authors:
     - Timm Linder
     deps: !!set
@@ -5923,7 +5954,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_people_tracking_full: &id247
+  spencer_people_tracking_full: &id248
     authors: ''
     deps: !!set
       catkin: null
@@ -5966,7 +5997,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_people_tracking_launch: &id248
+  spencer_people_tracking_launch: &id249
     authors:
     - Timm Linder
     - Stefan Breuers
@@ -5988,7 +6019,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_perception_mocks: &id249
+  spencer_perception_mocks: &id250
     authors: ''
     deps: !!set
       catkin: null
@@ -6009,7 +6040,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_social_relation_msgs: &id250
+  spencer_social_relation_msgs: &id251
     authors:
     - Timm Linder
     deps: !!set
@@ -6030,7 +6061,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_social_relations: &id251
+  spencer_social_relations: &id252
     authors: ''
     deps: !!set
       catkin: null
@@ -6051,7 +6082,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_tracking_metrics: &id252
+  spencer_tracking_metrics: &id253
     authors:
     - Timm Linder
     - Fabian Girrbach
@@ -6073,7 +6104,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_tracking_msgs: &id253
+  spencer_tracking_msgs: &id254
     authors:
     - Timm Linder
     - Stefan Breuers
@@ -6096,7 +6127,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_tracking_rviz_plugin: &id254
+  spencer_tracking_rviz_plugin: &id255
     authors:
     - Timm Linder
     deps: !!set
@@ -6114,7 +6145,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_tracking_utils: &id255
+  spencer_tracking_utils: &id256
     authors: ''
     deps: !!set
       catkin: null
@@ -6135,7 +6166,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spencer_vision_msgs: &id256
+  spencer_vision_msgs: &id257
     authors:
     - Timm Linder
     - Stefan Breuers
@@ -6159,7 +6190,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  spqrel_navigation: &id265
+  spqrel_navigation: &id266
     authors:
     - Luca Iocchi
     - Giorgio Grisetti
@@ -6183,7 +6214,7 @@ pkgs:
     repository: spqrel_navigation
     status: released
     url: null
-  srl_laser_detectors: &id257
+  srl_laser_detectors: &id258
     authors:
     - Matthias Luber
     - Kai O. Arras
@@ -6209,7 +6240,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  srl_laser_features: &id258
+  srl_laser_features: &id259
     authors:
     - Kai O. Arras
     - Matthias Luber
@@ -6228,7 +6259,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  srl_laser_segmentation: &id259
+  srl_laser_segmentation: &id260
     authors:
     - Matthias Luber
     - Timm Linder
@@ -6252,7 +6283,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  srl_nearest_neighbor_tracker: &id260
+  srl_nearest_neighbor_tracker: &id261
     authors:
     - Timm Linder
     - Fabian Girrbach
@@ -6275,7 +6306,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  srl_tracking_exporter: &id261
+  srl_tracking_exporter: &id262
     authors:
     - Timm Linder
     deps: !!set
@@ -6295,7 +6326,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  srl_tracking_logfile_import: &id262
+  srl_tracking_logfile_import: &id263
     authors:
     - Timm Linder
     deps: !!set
@@ -6313,7 +6344,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  stamped_msgs: &id387
+  stamped_msgs: &id388
     authors: ''
     deps: !!set
       catkin: null
@@ -6330,7 +6361,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  state_checker: &id274
+  state_checker: &id275
     authors:
     - Rares Ambrus
     deps: !!set
@@ -6348,7 +6379,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  static_transform_manager: &id275
+  static_transform_manager: &id276
     authors:
     - Chris Burbridge
     deps: !!set
@@ -6368,7 +6399,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
-  steering_functions: &id266
+  steering_functions: &id267
     authors:
     - Holger Banzhaf
     deps: !!set
@@ -6421,7 +6452,7 @@ pkgs:
     repository: mod_ros
     status: released
     url: null
-  strands_apps: &id276
+  strands_apps: &id277
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6444,7 +6475,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: http://github.com/strands-project/strands_apps
-  strands_description: &id309
+  strands_description: &id310
     authors:
     - Nils Bore
     deps: !!set
@@ -6459,7 +6490,7 @@ pkgs:
     repository: strands_movebase
     status: released
     url: http://github.com/strands-project/strands_movebase
-  strands_emails: &id277
+  strands_emails: &id278
     authors: ''
     deps: !!set
       actionlib: null
@@ -6476,7 +6507,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  strands_executive_msgs: &id287
+  strands_executive_msgs: &id288
     authors:
     - Nick Hawes
     deps: !!set
@@ -6497,7 +6528,7 @@ pkgs:
     repository: strands_executive
     status: released
     url: null
-  strands_gazing: &id297
+  strands_gazing: &id298
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6519,7 +6550,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  strands_hri: &id298
+  strands_hri: &id299
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6539,7 +6570,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: http://github.com/strands-project/strands_hri
-  strands_hri_launch: &id299
+  strands_hri_launch: &id300
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6555,7 +6586,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  strands_human_aware_navigation: &id300
+  strands_human_aware_navigation: &id301
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6579,7 +6610,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  strands_human_following: &id301
+  strands_human_following: &id302
     authors:
     - Ferdian Jovan
     deps: !!set
@@ -6606,7 +6637,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: null
-  strands_human_help: &id343
+  strands_human_help: &id344
     authors: ''
     deps: !!set
       actionlib: null
@@ -6624,7 +6655,7 @@ pkgs:
     repository: strands_recovery_behaviours
     status: released
     url: null
-  strands_interaction_behaviours: &id302
+  strands_interaction_behaviours: &id303
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6650,7 +6681,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  strands_monitored_nav_states: &id344
+  strands_monitored_nav_states: &id345
     authors: ''
     deps: !!set
       actionlib: null
@@ -6675,7 +6706,7 @@ pkgs:
     repository: strands_recovery_behaviours
     status: released
     url: null
-  strands_morse: &id305
+  strands_morse: &id306
     authors:
     - Lars Kunze
     - Chris Burbridge
@@ -6705,7 +6736,7 @@ pkgs:
     repository: strands_morse
     status: released
     url: http://www.strands-project.eu
-  strands_movebase: &id310
+  strands_movebase: &id311
     authors:
     - Nils Bore
     - Bruno Lacerda
@@ -6735,7 +6766,7 @@ pkgs:
     repository: strands_movebase
     status: released
     url: http://github.com/strands-project/strands_movebase
-  strands_navfn: &id311
+  strands_navfn: &id312
     authors:
     - Kurt Konolige
     - Eitan Marder-Eppstein
@@ -6771,7 +6802,7 @@ pkgs:
     repository: strands_movebase
     status: released
     url: http://wiki.ros.org/navfn
-  strands_navigation: &id317
+  strands_navigation: &id318
     authors: ''
     deps: !!set
       catkin: null
@@ -6791,7 +6822,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: null
-  strands_navigation_msgs: &id318
+  strands_navigation_msgs: &id319
     authors:
     - Bruno Lacerda
     deps: !!set
@@ -6810,7 +6841,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: http://www/
-  strands_perception_people: &id334
+  strands_perception_people: &id335
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6835,7 +6866,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  strands_qsr_lib: &id340
+  strands_qsr_lib: &id341
     authors: ''
     deps: !!set
       catkin: null
@@ -6850,7 +6881,7 @@ pkgs:
     repository: strands_qsr_lib
     status: released
     url: https://github.com/strands-project/strands_qsr_lib
-  strands_recovery_behaviours: &id345
+  strands_recovery_behaviours: &id346
     authors:
     - Bruno Lacerda
     deps: !!set
@@ -6868,7 +6899,7 @@ pkgs:
     repository: strands_recovery_behaviours
     status: released
     url: https://github.com/strands-project/strands_recovery_behaviours
-  strands_simple_follow_me: &id303
+  strands_simple_follow_me: &id304
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6887,7 +6918,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  strands_social: &id351
+  strands_social: &id352
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6904,7 +6935,7 @@ pkgs:
     repository: strands_social
     status: released
     url: http://github.com/strands-project/strands_social
-  strands_tweets: &id352
+  strands_tweets: &id353
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -6925,7 +6956,7 @@ pkgs:
     repository: strands_social
     status: released
     url: https://github.com/strands-project/strands_social
-  strands_ui: &id359
+  strands_ui: &id360
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6946,7 +6977,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  strands_visualise_speech: &id304
+  strands_visualise_speech: &id305
     authors:
     - Christian Dondrup
     deps: !!set
@@ -6967,7 +6998,7 @@ pkgs:
     repository: strands_hri
     status: released
     url: https://github.com/strands-project/strands_hri
-  strands_webserver: &id360
+  strands_webserver: &id361
     authors:
     - Nick Hawes
     - Chris Burbridge
@@ -6990,7 +7021,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: null
-  strands_webtools: &id361
+  strands_webtools: &id362
     authors:
     - Lars Kunze
     - Nick Hawes
@@ -7024,7 +7055,7 @@ pkgs:
     repository: lcas_iliad_experiments
     status: source
     url: null
-  task_executor: &id288
+  task_executor: &id289
     authors:
     - Nick Hawes
     deps: !!set
@@ -7066,7 +7097,7 @@ pkgs:
     repository: lindimp
     status: source
     url: null
-  tf_bag: &id362
+  tf_bag: &id363
     authors:
     - Marco Esposito
     deps: !!set
@@ -7083,7 +7114,7 @@ pkgs:
     repository: tf_bag
     status: released
     url: null
-  thin_navigation: &id363
+  thin_navigation: &id364
     authors:
     - Giorgio Grisetti
     deps: !!set
@@ -7106,7 +7137,7 @@ pkgs:
     repository: thin_navigation
     status: released
     url: null
-  thorvald: &id364
+  thorvald: &id365
     authors: ''
     deps: !!set
       catkin: null
@@ -7127,7 +7158,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_2dnav: &id365
+  thorvald_2dnav: &id366
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7148,7 +7179,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_base: &id366
+  thorvald_base: &id367
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7184,7 +7215,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_bringup: &id367
+  thorvald_bringup: &id368
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7204,7 +7235,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_can_devices: &id368
+  thorvald_can_devices: &id369
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7222,7 +7253,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_description: &id369
+  thorvald_description: &id370
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7242,7 +7273,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_example_robots: &id370
+  thorvald_example_robots: &id371
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7256,7 +7287,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gazebo_plugins: &id371
+  thorvald_gazebo_plugins: &id372
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7277,7 +7308,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gui: &id372
+  thorvald_gui: &id373
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7296,7 +7327,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_msgs: &id373
+  thorvald_msgs: &id374
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7313,7 +7344,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_simulator: &id374
+  thorvald_simulator: &id375
     authors: ''
     deps: !!set
       catkin: null
@@ -7327,7 +7358,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_teleop: &id375
+  thorvald_teleop: &id376
     authors:
     - Lars Grimstad
     deps: !!set
@@ -7348,7 +7379,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_twist_mux: &id376
+  thorvald_twist_mux: &id377
     authors: ''
     deps: !!set
       catkin: null
@@ -7379,7 +7410,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  topic_republisher: &id278
+  topic_republisher: &id279
     authors: ''
     deps: !!set
       catkin: null
@@ -7394,7 +7425,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/scitos_apps
-  topological_logging_manager: &id319
+  topological_logging_manager: &id320
     authors: ''
     deps: !!set
       catkin: null
@@ -7412,7 +7443,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: https://github.com/strands-project/strands_navigation
-  topological_navigation: &id320
+  topological_navigation: &id321
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -7448,7 +7479,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: null
-  topological_roslaunch: &id279
+  topological_roslaunch: &id280
     authors:
     - Nick Hawes
     deps: !!set
@@ -7466,7 +7497,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
-  topological_rviz_tools: &id321
+  topological_rviz_tools: &id322
     authors:
     - Michal Staniaszek
     deps: !!set
@@ -7486,7 +7517,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: null
-  topological_utils: &id322
+  topological_utils: &id323
     authors:
     - Jaime Pulido Fentanes
     - gpdas
@@ -7527,7 +7558,7 @@ pkgs:
     repository: lindimp
     status: source
     url: null
-  track_annotation_tool: &id263
+  track_annotation_tool: &id264
     authors:
     - Timm Linder
     deps: !!set
@@ -7547,7 +7578,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  tradr_path_planner: &id388
+  tradr_path_planner: &id389
     authors: ''
     deps: !!set
       actionlib: null
@@ -7579,7 +7610,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_path_planner_rviz_wp_plugin: &id389
+  tradr_path_planner_rviz_wp_plugin: &id390
     authors: ''
     deps: !!set
       catkin: null
@@ -7609,7 +7640,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_trajectory_control: &id390
+  tradr_trajectory_control: &id391
     authors: ''
     deps: !!set
       actionlib: null
@@ -7637,7 +7668,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_trajectory_control_msgs: &id391
+  tradr_trajectory_control_msgs: &id392
     authors: ''
     deps: !!set
       actionlib: null
@@ -7712,7 +7743,7 @@ pkgs:
     repository: pnp_ros
     status: source
     url: null
-  turtlebot_actions: &id396
+  turtlebot_actions: &id397
     authors:
     - Helen Oleynikova
     - Melonee Wise
@@ -7739,7 +7770,7 @@ pkgs:
     repository: turtlebot_apps
     status: released
     url: http://ros.org/wiki/turtlebot_actions
-  turtlebot_apps: &id397
+  turtlebot_apps: &id398
     authors: ''
     deps: !!set
       catkin: null
@@ -7757,7 +7788,7 @@ pkgs:
     repository: turtlebot_apps
     status: released
     url: http://ros.org/wiki/turtlebot_apps
-  turtlebot_calibration: &id398
+  turtlebot_calibration: &id399
     authors:
     - Wim Meeussen
     deps: !!set
@@ -7779,7 +7810,7 @@ pkgs:
     repository: turtlebot_apps
     status: released
     url: http://ros.org/wiki/turtlebot_calibration
-  turtlebot_follower: &id399
+  turtlebot_follower: &id400
     authors:
     - Tony Pratkanis
     deps: !!set
@@ -7802,7 +7833,7 @@ pkgs:
     repository: turtlebot_apps
     status: released
     url: http://ros.org/wiki/turtlebot_apps
-  turtlebot_gazebo: &id402
+  turtlebot_gazebo: &id403
     authors:
     - Willow Garage
     deps: !!set
@@ -7826,7 +7857,7 @@ pkgs:
     repository: turtlebot_simulator
     status: released
     url: http://ros.org/wiki/turtlebot_gazebo
-  turtlebot_navigation: &id400
+  turtlebot_navigation: &id401
     authors:
     - Tully Foote
     deps: !!set
@@ -7848,7 +7879,7 @@ pkgs:
     repository: turtlebot_apps
     status: released
     url: http://ros.org/wiki/turtlebot_navigation
-  turtlebot_rapps: &id401
+  turtlebot_rapps: &id402
     authors: ''
     deps: !!set
       catkin: null
@@ -7872,7 +7903,7 @@ pkgs:
     repository: turtlebot_apps
     status: released
     url: http://ros.org/wiki/turtlebot_rapps
-  turtlebot_simulator: &id403
+  turtlebot_simulator: &id404
     authors:
     - Willow
     deps: !!set
@@ -7888,7 +7919,7 @@ pkgs:
     repository: turtlebot_simulator
     status: released
     url: http://ros.org/wiki/turtlebot_simulator
-  turtlebot_stage: &id404
+  turtlebot_stage: &id405
     authors:
     - Jorge Santos
     deps: !!set
@@ -7908,7 +7939,7 @@ pkgs:
     repository: turtlebot_simulator
     status: released
     url: http://wiki.ros.org/turtlebot_stage
-  turtlebot_stdr: &id405
+  turtlebot_stdr: &id406
     authors:
     - Mehdi Tlili
     deps: !!set
@@ -7930,7 +7961,7 @@ pkgs:
     repository: turtlebot_simulator
     status: released
     url: http://wiki.ros.org/turtlebot_stdr
-  twitter_bootstrap: &id406
+  twitter_bootstrap: &id407
     authors: ''
     deps: !!set
       catkin: null
@@ -7945,7 +7976,7 @@ pkgs:
     repository: twitter_bootstrap
     status: released
     url: http://getbootstrap.com
-  um7: &id407
+  um7: &id408
     authors:
     - Mike Purvis
     - Alex Brown
@@ -7986,7 +8017,7 @@ pkgs:
     repository: lcas_teaching
     status: released
     url: null
-  uol_cmp9767m_base: &id408
+  uol_cmp9767m_base: &id409
     authors:
     - mhanheide
     - gpdas
@@ -8013,7 +8044,7 @@ pkgs:
     repository: uol_cmp9767m
     status: released
     url: null
-  uol_cmp9767m_tutorial: &id409
+  uol_cmp9767m_tutorial: &id410
     authors:
     - mhanheide
     - gcielniak
@@ -8096,7 +8127,7 @@ pkgs:
     repository: lcas_teaching
     status: released
     url: https://github.com/LCAS/teaching
-  upper_body_detector: &id335
+  upper_body_detector: &id336
     authors:
     - Christian Dondrup
     - Dennis Mitzel
@@ -8121,7 +8152,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  v4r: &id410
+  v4r: &id411
     authors: []
     deps: !!set
       assimp: null
@@ -8157,7 +8188,7 @@ pkgs:
       - null
       - type: website
         url: https://rgit.acin.tuwien.ac.at/root/v4r
-  velodyne_description8: &id412
+  velodyne_description8: &id413
     authors:
     - Kevin Hallenbeck
     deps: !!set
@@ -8172,7 +8203,7 @@ pkgs:
     repository: velodyne_simulator8
     status: released
     url: http://wiki.ros.org/velodyne_description
-  velodyne_gazebo_plugins8: &id413
+  velodyne_gazebo_plugins8: &id414
     authors:
     - Kevin Hallenbeck
     deps: !!set
@@ -8188,7 +8219,7 @@ pkgs:
     repository: velodyne_simulator8
     status: released
     url: http://wiki.ros.org/velodyne_gazebo_plugins
-  velodyne_pointcloud_oru: &id411
+  velodyne_pointcloud_oru: &id412
     authors: ''
     deps: !!set
       angles: null
@@ -8217,7 +8248,7 @@ pkgs:
     repository: velodyne_oru
     status: released
     url: https://github.com/dan11003/velodyne_pointcloud_oru
-  velodyne_simulator8: &id414
+  velodyne_simulator8: &id415
     authors:
     - Kevin Hallenbeck
     deps: !!set
@@ -8232,7 +8263,7 @@ pkgs:
     repository: velodyne_simulator8
     status: released
     url: http://wiki.ros.org/velodyne_simulator
-  video_to_bagfile: &id264
+  video_to_bagfile: &id265
     authors: ''
     deps: !!set
       catkin: null
@@ -8250,7 +8281,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  vision_people_logging: &id336
+  vision_people_logging: &id337
     authors:
     - Lucas Beyer
     deps: !!set
@@ -8272,7 +8303,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  visual_odometry: &id337
+  visual_odometry: &id338
     authors:
     - Christian Dondrup
     - Dennis Mitzel
@@ -8311,7 +8342,7 @@ pkgs:
     repository: kmo_interfaces
     status: released
     url: null
-  vrep_common: &id392
+  vrep_common: &id393
     authors:
     - Marc
     deps: !!set
@@ -8331,7 +8362,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: http://www.coppeliarobotics.com
-  vrep_ugv_plugin: &id393
+  vrep_ugv_plugin: &id394
     authors:
     - Marc
     deps: !!set
@@ -8360,7 +8391,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: http://www.coppeliarobotics.com
-  vrep_ugv_simulation: &id394
+  vrep_ugv_simulation: &id395
     authors:
     - Luigi Freda and Mario Gianni
     deps: !!set
@@ -8375,7 +8406,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  wait_action: &id289
+  wait_action: &id290
     authors:
     - Jane Doe
     deps: !!set
@@ -8396,7 +8427,7 @@ pkgs:
     repository: strands_executive
     status: released
     url: null
-  walking_group_recovery: &id346
+  walking_group_recovery: &id347
     authors:
     - Nils Bore
     deps: !!set
@@ -8422,7 +8453,7 @@ pkgs:
     repository: strands_recovery_behaviours
     status: released
     url: https://github.com/strands-project/strands_deployment
-  watchdog_node: &id280
+  watchdog_node: &id281
     authors:
     - Chris Burbridge
     deps: !!set
@@ -8439,7 +8470,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
-  whycon_ros: &id415
+  whycon_ros: &id416
     authors:
     - Tom Krajnik
     deps: !!set
@@ -8462,7 +8493,7 @@ pkgs:
     repository: whycon
     status: released
     url: https://github.com/gestom/whycon-orig
-  wireless_network_msgs: &id395
+  wireless_network_msgs: &id396
     authors:
     - Ramviyas Parasuraman
     - Sergio Caccamo
@@ -9258,6 +9289,7 @@ repositories:
     required_by_repositories: !!set
       franka_ros_lcas: null
       ncnr_uol: null
+      sl_panda: null
     requires_repositories: !!set {}
     status: source
     type: git
@@ -10080,8 +10112,9 @@ repositories:
     packages:
       py_at_broker: *id185
     release_url: https://github.com/LCAS/py_at_broker-release.git
-    release_version: 0.0.4-1
-    required_by_repositories: !!set {}
+    release_version: 0.0.9-1
+    required_by_repositories: !!set
+      sl_panda: null
     requires_repositories: !!set {}
     status: released
     type: git
@@ -10603,6 +10636,34 @@ repositories:
     type: git
     url: https://github.com/strands-project/sicks300.git
     version: master
+  sl_panda:
+    external_dependencies: !!set
+      clang: null
+      cmake: null
+      czmq: null
+      glut: null
+      libedit-dev: null
+      libncurses-dev: null
+      libreadline: null
+      libxmu-dev: null
+      python3-setuptools: null
+      xterm: null
+    internal_dependencies: !!set
+      libfranka: null
+      py_at_broker: null
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sl_panda__ubuntu_xenial_amd64/
+    packages:
+      sl: *id233
+    release_url: null
+    release_version: null
+    required_by_repositories: !!set {}
+    requires_repositories: !!set
+      libfranka_lcas: null
+      py_at_broker: null
+    status: source
+    type: git
+    url: https://github.com/LCAS/sl.git
+    version: catkinised
   slackeros:
     external_dependencies: !!set
       catkin: null
@@ -10614,7 +10675,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__slackeros__ubuntu_xenial_amd64/
     packages:
-      slackeros: *id233
+      slackeros: *id234
     release_url: https://github.com/lcas-releases/slackeros.git
     release_version: 0.2.1-1
     required_by_repositories: !!set
@@ -10664,37 +10725,37 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      pcl_people_detector: *id234
-      rwth_ground_hog: *id235
-      rwth_ground_plane: *id236
-      rwth_perception_people_msgs: *id237
-      rwth_upper_body_detector: *id238
-      spencer_bagfile_tools: *id239
-      spencer_control_msgs: *id240
-      spencer_detected_person_association: *id241
-      spencer_detected_person_conversion: *id242
-      spencer_diagnostics: *id243
-      spencer_group_tracking: *id244
-      spencer_human_attribute_msgs: *id245
-      spencer_leg_detector_wrapper: *id246
-      spencer_people_tracking_full: *id247
-      spencer_people_tracking_launch: *id248
-      spencer_perception_mocks: *id249
-      spencer_social_relation_msgs: *id250
-      spencer_social_relations: *id251
-      spencer_tracking_metrics: *id252
-      spencer_tracking_msgs: *id253
-      spencer_tracking_rviz_plugin: *id254
-      spencer_tracking_utils: *id255
-      spencer_vision_msgs: *id256
-      srl_laser_detectors: *id257
-      srl_laser_features: *id258
-      srl_laser_segmentation: *id259
-      srl_nearest_neighbor_tracker: *id260
-      srl_tracking_exporter: *id261
-      srl_tracking_logfile_import: *id262
-      track_annotation_tool: *id263
-      video_to_bagfile: *id264
+      pcl_people_detector: *id235
+      rwth_ground_hog: *id236
+      rwth_ground_plane: *id237
+      rwth_perception_people_msgs: *id238
+      rwth_upper_body_detector: *id239
+      spencer_bagfile_tools: *id240
+      spencer_control_msgs: *id241
+      spencer_detected_person_association: *id242
+      spencer_detected_person_conversion: *id243
+      spencer_diagnostics: *id244
+      spencer_group_tracking: *id245
+      spencer_human_attribute_msgs: *id246
+      spencer_leg_detector_wrapper: *id247
+      spencer_people_tracking_full: *id248
+      spencer_people_tracking_launch: *id249
+      spencer_perception_mocks: *id250
+      spencer_social_relation_msgs: *id251
+      spencer_social_relations: *id252
+      spencer_tracking_metrics: *id253
+      spencer_tracking_msgs: *id254
+      spencer_tracking_rviz_plugin: *id255
+      spencer_tracking_utils: *id256
+      spencer_vision_msgs: *id257
+      srl_laser_detectors: *id258
+      srl_laser_features: *id259
+      srl_laser_segmentation: *id260
+      srl_nearest_neighbor_tracker: *id261
+      srl_tracking_exporter: *id262
+      srl_tracking_logfile_import: *id263
+      track_annotation_tool: *id264
+      video_to_bagfile: *id265
     release_url: https://github.com/lcas-releases/spencer_people_tracking.git
     release_version: 1.0.10-0
     required_by_repositories: !!set
@@ -10722,7 +10783,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__spqrel_navigation__ubuntu_xenial_amd64/
     packages:
-      spqrel_navigation: *id265
+      spqrel_navigation: *id266
     release_url: https://github.com/lcas-releases/spqrel_navigation.git
     release_version: 0.1.0-0
     required_by_repositories: !!set {}
@@ -10745,7 +10806,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__steering_functions__ubuntu_xenial_amd64/
     packages:
-      steering_functions: *id266
+      steering_functions: *id267
     release_url: https://github.com/lcas-releases/steering_functions.git
     release_version: 1.0.5-0
     required_by_repositories: !!set
@@ -10779,20 +10840,20 @@ repositories:
       robot_talk: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_apps__ubuntu_xenial_amd64/
     packages:
-      door_pass: *id267
-      marathon_reporter: *id268
-      odometry_mileage: *id269
-      pose_extractor: *id270
-      ramp_climb: *id271
-      reconfigure_inflation: *id272
-      roslaunch_axserver: *id273
-      state_checker: *id274
-      static_transform_manager: *id275
-      strands_apps: *id276
-      strands_emails: *id277
-      topic_republisher: *id278
-      topological_roslaunch: *id279
-      watchdog_node: *id280
+      door_pass: *id268
+      marathon_reporter: *id269
+      odometry_mileage: *id270
+      pose_extractor: *id271
+      ramp_climb: *id272
+      reconfigure_inflation: *id273
+      roslaunch_axserver: *id274
+      state_checker: *id275
+      static_transform_manager: *id276
+      strands_apps: *id277
+      strands_emails: *id278
+      topic_republisher: *id279
+      topological_roslaunch: *id280
+      watchdog_node: *id281
     release_url: https://github.com/strands-project-releases/strands_apps.git
     release_version: 0.2.6-0
     required_by_repositories: !!set
@@ -10836,15 +10897,15 @@ repositories:
       wait_action: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive__ubuntu_xenial_amd64/
     packages:
-      gcal_routine: *id281
-      mdp_plan_exec: *id282
-      prism_strands: *id283
-      scheduler: *id284
-      scipoptsuite: *id285
-      sim_clock: *id286
-      strands_executive_msgs: *id287
-      task_executor: *id288
-      wait_action: *id289
+      gcal_routine: *id282
+      mdp_plan_exec: *id283
+      prism_strands: *id284
+      scheduler: *id285
+      scipoptsuite: *id286
+      sim_clock: *id287
+      strands_executive_msgs: *id288
+      task_executor: *id289
+      wait_action: *id290
     release_url: https://github.com/strands-project-releases/strands_executive.git
     release_version: 1.2.4-0
     required_by_repositories: !!set
@@ -10873,8 +10934,8 @@ repositories:
       task_executor: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_executive_behaviours__ubuntu_xenial_amd64/
     packages:
-      automated_routine: *id290
-      routine_behaviours: *id291
+      automated_routine: *id291
+      routine_behaviours: *id292
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -10929,19 +10990,19 @@ repositories:
       strands_navigation_msgs: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_hri__ubuntu_xenial_amd64/
     packages:
-      han_action_dispatcher: *id292
-      hrsi_launch: *id293
-      hrsi_representation: *id294
-      hrsi_state_prediction: *id295
-      hrsi_velocity_costmaps: *id296
-      strands_gazing: *id297
-      strands_hri: *id298
-      strands_hri_launch: *id299
-      strands_human_aware_navigation: *id300
-      strands_human_following: *id301
-      strands_interaction_behaviours: *id302
-      strands_simple_follow_me: *id303
-      strands_visualise_speech: *id304
+      han_action_dispatcher: *id293
+      hrsi_launch: *id294
+      hrsi_representation: *id295
+      hrsi_state_prediction: *id296
+      hrsi_velocity_costmaps: *id297
+      strands_gazing: *id298
+      strands_hri: *id299
+      strands_hri_launch: *id300
+      strands_human_aware_navigation: *id301
+      strands_human_following: *id302
+      strands_interaction_behaviours: *id303
+      strands_simple_follow_me: *id304
+      strands_visualise_speech: *id305
     release_url: https://github.com/strands-project-releases/strands_hri.git
     release_version: 0.2.4-0
     required_by_repositories: !!set
@@ -10980,7 +11041,7 @@ repositories:
       topic_republisher: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_morse__ubuntu_xenial_amd64/
     packages:
-      strands_morse: *id305
+      strands_morse: *id306
     release_url: https://github.com/strands-project-releases/strands_morse.git
     release_version: 0.2.3-0
     required_by_repositories: !!set
@@ -11027,12 +11088,12 @@ repositories:
       mongodb_store: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_movebase__ubuntu_xenial_amd64/
     packages:
-      calibrate_chest: *id306
-      movebase_state_service: *id307
-      param_loader: *id308
-      strands_description: *id309
-      strands_movebase: *id310
-      strands_navfn: *id311
+      calibrate_chest: *id307
+      movebase_state_service: *id308
+      param_loader: *id309
+      strands_description: *id310
+      strands_movebase: *id311
+      strands_navfn: *id312
     release_url: https://github.com/strands-project-releases/strands_movebase.git
     release_version: 0.0.23-0
     required_by_repositories: !!set
@@ -11083,17 +11144,17 @@ repositories:
       topological_navigation: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_navigation__ubuntu_xenial_amd64/
     packages:
-      emergency_behaviours: *id312
-      joy_map_saver: *id313
-      monitored_navigation: *id314
-      nav_goals_generator: *id315
-      pose_initialiser: *id316
-      strands_navigation: *id317
-      strands_navigation_msgs: *id318
-      topological_logging_manager: *id319
-      topological_navigation: *id320
-      topological_rviz_tools: *id321
-      topological_utils: *id322
+      emergency_behaviours: *id313
+      joy_map_saver: *id314
+      monitored_navigation: *id315
+      nav_goals_generator: *id316
+      pose_initialiser: *id317
+      strands_navigation: *id318
+      strands_navigation_msgs: *id319
+      topological_logging_manager: *id320
+      topological_navigation: *id321
+      topological_rviz_tools: *id322
+      topological_utils: *id323
     release_url: https://github.com/strands-project-releases/strands_navigation.git
     release_version: 1.0.8-1
     required_by_repositories: !!set
@@ -11160,21 +11221,21 @@ repositories:
       upper_body_detector: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64/
     packages:
-      bayes_people_tracker: *id323
-      bayes_people_tracker_logging: *id324
-      detector_msg_to_pose_array: *id325
-      ground_plane_estimation: *id326
-      human_trajectory: *id327
-      mdl_people_tracker: *id328
-      odometry_to_motion_matrix: *id329
-      people_tracker_emulator: *id330
-      people_tracker_filter: *id331
-      perception_people_launch: *id332
-      rwth_upper_body_skeleton_random_walk: *id333
-      strands_perception_people: *id334
-      upper_body_detector: *id335
-      vision_people_logging: *id336
-      visual_odometry: *id337
+      bayes_people_tracker: *id324
+      bayes_people_tracker_logging: *id325
+      detector_msg_to_pose_array: *id326
+      ground_plane_estimation: *id327
+      human_trajectory: *id328
+      mdl_people_tracker: *id329
+      odometry_to_motion_matrix: *id330
+      people_tracker_emulator: *id331
+      people_tracker_filter: *id332
+      perception_people_launch: *id333
+      rwth_upper_body_skeleton_random_walk: *id334
+      strands_perception_people: *id335
+      upper_body_detector: *id336
+      vision_people_logging: *id337
+      visual_odometry: *id338
     release_url: https://github.com/strands-project-releases/strands_perception_people.git
     release_version: 1.8.1-1
     required_by_repositories: !!set
@@ -11204,9 +11265,9 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_qsr_lib__ubuntu_xenial_amd64/
     packages:
-      qsr_lib: *id338
-      qsr_prob_rep: *id339
-      strands_qsr_lib: *id340
+      qsr_lib: *id339
+      qsr_prob_rep: *id340
+      strands_qsr_lib: *id341
     release_url: https://github.com/strands-project-releases/strands_qsr_lib.git
     release_version: 0.4.1-0
     required_by_repositories: !!set
@@ -11254,12 +11315,12 @@ repositories:
       walking_group_recovery: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_recovery_behaviours__ubuntu_xenial_amd64/
     packages:
-      backoff_behaviour: *id341
-      backtrack_behaviour: *id342
-      strands_human_help: *id343
-      strands_monitored_nav_states: *id344
-      strands_recovery_behaviours: *id345
-      walking_group_recovery: *id346
+      backoff_behaviour: *id342
+      backtrack_behaviour: *id343
+      strands_human_help: *id344
+      strands_monitored_nav_states: *id345
+      strands_recovery_behaviours: *id346
+      walking_group_recovery: *id347
     release_url: https://github.com/strands-project-releases/strands_recovery_behaviours.git
     release_version: 0.1.0-0
     required_by_repositories: !!set {}
@@ -11295,12 +11356,12 @@ repositories:
       scitos_msgs: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_social__ubuntu_xenial_amd64/
     packages:
-      card_image_tweet: *id347
-      fake_camera_effects: *id348
-      image_branding: *id349
-      social_card_reader: *id350
-      strands_social: *id351
-      strands_tweets: *id352
+      card_image_tweet: *id348
+      fake_camera_effects: *id349
+      image_branding: *id350
+      social_card_reader: *id351
+      strands_social: *id352
+      strands_tweets: *id353
     release_url: https://github.com/strands-project-releases/strands_social.git
     release_version: 0.1.0-0
     required_by_repositories: !!set
@@ -11337,14 +11398,14 @@ repositories:
       twitter_bootstrap: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_ui__ubuntu_xenial_amd64/
     packages:
-      mary_tts: *id353
-      mongodb_media_server: *id354
-      music_player: *id355
-      pygame_managed_player: *id356
-      robot_talk: *id357
-      sound_player_server: *id358
-      strands_ui: *id359
-      strands_webserver: *id360
+      mary_tts: *id354
+      mongodb_media_server: *id355
+      music_player: *id356
+      pygame_managed_player: *id357
+      robot_talk: *id358
+      sound_player_server: *id359
+      strands_ui: *id360
+      strands_webserver: *id361
     release_url: https://github.com/strands-project-releases/strands_ui.git
     release_version: 0.2.1-0
     required_by_repositories: !!set
@@ -11375,7 +11436,7 @@ repositories:
       scitos_description: null
     jenkins_job: null
     packages:
-      strands_webtools: *id361
+      strands_webtools: *id362
     release_url: https://github.com/strands-project-releases/strands_webtools.git
     release_version: 0.1.0-0
     required_by_repositories: !!set
@@ -11398,7 +11459,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tf_bag__ubuntu_xenial_amd64/
     packages:
-      tf_bag: *id362
+      tf_bag: *id363
     release_url: https://github.com/lcas-releases/tf_bag.git
     release_version: 0.1.1-0
     required_by_repositories: !!set {}
@@ -11423,7 +11484,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      thin_navigation: *id363
+      thin_navigation: *id364
     release_url: https://github.com/LCAS/thin_navigation_release.git
     release_version: 0.0.3-0
     required_by_repositories: !!set {}
@@ -11473,19 +11534,19 @@ repositories:
       velodyne_description8: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64/
     packages:
-      thorvald: *id364
-      thorvald_2dnav: *id365
-      thorvald_base: *id366
-      thorvald_bringup: *id367
-      thorvald_can_devices: *id368
-      thorvald_description: *id369
-      thorvald_example_robots: *id370
-      thorvald_gazebo_plugins: *id371
-      thorvald_gui: *id372
-      thorvald_msgs: *id373
-      thorvald_simulator: *id374
-      thorvald_teleop: *id375
-      thorvald_twist_mux: *id376
+      thorvald: *id365
+      thorvald_2dnav: *id366
+      thorvald_base: *id367
+      thorvald_bringup: *id368
+      thorvald_can_devices: *id369
+      thorvald_description: *id370
+      thorvald_example_robots: *id371
+      thorvald_gazebo_plugins: *id372
+      thorvald_gui: *id373
+      thorvald_msgs: *id374
+      thorvald_simulator: *id375
+      thorvald_teleop: *id376
+      thorvald_twist_mux: *id377
     release_url: https://github.com/LCAS/thorvald-releases.git
     release_version: 1.2.1-1
     required_by_repositories: !!set
@@ -11551,25 +11612,25 @@ repositories:
       wireless_network_msgs: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__tradr_uol__ubuntu_xenial_amd64/
     packages:
-      exploration_msgs: *id377
-      ms_octomap_mapping: *id378
-      ms_octomap_server: *id379
-      networkanalysis_msgs: *id380
-      nifti_launchers: *id381
-      nifti_robot_description: *id382
-      nifti_robot_driver_msgs: *id383
-      nifti_teleop: *id384
-      patrolling_build_graph_msgs: *id385
-      robot_trajectory_saver_msgs: *id386
-      stamped_msgs: *id387
-      tradr_path_planner: *id388
-      tradr_path_planner_rviz_wp_plugin: *id389
-      tradr_trajectory_control: *id390
-      tradr_trajectory_control_msgs: *id391
-      vrep_common: *id392
-      vrep_ugv_plugin: *id393
-      vrep_ugv_simulation: *id394
-      wireless_network_msgs: *id395
+      exploration_msgs: *id378
+      ms_octomap_mapping: *id379
+      ms_octomap_server: *id380
+      networkanalysis_msgs: *id381
+      nifti_launchers: *id382
+      nifti_robot_description: *id383
+      nifti_robot_driver_msgs: *id384
+      nifti_teleop: *id385
+      patrolling_build_graph_msgs: *id386
+      robot_trajectory_saver_msgs: *id387
+      stamped_msgs: *id388
+      tradr_path_planner: *id389
+      tradr_path_planner_rviz_wp_plugin: *id390
+      tradr_trajectory_control: *id391
+      tradr_trajectory_control_msgs: *id392
+      vrep_common: *id393
+      vrep_ugv_plugin: *id394
+      vrep_ugv_simulation: *id395
+      wireless_network_msgs: *id396
     release_url: https://github.com/lcas-releases/tradr_uol.git
     release_version: 1.0.11-0
     required_by_repositories: !!set
@@ -11622,12 +11683,12 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_apps__ubuntu_xenial_amd64/
     packages:
-      turtlebot_actions: *id396
-      turtlebot_apps: *id397
-      turtlebot_calibration: *id398
-      turtlebot_follower: *id399
-      turtlebot_navigation: *id400
-      turtlebot_rapps: *id401
+      turtlebot_actions: *id397
+      turtlebot_apps: *id398
+      turtlebot_calibration: *id399
+      turtlebot_follower: *id400
+      turtlebot_navigation: *id401
+      turtlebot_rapps: *id402
     release_url: https://github.com/lcas-releases/turtlebot_apps.git
     release_version: 2.3.9-0
     required_by_repositories: !!set
@@ -11663,10 +11724,10 @@ repositories:
       turtlebot_navigation: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__turtlebot_simulator__ubuntu_xenial_amd64/
     packages:
-      turtlebot_gazebo: *id402
-      turtlebot_simulator: *id403
-      turtlebot_stage: *id404
-      turtlebot_stdr: *id405
+      turtlebot_gazebo: *id403
+      turtlebot_simulator: *id404
+      turtlebot_stage: *id405
+      turtlebot_stdr: *id406
     release_url: https://github.com/lcas-releases/turtlebot_simulator.git
     release_version: 2.2.3-0
     required_by_repositories: !!set
@@ -11683,7 +11744,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__twitter_bootstrap__ubuntu_xenial_amd64/
     packages:
-      twitter_bootstrap: *id406
+      twitter_bootstrap: *id407
     release_url: https://github.com/strands-project-releases/twitter_bootstrap.git
     release_version: 0.0.3-0
     required_by_repositories: !!set
@@ -11709,7 +11770,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__um7__ubuntu_xenial_amd64/
     packages:
-      um7: *id407
+      um7: *id408
     release_url: https://github.com/lcas-releases/um7.git
     release_version: 0.0.6-1
     required_by_repositories: !!set
@@ -11747,8 +11808,8 @@ repositories:
       velodyne_gazebo_plugins8: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64/
     packages:
-      uol_cmp9767m_base: *id408
-      uol_cmp9767m_tutorial: *id409
+      uol_cmp9767m_base: *id409
+      uol_cmp9767m_tutorial: *id410
     release_url: https://github.com/lcas-releases/CMP9767M.git
     release_version: 0.5.2-1
     required_by_repositories: !!set {}
@@ -11785,7 +11846,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      v4r: *id410
+      v4r: *id411
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -11816,7 +11877,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64/
     packages:
-      velodyne_pointcloud_oru: *id411
+      velodyne_pointcloud_oru: *id412
     release_url: https://github.com/LCAS/velodyne-release.git
     release_version: 1.5.5-1
     required_by_repositories: !!set
@@ -11838,9 +11899,9 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_simulator8__ubuntu_xenial_amd64/
     packages:
-      velodyne_description8: *id412
-      velodyne_gazebo_plugins8: *id413
-      velodyne_simulator8: *id414
+      velodyne_description8: *id413
+      velodyne_gazebo_plugins8: *id414
+      velodyne_simulator8: *id415
     release_url: https://github.com/lcas-releases/velodyne_simulator.git
     release_version: 1.1.5-1
     required_by_repositories: !!set
@@ -11869,7 +11930,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__whycon__ubuntu_xenial_amd64/
     packages:
-      whycon_ros: *id415
+      whycon_ros: *id416
     release_url: https://github.com/strands-project-releases/whycon.git
     release_version: 2.3.0-1
     required_by_repositories: !!set {}

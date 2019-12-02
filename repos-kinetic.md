@@ -1166,7 +1166,7 @@ Install using `apt install ros-kinetic-persistent-topics`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-py-at-broker`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.4-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.9-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/py_at_broker.git (branch: `catkinised`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__py_at_broker__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__py_at_broker__ubuntu_xenial_amd64/)
 
@@ -1534,6 +1534,38 @@ Install using `apt install ros-kinetic-sicks300`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`sicks300`](http://www.ros.org/wiki/sicks300/): _Driver for the SICK S300 Professional laser scanner. ROS package for reading continuous data output of the SICK S300 Professional laser scanner via RS-422. Note that it supports both the old (v.1.02) and the new (v.1.03) protocol. Please note that this is an extension of the original "fuerte" driver that was developed by the Autonomous Intelligent Systems Department at Bonn University._ | Marc Hanheide | Dimitri Bohlender | GPL |
+---
+
+# sl_panda
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sl.git (branch: `catkinised`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sl_panda__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sl_panda__ubuntu_xenial_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: sl_panda
+    uri: https://github.com/LCAS/sl.git
+    version: catkinised
+- git:
+    local-name: libfranka_lcas
+    uri: https://github.com/LCAS/libfranka.git
+    version: 0.5.0-aysnc
+```
+
+## Repository dependencies
+depends on these other repositories: [`py_at_broker`](#py_at_broker)
+, [`libfranka_lcas`](#libfranka_lcas)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`sl`](https://github.com/LCAS/sl): _The sl package: An L-CAS branch of the simulation lab for dynamic simulation and control_ | Marc Hanheide | Stefan Schaal, IAS Team, L-CAS Team | Proprietary |
 ---
 
 # slackeros
