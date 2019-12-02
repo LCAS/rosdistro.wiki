@@ -1166,7 +1166,7 @@ Install using `apt install ros-kinetic-persistent-topics`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-py-at-broker`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.10-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.13-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/py_at_broker.git (branch: `catkinised`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__py_at_broker__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__py_at_broker__ubuntu_xenial_amd64/)
 

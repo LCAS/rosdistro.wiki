@@ -4412,7 +4412,7 @@ repositories:
     packages:
       py_at_broker: *id032
     release_url: https://github.com/LCAS/py_at_broker-release.git
-    release_version: 0.0.13-1
+    release_version: 0.0.14-1
     required_by_repositories: !!set
       sl_panda: null
     requires_repositories: !!set {}
