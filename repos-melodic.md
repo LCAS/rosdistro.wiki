@@ -308,6 +308,24 @@ Install using `apt install ros-melodic-py-at-broker`.
 | [`py_at_broker`](http://gitlab.argmax.ai/automatica/py_at_broker): _The py_at_broker package: communication framework used for empowerment robot demo at automatica 2018_ | Marc Hanheide | Felix Frank | Proprietary |
 ---
 
+# quadprogpp
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-quadprogpp`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/lcas-releases/quadprogpp.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/QuadProgpp.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__quadprogpp__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__quadprogpp__ubuntu_bionic_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`quadprogpp`](https://github.com/LCAS/QuadProgpp): _The quadprogpp package: A C++ library for Quadratic Programming which implements the Goldfarb-Idnani active-set dual method._ | Marc Hanheide |  | MIT |
+---
+
 # rasberry
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64/)
 

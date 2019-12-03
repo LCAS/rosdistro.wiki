@@ -1166,7 +1166,7 @@ Install using `apt install ros-kinetic-persistent-topics`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-py-at-broker`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.13-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.14-1`** (via release repository: https://github.com/LCAS/py_at_broker-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/py_at_broker.git (branch: `catkinised`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__py_at_broker__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__py_at_broker__ubuntu_xenial_amd64/)
 
@@ -1178,6 +1178,22 @@ Install using `apt install ros-kinetic-py-at-broker`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`py_at_broker`](http://gitlab.argmax.ai/automatica/py_at_broker): _The py_at_broker package: communication framework used for empowerment robot demo at automatica 2018_ | Marc Hanheide | Felix Frank | Proprietary |
+---
+
+# quadprogpp
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-quadprogpp`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/lcas-releases/quadprogpp.git)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`quadprogpp`](https://github.com/LCAS/QuadProgpp): _The quadprogpp package: A C++ library for Quadratic Programming which implements the Goldfarb-Idnani active-set dual method._ | Marc Hanheide |  | MIT |
 ---
 
 # rasberry
