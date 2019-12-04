@@ -60,7 +60,7 @@ Some packages are *not* released publicly, but sit in their own restricted repos
 
 Obviously, `PASSWORD` will not be published here, request it from marc@hanheide.net if you believe you should have it. Also, please not you need to have `apt-transport-https` installed beforehand, e.g. by `sudo apt-get install apt-transport-https`.
 
-### Installing packages
+## Installing packages
 
 * install any packages you want using `sudo apt-get install <pkg-name>`
     * For *our* packages available for ROS kinetic on Ubuntu 16.04LTS, see [released packages 'kinetic'](repos-kinetic)
