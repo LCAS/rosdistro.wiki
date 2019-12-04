@@ -65,7 +65,11 @@ Obviously, `PASSWORD` will not be published here, request it from marc@hanheide.
 * install any packages you want using `sudo apt-get install <pkg-name>`
     * For *our* packages available for ROS kinetic on Ubuntu 16.04LTS, see [released packages 'kinetic'](repos-kinetic)
     * For *our* packages available for ROS melodic on Ubuntu 18.04LTS, see [released packages 'melodic'](repos-melodic)
-* If you have some workspace with code of ROS packages, this command will install all required dependencies (ONLY IF you have enabled `rosdep` as indicated [below](#developing-in-the-l-cas-environment) ).
+* If you have some workspace with code of ROS packages, the following command will install all required dependencies (_ONLY IF you have enabled `rosdep` as indicated [below](#developing-in-the-l-cas-environment)_). This command recursively finds all `package.xml` in your current source tree, starting from `.`, and installs the corresponding apt packages:
+    ```
+    rosdep update && rosdep install --from-paths . -i -y
+    ```
+  This will call `apt install` with `sudo`. If the `package.xml` in the source tree correctly declared all dependencies then after this command you have everything installed to compile that package.
 
 ***
 
