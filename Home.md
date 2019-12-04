@@ -53,10 +53,6 @@ These steps are for a system administrator who wants to install L-CAS' released 
 
    ```sudo apt-get update```
 
-1. install any packages you want using `sudo apt-get install <pkg-name>`
-    * For *our* packages available for ROS kinetic on Ubuntu 16.04LTS, see [released packages 'kinetic'](repos-kinetic)
-    * For *our* packages available for ROS melodic on Ubuntu 18.04LTS, see [released packages 'melodic'](repos-melodic)
-
 ### restricted repositories
 Some packages are *not* released publicly, but sit in their own restricted repository. That repository can be added *in addition* to the one above with:
 
@@ -64,7 +60,12 @@ Some packages are *not* released publicly, but sit in their own restricted repos
 
 Obviously, `PASSWORD` will not be published here, request it from marc@hanheide.net if you believe you should have it. Also, please not you need to have `apt-transport-https` installed beforehand, e.g. by `sudo apt-get install apt-transport-https`.
 
+### Installing packages
 
+* install any packages you want using `sudo apt-get install <pkg-name>`
+    * For *our* packages available for ROS kinetic on Ubuntu 16.04LTS, see [released packages 'kinetic'](repos-kinetic)
+    * For *our* packages available for ROS melodic on Ubuntu 18.04LTS, see [released packages 'melodic'](repos-melodic)
+* If you have some workspace with code of ROS packages, this command will install all required dependencies (ONLY IF you have enabled `rosdep` as indicated [below](#developing-in-the-l-cas-environment) ).
 
 ***
 
