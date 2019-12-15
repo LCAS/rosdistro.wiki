@@ -254,6 +254,44 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 | [`marvelmind_nav`](http://marvelmind.com): _Marvelmind local navigation system_ | Marc Hanheide | smoker77 | BSD |
 ---
 
+# ncnr_uol
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ncnr.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: ncnr_uol
+    uri: https://github.com/LCAS/ncnr.git
+    version: master
+- git:
+    local-name: depth_sensors
+    uri: https://github.com/LCAS/depth_sensors.git
+    version: master
+```
+
+## Repository dependencies
+depends on these other repositories: [`quadprogpp`](#quadprogpp)
+, [`thorvald`](#thorvald)
+, [`depth_sensors`](#depth_sensors)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`grasping_via_gripper_workspace_spheres`](): _Grasping algorithm using gripper workspace spheres_ | Marc Hanheide, Mohamed Sorour, Riccardo Polvara |  | Apache 2.0 |
+| [`ncnr_description`](): _The ncnr_description package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+| [`ncnr_logging`](): _The ncnr_logging package_ | Riccardo Polvara |  | MIT |
+| [`sl_lcas`](): _The sl_lcas package_ | Marc Hanheide |  | TODO |
+| [`ncnr_navigation`](): _The ncnr_navigation package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+| [`ncnr_gazebo`](): _The ncnr_gazebo package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+---
+
 # openni_wrapper
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-openni-wrapper`.
@@ -352,10 +390,10 @@ depends on these other repositories: [`um7`](#um7)
 , [`thorvald`](#thorvald)
 , [`strands_navigation`](#strands_navigation)
 , [`slackeros`](#slackeros)
-, [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
+, [`strands_perception_people`](#strands_perception_people)
 , [`sentor`](#sentor)
 , [`robot_pose_publisher`](#robot_pose_publisher)
-, [`strands_perception_people`](#strands_perception_people)
+, [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
 
 
 
@@ -985,6 +1023,31 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | [`thorvald_gazebo_plugins`](): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_simulator`](): _Metapackage for Thorvald II simulation software_ | Lars Grimstad |  | TODO |
 | [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+---
+
+# topological_navigation
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topological_navigation.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: topological_navigation
+    uri: https://github.com/LCAS/topological_navigation.git
+    version: master
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
 ---
 
 # twitter_bootstrap

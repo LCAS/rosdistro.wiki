@@ -336,7 +336,8 @@ Install using `apt install ros-kinetic-iliad-topological ros-kinetic-iliad-execu
 
 
 ## Repository dependencies
-depends on these other repositories: [`strands_navigation`](#strands_navigation)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
+, [`strands_navigation`](#strands_navigation)
 , [`strands_executive`](#strands_executive)
 
 
@@ -802,10 +803,6 @@ Install using `apt install ros-kinetic-mongodb-store-msgs ros-kinetic-libmongocx
     local-name: libfranka_lcas
     uri: https://github.com/LCAS/libfranka.git
     version: 0.5.0-aysnc
-- git:
-    local-name: rasberry
-    uri: https://github.com/LCAS/RASberry.git
-    version: master
 ```
 
 ## Repository dependencies
@@ -813,8 +810,8 @@ depends on these other repositories: [`depth_sensors`](#depth_sensors)
 , [`thorvald`](#thorvald)
 , [`libfranka_lcas`](#libfranka_lcas)
 , [`velodyne_simulator8`](#velodyne_simulator8)
+, [`quadprogpp`](#quadprogpp)
 , [`tradr_uol`](#tradr_uol)
-, [`rasberry`](#rasberry)
 
 
 
@@ -822,11 +819,12 @@ depends on these other repositories: [`depth_sensors`](#depth_sensors)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`grasping_via_gripper_workspace_spheres`](): _Grasping algorithm using gripper workspace spheres_ | Marc Hanheide, Mohamed Sorour, Riccardo Polvara |  | Apache 2.0 |
+| [`ncnr_description`](): _The ncnr_description package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+| [`ncnr_logging`](): _The ncnr_logging package_ | Riccardo Polvara |  | MIT |
 | [`sl_lcas`](): _The sl_lcas package_ | Marc Hanheide |  | TODO |
 | [`ncnr_navigation`](): _The ncnr_navigation package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
 | [`ncnr_gazebo`](): _The ncnr_gazebo package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
-| [`ncnr_description`](): _The ncnr_description package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
-| [`ncnr_logging`](): _The ncnr_logging package_ | Riccardo Polvara |  | MIT |
 ---
 
 # ndt_core
@@ -1209,6 +1207,10 @@ Install using `apt install ros-kinetic-quadprogpp`.
     local-name: rasberry
     uri: https://github.com/LCAS/RASberry.git
     version: master
+- git:
+    local-name: topological_navigation
+    uri: https://github.com/LCAS/topological_navigation.git
+    version: master
 ```
 
 ## Repository dependencies
@@ -1220,6 +1222,7 @@ depends on these other repositories: [`um7`](#um7)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
 , [`rosbridge_suite_lcas`](#rosbridge_suite_lcas)
+, [`topological_navigation`](#topological_navigation)
 , [`strands_navigation`](#strands_navigation)
 , [`strands_perception_people`](#strands_perception_people)
 , [`sentor`](#sentor)
@@ -1731,7 +1734,8 @@ Install using `apt install ros-kinetic-sim-clock ros-kinetic-prism-strands ros-k
 
 
 ## Repository dependencies
-depends on these other repositories: [`strands_navigation`](#strands_navigation)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
+, [`strands_navigation`](#strands_navigation)
 , [`mongodb_store`](#mongodb_store)
 , [`strands_apps`](#strands_apps)
 
@@ -1885,12 +1889,10 @@ Install using `apt install ros-kinetic-topological-rviz-tools ros-kinetic-monito
 
 
 ## Repository dependencies
-depends on these other repositories: [`fremen`](#fremen)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
 , [`executive_smach_strands`](#executive_smach_strands)
-, [`mongodb_store`](#mongodb_store)
-, [`scitos_apps`](#scitos_apps)
 , [`strands_apps`](#strands_apps)
-, [`strands_morse`](#strands_morse)
+, [`mongodb_store`](#mongodb_store)
 , [`strands_movebase`](#strands_movebase)
 
 
@@ -2150,6 +2152,36 @@ depends on these other repositories: [`velodyne_simulator8`](#velodyne_simulator
 | [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 ---
 
+# topological_navigation
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topological_navigation.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__topological_navigation__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__topological_navigation__ubuntu_xenial_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: topological_navigation
+    uri: https://github.com/LCAS/topological_navigation.git
+    version: master
+```
+
+## Repository dependencies
+depends on these other repositories: [`fremen`](#fremen)
+, [`strands_navigation`](#strands_navigation)
+, [`mongodb_store`](#mongodb_store)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
+---
+
 # tradr_uol
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-nifti-teleop ros-kinetic-nifti-robot-driver-msgs ros-kinetic-vrep-ugv-simulation ros-kinetic-vrep-common ros-kinetic-robot-trajectory-saver-msgs ros-kinetic-patrolling-build-graph-msgs ros-kinetic-tradr-trajectory-control ros-kinetic-tradr-path-planner-rviz-wp-plugin ros-kinetic-exploration-msgs ros-kinetic-networkanalysis-msgs ros-kinetic-nifti-robot-description ros-kinetic-ms-octomap-mapping ros-kinetic-tradr-path-planner ros-kinetic-ms-octomap-server ros-kinetic-stamped-msgs ros-kinetic-tradr-trajectory-control-msgs ros-kinetic-wireless-network-msgs ros-kinetic-vrep-ugv-plugin ros-kinetic-nifti-launchers`.
@@ -2285,7 +2317,7 @@ Install using `apt install ros-kinetic-uol-cmp9767m-tutorial ros-kinetic-uol-cmp
 
 ## Repository dependencies
 depends on these other repositories: [`velodyne_simulator8`](#velodyne_simulator8)
-, [`strands_navigation`](#strands_navigation)
+, [`topological_navigation`](#topological_navigation)
 , [`thorvald`](#thorvald)
 , [`depth_sensors`](#depth_sensors)
 
