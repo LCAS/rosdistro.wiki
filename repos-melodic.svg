@@ -222,7 +222,7 @@
 </g>
 <!-- ncnr_uol -->
 <g id="node13" class="node"><title>ncnr_uol</title>
-<g id="a_node13"><a xlink:href="https://github.com/LCAS/ncnr.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, clang, cmake, czmq, glut, libedit&#45;dev, libfranka, libncurses&#45;dev, libreadline, libxmu&#45;dev, message_generation, ms_octomap_server, octomap_server, rospy, std_msgs, topic_tools, tradr_path_planner, tradr_trajectory_control, velodyne_description8, velodyne_gazebo_plugins8, xterm">
+<g id="a_node13"><a xlink:href="https://github.com/LCAS/ncnr.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, clang, cmake, controller_manager, czmq, gazebo8_ros, glut, joint_state_publisher, libedit&#45;dev, libfranka, libncurses&#45;dev, libreadline, libxmu&#45;dev, message_generation, ms_octomap_server, octomap_server, robot_state_publisher, rospy, rviz, std_msgs, topic_tools, tradr_path_planner, tradr_trajectory_control, velodyne_description8, velodyne_gazebo_plugins8, xterm">
 <polygon fill="none" stroke="#aa0000" points="310,-1237 307,-1241 286,-1241 283,-1237 107,-1237 107,-1159 310,-1159 310,-1237"/>
 <text text-anchor="start" x="115" y="-1222.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ncnr_uol</text>
 <text text-anchor="start" x="115" y="-1213.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
@@ -548,7 +548,7 @@
 </g>
 <!-- strands_perception_people -->
 <g id="node23" class="node"><title>strands_perception_people</title>
-<g id="a_node23"><a xlink:href="https://github.com/strands-project/strands_perception_people.git" xlink:title="externals dependencies: boost, cmake_modules, cv_bridge, eigen, eigen_conversions, genpy, geometry_msgs, image_transport, laser_filters, leg_detector, libqt4&#45;dev, map_laser, message_filters, message_generation, message_runtime, mongodb_store, nav_msgs, people_msgs, python&#45;pymongo, rosbag_migration_rule, roscpp, roslib, rospy, rostopic, sensor_msgs, std_msgs, tf, tf_conversions, visualization_msgs">
+<g id="a_node23"><a xlink:href="https://github.com/strands-project/strands_perception_people.git" xlink:title="externals dependencies: boost, cmake_modules, cv_bridge, eigen, eigen_conversions, genpy, geometry_msgs, grid_map_core, grid_map_ros, image_transport, laser_filters, leg_detector, libqt4&#45;dev, map_laser, message_filters, message_generation, message_runtime, mongodb_store, nav_msgs, people_msgs, python&#45;pymongo, rosbag_migration_rule, roscpp, roslib, rospy, rostopic, sensor_msgs, std_msgs, tf, tf2, tf2_geometry_msgs, tf_conversions, visualization_msgs">
 <polygon fill="none" stroke="#aa0000" points="1334.5,-1023 1331.5,-1027 1310.5,-1027 1307.5,-1023 1100.5,-1023 1100.5,-873 1334.5,-873 1334.5,-1023"/>
 <text text-anchor="start" x="1108.5" y="-1008.8" font-family="Times,serif" font-weight="bold" font-size="14.00">strands_perception_people</text>
 <text text-anchor="start" x="1108.5" y="-999.6" font-family="Times,serif" font-size="8.00"> &#160;</text>

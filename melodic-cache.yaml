@@ -1166,10 +1166,16 @@ pkgs:
     - Marc Hanheide
     - Riccardo Polvara
     deps: !!set
+      controller_manager: null
+      gazebo8_ros: null
+      joint_state_publisher: null
       kinect2_description: null
       ncnr_navigation: null
+      robot_state_publisher: null
       rospy: null
+      rviz: null
       thorvald_bringup: null
+      thorvald_description: null
       thorvald_teleop: null
       thorvald_twist_mux: null
       velodyne_description8: null
@@ -1384,12 +1390,16 @@ pkgs:
     deps: !!set
       bayes_people_tracker: null
       geometry_msgs: null
+      grid_map_core: null
+      grid_map_ros: null
       message_filters: null
       nav_msgs: null
       people_msgs: null
       roscpp: null
       std_msgs: null
       tf: null
+      tf2: null
+      tf2_geometry_msgs: null
       visualization_msgs: null
     description: !!python/unicode 'The people_tracker_filter package'
     license: MIT
@@ -4492,8 +4502,11 @@ repositories:
       actionlib_msgs: null
       clang: null
       cmake: null
+      controller_manager: null
       czmq: null
+      gazebo8_ros: null
       glut: null
+      joint_state_publisher: null
       libedit-dev: null
       libfranka: null
       libncurses-dev: null
@@ -4502,7 +4515,9 @@ repositories:
       message_generation: null
       ms_octomap_server: null
       octomap_server: null
+      robot_state_publisher: null
       rospy: null
+      rviz: null
       std_msgs: null
       topic_tools: null
       tradr_path_planner: null
@@ -4515,6 +4530,7 @@ repositories:
       ncnr_navigation: null
       quadprogpp: null
       thorvald_bringup: null
+      thorvald_description: null
       thorvald_teleop: null
       thorvald_twist_mux: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64/
@@ -5374,6 +5390,8 @@ repositories:
       eigen_conversions: null
       genpy: null
       geometry_msgs: null
+      grid_map_core: null
+      grid_map_ros: null
       image_transport: null
       laser_filters: null
       leg_detector: null
@@ -5394,6 +5412,8 @@ repositories:
       sensor_msgs: null
       std_msgs: null
       tf: null
+      tf2: null
+      tf2_geometry_msgs: null
       tf_conversions: null
       visualization_msgs: null
     internal_dependencies: !!set

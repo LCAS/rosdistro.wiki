@@ -524,6 +524,7 @@ depends on these other repositories: [`gazebo_contact_monitor`](#gazebo_contact_
 depends on these other repositories: [`oru_navigation`](#oru_navigation)
 , [`spencer_people_tracking`](#spencer_people_tracking)
 , [`strands_perception_people`](#strands_perception_people)
+, [`gazebo_contact_monitor`](#gazebo_contact_monitor)
 , [`strands_qsr_lib`](#strands_qsr_lib)
 
 
@@ -534,6 +535,7 @@ depends on these other repositories: [`oru_navigation`](#oru_navigation)
 | ------- | ---------- | ------- | ------- |
 | [`iliad_human_local_navigation`](): _The iliad_human_local_navigation package_ | Tejas Parekh |  | TODO |
 | [`nav_simulation`](): _Iliad simulations with different navigation stacks_ | Manuel |  | TODO |
+| [`synthetic_qrs_interactions`](): _Collection of human robot interactions to generate synthetic qsr sequences_ | Manuel |  | TODO |
 | [`gazebo_plugin_binary_contact`](): _Gazebo basic binary contact sensor._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`constrain_maps`](): _The constrain_maps package_ | mfernandezcarmona |  | TODO |
 | [`iliad_global_planner`](): _A simple planner based on iliad_smp-planner that embeds iliad_smp into a ROS global Planner._ | Manuel F. Carmona |  | BSD |
@@ -563,7 +565,7 @@ Install using `apt install ros-kinetic-dwa-local-planner-constraint`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-uol-turtlebot-common ros-kinetic-uol-turtlebot-simulator ros-kinetic-uol-rpi-tbot ros-kinetic-uol-cmp3103m`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.2.0-0`** (via release repository: https://github.com/strands-project-releases/lcas_teaching.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.1-1`** (via release repository: https://github.com/strands-project-releases/lcas_teaching.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/teaching.git (branch: `kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64/)
 
@@ -1918,7 +1920,7 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-vision-people-logging ros-kinetic-odometry-to-motion-matrix ros-kinetic-human-trajectory ros-kinetic-people-tracker-emulator ros-kinetic-visual-odometry ros-kinetic-bayes-people-tracker-logging ros-kinetic-bayes-people-tracker ros-kinetic-perception-people-launch ros-kinetic-rwth-upper-body-skeleton-random-walk ros-kinetic-detector-msg-to-pose-array ros-kinetic-ground-plane-estimation ros-kinetic-people-tracker-filter ros-kinetic-mdl-people-tracker ros-kinetic-strands-perception-people ros-kinetic-upper-body-detector`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.8.1-1`** (via release repository: https://github.com/strands-project-releases/strands_perception_people.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.9.0-1`** (via release repository: https://github.com/strands-project-releases/strands_perception_people.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_perception_people.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__strands_perception_people__ubuntu_xenial_amd64/)
 
