@@ -565,7 +565,7 @@ Install using `apt install ros-kinetic-dwa-local-planner-constraint`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-uol-turtlebot-common ros-kinetic-uol-turtlebot-simulator ros-kinetic-uol-rpi-tbot ros-kinetic-uol-cmp3103m`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.0.2-1`** (via release repository: https://github.com/strands-project-releases/lcas_teaching.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.3-1`** (via release repository: https://github.com/strands-project-releases/lcas_teaching.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/teaching.git (branch: `kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64/)
 
