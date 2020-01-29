@@ -9314,7 +9314,7 @@ repositories:
       uol_turtlebot_common: *id075
       uol_turtlebot_simulator: *id076
     release_url: https://github.com/strands-project-releases/lcas_teaching.git
-    release_version: 1.0.1-1
+    release_version: 1.0.2-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       turtlebot_apps: null
