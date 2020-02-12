@@ -377,10 +377,6 @@ Install using `apt install ros-melodic-quadprogpp`.
     local-name: rasberry
     uri: https://github.com/LCAS/RASberry.git
     version: master
-- git:
-    local-name: strands_perception_people
-    uri: https://github.com/strands-project/strands_perception_people.git
-    version: kinetic-devel
 ```
 
 ## Repository dependencies
@@ -402,7 +398,7 @@ depends on these other repositories: [`um7`](#um7)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | MIT |
+| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | See License |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
@@ -877,19 +873,13 @@ depends on these other repositories: [`fremen`](#fremen)
 ---
 
 # strands_perception_people
-<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_perception_people.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_perception_people__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_perception_people__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-vision-people-logging ros-melodic-odometry-to-motion-matrix ros-melodic-human-trajectory ros-melodic-people-tracker-emulator ros-melodic-visual-odometry ros-melodic-bayes-people-tracker-logging ros-melodic-bayes-people-tracker ros-melodic-perception-people-launch ros-melodic-detector-msg-to-pose-array ros-melodic-ground-plane-estimation ros-melodic-people-tracker-filter ros-melodic-mdl-people-tracker ros-melodic-strands-perception-people ros-melodic-upper-body-detector`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.10.0-1`** (via release repository: https://github.com/strands-project-releases/strands_perception_people.git)
 
-## Install from source
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_perception_people.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_perception_people__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_perception_people__ubuntu_bionic_amd64/)
 
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: strands_perception_people
-    uri: https://github.com/strands-project/strands_perception_people.git
-    version: kinetic-devel
-```
 
 ## Repository dependencies
 depends on these other repositories: [`strands_navigation`](#strands_navigation)
@@ -904,16 +894,15 @@ depends on these other repositories: [`strands_navigation`](#strands_navigation)
 | [`vision_people_logging`](https://github.com/strands-project/strands_perception_people): _The vision_people_logging package_ | Lucas Beyer | Lucas Beyer | MIT |
 | [`odometry_to_motion_matrix`](https://github.com/strands-project/strands_perception_people): _The odometry_to_motion_matrix package_ | Marc Hanheide | Christian Dondrup | MIT |
 | [`human_trajectory`](https://github.com/strands-project/strands_perception_people): _A package that stitch human poses together to create a trajectory for the human_ | Ferdian Jovan | Ferdian Jovan | MIT |
-| [`visual_odometry`](https://github.com/strands-project/strands_perception_people): _The visual_odometry package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | GPL-3 |
 | [`people_tracker_emulator`](https://github.com/strands-project/strands_perception_people): _The people_tracker_emulator package_ | Marc Hanheide | Christian Dondrup | MIT |
+| [`visual_odometry`](https://github.com/strands-project/strands_perception_people): _The visual_odometry package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | GPL-3 |
+| [`bayes_people_tracker_logging`](https://github.com/strands-project/strands_perception_people): _The bayes_people_tracker_logging package_ | Marc Hanheide | Christian Dondrup | MIT |
 | [`bayes_people_tracker`](https://github.com/strands-project/strands_perception_people): _The bayes_people_tracker package_ | Marc Hanheide | Christian Dondrup | MIT |
 | [`perception_people_launch`](https://github.com/strands-project/strands_perception_people): _The perception_people_launch package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | MIT |
-| [`rwth_upper_body_skeleton_random_walk`](): _The upper_body_skeleton package_ | Umer Rafi |  | MIT |
 | [`detector_msg_to_pose_array`](https://github.com/strands-project/strands_perception_people): _The detector_msg_to_pose_array package_ | Marc Hanheide | Christian Dondrup | MIT |
 | [`ground_plane_estimation`](https://github.com/strands-project/strands_perception_people): _The ground_plane_estimation package_ | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD |
 | [`people_tracker_filter`](https://github.com/strands-project/strands_perception_people): _The people_tracker_filter package_ | Marc Hanheide | Christian Dondrup | MIT |
 | [`mdl_people_tracker`](https://github.com/strands-project/strands_perception_people): _The mdl_people_tracker package_ | Marc Hanheide | Dennis Mitzel, Christian Dondrup | BSD |
-| [`bayes_people_tracker_logging`](https://github.com/strands-project/strands_perception_people): _The bayes_people_tracker_logging package_ | Marc Hanheide | Christian Dondrup | MIT |
 | [`strands_perception_people`](https://github.com/strands-project/strands_perception_people): _The strands_perception_people metapackage_ | Marc Hanheide | Christian Dondrup | MIT |
 | [`upper_body_detector`](https://github.com/strands-project/strands_perception_people): _The upper_body_detector package_ | Marc Hanheide | Christian Dondrup, Dennis Mitzel | BSD |
 ---

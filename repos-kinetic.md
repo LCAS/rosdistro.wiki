@@ -1238,7 +1238,7 @@ depends on these other repositories: [`um7`](#um7)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | MIT |
+| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | See License |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |

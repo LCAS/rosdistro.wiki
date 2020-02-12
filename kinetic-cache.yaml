@@ -4195,7 +4195,7 @@ pkgs:
       rospy: null
       topological_navigation: null
     description: !!python/unicode 'The polytunnel_navigation_actions package'
-    license: MIT
+    license: See License
     maintainers:
     - Jaime Pulido Fentanes
     name: polytunnel_navigation_actions

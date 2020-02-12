@@ -30,7 +30,7 @@ pkgs:
     - Christian Dondrup
     deps: !!set
       bayes_tracking: null
-      boost: null
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -40,23 +40,20 @@ pkgs:
       std_msgs: null
       tf: null
       visualization_msgs: null
-    description: !!python/unicode 'The bayes_people_tracker package'
+    description: The bayes_people_tracker package
     license: MIT
     maintainers:
     - Marc Hanheide
     name: bayes_people_tracker
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   bayes_people_tracker_logging: &id159
     authors:
     - Christian Dondrup
     deps: !!set
       bayes_people_tracker: null
+      catkin: null
       geometry_msgs: null
       mdl_people_tracker: null
       message_filters: null
@@ -66,18 +63,14 @@ pkgs:
       rospy: null
       tf: null
       upper_body_detector: null
-    description: !!python/unicode 'The bayes_people_tracker_logging package'
+    description: The bayes_people_tracker_logging package
     license: MIT
     maintainers:
     - Marc Hanheide
     name: bayes_people_tracker_logging
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   bayes_tracking: &id002
     authors:
     - Nicola Bellotto
@@ -208,23 +201,20 @@ pkgs:
     authors:
     - Christian Dondrup
     deps: !!set
+      catkin: null
       genpy: null
       geometry_msgs: null
       roslib: null
       rospy: null
       rostopic: null
-    description: !!python/unicode 'The detector_msg_to_pose_array package'
+    description: The detector_msg_to_pose_array package
     license: MIT
     maintainers:
     - Marc Hanheide
     name: detector_msg_to_pose_array
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   door_pass: &id127
     authors: ''
     deps: !!set
@@ -536,7 +526,7 @@ pkgs:
     - Dennis Mitzel
     - Christian Dondrup
     deps: !!set
-      boost: null
+      catkin: null
       cv_bridge: null
       image_transport: null
       message_filters: null
@@ -546,47 +536,39 @@ pkgs:
       sensor_msgs: null
       std_msgs: null
       tf: null
-    description: !!python/unicode 'The ground_plane_estimation package'
+    description: The ground_plane_estimation package
     license: BSD
     maintainers:
     - Marc Hanheide
     name: ground_plane_estimation
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   human_trajectory: &id162
     authors:
     - Ferdian Jovan
     deps: !!set
       bayes_people_tracker: null
+      catkin: null
       geometry_msgs: null
       message_filters: null
       message_generation: null
       message_runtime: null
       mongodb_store: null
-      python-pymongo: null
       rospy: null
       std_msgs: null
       strands_navigation_msgs: null
       tf: null
       topological_logging_manager: null
-    description: !!python/unicode 'A package that stitch human poses together to create
-      a trajectory for the human'
+    description: A package that stitch human poses together to create a trajectory
+      for the human
     license: MIT
     maintainers:
     - Ferdian Jovan
     name: human_trajectory
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   iai_kinect2: &id021
     authors: ''
     deps: !!set
@@ -949,7 +931,7 @@ pkgs:
     repository: marvelmind_nav_lcas
     status: released
     url: http://marvelmind.com
-  mary_tts: &id176
+  mary_tts: &id175
     authors: ''
     deps: !!set
       actionlib: null
@@ -974,12 +956,11 @@ pkgs:
     - Dennis Mitzel
     - Christian Dondrup
     deps: !!set
-      boost: null
+      catkin: null
       cv_bridge: null
       geometry_msgs: null
       ground_plane_estimation: null
       image_transport: null
-      libqt4-dev: null
       message_filters: null
       message_generation: null
       message_runtime: null
@@ -990,19 +971,15 @@ pkgs:
       upper_body_detector: null
       visual_odometry: null
       visualization_msgs: null
-    description: !!python/unicode 'The mdl_people_tracker package'
+    description: The mdl_people_tracker package
     license: BSD
     maintainers:
     - Marc Hanheide
     name: mdl_people_tracker
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
-  mongodb_media_server: &id177
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
+  mongodb_media_server: &id176
     authors: ''
     deps: !!set
       catkin: null
@@ -1106,7 +1083,7 @@ pkgs:
       - null
       - type: website
         url: http://www.ros.org/wiki/mqtt_bridge
-  music_player: &id178
+  music_player: &id177
     authors:
     - Nils Bore
     deps: !!set
@@ -1275,26 +1252,22 @@ pkgs:
     authors:
     - Christian Dondrup
     deps: !!set
+      catkin: null
       cmake_modules: null
-      eigen: null
       eigen_conversions: null
       nav_msgs: null
       roscpp: null
       tf: null
       tf_conversions: null
       visual_odometry: null
-    description: !!python/unicode 'The odometry_to_motion_matrix package'
+    description: The odometry_to_motion_matrix package
     license: MIT
     maintainers:
     - Marc Hanheide
     name: odometry_to_motion_matrix
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   openni_wrapper: &id036
     authors: ''
     deps: !!set
@@ -1366,29 +1339,27 @@ pkgs:
     - Christian Dondrup
     deps: !!set
       bayes_people_tracker: null
+      catkin: null
       geometry_msgs: null
       people_msgs: null
       rospy: null
       std_msgs: null
       tf: null
       visualization_msgs: null
-    description: !!python/unicode 'The people_tracker_emulator package'
+    description: The people_tracker_emulator package
     license: MIT
     maintainers:
     - Marc Hanheide
     name: people_tracker_emulator
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   people_tracker_filter: &id166
     authors:
     - Christian Dondrup
     deps: !!set
       bayes_people_tracker: null
+      catkin: null
       geometry_msgs: null
       grid_map_core: null
       grid_map_ros: null
@@ -1401,18 +1372,14 @@ pkgs:
       tf2: null
       tf2_geometry_msgs: null
       visualization_msgs: null
-    description: !!python/unicode 'The people_tracker_filter package'
+    description: The people_tracker_filter package
     license: MIT
     maintainers:
     - Marc Hanheide
     name: people_tracker_filter
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: github
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   perception_people_launch: &id167
     authors:
     - Christian Dondrup
@@ -1420,6 +1387,7 @@ pkgs:
     deps: !!set
       bayes_people_tracker: null
       bayes_people_tracker_logging: null
+      catkin: null
       detector_msg_to_pose_array: null
       ground_plane_estimation: null
       laser_filters: null
@@ -1430,18 +1398,14 @@ pkgs:
       people_msgs: null
       people_tracker_filter: null
       upper_body_detector: null
-    description: !!python/unicode 'The perception_people_launch package'
+    description: The perception_people_launch package
     license: MIT
     maintainers:
     - Marc Hanheide
     name: perception_people_launch
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   persistent_topics: &id037
     authors:
     - Benjamin Pelletier
@@ -1469,7 +1433,7 @@ pkgs:
       rospy: null
       topological_navigation: null
     description: !!python/unicode 'The polytunnel_navigation_actions package'
-    license: MIT
+    license: See License
     maintainers:
     - Jaime Pulido Fentanes
     name: polytunnel_navigation_actions
@@ -1540,7 +1504,7 @@ pkgs:
     repository: py_at_broker
     status: released
     url: http://gitlab.argmax.ai/automatica/py_at_broker
-  pygame_managed_player: &id179
+  pygame_managed_player: &id178
     authors:
     - Marc Hanheide
     deps: !!set
@@ -1570,7 +1534,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  qsr_lib: &id173
+  qsr_lib: &id172
     authors: []
     deps: !!set
       igraph: null
@@ -1593,7 +1557,7 @@ pkgs:
       - null
       - type: website
         url: https://github.com/strands-project/strands_qsr_lib
-  qsr_prob_rep: &id174
+  qsr_prob_rep: &id173
     authors:
     - Christian Dondrup
     deps: !!set
@@ -2007,7 +1971,7 @@ pkgs:
     repository: robot_pose_publisher
     status: released
     url: http://ros.org/wiki/robot_pose_publisher
-  robot_talk: &id180
+  robot_talk: &id179
     authors: ''
     deps: !!set
       catkin: null
@@ -2164,26 +2128,6 @@ pkgs:
       - null
       - type: website
         url: http://www.vision.rwth-aachen.de/
-  rwth_upper_body_skeleton_random_walk: &id168
-    authors: []
-    deps: !!set
-      cv_bridge: null
-      image_transport: null
-      message_filters: null
-      message_generation: null
-      message_runtime: null
-      roscpp: null
-      sensor_msgs: null
-      std_msgs: null
-      upper_body_detector: null
-    description: !!python/unicode 'The upper_body_skeleton package'
-    license: MIT
-    maintainers:
-    - Umer Rafi
-    name: rwth_upper_body_skeleton_random_walk
-    repository: strands_perception_people
-    status: source
-    url: null
   scitos_apps: &id061
     authors:
     - Christian Dondrup
@@ -2653,7 +2597,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  sound_player_server: &id181
+  sound_player_server: &id180
     authors:
     - Nils Bore
     deps: !!set
@@ -3404,12 +3348,13 @@ pkgs:
     repository: strands_navigation
     status: released
     url: http://www/
-  strands_perception_people: &id169
+  strands_perception_people: &id168
     authors:
     - Christian Dondrup
     deps: !!set
       bayes_people_tracker: null
       bayes_people_tracker_logging: null
+      catkin: null
       ground_plane_estimation: null
       human_trajectory: null
       mdl_people_tracker: null
@@ -3420,19 +3365,15 @@ pkgs:
       upper_body_detector: null
       vision_people_logging: null
       visual_odometry: null
-    description: !!python/unicode 'The strands_perception_people metapackage'
+    description: The strands_perception_people metapackage
     license: MIT
     maintainers:
     - Marc Hanheide
     name: strands_perception_people
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
-  strands_qsr_lib: &id175
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
+  strands_qsr_lib: &id174
     authors: []
     deps: !!set
       qsr_lib: null
@@ -3450,7 +3391,7 @@ pkgs:
       - null
       - type: website
         url: https://github.com/strands-project/strands_qsr_lib
-  strands_ui: &id182
+  strands_ui: &id181
     authors:
     - Christian Dondrup
     deps: !!set
@@ -3471,7 +3412,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: https://github.com/strands-project/strands_ui
-  strands_webserver: &id183
+  strands_webserver: &id182
     authors:
     - Nick Hawes
     - Chris Burbridge
@@ -3494,7 +3435,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: null
-  strands_webtools: &id184
+  strands_webtools: &id183
     authors:
     - Lars Kunze
     - Nick Hawes
@@ -3517,7 +3458,7 @@ pkgs:
     repository: strands_webtools
     status: released
     url: null
-  thorvald: &id185
+  thorvald: &id184
     authors: ''
     deps: !!set
       catkin: null
@@ -3538,7 +3479,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_2dnav: &id186
+  thorvald_2dnav: &id185
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3559,7 +3500,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_base: &id187
+  thorvald_base: &id186
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3595,7 +3536,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_bringup: &id188
+  thorvald_bringup: &id187
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3616,7 +3557,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_can_devices: &id189
+  thorvald_can_devices: &id188
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3634,7 +3575,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_description: &id190
+  thorvald_description: &id189
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3653,7 +3594,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_example_robots: &id191
+  thorvald_example_robots: &id190
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3667,7 +3608,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gazebo_plugins: &id192
+  thorvald_gazebo_plugins: &id191
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3690,7 +3631,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_gui: &id193
+  thorvald_gui: &id192
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3709,7 +3650,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_msgs: &id194
+  thorvald_msgs: &id193
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3726,7 +3667,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_simulator: &id195
+  thorvald_simulator: &id194
     authors: ''
     deps: !!set
       catkin: null
@@ -3740,7 +3681,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_teleop: &id196
+  thorvald_teleop: &id195
     authors:
     - Lars Grimstad
     deps: !!set
@@ -3761,7 +3702,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_twist_mux: &id197
+  thorvald_twist_mux: &id196
     authors: ''
     deps: !!set
       catkin: null
@@ -3943,7 +3884,7 @@ pkgs:
     repository: spencer_people_tracking
     status: source
     url: null
-  twitter_bootstrap: &id198
+  twitter_bootstrap: &id197
     authors: ''
     deps: !!set
       catkin: null
@@ -3958,7 +3899,7 @@ pkgs:
     repository: twitter_bootstrap
     status: released
     url: http://getbootstrap.com
-  um7: &id199
+  um7: &id198
     authors:
     - Mike Purvis
     - Alex Brown
@@ -3985,7 +3926,7 @@ pkgs:
     repository: um7
     status: released
     url: null
-  uol_cmp9767m_base: &id200
+  uol_cmp9767m_base: &id199
     authors:
     - mhanheide
     - gpdas
@@ -4010,7 +3951,7 @@ pkgs:
     repository: uol_cmp9767m
     status: source
     url: null
-  uol_cmp9767m_tutorial: &id201
+  uol_cmp9767m_tutorial: &id200
     authors:
     - mhanheide
     - gcielniak
@@ -4037,17 +3978,16 @@ pkgs:
     repository: uol_cmp9767m
     status: source
     url: null
-  upper_body_detector: &id170
+  upper_body_detector: &id169
     authors:
     - Christian Dondrup
     - Dennis Mitzel
     deps: !!set
-      boost: null
+      catkin: null
       cv_bridge: null
       geometry_msgs: null
       ground_plane_estimation: null
       image_transport: null
-      libqt4-dev: null
       message_filters: null
       message_generation: null
       message_runtime: null
@@ -4055,18 +3995,14 @@ pkgs:
       sensor_msgs: null
       std_msgs: null
       visualization_msgs: null
-    description: !!python/unicode 'The upper_body_detector package'
+    description: The upper_body_detector package
     license: BSD
     maintainers:
     - Marc Hanheide
     name: upper_body_detector
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   usb_cam: &id093
     authors:
     - Benjamin Pitzer
@@ -4092,7 +4028,7 @@ pkgs:
       - null
       - type: website
         url: http://wiki.ros.org/usb_cam
-  velodyne_pointcloud_oru: &id202
+  velodyne_pointcloud_oru: &id201
     authors: ''
     deps: !!set
       angles: null
@@ -4139,10 +4075,11 @@ pkgs:
     repository: spencer_people_tracking
     status: source
     url: null
-  vision_people_logging: &id171
+  vision_people_logging: &id170
     authors:
     - Lucas Beyer
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_filters: null
       message_generation: null
@@ -4152,27 +4089,22 @@ pkgs:
       sensor_msgs: null
       tf: null
       upper_body_detector: null
-    description: !!python/unicode 'The vision_people_logging package'
+    description: The vision_people_logging package
     license: MIT
     maintainers:
     - Lucas Beyer
     name: vision_people_logging
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
-  visual_odometry: &id172
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
+  visual_odometry: &id171
     authors:
     - Christian Dondrup
     - Dennis Mitzel
     deps: !!set
-      boost: null
+      catkin: null
       cmake_modules: null
       cv_bridge: null
-      eigen: null
       geometry_msgs: null
       image_transport: null
       message_filters: null
@@ -4181,18 +4113,14 @@ pkgs:
       roscpp: null
       sensor_msgs: null
       std_msgs: null
-    description: !!python/unicode 'The visual_odometry package'
+    description: The visual_odometry package
     license: GPL-3
     maintainers:
     - Marc Hanheide
     name: visual_odometry
     repository: strands_perception_people
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: https://github.com/strands-project/strands_perception_people
+    status: released
+    url: https://github.com/strands-project/strands_perception_people
   watchdog_node: &id140
     authors:
     - Chris Burbridge
@@ -4224,7 +4152,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  whycon_ros: &id203
+  whycon_ros: &id202
     authors:
     - Tom Krajnik
     deps: !!set
@@ -5383,10 +5311,9 @@ repositories:
     version: indigo-devel
   strands_perception_people:
     external_dependencies: !!set
-      boost: null
+      catkin: null
       cmake_modules: null
       cv_bridge: null
-      eigen: null
       eigen_conversions: null
       genpy: null
       geometry_msgs: null
@@ -5395,7 +5322,6 @@ repositories:
       image_transport: null
       laser_filters: null
       leg_detector: null
-      libqt4-dev: null
       map_laser: null
       message_filters: null
       message_generation: null
@@ -5403,7 +5329,6 @@ repositories:
       mongodb_store: null
       nav_msgs: null
       people_msgs: null
-      python-pymongo: null
       rosbag_migration_rule: null
       roscpp: null
       roslib: null
@@ -5433,22 +5358,21 @@ repositories:
       people_tracker_emulator: *id165
       people_tracker_filter: *id166
       perception_people_launch: *id167
-      rwth_upper_body_skeleton_random_walk: *id168
-      strands_perception_people: *id169
-      upper_body_detector: *id170
-      vision_people_logging: *id171
-      visual_odometry: *id172
-    release_url: null
-    release_version: null
+      strands_perception_people: *id168
+      upper_body_detector: *id169
+      vision_people_logging: *id170
+      visual_odometry: *id171
+    release_url: https://github.com/strands-project-releases/strands_perception_people.git
+    release_version: 1.10.0-1
     required_by_repositories: !!set
       rasberry: null
     requires_repositories: !!set
       bayes_tracking: null
       strands_navigation: null
-    status: source
+    status: released
     type: git
     url: https://github.com/strands-project/strands_perception_people.git
-    version: kinetic-devel
+    version: melodic-devel
   strands_qsr_lib:
     external_dependencies: !!set
       ghmm: null
@@ -5464,9 +5388,9 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_qsr_lib__ubuntu_bionic_amd64/
     packages:
-      qsr_lib: *id173
-      qsr_prob_rep: *id174
-      strands_qsr_lib: *id175
+      qsr_lib: *id172
+      qsr_prob_rep: *id173
+      strands_qsr_lib: *id174
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -5495,14 +5419,14 @@ repositories:
       twitter_bootstrap: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_ui__ubuntu_bionic_amd64/
     packages:
-      mary_tts: *id176
-      mongodb_media_server: *id177
-      music_player: *id178
-      pygame_managed_player: *id179
-      robot_talk: *id180
-      sound_player_server: *id181
-      strands_ui: *id182
-      strands_webserver: *id183
+      mary_tts: *id175
+      mongodb_media_server: *id176
+      music_player: *id177
+      pygame_managed_player: *id178
+      robot_talk: *id179
+      sound_player_server: *id180
+      strands_ui: *id181
+      strands_webserver: *id182
     release_url: https://github.com/strands-project-releases/strands_ui.git
     release_version: 0.2.1-1
     required_by_repositories: !!set
@@ -5528,7 +5452,7 @@ repositories:
       scitos_description: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_webtools__ubuntu_bionic_amd64/
     packages:
-      strands_webtools: *id184
+      strands_webtools: *id183
     release_url: https://github.com/strands-project-releases/strands_webtools.git
     release_version: 0.1.0-1
     required_by_repositories: !!set
@@ -5581,19 +5505,19 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/
     packages:
-      thorvald: *id185
-      thorvald_2dnav: *id186
-      thorvald_base: *id187
-      thorvald_bringup: *id188
-      thorvald_can_devices: *id189
-      thorvald_description: *id190
-      thorvald_example_robots: *id191
-      thorvald_gazebo_plugins: *id192
-      thorvald_gui: *id193
-      thorvald_msgs: *id194
-      thorvald_simulator: *id195
-      thorvald_teleop: *id196
-      thorvald_twist_mux: *id197
+      thorvald: *id184
+      thorvald_2dnav: *id185
+      thorvald_base: *id186
+      thorvald_bringup: *id187
+      thorvald_can_devices: *id188
+      thorvald_description: *id189
+      thorvald_example_robots: *id190
+      thorvald_gazebo_plugins: *id191
+      thorvald_gui: *id192
+      thorvald_msgs: *id193
+      thorvald_simulator: *id194
+      thorvald_teleop: *id195
+      thorvald_twist_mux: *id196
     release_url: https://github.com/LCAS/thorvald-releases.git
     release_version: 1.3.0-1
     required_by_repositories: !!set
@@ -5678,7 +5602,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      twitter_bootstrap: *id198
+      twitter_bootstrap: *id197
     release_url: https://github.com/strands-project-releases/twitter_bootstrap.git
     release_version: 0.0.3-1
     required_by_repositories: !!set
@@ -5704,7 +5628,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      um7: *id199
+      um7: *id198
     release_url: https://github.com/lcas-releases/um7.git
     release_version: 0.0.6-1
     required_by_repositories: !!set
@@ -5740,8 +5664,8 @@ repositories:
       uol_cmp9767m_base: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64/
     packages:
-      uol_cmp9767m_base: *id200
-      uol_cmp9767m_tutorial: *id201
+      uol_cmp9767m_base: *id199
+      uol_cmp9767m_tutorial: *id200
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -5774,7 +5698,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/
     packages:
-      velodyne_pointcloud_oru: *id202
+      velodyne_pointcloud_oru: *id201
     release_url: https://github.com/LCAS/velodyne-release.git
     release_version: 1.5.5-1
     required_by_repositories: !!set {}
@@ -5799,7 +5723,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/
     packages:
-      whycon_ros: *id203
+      whycon_ros: *id202
     release_url: https://github.com/strands-project-releases/whycon.git
     release_version: 2.3.0-1
     required_by_repositories: !!set
