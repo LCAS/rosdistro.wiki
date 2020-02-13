@@ -122,6 +122,24 @@ Install using `apt install ros-melodic-fremengrid ros-melodic-frongo ros-melodic
 | [`froctomap`](): _The FrOctoMap (Frequency Enhanced OctoMap) method allows for efficient volumetric representation of dynamic three-dimensional environments over long periods of time. It is based on combination of a well-established 3D mapping framework called Octomaps and an idea to model environment dynamics by its frequency spectrum (FreMeN) [3]. The proposed method allows not only for efficient representation, but also reliable prediction of the future states of dynamic three-dimensional environments._ | Tom Krajnik | Tom Krajnik | MIT |
 ---
 
+# gazebo_contact_monitor
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-contact-monitor`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.0-1`** (via release repository: https://github.com/lcas-releases/gazebo-contactMonitor.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/gazebo-contactMonitor.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__gazebo_contact_monitor__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__gazebo_contact_monitor__ubuntu_bionic_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`contact_monitor`](): _Monitors collisions in gazebo by checking (gazebo) topic /gazebo/default/physics/contacts" and then republishes into ROS the collision timestamp. To check that two models are colliding we provide a keyword for each models name. See launchfile for params_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+---
+
 # graspberry
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/GRASPberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__graspberry__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__graspberry__ubuntu_bionic_amd64/)
 
@@ -365,7 +383,7 @@ Install using `apt install ros-melodic-quadprogpp`.
 ---
 
 # rasberry
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -376,12 +394,14 @@ Install using `apt install ros-melodic-quadprogpp`.
 - git:
     local-name: rasberry
     uri: https://github.com/LCAS/RASberry.git
-    version: master
+    version: melodic-devel
 ```
 
 ## Repository dependencies
 depends on these other repositories: [`um7`](#um7)
 , [`rosduct`](#rosduct)
+, [`strands_executive`](#strands_executive)
+, [`gazebo_contact_monitor`](#gazebo_contact_monitor)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
 , [`strands_navigation`](#strands_navigation)
@@ -398,7 +418,7 @@ depends on these other repositories: [`um7`](#um7)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | See License |
+| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
@@ -788,6 +808,34 @@ depends on these other repositories: [`strands_ui`](#strands_ui)
 | [`odometry_mileage`](https://github.com/strands-project/strands_apps): _The odometry_mileage package_ | Christian Dondrup | Christian Dondrup | MIT |
 | [`door_pass`](https://github.com/strands-project/strands_apps): _Used to navigate through narrow doors_ | gestom, Bruno Lacerda, Nick Hawes |  | MIT |
 | [`state_checker`](https://github.com/strands-project/strands_apps): _The state_checker package_ | Rares Ambrus | Rares Ambrus | MIT |
+---
+
+# strands_executive
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-sim-clock ros-melodic-prism-strands ros-melodic-strands-executive-msgs ros-melodic-gcal-routine ros-melodic-task-executor ros-melodic-wait-action ros-melodic-mdp-plan-exec`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.5-1`** (via release repository: https://github.com/strands-project-releases/strands_executive.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_executive.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_executive__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_executive__ubuntu_bionic_amd64/)
+
+
+## Repository dependencies
+depends on these other repositories: [`strands_navigation`](#strands_navigation)
+, [`strands_apps`](#strands_apps)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`sim_clock`](): _A package to run rostime at a configurable rate._ | Nick Hawes | Nick Hawes | MIT |
+| [`prism_strands`](): _The PRISM model checker adapted for use in the STRANDS system. Note you require Java 8 to be set as your default runtime to use this pacakge._ | Bruno Lacerda, Nick Hawes |  | GPL |
+| [`strands_executive_msgs`](): _Messages used to interact with the STRANDS executive framework._ | Nick Hawes | Nick Hawes | MIT |
+| [`gcal_routine`](): _The gcal_routine package_ | Marc Hanheide |  | MIT |
+| [`task_executor`](): _A package for triggering and monitoring the execution of actionlib-based tasks._ | Nick Hawes | Nick Hawes | MIT |
+| [`wait_action`](): _The wait_action package implements an action to wait for a configurable length of time, or until woken._ | nah | Jane Doe | MIT |
+| [`mdp_plan_exec`](): _The mdp_plan_exec package_ | Bruno Lacerda |  | MIT |
 ---
 
 # strands_morse
