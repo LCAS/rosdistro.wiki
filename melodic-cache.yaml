@@ -4459,7 +4459,7 @@ repositories:
     packages:
       contact_monitor: *id018
     release_url: https://github.com/lcas-releases/gazebo-contactMonitor.git
-    release_version: 1.2.0-1
+    release_version: 1.2.1-1
     required_by_repositories: !!set
       rasberry: null
     requires_repositories: !!set {}
