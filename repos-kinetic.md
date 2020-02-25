@@ -394,7 +394,6 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
 # iliad_smp
@@ -436,16 +435,12 @@ depends on these other repositories: [`ompl_planners`](#ompl_planners)
     version: master
 ```
 
-## Repository dependencies
-depends on these other repositories: [`spencer_people_tracking`](#spencer_people_tracking)
-
 
 
 ## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`smu_pkg`](): _The smu_pkg package_ | Mazin Hamad |  | BSD |
 ---
 
 # kmo_interfaces
@@ -565,7 +560,7 @@ Install using `apt install ros-kinetic-dwa-local-planner-constraint`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-uol-turtlebot-common ros-kinetic-uol-turtlebot-simulator ros-kinetic-uol-rpi-tbot ros-kinetic-uol-cmp3103m`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.0.3-1`** (via release repository: https://github.com/strands-project-releases/lcas_teaching.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.4-1`** (via release repository: https://github.com/strands-project-releases/lcas_teaching.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/teaching.git (branch: `kinetic`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__lcas_teaching__ubuntu_xenial_amd64/)
 
@@ -722,7 +717,6 @@ depends on these other repositories: [`mongodb_store`](#mongodb_store)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`mapping_msgs`](): _The ILIAD mapping_msgs package_ | Martin Magnusson |  | TODO |
 ---
 
 # marvelmind_nav_lcas
@@ -1525,7 +1519,7 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-sentor`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.0.3-0`** (via release repository: https://github.com/lcas-releases/sentor.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.4-1`** (via release repository: https://github.com/lcas-releases/sentor.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sentor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__sentor__ubuntu_xenial_amd64/)
 

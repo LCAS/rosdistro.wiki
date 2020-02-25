@@ -215,7 +215,6 @@ depends on these other repositories: [`libfreenect2`](#libfreenect2)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
 # lcas_morse

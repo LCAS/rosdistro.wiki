@@ -201,11 +201,9 @@
 <!-- iliad_sandbox -->
 <g id="node11" class="node"><title>iliad_sandbox</title>
 <g id="a_node11"><a xlink:href="https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="2250,-1209 2247,-1213 2226,-1213 2223,-1209 2125,-1209 2125,-1171 2250,-1171 2250,-1209"/>
-<text text-anchor="start" x="2133" y="-1194.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_sandbox</text>
-<text text-anchor="start" x="2133" y="-1185.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2140" y="-1185.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_sandbox</text>
-<text text-anchor="start" x="2185.5" y="-1177.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="2250,-1208 2247,-1212 2226,-1212 2223,-1208 2125,-1208 2125,-1172 2250,-1172 2250,-1208"/>
+<text text-anchor="start" x="2133" y="-1190.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_sandbox</text>
+<text text-anchor="start" x="2185.5" y="-1181.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
