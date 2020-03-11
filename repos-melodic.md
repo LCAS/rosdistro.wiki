@@ -434,6 +434,30 @@ depends on these other repositories: [`um7`](#um7)
 | [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
 ---
 
+# realsense_gazebo_plugin
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense_gazebo_plugin.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_gazebo_plugin__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_gazebo_plugin__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: realsense_gazebo_plugin
+    uri: https://github.com/LCAS/realsense_gazebo_plugin.git
+    version: master
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`realsense_gazebo_plugin`](): _Intel RealSense R200 Gazebo plugin package_ | Salah-Eddine Missri |  | BSD |
+---
+
 # realsense_ros
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-ddynamic-reconfigure ros-melodic-realsense2-camera`.
@@ -688,20 +712,15 @@ depends on these other repositories: [`whycon`](#whycon)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`kobuki_description`](https://github.com/yujinrobot/kobuki/issues): _Description of the Kobuki model. Provides the model description of Kobuki for simulation and visualisation. The files in this package are parsed and used by a variety of other components. Most users will not interact directly with this package. WARNING: This package is disabled because it cannot be catkinized by now, as xacro dependency is not catkin still. In the interim we use a unary pre-catkin stack named kobuki_description._ | Marc Hanheide | Daniel Stonier, Marcus Liebhardt, Younghun Ju | BSD |
+| [`snap_cart_control`](): _The snap_cart_control package_ | sergi |  | TODO |
 | [`obstacle_avoidance`](): _The obstacle_avoidance package_ | Marc Hanheide |  | TODO |
-| [`kobuki_gazebo_plugins`](http://ros.org/wiki/kobuki_gazebo_plugins): _Kobuki-specific ROS plugins for Gazebo_ | Marc Hanheide | Marcus Liebhardt | BSD |
 | [`whycon_loc`](): _The whycon_loc package_ | Marc Hanheide | Marc Hanheide | TODO |
 | [`mqtt_bridge`](http://www.ros.org/wiki/mqtt_bridge): _The mqtt_bridge package_ | Marc Hanheide | Junya Hayashi | MIT |
-| [`usb_cam`](http://wiki.ros.org/usb_cam): _A ROS Driver for V4L USB Cameras_ | Marc Hanheide, Marc Hanheide | Benjamin Pitzer | BSD |
-| [`cart_ros_driver`](): _The cart_ros_driver package_ | Marc Hanheide |  | TODO |
-| [`kobuki_dashboard`](http://ros.org/wiki/kobuki_dashboard): _The Kobuki dashboard is a RQT-based plug-in for visualising data from Kobuki and giving easy access to basic functionalities._ | Marc Hanheide | Ze'ev Klapow, Marcus Liebhardt | BSD |
+| [`snap_cart_gazebo`](): _The snap_cart_gazebo package_ | sergi |  | TODO |
 | [`obstacle_detection`](): _The obstacle_detection package_ | Marc Hanheide |  | TODO |
 | [`snap_teleop`](): _The snap_teleop package_ | Marc Hanheide |  | TODO |
-| [`snap_simulation`](): _The snap_simulation package_ | Marc Hanheide |  | TODO |
-| [`kobuki_rviz_launchers`](https://github.com/yujinrobot/kobuki_desktop/issues): _The kobuki_rviz_launchers package_ | Marc Hanheide | Marcus Liebhardt | BSD |
-| [`kobuki_desktop`](http://ros.org/wiki/kobuki_desktop): _Visualisation and simulation tools for Kobuki_ | Marc Hanheide | Marcus Liebhardt | BSD |
-| [`kobuki_gazebo`](http://ros.org/wiki/kobuki_gazebo): _Kobuki simulation for Gazebo_ | Marc Hanheide | Marcus Liebhardt | BSD |
+| [`snap_cart_driver`](https://www.snapfulfil.com/solutions/snapcart/): _The snap_cart_driver package is used to interface with the motors on the snap cart._ | Richard Voice |  | TODO |
+| [`snap_cart_description`](): _The snap_cart_description package_ | sergi |  | TODO |
 ---
 
 # spencer_people_tracking

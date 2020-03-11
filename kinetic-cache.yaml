@@ -4192,6 +4192,7 @@ pkgs:
       message_runtime: null
       move_base_msgs: null
       nav_msgs: null
+      python-sklearn: null
       rospy: null
       topological_navigation: null
     description: !!python/unicode 'The polytunnel_navigation_actions package'
@@ -9080,7 +9081,7 @@ repositories:
     packages:
       iliad_smp_global_planner: *id052
     release_url: https://github.com/LCAS/restricted-releases.git
-    release_version: 0.3.1-1
+    release_version: 0.3.2-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       mod_ros: null
@@ -10238,6 +10239,7 @@ repositories:
       nmea_msgs: null
       nmea_navsat_driver: null
       python-serial: null
+      python-sklearn: null
       python-webpy: null
       razor_imu_9dof: null
       robot_localization: null
