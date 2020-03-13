@@ -493,6 +493,22 @@ Install using `apt install ros-melodic-robot-pose-publisher`.
 | [`robot_pose_publisher`](http://ros.org/wiki/robot_pose_publisher): _A Simple Node to Publish the Robot's Position Relative to the Map using TFs_ | Russell Toris | Russell Toris | BSD |
 ---
 
+# ros_numpy
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-ros-numpy`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.3-1`** (via release repository: https://github.com/eric-wieser/ros_numpy-release.git)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`ros_numpy`](http://wiki.ros.org/ros_numpy): _A collection of conversion function for extracting numpy arrays from messages_ | Eric Wieser | Eric Wieser | MIT |
+---
+
 # rosduct
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-rosduct`.
