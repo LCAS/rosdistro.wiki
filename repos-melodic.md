@@ -328,6 +328,65 @@ Install using `apt install ros-melodic-openni-wrapper`.
 | [`openni_wrapper`](): _The openniWrapper package_ | Rares Ambrus |  | Apache License Version 2.0 |
 ---
 
+# pcl_catkin_c11
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-pcl-catkin-c11`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.8.3-1`** (via release repository: https://github.com/lcas-releases/pcl_catkin.git)
+
+
+## Repository dependencies
+depends on these other repositories: [`catkin_simple`](#catkin_simple)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`pcl_catkin_c11`](): _A catkin wrapper of the Point Cloud Library (PCL)._ | Marc Hanheide | Fadri Furrer | New BSD |
+---
+
+# pcl_conversions_c11
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-pcl-conversions-c11`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.3-1`** (via release repository: https://github.com/lcas-releases/pcl_conversions.git)
+
+
+## Repository dependencies
+depends on these other repositories: [`pcl_catkin_c11`](#pcl_catkin_c11)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`pcl_conversions_c11`](http://wiki.ros.org/pcl_conversions): _Provides conversions from PCL data types and ROS message types_ | Marc Hanheide | William Woodall | BSD |
+---
+
+# perception_pcl_c11
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-pcl-ros-c11 ros-melodic-perception-pcl-c11`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.4.6-1`** (via release repository: https://github.com/lcas-releases/perception_pcl_c11.git)
+
+
+## Repository dependencies
+depends on these other repositories: [`pcl_catkin_c11`](#pcl_catkin_c11)
+, [`pcl_conversions_c11`](#pcl_conversions_c11)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`pcl_ros_c11`](http://ros.org/wiki/perception_pcl): _PCL (Point Cloud Library) ROS interface stack. PCL-ROS is the preferred bridge for 3D applications involving n-D Point Clouds and 3D geometry processing in ROS._ | Marc Hanheide | Open Perception, Julius Kammerl, William Woodall | BSD |
+| [`perception_pcl_c11`](http://ros.org/wiki/perception_pcl): _PCL (Point Cloud Library) ROS interface stack. PCL-ROS is the preferred bridge for 3D applications involving n-D Point Clouds and 3D geometry processing in ROS._ | Marc Hanheide | Open Perception, William Woodall, Julius Kammerl | BSD |
+---
+
 # persistent_topics
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-persistent-topics`.
