@@ -98,6 +98,37 @@ Install using `apt install ros-melodic-catkin-simple`.
 | [`asus_description`](): _Description of Asus xtion pro live sensor._ | Manuel Fernandez | Manuel Fernandez | BSD |
 ---
 
+# franka_ros_lcas
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: franka_ros_lcas
+    uri: https://github.com/LCAS/franka_ros.git
+    version: kinetic-devel
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`franka_ros`](http://wiki.ros.org/franka_ros): _franka_ros is a metapackage for all Franka Emika ROS packages_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_example_controllers`](http://wiki.ros.org/franka_example_controllers): _franka_example_controllers provides example code for controlling Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_visualization`](http://wiki.ros.org/franka_visualization): _This package contains visualization tools for Franka Emika._ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_description`](http://wiki.ros.org/franka_description): _franka_description contains URDF files and meshes of Franka Emika robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_hw`](http://wiki.ros.org/franka_hw): _franka_hw provides hardware interfaces for using Franka Emika research robots with ros_control_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_control`](http://wiki.ros.org/franka_control): _franka_control provides a hardware node to control a Franka Emika research robot_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_msgs`](http://wiki.ros.org/franka_msgs): _franka_msgs provides messages specific to Franka Emika research robots_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+| [`franka_gripper`](http://wiki.ros.org/franka_gripper): _This package implements the franka gripper of type Franka Hand for the use in ros_ | Riccardo Polvara, Mohamed Sorour, Marc Hanheide | Franka Emika GmbH | Apache 2.0 |
+---
+
 # fremen
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-fremengrid ros-melodic-frongo ros-melodic-fremen2dgrid ros-melodic-fremenarray ros-melodic-fremenserver ros-melodic-frongoweb ros-melodic-froctomap`.
