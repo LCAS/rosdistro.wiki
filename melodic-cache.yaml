@@ -297,6 +297,7 @@ pkgs:
     deps: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       controller_interface: null
       controller_manager: null
       franka_description: null
@@ -315,8 +316,8 @@ pkgs:
       sensor_msgs: null
       tf: null
       tf2_msgs: null
-    description: !!python/unicode 'franka_control provides a hardware node to control
-      a Franka Emika research robot'
+    description: franka_control provides a hardware node to control a Franka Emika
+      research robot
     license: Apache 2.0
     maintainers:
     - Riccardo Polvara
@@ -324,19 +325,16 @@ pkgs:
     - Marc Hanheide
     name: franka_control
     repository: franka_ros_lcas
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/franka_control
+    status: released
+    url: http://wiki.ros.org/franka_control
   franka_description: &id012
     authors:
     - Franka Emika GmbH
     deps: !!set
+      catkin: null
       xacro: null
-    description: !!python/unicode 'franka_description contains URDF files and meshes
-      of Franka Emika robots'
+    description: franka_description contains URDF files and meshes of Franka Emika
+      robots
     license: Apache 2.0
     maintainers:
     - Riccardo Polvara
@@ -344,19 +342,15 @@ pkgs:
     - Marc Hanheide
     name: franka_description
     repository: franka_ros_lcas
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/franka_description
+    status: released
+    url: http://wiki.ros.org/franka_description
   franka_example_controllers: &id013
     authors:
     - Franka Emika GmbH
     deps: !!set
+      catkin: null
       controller_interface: null
       dynamic_reconfigure: null
-      eigen: null
       franka_control: null
       franka_description: null
       franka_hw: null
@@ -370,8 +364,8 @@ pkgs:
       realtime_tools: null
       roscpp: null
       rospy: null
-    description: !!python/unicode 'franka_example_controllers provides example code
-      for controlling Franka Emika research robots with ros_control'
+    description: franka_example_controllers provides example code for controlling
+      Franka Emika research robots with ros_control
     license: Apache 2.0
     maintainers:
     - Riccardo Polvara
@@ -379,18 +373,15 @@ pkgs:
     - Marc Hanheide
     name: franka_example_controllers
     repository: franka_ros_lcas
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/franka_example_controllers
+    status: released
+    url: http://wiki.ros.org/franka_example_controllers
   franka_gripper: &id014
     authors:
     - Franka Emika GmbH
     deps: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       control_msgs: null
       libfranka: null
       message_generation: null
@@ -398,8 +389,8 @@ pkgs:
       roscpp: null
       sensor_msgs: null
       xmlrpcpp: null
-    description: !!python/unicode 'This package implements the franka gripper of type
-      Franka Hand for the use in ros'
+    description: This package implements the franka gripper of type Franka Hand for
+      the use in ros
     license: Apache 2.0
     maintainers:
     - Riccardo Polvara
@@ -407,24 +398,23 @@ pkgs:
     - Marc Hanheide
     name: franka_gripper
     repository: franka_ros_lcas
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/franka_gripper
+    status: released
+    url: http://wiki.ros.org/franka_gripper
   franka_hw: &id015
     authors:
     - Franka Emika GmbH
     deps: !!set
+      catkin: null
       controller_interface: null
+      franka_description: null
       hardware_interface: null
       joint_limits_interface: null
       libfranka: null
       roscpp: null
+      rostest: null
       urdf: null
-    description: !!python/unicode 'franka_hw provides hardware interfaces for using
-      Franka Emika research robots with ros_control'
+    description: franka_hw provides hardware interfaces for using Franka Emika research
+      robots with ros_control
     license: Apache 2.0
     maintainers:
     - Riccardo Polvara
@@ -432,21 +422,17 @@ pkgs:
     - Marc Hanheide
     name: franka_hw
     repository: franka_ros_lcas
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/franka_hw
+    status: released
+    url: http://wiki.ros.org/franka_hw
   franka_msgs: &id016
     authors:
     - Franka Emika GmbH
     deps: !!set
+      catkin: null
       message_generation: null
       message_runtime: null
       std_msgs: null
-    description: !!python/unicode 'franka_msgs provides messages specific to Franka
-      Emika research robots'
+    description: franka_msgs provides messages specific to Franka Emika research robots
     license: Apache 2.0
     maintainers:
     - Riccardo Polvara
@@ -454,16 +440,13 @@ pkgs:
     - Marc Hanheide
     name: franka_msgs
     repository: franka_ros_lcas
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/franka_msgs
+    status: released
+    url: http://wiki.ros.org/franka_msgs
   franka_ros: &id017
     authors:
     - Franka Emika GmbH
     deps: !!set
+      catkin: null
       franka_control: null
       franka_description: null
       franka_example_controllers: null
@@ -472,8 +455,7 @@ pkgs:
       franka_msgs: null
       franka_visualization: null
       panda_moveit_config: null
-    description: !!python/unicode 'franka_ros is a metapackage for all Franka Emika
-      ROS packages'
+    description: franka_ros is a metapackage for all Franka Emika ROS packages
     license: Apache 2.0
     maintainers:
     - Riccardo Polvara
@@ -481,23 +463,19 @@ pkgs:
     - Marc Hanheide
     name: franka_ros
     repository: franka_ros_lcas
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/franka_ros
+    status: released
+    url: http://wiki.ros.org/franka_ros
   franka_visualization: &id018
     authors:
     - Franka Emika GmbH
     deps: !!set
+      catkin: null
       franka_description: null
       libfranka: null
       roscpp: null
       sensor_msgs: null
       xacro: null
-    description: !!python/unicode 'This package contains visualization tools for Franka
-      Emika.'
+    description: This package contains visualization tools for Franka Emika.
     license: Apache 2.0
     maintainers:
     - Riccardo Polvara
@@ -505,12 +483,8 @@ pkgs:
     - Marc Hanheide
     name: franka_visualization
     repository: franka_ros_lcas
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://wiki.ros.org/franka_visualization
+    status: released
+    url: http://wiki.ros.org/franka_visualization
   fremen2dgrid: &id019
     authors:
     - Tom Krajnik
@@ -4622,11 +4596,11 @@ repositories:
     external_dependencies: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       control_msgs: null
       controller_interface: null
       controller_manager: null
       dynamic_reconfigure: null
-      eigen: null
       geometry_msgs: null
       hardware_interface: null
       joint_limits_interface: null
@@ -4640,6 +4614,7 @@ repositories:
       robot_state_publisher: null
       roscpp: null
       rospy: null
+      rostest: null
       sensor_msgs: null
       std_msgs: null
       tf: null
@@ -4658,11 +4633,11 @@ repositories:
       franka_msgs: *id016
       franka_ros: *id017
       franka_visualization: *id018
-    release_url: null
-    release_version: null
+    release_url: https://github.com/lcas-releases/franka_ros.git
+    release_version: 0.8.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
-    status: source
+    status: released
     type: git
     url: https://github.com/LCAS/franka_ros.git
     version: kinetic-devel

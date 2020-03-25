@@ -99,19 +99,13 @@ Install using `apt install ros-melodic-catkin-simple`.
 ---
 
 # franka_ros_lcas
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-franka-ros ros-melodic-franka-example-controllers ros-melodic-franka-visualization ros-melodic-franka-description ros-melodic-franka-hw ros-melodic-franka-control ros-melodic-franka-msgs ros-melodic-franka-gripper`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.8.0-1`** (via release repository: https://github.com/lcas-releases/franka_ros.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/franka_ros.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__franka_ros_lcas__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: franka_ros_lcas
-    uri: https://github.com/LCAS/franka_ros.git
-    version: kinetic-devel
-```
 
 
 
