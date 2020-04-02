@@ -10366,26 +10366,6 @@ repositories:
       um7: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/
     packages:
-      polytunnel_navigation_actions:
-        authors: []
-        deps: !!set
-          actionlib: null
-          dynamic_reconfigure: null
-          message_generation: null
-          message_runtime: null
-          move_base_msgs: null
-          nav_msgs: null
-          python-sklearn: null
-          rospy: null
-          topological_navigation: null
-        description: !!python/unicode 'The polytunnel_navigation_actions package'
-        license: See License
-        maintainers:
-        - Jaime Pulido Fentanes
-        name: polytunnel_navigation_actions
-        repository: rasberry
-        status: source
-        url: null
       rasberry: *id192
       rasberry_bringup: *id193
       rasberry_compliance: *id194

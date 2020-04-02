@@ -69,7 +69,7 @@ Install using `apt install ros-melodic-catkin-simple`.
 ---
 
 # depth_sensors
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/depth_sensors.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/depth_sensors.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -80,7 +80,7 @@ Install using `apt install ros-melodic-catkin-simple`.
 - git:
     local-name: depth_sensors
     uri: https://github.com/LCAS/depth_sensors.git
-    version: master
+    version: melodic-devel
 ```
 
 
@@ -246,6 +246,24 @@ depends on these other repositories: [`libfreenect2`](#libfreenect2)
 | [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
+# image_to_v4l2loopback
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-image-to-v4l2loopback`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.1-1`** (via release repository: https://github.com/lcas-releases/image_to_v4l2loopback.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/image_to_v4l2loopback.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__image_to_v4l2loopback__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__image_to_v4l2loopback__ubuntu_bionic_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`image_to_v4l2loopback`](https://github.com/lucasw/image_to_v4l2loopback): _Publish ros images into a virtual v4l2 video device_ | Marc Hanheide | Lucas Walter | BSD |
+---
+
 # lcas_morse
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-morse`.
@@ -320,7 +338,7 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 - git:
     local-name: depth_sensors
     uri: https://github.com/LCAS/depth_sensors.git
-    version: master
+    version: melodic-devel
 ```
 
 ## Repository dependencies
@@ -500,10 +518,10 @@ depends on these other repositories: [`um7`](#um7)
 , [`thorvald`](#thorvald)
 , [`strands_navigation`](#strands_navigation)
 , [`slackeros`](#slackeros)
-, [`strands_perception_people`](#strands_perception_people)
+, [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
 , [`sentor`](#sentor)
 , [`robot_pose_publisher`](#robot_pose_publisher)
-, [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
+, [`strands_perception_people`](#strands_perception_people)
 
 
 
@@ -528,19 +546,13 @@ depends on these other repositories: [`um7`](#um7)
 ---
 
 # realsense_gazebo_plugin
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-realsense-gazebo-plugin`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.1-1`** (via release repository: https://github.com/lcas-releases/realsense_gazebo_plugin.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense_gazebo_plugin.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_gazebo_plugin__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_gazebo_plugin__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: realsense_gazebo_plugin
-    uri: https://github.com/LCAS/realsense_gazebo_plugin.git
-    version: master
-```
 
 
 
