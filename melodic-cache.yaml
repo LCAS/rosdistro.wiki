@@ -158,7 +158,7 @@ pkgs:
     repository: gazebo_contact_monitor
     status: released
     url: null
-  ddynamic_reconfigure: &id073
+  ddynamic_reconfigure: &id072
     authors:
     - Noam Dori
     deps: !!set
@@ -1895,25 +1895,25 @@ pkgs:
     repository: persistent_topics
     status: released
     url: https://github.com/marc-hanheide/persistent_topics
-  polytunnel_navigation_actions: &id057
-    authors: []
+  polytunnel_navigation_actions: &id077
+    authors: ''
     deps: !!set
       actionlib: null
+      catkin: null
       dynamic_reconfigure: null
       message_generation: null
       message_runtime: null
       move_base_msgs: null
       nav_msgs: null
-      python-sklearn: null
       rospy: null
       topological_navigation: null
-    description: !!python/unicode 'The polytunnel_navigation_actions package'
+    description: The polytunnel_navigation_actions package
     license: See License
     maintainers:
     - Jaime Pulido Fentanes
     name: polytunnel_navigation_actions
-    repository: rasberry
-    status: source
+    repository: saga_agrinav
+    status: released
     url: null
   pose_extractor: &id144
     authors:
@@ -2109,7 +2109,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  rasberry: &id058
+  rasberry: &id057
     authors: []
     deps: !!set
       rasberry_des: null
@@ -2124,7 +2124,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_bringup: &id059
+  rasberry_bringup: &id058
     authors:
     - Marc Hanheide
     - gpdas
@@ -2158,7 +2158,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_compliance: &id060
+  rasberry_compliance: &id059
     authors: []
     deps: !!set
       geometry_msgs: null
@@ -2173,7 +2173,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_coordination: &id061
+  rasberry_coordination: &id060
     authors:
     - gpdas
     deps: !!set
@@ -2200,7 +2200,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_des: &id062
+  rasberry_des: &id061
     authors:
     - gpdas
     deps: !!set
@@ -2215,7 +2215,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_gazebo: &id063
+  rasberry_gazebo: &id062
     authors:
     - Marc Hanheide
     - Adam Binch
@@ -2242,7 +2242,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_han: &id064
+  rasberry_han: &id063
     authors: []
     deps: !!set
       bayes_people_tracker: null
@@ -2261,7 +2261,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_move_base: &id065
+  rasberry_move_base: &id064
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -2278,7 +2278,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_navigation: &id066
+  rasberry_navigation: &id065
     authors: []
     deps: !!set
       amcl: null
@@ -2306,7 +2306,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_optimise: &id067
+  rasberry_optimise: &id066
     authors: []
     deps: !!set
       actionlib: null
@@ -2338,7 +2338,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_people_perception: &id068
+  rasberry_people_perception: &id067
     authors: []
     deps: !!set
       bayes_people_tracker: null
@@ -2360,7 +2360,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_topological_utils: &id069
+  rasberry_topological_utils: &id068
     authors: []
     deps: !!set
       mongodb_store: null
@@ -2377,7 +2377,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_uv: &id070
+  rasberry_uv: &id069
     authors:
     - gpdas
     deps: !!set
@@ -2397,7 +2397,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  realsense2_camera: &id074
+  realsense2_camera: &id073
     authors:
     - Sergey Dorodnicov
     - Doron Hirshberg
@@ -2423,14 +2423,17 @@ pkgs:
     repository: realsense_ros
     status: released
     url: http://www.ros.org/wiki/RealSense
-  realsense_gazebo_plugin: &id072
+  realsense_gazebo_plugin: &id071
     authors:
     - Salah-Eddine Missri
     deps: !!set
       camera_info_manager: null
+      cv_bridge: null
       depth_image_proc: null
       gazebo_ros: null
+      image_transport: null
       roscpp: null
+      sensor_msgs: null
     description: !!python/unicode 'Intel RealSense R200 Gazebo plugin package'
     license: BSD
     maintainers:
@@ -2457,7 +2460,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  robot_pose_publisher: &id075
+  robot_pose_publisher: &id074
     authors:
     - Russell Toris
     deps: !!set
@@ -2514,7 +2517,7 @@ pkgs:
     repository: tradr_uol
     status: source
     url: null
-  ros_numpy: &id076
+  ros_numpy: &id075
     authors:
     - Eric Wieser
     deps: !!set
@@ -2533,7 +2536,7 @@ pkgs:
     repository: ros_numpy
     status: released
     url: http://wiki.ros.org/ros_numpy
-  rosduct: &id077
+  rosduct: &id076
     authors:
     - Sammy Pfeiffer
     deps: !!set
@@ -4387,7 +4390,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  toc: &id071
+  toc: &id070
     authors: []
     deps: !!set
       message_generation: null
@@ -5565,12 +5568,10 @@ repositories:
       message_runtime: null
       mongodb_store: null
       move_base: null
-      move_base_msgs: null
       nav_msgs: null
       nmea_msgs: null
       nmea_navsat_driver: null
       python-serial: null
-      python-sklearn: null
       python-webpy: null
       robot_localization: null
       robot_state_publisher: null
@@ -5617,21 +5618,20 @@ repositories:
       um7: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64/
     packages:
-      polytunnel_navigation_actions: *id057
-      rasberry: *id058
-      rasberry_bringup: *id059
-      rasberry_compliance: *id060
-      rasberry_coordination: *id061
-      rasberry_des: *id062
-      rasberry_gazebo: *id063
-      rasberry_han: *id064
-      rasberry_move_base: *id065
-      rasberry_navigation: *id066
-      rasberry_optimise: *id067
-      rasberry_people_perception: *id068
-      rasberry_topological_utils: *id069
-      rasberry_uv: *id070
-      toc: *id071
+      rasberry: *id057
+      rasberry_bringup: *id058
+      rasberry_compliance: *id059
+      rasberry_coordination: *id060
+      rasberry_des: *id061
+      rasberry_gazebo: *id062
+      rasberry_han: *id063
+      rasberry_move_base: *id064
+      rasberry_navigation: *id065
+      rasberry_optimise: *id066
+      rasberry_people_perception: *id067
+      rasberry_topological_utils: *id068
+      rasberry_uv: *id069
+      toc: *id070
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -5651,17 +5651,20 @@ repositories:
     status: source
     type: git
     url: https://github.com/LCAS/RASberry.git
-    version: melodic-devel
+    version: master
   realsense_gazebo_plugin:
     external_dependencies: !!set
       camera_info_manager: null
+      cv_bridge: null
       depth_image_proc: null
       gazebo_ros: null
+      image_transport: null
       roscpp: null
+      sensor_msgs: null
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_gazebo_plugin__ubuntu_bionic_amd64/
     packages:
-      realsense_gazebo_plugin: *id072
+      realsense_gazebo_plugin: *id071
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -5690,8 +5693,8 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_ros__ubuntu_bionic_amd64/
     packages:
-      ddynamic_reconfigure: *id073
-      realsense2_camera: *id074
+      ddynamic_reconfigure: *id072
+      realsense2_camera: *id073
     release_url: https://github.com/lcas-releases/realsense.git
     release_version: 2.3.0-1
     required_by_repositories: !!set {}
@@ -5709,7 +5712,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      robot_pose_publisher: *id075
+      robot_pose_publisher: *id074
     release_url: https://github.com/lcas-releases/robot_pose_publiser.git
     release_version: 0.2.4-1
     required_by_repositories: !!set
@@ -5732,7 +5735,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      ros_numpy: *id076
+      ros_numpy: *id075
     release_url: https://github.com/eric-wieser/ros_numpy-release.git
     release_version: 0.0.3-1
     required_by_repositories: !!set {}
@@ -5751,7 +5754,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rosduct__ubuntu_bionic_amd64/
     packages:
-      rosduct: *id077
+      rosduct: *id076
     release_url: https://github.com/lcas-releases/rosduct.git
     release_version: 0.0.6-1
     required_by_repositories: !!set
@@ -5762,34 +5765,25 @@ repositories:
     url: https://github.com/LCAS/rosduct.git
     version: master
   saga_agrinav:
-    external_dependencies: !!set {}
-    internal_dependencies: !!set {}
+    external_dependencies: !!set
+      actionlib: null
+      catkin: null
+      dynamic_reconfigure: null
+      message_generation: null
+      message_runtime: null
+      move_base_msgs: null
+      nav_msgs: null
+      rospy: null
+    internal_dependencies: !!set
+      topological_navigation: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64/
     packages:
-      polytunnel_navigation_actions:
-        authors: ''
-        deps: !!set
-          actionlib: null
-          catkin: null
-          dynamic_reconfigure: null
-          message_generation: null
-          message_runtime: null
-          move_base_msgs: null
-          nav_msgs: null
-          rospy: null
-          topological_navigation: null
-        description: The polytunnel_navigation_actions package
-        license: See License
-        maintainers:
-        - Jaime Pulido Fentanes
-        name: polytunnel_navigation_actions
-        repository: saga_agrinav
-        status: released
-        url: null
+      polytunnel_navigation_actions: *id077
     release_url: https://github.com/SAGARobotics/AgriNav-release.git
     release_version: 0.0.2-1
     required_by_repositories: !!set {}
-    requires_repositories: !!set {}
+    requires_repositories: !!set
+      strands_navigation: null
     status: released
     type: git
     url: https://github.com/SAGARobotics/AgriNav.git
@@ -6393,6 +6387,7 @@ repositories:
     release_version: 1.1.0-1
     required_by_repositories: !!set
       rasberry: null
+      saga_agrinav: null
       strands_executive: null
       strands_perception_people: null
       uol_cmp9767m: null

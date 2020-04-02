@@ -1200,7 +1200,7 @@ Install using `apt install ros-kinetic-quadprogpp`.
 ---
 
 # rasberry
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/)
 
 
 ## Install from source
@@ -1211,7 +1211,7 @@ Install using `apt install ros-kinetic-quadprogpp`.
 - git:
     local-name: rasberry
     uri: https://github.com/LCAS/RASberry.git
-    version: master
+    version: kinetic-devel
 - git:
     local-name: topological_navigation
     uri: https://github.com/LCAS/topological_navigation.git
@@ -1404,6 +1404,27 @@ Install using `apt install ros-kinetic-rosduct`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`rosduct`](): _ROSduct, the duct of ROS messages. ROSduct acts as a proxy to expose ROS topics, services and parameters from a remote roscore into a local roscore via the [rosbridge protocol](https://github.com/RobotWebTools/rosbridge_suite/blob/develop/ROSBRIDGE_PROTOCOL.md)._ | Marc Hanheide | Sammy Pfeiffer | BSD |
+---
+
+# saga_agrinav
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-polytunnel-navigation-actions`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/SAGARobotics/AgriNav-release.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/AgriNav.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__saga_agrinav__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__saga_agrinav__ubuntu_xenial_amd64/)
+
+
+## Repository dependencies
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | See License |
 ---
 
 # sandbox

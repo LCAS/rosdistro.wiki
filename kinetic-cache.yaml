@@ -379,7 +379,7 @@ pkgs:
     repository: coordination_oru_ros
     status: released
     url: null
-  ddynamic_reconfigure: &id207
+  ddynamic_reconfigure: &id206
     authors:
     - Noam Dori
     deps: !!set
@@ -2608,7 +2608,7 @@ pkgs:
     repository: strands_movebase
     status: released
     url: http://github.com/strands-project/scitos_2d_navigation
-  ms_face_api: &id212
+  ms_face_api: &id211
     authors:
     - Marc Hanheide
     - Xuan Hu
@@ -4240,25 +4240,25 @@ pkgs:
     repository: pnp_ros
     status: source
     url: null
-  polytunnel_navigation_actions: &id192
-    authors: []
+  polytunnel_navigation_actions: &id218
+    authors: ''
     deps: !!set
       actionlib: null
+      catkin: null
       dynamic_reconfigure: null
       message_generation: null
       message_runtime: null
       move_base_msgs: null
       nav_msgs: null
-      python-sklearn: null
       rospy: null
       topological_navigation: null
-    description: !!python/unicode 'The polytunnel_navigation_actions package'
+    description: The polytunnel_navigation_actions package
     license: See License
     maintainers:
     - Jaime Pulido Fentanes
     name: polytunnel_navigation_actions
-    repository: rasberry
-    status: source
+    repository: saga_agrinav
+    status: released
     url: null
   pose_extractor: &id277
     authors:
@@ -4447,7 +4447,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  rasberry: &id193
+  rasberry: &id192
     authors: []
     deps: !!set
       rasberry_des: null
@@ -4462,7 +4462,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_bringup: &id194
+  rasberry_bringup: &id193
     authors:
     - Marc Hanheide
     - gpdas
@@ -4496,7 +4496,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_compliance: &id195
+  rasberry_compliance: &id194
     authors: []
     deps: !!set
       geometry_msgs: null
@@ -4511,7 +4511,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_coordination: &id196
+  rasberry_coordination: &id195
     authors:
     - gpdas
     deps: !!set
@@ -4538,7 +4538,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_des: &id197
+  rasberry_des: &id196
     authors:
     - gpdas
     deps: !!set
@@ -4553,7 +4553,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_gazebo: &id198
+  rasberry_gazebo: &id197
     authors:
     - Marc Hanheide
     - Adam Binch
@@ -4581,7 +4581,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_han: &id199
+  rasberry_han: &id198
     authors: []
     deps: !!set
       bayes_people_tracker: null
@@ -4600,7 +4600,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_move_base: &id200
+  rasberry_move_base: &id199
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -4618,7 +4618,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_navigation: &id201
+  rasberry_navigation: &id200
     authors: []
     deps: !!set
       amcl: null
@@ -4646,7 +4646,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_optimise: &id202
+  rasberry_optimise: &id201
     authors: []
     deps: !!set
       actionlib: null
@@ -4678,7 +4678,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_people_perception: &id203
+  rasberry_people_perception: &id202
     authors: []
     deps: !!set
       bayes_people_tracker: null
@@ -4700,7 +4700,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_topological_utils: &id204
+  rasberry_topological_utils: &id203
     authors: []
     deps: !!set
       mongodb_store: null
@@ -4718,7 +4718,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_uv: &id205
+  rasberry_uv: &id204
     authors:
     - gpdas
     deps: !!set
@@ -4738,7 +4738,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  realsense2_camera: &id208
+  realsense2_camera: &id207
     authors:
     - Sergey Dorodnicov
     - Doron Hirshberg
@@ -4782,7 +4782,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/strands_apps
-  rgbd_gpu_person_detector: &id209
+  rgbd_gpu_person_detector: &id208
     authors: ''
     deps: !!set
       catkin: null
@@ -4829,7 +4829,7 @@ pkgs:
     repository: lindimp
     status: source
     url: null
-  robomongo: &id210
+  robomongo: &id209
     authors: []
     deps: !!set
       catkin: null
@@ -4852,7 +4852,7 @@ pkgs:
     repository: robomongo_ros
     status: source
     url: null
-  robot_blockly: &id211
+  robot_blockly: &id210
     authors:
     - Marc Hanheide
     - Paul Baxter
@@ -4932,7 +4932,7 @@ pkgs:
     repository: lindimp
     status: source
     url: null
-  rosapi: &id213
+  rosapi: &id212
     authors:
     - Jonathan Mace
     deps: !!set
@@ -4953,7 +4953,7 @@ pkgs:
     repository: rosbridge_suite_lcas
     status: released
     url: http://ros.org/wiki/rosapi
-  rosbridge_library: &id214
+  rosbridge_library: &id213
     authors:
     - Jonathan Mace
     deps: !!set
@@ -4989,7 +4989,7 @@ pkgs:
     repository: rosbridge_suite_lcas
     status: released
     url: http://ros.org/wiki/rosbridge_library
-  rosbridge_msgs: &id215
+  rosbridge_msgs: &id214
     authors:
     - Hans-Joachim Krauch
     deps: !!set
@@ -5005,7 +5005,7 @@ pkgs:
     repository: rosbridge_suite_lcas
     status: released
     url: null
-  rosbridge_server: &id216
+  rosbridge_server: &id215
     authors:
     - Jonathan Mace
     deps: !!set
@@ -5025,7 +5025,7 @@ pkgs:
     repository: rosbridge_suite_lcas
     status: released
     url: http://ros.org/wiki/rosbridge_server
-  rosbridge_suite: &id217
+  rosbridge_suite: &id216
     authors:
     - Jonathan Mace
     deps: !!set
@@ -5046,7 +5046,7 @@ pkgs:
     repository: rosbridge_suite_lcas
     status: released
     url: http://ros.org/wiki/rosbridge_suite
-  rosduct: &id218
+  rosduct: &id217
     authors:
     - Sammy Pfeiffer
     deps: !!set
@@ -7504,7 +7504,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  toc: &id206
+  toc: &id205
     authors: []
     deps: !!set
       message_generation: null
@@ -10313,12 +10313,10 @@ repositories:
       message_generation: null
       message_runtime: null
       move_base: null
-      move_base_msgs: null
       nav_msgs: null
       nmea_msgs: null
       nmea_navsat_driver: null
       python-serial: null
-      python-sklearn: null
       python-webpy: null
       razor_imu_9dof: null
       robot_localization: null
@@ -10368,21 +10366,40 @@ repositories:
       um7: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rasberry__ubuntu_xenial_amd64/
     packages:
-      polytunnel_navigation_actions: *id192
-      rasberry: *id193
-      rasberry_bringup: *id194
-      rasberry_compliance: *id195
-      rasberry_coordination: *id196
-      rasberry_des: *id197
-      rasberry_gazebo: *id198
-      rasberry_han: *id199
-      rasberry_move_base: *id200
-      rasberry_navigation: *id201
-      rasberry_optimise: *id202
-      rasberry_people_perception: *id203
-      rasberry_topological_utils: *id204
-      rasberry_uv: *id205
-      toc: *id206
+      polytunnel_navigation_actions:
+        authors: []
+        deps: !!set
+          actionlib: null
+          dynamic_reconfigure: null
+          message_generation: null
+          message_runtime: null
+          move_base_msgs: null
+          nav_msgs: null
+          python-sklearn: null
+          rospy: null
+          topological_navigation: null
+        description: !!python/unicode 'The polytunnel_navigation_actions package'
+        license: See License
+        maintainers:
+        - Jaime Pulido Fentanes
+        name: polytunnel_navigation_actions
+        repository: rasberry
+        status: source
+        url: null
+      rasberry: *id192
+      rasberry_bringup: *id193
+      rasberry_compliance: *id194
+      rasberry_coordination: *id195
+      rasberry_des: *id196
+      rasberry_gazebo: *id197
+      rasberry_han: *id198
+      rasberry_move_base: *id199
+      rasberry_navigation: *id200
+      rasberry_optimise: *id201
+      rasberry_people_perception: *id202
+      rasberry_topological_utils: *id203
+      rasberry_uv: *id204
+      toc: *id205
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -10404,7 +10421,7 @@ repositories:
     status: source
     type: git
     url: https://github.com/LCAS/RASberry.git
-    version: master
+    version: kinetic-devel
   realsense_ros:
     external_dependencies: !!set
       catkin: null
@@ -10425,8 +10442,8 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__realsense_ros__ubuntu_xenial_amd64/
     packages:
-      ddynamic_reconfigure: *id207
-      realsense2_camera: *id208
+      ddynamic_reconfigure: *id206
+      realsense2_camera: *id207
     release_url: https://github.com/lcas-releases/realsense.git
     release_version: 2.3.0-1
     required_by_repositories: !!set {}
@@ -10454,7 +10471,7 @@ repositories:
       spencer_vision_msgs: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rgbd_gpu_detector__ubuntu_xenial_amd64/
     packages:
-      rgbd_gpu_person_detector: *id209
+      rgbd_gpu_person_detector: *id208
     release_url: https://gitsvn-nt.oru.se/iliad/software/releases/rgbd_gpu_detector.git
     release_version: 2.0.5-1
     required_by_repositories: !!set {}
@@ -10480,7 +10497,7 @@ repositories:
       mongodb_store: null
     jenkins_job: null
     packages:
-      robomongo: *id210
+      robomongo: *id209
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -10500,7 +10517,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__robot_blockly__ubuntu_xenial_amd64/
     packages:
-      robot_blockly: *id211
+      robot_blockly: *id210
     release_url: https://github.com/strands-project-releases/robot_blockly.git
     release_version: 0.1.2-0
     required_by_repositories: !!set {}
@@ -10522,7 +10539,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ros_web_apis__ubuntu_xenial_amd64/
     packages:
-      ms_face_api: *id212
+      ms_face_api: *id211
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -10559,11 +10576,11 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosbridge_suite_lcas__ubuntu_xenial_amd64/
     packages:
-      rosapi: *id213
-      rosbridge_library: *id214
-      rosbridge_msgs: *id215
-      rosbridge_server: *id216
-      rosbridge_suite: *id217
+      rosapi: *id212
+      rosbridge_library: *id213
+      rosbridge_msgs: *id214
+      rosbridge_server: *id215
+      rosbridge_suite: *id216
     release_url: https://github.com/lcas-releases/rosbridge_suite.git
     release_version: 0.12.0-1
     required_by_repositories: !!set
@@ -10585,7 +10602,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__rosduct__ubuntu_xenial_amd64/
     packages:
-      rosduct: *id218
+      rosduct: *id217
     release_url: https://github.com/lcas-releases/rosduct.git
     release_version: 0.0.6-0
     required_by_repositories: !!set
@@ -10595,6 +10612,30 @@ repositories:
     status: released
     type: git
     url: https://github.com/LCAS/rosduct.git
+    version: master
+  saga_agrinav:
+    external_dependencies: !!set
+      actionlib: null
+      catkin: null
+      dynamic_reconfigure: null
+      message_generation: null
+      message_runtime: null
+      move_base_msgs: null
+      nav_msgs: null
+      rospy: null
+    internal_dependencies: !!set
+      topological_navigation: null
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__saga_agrinav__ubuntu_xenial_amd64/
+    packages:
+      polytunnel_navigation_actions: *id218
+    release_url: https://github.com/SAGARobotics/AgriNav-release.git
+    release_version: 0.0.2-1
+    required_by_repositories: !!set {}
+    requires_repositories: !!set
+      topological_navigation: null
+    status: released
+    type: git
+    url: https://github.com/SAGARobotics/AgriNav.git
     version: master
   sandbox:
     external_dependencies: !!set
@@ -11824,6 +11865,7 @@ repositories:
     required_by_repositories: !!set
       iliad_execution: null
       rasberry: null
+      saga_agrinav: null
       strands_executive: null
       strands_navigation: null
       uol_cmp9767m: null

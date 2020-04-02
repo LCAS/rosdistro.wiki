@@ -477,7 +477,7 @@ Install using `apt install ros-melodic-quadprogpp`.
 ---
 
 # rasberry
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/RASberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__rasberry__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -488,7 +488,7 @@ Install using `apt install ros-melodic-quadprogpp`.
 - git:
     local-name: rasberry
     uri: https://github.com/LCAS/RASberry.git
-    version: melodic-devel
+    version: master
 ```
 
 ## Repository dependencies
@@ -512,12 +512,11 @@ depends on these other repositories: [`um7`](#um7)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | See License |
+| [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
-| [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
-| [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
+| [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
@@ -629,6 +628,9 @@ Install using `apt install ros-melodic-polytunnel-navigation-actions`.
 
 <img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/AgriNav.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64/)
 
+
+## Repository dependencies
+depends on these other repositories: [`strands_navigation`](#strands_navigation)
 
 
 
