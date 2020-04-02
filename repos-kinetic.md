@@ -251,7 +251,7 @@ depends on these other repositories: [`ndt_tools`](#ndt_tools)
 ---
 
 # graspberry
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/GRASPberry.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__graspberry__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/GRASPberry.git (branch: `master`)
 
 
 ## Install from source
@@ -274,9 +274,12 @@ depends on these other repositories: [`thorvald`](#thorvald)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
 | [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
+| [`graspberry_bringup`](): _The graspberry_bringup package_ | Marc Hanheide |  | TODO |
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
+| [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
+| [`graspberry_planning`](): _The graspberry_planning package_ | Sariah Mghames |  | TODO |
+| [`graspberry_moveit`](): _The graspberry_moveit package_ | sariah |  | TODO |
 ---
 
 # iai_kinect2
@@ -2124,9 +2127,9 @@ Install using `apt install ros-kinetic-thin-navigation`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-thorvald-msgs ros-kinetic-thorvald-base ros-kinetic-thorvald-teleop ros-kinetic-thorvald-gui ros-kinetic-thorvald-description ros-kinetic-thorvald ros-kinetic-thorvald-twist-mux ros-kinetic-thorvald-can-devices ros-kinetic-thorvald-example-robots ros-kinetic-thorvald-bringup ros-kinetic-thorvald-gazebo-plugins ros-kinetic-thorvald-simulator ros-kinetic-thorvald-2dnav`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.2.1-1`** (via release repository: https://github.com/LCAS/thorvald-releases.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.1-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
 
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/Thorvald.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/Thorvald.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__thorvald__ubuntu_xenial_amd64/)
 
 
 ## Repository dependencies

@@ -189,9 +189,12 @@ depends on these other repositories: [`thorvald`](#thorvald)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
 | [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
+| [`graspberry_bringup`](): _The graspberry_bringup package_ | Marc Hanheide |  | TODO |
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
+| [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
+| [`graspberry_planning`](): _The graspberry_planning package_ | Sariah Mghames |  | TODO |
+| [`graspberry_moveit`](): _The graspberry_moveit package_ | sariah |  | TODO |
 ---
 
 # iai_kinect2
@@ -298,7 +301,7 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 ---
 
 # ncnr_uol
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ncnr.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ncnr.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -309,7 +312,11 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 - git:
     local-name: ncnr_uol
     uri: https://github.com/LCAS/ncnr.git
-    version: master
+    version: melodic-devel
+- git:
+    local-name: tradr_uol
+    uri: https://github.com/LCAS/tradr_uol.git
+    version: melodic-devel
 - git:
     local-name: depth_sensors
     uri: https://github.com/LCAS/depth_sensors.git
@@ -319,7 +326,9 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 ## Repository dependencies
 depends on these other repositories: [`quadprogpp`](#quadprogpp)
 , [`thorvald`](#thorvald)
+, [`tradr_uol`](#tradr_uol)
 , [`depth_sensors`](#depth_sensors)
+, [`franka_ros_lcas`](#franka_ros_lcas)
 
 
 
@@ -327,6 +336,7 @@ depends on these other repositories: [`quadprogpp`](#quadprogpp)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`ncnr_gazebo_plugins`](): _The ncnr_gazebo_plugins package_ | Riccardo Polvara | Riccardo Polvara | MIT |
 | [`grasping_via_gripper_workspace_spheres`](): _Grasping algorithm using gripper workspace spheres_ | Marc Hanheide, Mohamed Sorour, Riccardo Polvara |  | Apache 2.0 |
 | [`ncnr_description`](): _The ncnr_description package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
 | [`ncnr_logging`](): _The ncnr_logging package_ | Riccardo Polvara |  | MIT |
@@ -502,7 +512,7 @@ depends on these other repositories: [`um7`](#um7)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | MIT |
+| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | See License |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
@@ -539,7 +549,7 @@ depends on these other repositories: [`um7`](#um7)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`realsense_gazebo_plugin`](): _Intel RealSense R200 Gazebo plugin package_ | Salah-Eddine Missri |  | BSD |
+| [`realsense_gazebo_plugin`](): _Intel RealSense R200 Gazebo plugin package_ | Riccardo Polvara | Salah-Eddine Missri | BSD |
 ---
 
 # realsense_ros
@@ -609,6 +619,24 @@ Install using `apt install ros-melodic-rosduct`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`rosduct`](): _ROSduct, the duct of ROS messages. ROSduct acts as a proxy to expose ROS topics, services and parameters from a remote roscore into a local roscore via the [rosbridge protocol](https://github.com/RobotWebTools/rosbridge_suite/blob/develop/ROSBRIDGE_PROTOCOL.md)._ | Marc Hanheide | Sammy Pfeiffer | BSD |
+---
+
+# saga_agrinav
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-polytunnel-navigation-actions`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/SAGARobotics/AgriNav-release.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/AgriNav.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | See License |
 ---
 
 # sandbox
@@ -1014,11 +1042,11 @@ Install using `apt install ros-melodic-topological-rviz-tools ros-melodic-monito
 
 
 ## Repository dependencies
-depends on these other repositories: [`fremen`](#fremen)
+depends on these other repositories: [`strands_morse`](#strands_morse)
+, [`fremen`](#fremen)
 , [`strands_apps`](#strands_apps)
-, [`scitos_apps`](#scitos_apps)
 , [`strands_movebase`](#strands_movebase)
-, [`strands_morse`](#strands_morse)
+, [`scitos_apps`](#scitos_apps)
 
 
 
@@ -1155,9 +1183,9 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-twist-mux ros-melodic-thorvald-can-devices ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.3.0-1`** (via release repository: https://github.com/LCAS/thorvald-releases.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.3.0-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
 
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/Thorvald.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/Thorvald.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/)
 
 
 
@@ -1204,6 +1232,50 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | ------- | ---------- | ------- | ------- |
 | [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
+---
+
+# tradr_uol
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/tradr_uol.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__tradr_uol__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__tradr_uol__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: tradr_uol
+    uri: https://github.com/LCAS/tradr_uol.git
+    version: melodic-devel
+```
+
+## Repository dependencies
+depends on these other repositories: [`pcl_conversions_c11`](#pcl_conversions_c11)
+, [`pcl_catkin_c11`](#pcl_catkin_c11)
+, [`perception_pcl_c11`](#perception_pcl_c11)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`nifti_teleop`](): _The nifti_teleop package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas, Renaud Dubé, Abel Gawel, Martin Pecka | BSD |
+| [`nifti_robot_driver_msgs`](): _The nifti_robot_driver_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas | BSD |
+| [`robot_trajectory_saver_msgs`](): _The robot_trajectory_saver_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`patrolling_build_graph_msgs`](): _The patrolling_build_graph_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`wireless_network_msgs`](): _A set of useful messages for the TRADR project related to Wireless network monitoring, mapping and predictions_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Ramviyas Parasuraman, Sergio Caccamo | BSD |
+| [`tradr_path_planner_rviz_wp_plugin`](): _The tradr_path_planner_rviz_wp_plugin package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`exploration_msgs`](): _The exploration_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`networkanalysis_msgs`](): _Network analysis package in ROS, messages. Developed for TRADR-TJEX_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`nifti_robot_description`](): _The package containing the NIFTI robot 3D model data which can be loaded in Rviz._ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`ms_octomap_mapping`](http://ros.org/wiki/octomap_mapping): _Mapping tools to be used with the <a href="http://octomap.github.io/">OctoMap library</a>, implementing a 3D occupancy grid mapping._ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
+| [`tradr_path_planner`](): _The tradr_path_planner package - path planner_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`ms_octomap_server`](http://www.ros.org/wiki/octomap_server): _octomap_server loads a 3D map (as Octree-based OctoMap) and distributes it to other nodes in a compact binary format. It also allows to incrementally build 3D OctoMaps, and provides map saving in the node octomap_saver._ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
+| [`tradr_trajectory_control`](): _The trajectory control package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`stamped_msgs`](): _std_msgs with headers (timestamps)._ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | TRADR |
+| [`tradr_trajectory_control_msgs`](): _The tradr_trajectory_control_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`nifti_launchers`](): _Global launchers and configuration files_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas | BSD |
 ---
 
 # twitter_bootstrap
