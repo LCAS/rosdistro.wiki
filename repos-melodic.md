@@ -69,19 +69,13 @@ Install using `apt install ros-melodic-catkin-simple`.
 ---
 
 # depth_sensors
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-depth-sensors ros-melodic-kinect-control ros-melodic-kinect2-description ros-melodic-kinect-description ros-melodic-senz3d-description ros-melodic-simple-description ros-melodic-asus-description`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/lcas-releases/depth_sensors.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/depth_sensors.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: depth_sensors
-    uri: https://github.com/LCAS/depth_sensors.git
-    version: melodic-devel
-```
 
 
 
@@ -250,7 +244,7 @@ depends on these other repositories: [`libfreenect2`](#libfreenect2)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-image-to-v4l2loopback`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.1.1-1`** (via release repository: https://github.com/lcas-releases/image_to_v4l2loopback.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.2-1`** (via release repository: https://github.com/lcas-releases/image_to_v4l2loopback.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/image_to_v4l2loopback.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__image_to_v4l2loopback__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__image_to_v4l2loopback__ubuntu_bionic_amd64/)
 
@@ -330,14 +324,6 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 - git:
     local-name: ncnr_uol
     uri: https://github.com/LCAS/ncnr.git
-    version: melodic-devel
-- git:
-    local-name: tradr_uol
-    uri: https://github.com/LCAS/tradr_uol.git
-    version: melodic-devel
-- git:
-    local-name: depth_sensors
-    uri: https://github.com/LCAS/depth_sensors.git
     version: melodic-devel
 ```
 
@@ -1249,19 +1235,13 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 ---
 
 # tradr_uol
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-nifti-teleop ros-melodic-nifti-robot-driver-msgs ros-melodic-robot-trajectory-saver-msgs ros-melodic-patrolling-build-graph-msgs ros-melodic-tradr-trajectory-control ros-melodic-tradr-path-planner-rviz-wp-plugin ros-melodic-exploration-msgs ros-melodic-networkanalysis-msgs ros-melodic-nifti-robot-description ros-melodic-ms-octomap-mapping ros-melodic-tradr-path-planner ros-melodic-ms-octomap-server ros-melodic-stamped-msgs ros-melodic-tradr-trajectory-control-msgs ros-melodic-wireless-network-msgs ros-melodic-nifti-launchers`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.1.0-1`** (via release repository: https://github.com/lcas-releases/tradr_uol.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/tradr_uol.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__tradr_uol__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__tradr_uol__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: tradr_uol
-    uri: https://github.com/LCAS/tradr_uol.git
-    version: melodic-devel
-```
 
 ## Repository dependencies
 depends on these other repositories: [`pcl_conversions_c11`](#pcl_conversions_c11)
@@ -1278,17 +1258,17 @@ depends on these other repositories: [`pcl_conversions_c11`](#pcl_conversions_c1
 | [`nifti_robot_driver_msgs`](): _The nifti_robot_driver_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas | BSD |
 | [`robot_trajectory_saver_msgs`](): _The robot_trajectory_saver_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
 | [`patrolling_build_graph_msgs`](): _The patrolling_build_graph_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`wireless_network_msgs`](): _A set of useful messages for the TRADR project related to Wireless network monitoring, mapping and predictions_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Ramviyas Parasuraman, Sergio Caccamo | BSD |
+| [`tradr_trajectory_control`](): _The trajectory control package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
 | [`tradr_path_planner_rviz_wp_plugin`](): _The tradr_path_planner_rviz_wp_plugin package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
 | [`exploration_msgs`](): _The exploration_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
 | [`networkanalysis_msgs`](): _Network analysis package in ROS, messages. Developed for TRADR-TJEX_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
 | [`nifti_robot_description`](): _The package containing the NIFTI robot 3D model data which can be loaded in Rviz._ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
-| [`ms_octomap_mapping`](http://ros.org/wiki/octomap_mapping): _Mapping tools to be used with the <a href="http://octomap.github.io/">OctoMap library</a>, implementing a 3D occupancy grid mapping._ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
+| [`ms_octomap_mapping`](http://ros.org/wiki/octomap_mapping): _Mapping tools to be used with the_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
 | [`tradr_path_planner`](): _The tradr_path_planner package - path planner_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
 | [`ms_octomap_server`](http://www.ros.org/wiki/octomap_server): _octomap_server loads a 3D map (as Octree-based OctoMap) and distributes it to other nodes in a compact binary format. It also allows to incrementally build 3D OctoMaps, and provides map saving in the node octomap_saver._ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Armin Hornung | BSD |
-| [`tradr_trajectory_control`](): _The trajectory control package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
 | [`stamped_msgs`](): _std_msgs with headers (timestamps)._ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | TRADR |
 | [`tradr_trajectory_control_msgs`](): _The tradr_trajectory_control_msgs package_ | Riccardo Polvara, Marc Hanheide, Mario Gianni |  | BSD |
+| [`wireless_network_msgs`](): _A set of useful messages for the TRADR project related to Wireless network monitoring, mapping and predictions_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Ramviyas Parasuraman, Sergio Caccamo | BSD |
 | [`nifti_launchers`](): _Global launchers and configuration files_ | Riccardo Polvara, Marc Hanheide, Mario Gianni | Francis Colas | BSD |
 ---
 

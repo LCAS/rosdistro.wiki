@@ -15,14 +15,15 @@ pkgs:
     authors:
     - Manuel Fernandez
     deps: !!set
+      catkin: null
       kinect_control: null
-    description: !!python/unicode 'Description of Asus xtion pro live sensor.'
+    description: Description of Asus xtion pro live sensor.
     license: BSD
     maintainers:
     - Manuel Fernandez
     name: asus_description
     repository: depth_sensors
-    status: source
+    status: released
     url: null
   bayes_people_tracker: &id180
     authors:
@@ -180,24 +181,20 @@ pkgs:
     authors:
     - Marvin Ludersdorfer
     deps: !!set
+      catkin: null
       kinect2_description: null
       kinect_control: null
       kinect_description: null
       senz3d_description: null
       simple_description: null
-    description: !!python/unicode 'URDF and meshes describing the Kinect V2 and Senz3d
-      depth sensors.'
+    description: URDF and meshes describing the Kinect V2 and Senz3d depth sensors.
     license: BSD
     maintainers:
     - Manuel Fernandez
     name: depth_sensors
     repository: depth_sensors
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: repository
-        url: https://github.com/brml/depth_sensors
+    status: released
+    url: https://github.com/brml/depth_sensors
   detector_msg_to_pose_array: &id182
     authors:
     - Christian Dondrup
@@ -267,9 +264,9 @@ pkgs:
     status: released
     url: null
   exploration_msgs: &id219
-    authors: []
+    authors: ''
     deps: !!set
-      boost: null
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -279,7 +276,7 @@ pkgs:
       std_msgs: null
       tf: null
       visualization_msgs: null
-    description: !!python/unicode 'The exploration_msgs package'
+    description: The exploration_msgs package
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -287,7 +284,7 @@ pkgs:
     - Mario Gianni
     name: exploration_msgs
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   flir_pantilt_d46: &id092
     authors:
@@ -980,15 +977,16 @@ pkgs:
   kinect2_description: &id006
     authors:
     - Marvin Ludersdorfer
-    deps: !!set {}
-    description: !!python/unicode "Description of Kinect V2 sensor on a stand.\n \
-      \       This package contains the URDF and meshes describing the Kinect V2."
+    deps: !!set
+      catkin: null
+    description: Description of Kinect V2 sensor on a stand. This package contains
+      the URDF and meshes describing the Kinect V2.
     license: BSD
     maintainers:
     - Manuel Fernandez
     name: kinect2_description
     repository: depth_sensors
-    status: source
+    status: released
     url: null
   kinect2_registration: &id036
     authors: ''
@@ -1031,38 +1029,31 @@ pkgs:
     authors:
     - Marvin Ludersdorfer
     deps: !!set
+      catkin: null
       controller_manager: null
-    description: !!python/unicode 'Publishes the state information for the Kinect
-      stand.'
+    description: Publishes the state information for the Kinect stand.
     license: BSD
     maintainers:
     - Manuel Fernandez
     name: kinect_control
     repository: depth_sensors
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: repository
-        url: https://github.com/brml/depth_sensors
+    status: released
+    url: https://github.com/brml/depth_sensors
   kinect_description: &id008
     authors:
     - Marvin Ludersdorfer
-    deps: !!set {}
-    description: !!python/unicode "Description of Kinect V2 sensor on a stand.\n \
-      \       This package contains the URDF and meshes describing the Kinect V2\n\
-      \        sensor and a stand to place it on."
+    deps: !!set
+      catkin: null
+    description: Description of Kinect V2 sensor on a stand. This package contains
+      the URDF and meshes describing the Kinect V2 sensor and a stand to place it
+      on.
     license: BSD
     maintainers:
     - Marvin Ludersdorfer
     name: kinect_description
     repository: depth_sensors
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: repository
-        url: https://github.com/brml/depth_sensors
+    status: released
+    url: https://github.com/brml/depth_sensors
   libfreenect2: &id041
     authors: ''
     deps: !!set {}
@@ -1289,9 +1280,9 @@ pkgs:
     authors:
     - Armin Hornung
     deps: !!set
+      catkin: null
       ms_octomap_server: null
-    description: !!python/unicode 'Mapping tools to be used with the <a href="http://octomap.github.io/">OctoMap
-      library</a>, implementing a 3D occupancy grid mapping.'
+    description: Mapping tools to be used with the
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -1299,19 +1290,14 @@ pkgs:
     - Mario Gianni
     name: ms_octomap_mapping
     repository: tradr_uol
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://ros.org/wiki/octomap_mapping
+    status: released
+    url: http://ros.org/wiki/octomap_mapping
   ms_octomap_server: &id221
     authors:
     - Armin Hornung
     deps: !!set
+      catkin: null
       dynamic_reconfigure: null
-      libpcl-all: null
-      libpcl-all-dev: null
       nav_msgs: null
       nodelet: null
       octomap: null
@@ -1325,10 +1311,9 @@ pkgs:
       std_msgs: null
       std_srvs: null
       visualization_msgs: null
-    description: !!python/unicode 'octomap_server loads a 3D map (as Octree-based
-      OctoMap) and distributes it to other nodes in a compact binary format. It also
-      allows to incrementally build 3D OctoMaps, and provides map saving in the node
-      octomap_saver.'
+    description: octomap_server loads a 3D map (as Octree-based OctoMap) and distributes
+      it to other nodes in a compact binary format. It also allows to incrementally
+      build 3D OctoMaps, and provides map saving in the node octomap_saver.
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -1336,12 +1321,8 @@ pkgs:
     - Mario Gianni
     name: ms_octomap_server
     repository: tradr_uol
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://www.ros.org/wiki/octomap_server
+    status: released
+    url: http://www.ros.org/wiki/octomap_server
   music_player: &id199
     authors:
     - Nils Bore
@@ -1482,15 +1463,15 @@ pkgs:
     status: source
     url: null
   networkanalysis_msgs: &id222
-    authors: []
+    authors: ''
     deps: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       message_generation: null
       message_runtime: null
       std_msgs: null
-    description: !!python/unicode 'Network analysis package in ROS, messages. Developed
-      for TRADR-TJEX'
+    description: Network analysis package in ROS, messages. Developed for TRADR-TJEX
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -1498,13 +1479,14 @@ pkgs:
     - Mario Gianni
     name: networkanalysis_msgs
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   nifti_launchers: &id223
     authors:
     - Francis Colas
-    deps: !!set {}
-    description: !!python/unicode 'Global launchers and configuration files'
+    deps: !!set
+      catkin: null
+    description: Global launchers and configuration files
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -1512,18 +1494,19 @@ pkgs:
     - Mario Gianni
     name: nifti_launchers
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   nifti_robot_description: &id224
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       dynamic_reconfigure: null
       rosgraph: null
       rospack: null
       rospy: null
       xacro: null
-    description: !!python/unicode 'The package containing the NIFTI robot 3D model
-      data which can be loaded in Rviz.'
+    description: The package containing the NIFTI robot 3D model data which can be
+      loaded in Rviz.
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -1531,18 +1514,19 @@ pkgs:
     - Mario Gianni
     name: nifti_robot_description
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   nifti_robot_driver_msgs: &id225
     authors:
     - Francis Colas
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
       nav_msgs: null
       std_msgs: null
-    description: !!python/unicode 'The nifti_robot_driver_msgs package'
+    description: The nifti_robot_driver_msgs package
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -1550,16 +1534,17 @@ pkgs:
     - Mario Gianni
     name: nifti_robot_driver_msgs
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   nifti_teleop: &id226
     authors:
     - Francis Colas
-    - !!python/str "Renaud Dub\xE9"
+    - "Renaud Dub\xE9"
     - Abel Gawel
     - Martin Pecka
     deps: !!set
       actionlib: null
+      catkin: null
       geometry_msgs: null
       joy: null
       message_generation: null
@@ -1571,7 +1556,7 @@ pkgs:
       std_msgs: null
       tf: null
       topic_tools: null
-    description: !!python/unicode 'The nifti_teleop package'
+    description: The nifti_teleop package
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -1579,7 +1564,7 @@ pkgs:
     - Mario Gianni
     name: nifti_teleop
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   obstacle_avoidance: &id102
     authors: []
@@ -1683,9 +1668,9 @@ pkgs:
     status: released
     url: null
   patrolling_build_graph_msgs: &id227
-    authors: []
+    authors: ''
     deps: !!set
-      boost: null
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -1695,7 +1680,7 @@ pkgs:
       std_msgs: null
       tf: null
       visualization_msgs: null
-    description: !!python/unicode 'The patrolling_build_graph_msgs package'
+    description: The patrolling_build_graph_msgs package
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -1703,7 +1688,7 @@ pkgs:
     - Mario Gianni
     name: patrolling_build_graph_msgs
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   pcl_catkin_c11: &id051
     authors:
@@ -2514,9 +2499,10 @@ pkgs:
     status: released
     url: null
   robot_trajectory_saver_msgs: &id228
-    authors: []
+    authors: ''
     deps: !!set
       actionlib: null
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -2527,7 +2513,7 @@ pkgs:
       std_msgs: null
       tf: null
       visualization_msgs: null
-    description: !!python/unicode 'The robot_trajectory_saver_msgs package'
+    description: The robot_trajectory_saver_msgs package
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -2535,7 +2521,7 @@ pkgs:
     - Mario Gianni
     name: robot_trajectory_saver_msgs
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   ros_numpy: &id076
     authors:
@@ -3010,20 +2996,17 @@ pkgs:
   senz3d_description: &id009
     authors:
     - Marvin Ludersdorfer
-    deps: !!set {}
-    description: !!python/unicode "Description of Senz3d sensor.\n        This package\
-      \ contains the URDF and meshes describing the Senz3d web\n        camera."
+    deps: !!set
+      catkin: null
+    description: Description of Senz3d sensor. This package contains the URDF and
+      meshes describing the Senz3d web camera.
     license: BSD
     maintainers:
     - Manuel Fernandez
     name: senz3d_description
     repository: depth_sensors
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: repository
-        url: https://github.com/brml/depth_sensors
+    status: released
+    url: https://github.com/brml/depth_sensors
   sicks300: &id098
     authors:
     - Dimitri Bohlender
@@ -3063,21 +3046,17 @@ pkgs:
   simple_description: &id010
     authors:
     - Marvin Ludersdorfer
-    deps: !!set {}
-    description: !!python/unicode "Description of a very simple color camera for debugging\
-      \ purposes.\n        This package contains the URDF describing a simple RGB\
-      \ camera."
+    deps: !!set
+      catkin: null
+    description: Description of a very simple color camera for debugging purposes.
+      This package contains the URDF describing a simple RGB camera.
     license: BSD
     maintainers:
     - Manuel Fernandez
     name: simple_description
     repository: depth_sensors
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: repository
-        url: https://github.com/brml/depth_sensors
+    status: released
+    url: https://github.com/brml/depth_sensors
   sl: &id099
     authors:
     - Stefan Schaal
@@ -3763,12 +3742,13 @@ pkgs:
     status: source
     url: null
   stamped_msgs: &id229
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       message_generation: null
       message_runtime: null
       std_msgs: null
-    description: !!python/unicode 'std_msgs with headers (timestamps).'
+    description: std_msgs with headers (timestamps).
     license: TRADR
     maintainers:
     - Riccardo Polvara
@@ -3776,7 +3756,7 @@ pkgs:
     - Mario Gianni
     name: stamped_msgs
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   state_checker: &id149
     authors:
@@ -4578,13 +4558,12 @@ pkgs:
     status: source
     url: null
   tradr_path_planner: &id230
-    authors: []
+    authors: ''
     deps: !!set
       actionlib: null
       actionlib_msgs: null
-      boost: null
+      catkin: null
       dynamic_reconfigure: null
-      eigen: null
       geometry_msgs: null
       interactive_markers: null
       laser_geometry: null
@@ -4600,7 +4579,7 @@ pkgs:
       tf: null
       tradr_trajectory_control_msgs: null
       wireless_network_msgs: null
-    description: !!python/unicode 'The tradr_path_planner package - path planner'
+    description: The tradr_path_planner package - path planner
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -4608,11 +4587,12 @@ pkgs:
     - Mario Gianni
     name: tradr_path_planner
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   tradr_path_planner_rviz_wp_plugin: &id231
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       class_loader: null
       dynamic_reconfigure: null
       exploration_msgs: null
@@ -4623,14 +4603,13 @@ pkgs:
       pcl_catkin_c11: null
       pcl_conversions_c11: null
       pcl_ros_c11: null
-      qtbase5-dev: null
       rviz: null
       std_msgs: null
       tf: null
       tradr_path_planner: null
       tradr_trajectory_control_msgs: null
       wireless_network_msgs: null
-    description: !!python/unicode 'The tradr_path_planner_rviz_wp_plugin package'
+    description: The tradr_path_planner_rviz_wp_plugin package
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -4638,14 +4617,14 @@ pkgs:
     - Mario Gianni
     name: tradr_path_planner_rviz_wp_plugin
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   tradr_trajectory_control: &id232
-    authors: []
+    authors: ''
     deps: !!set
       actionlib: null
       actionlib_msgs: null
-      boost: null
+      catkin: null
       geometry_msgs: null
       message_runtime: null
       nav_msgs: null
@@ -4658,7 +4637,7 @@ pkgs:
       tradr_path_planner: null
       tradr_trajectory_control_msgs: null
       visualization_msgs: null
-    description: !!python/unicode 'The trajectory control package'
+    description: The trajectory control package
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -4666,13 +4645,14 @@ pkgs:
     - Mario Gianni
     name: tradr_trajectory_control
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   tradr_trajectory_control_msgs: &id233
-    authors: []
+    authors: ''
     deps: !!set
       actionlib: null
       actionlib_msgs: null
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -4683,7 +4663,7 @@ pkgs:
       std_msgs: null
       tf: null
       visualization_msgs: null
-    description: !!python/unicode 'The tradr_trajectory_control_msgs package'
+    description: The tradr_trajectory_control_msgs package
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -4691,7 +4671,7 @@ pkgs:
     - Mario Gianni
     name: tradr_trajectory_control_msgs
     repository: tradr_uol
-    status: source
+    status: released
     url: null
   twitter_bootstrap: &id235
     authors: ''
@@ -4986,14 +4966,15 @@ pkgs:
     - Ramviyas Parasuraman
     - Sergio Caccamo
     deps: !!set
+      catkin: null
       message_generation: null
       message_runtime: null
       roscpp: null
       rospy: null
       sensor_msgs: null
       std_msgs: null
-    description: !!python/unicode 'A set of useful messages for the TRADR project
-      related to Wireless network monitoring, mapping and predictions'
+    description: A set of useful messages for the TRADR project related to Wireless
+      network monitoring, mapping and predictions
     license: BSD
     maintainers:
     - Riccardo Polvara
@@ -5001,7 +4982,7 @@ pkgs:
     - Mario Gianni
     name: wireless_network_msgs
     repository: tradr_uol
-    status: source
+    status: released
     url: null
 repositories:
   acado:
@@ -5055,6 +5036,7 @@ repositories:
     version: master
   depth_sensors:
     external_dependencies: !!set
+      catkin: null
       controller_manager: null
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__depth_sensors__ubuntu_bionic_amd64/
@@ -5066,12 +5048,12 @@ repositories:
       kinect_description: *id008
       senz3d_description: *id009
       simple_description: *id010
-    release_url: null
-    release_version: null
+    release_url: https://github.com/lcas-releases/depth_sensors.git
+    release_version: 0.1.0-1
     required_by_repositories: !!set
       ncnr_uol: null
     requires_repositories: !!set {}
-    status: source
+    status: released
     type: git
     url: https://github.com/LCAS/depth_sensors.git
     version: melodic-devel
@@ -5301,7 +5283,7 @@ repositories:
     packages:
       image_to_v4l2loopback: *id039
     release_url: https://github.com/lcas-releases/image_to_v4l2loopback.git
-    release_version: 0.1.1-1
+    release_version: 0.1.2-1
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
     status: released
@@ -6734,16 +6716,13 @@ repositories:
     external_dependencies: !!set
       actionlib: null
       actionlib_msgs: null
-      boost: null
+      catkin: null
       class_loader: null
       dynamic_reconfigure: null
-      eigen: null
       geometry_msgs: null
       interactive_markers: null
       joy: null
       laser_geometry: null
-      libpcl-all: null
-      libpcl-all-dev: null
       message_filters: null
       message_generation: null
       message_runtime: null
@@ -6752,7 +6731,6 @@ repositories:
       octomap: null
       octomap_msgs: null
       octomap_ros: null
-      qtbase5-dev: null
       roscpp: null
       rosgraph: null
       rospack: null
@@ -6794,15 +6772,15 @@ repositories:
       tradr_trajectory_control: *id232
       tradr_trajectory_control_msgs: *id233
       wireless_network_msgs: *id234
-    release_url: null
-    release_version: null
+    release_url: https://github.com/lcas-releases/tradr_uol.git
+    release_version: 1.1.0-1
     required_by_repositories: !!set
       ncnr_uol: null
     requires_repositories: !!set
       pcl_catkin_c11: null
       pcl_conversions_c11: null
       perception_pcl_c11: null
-    status: source
+    status: released
     type: git
     url: https://github.com/LCAS/tradr_uol.git
     version: melodic-devel

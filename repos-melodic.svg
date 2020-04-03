@@ -45,8 +45,8 @@
 </g>
 <!-- depth_sensors -->
 <g id="node4" class="node"><title>depth_sensors</title>
-<g id="a_node4"><a xlink:href="https://github.com/LCAS/depth_sensors.git" xlink:title="externals dependencies: controller_manager">
-<polygon fill="none" stroke="#aa0000" points="1964,-995 1961,-999 1940,-999 1937,-995 1866,-995 1866,-909 1964,-909 1964,-995"/>
+<g id="a_node4"><a xlink:href="https://github.com/LCAS/depth_sensors.git" xlink:title="externals dependencies: catkin, controller_manager">
+<polygon fill="none" stroke="#00aa00" points="1964,-995 1961,-999 1940,-999 1937,-995 1866,-995 1866,-909 1964,-909 1964,-995"/>
 <text text-anchor="start" x="1874" y="-980.8" font-family="Times,serif" font-weight="bold" font-size="14.00">depth_sensors</text>
 <text text-anchor="start" x="1874" y="-971.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="1879" y="-971.6" font-family="Times,serif" font-style="italic" font-size="8.00">asus_description</text>
@@ -304,8 +304,8 @@
  &#160;tradr_uol
  &#160;depth_sensors
  &#160;franka_ros_lcas">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M1731.3,-1162.9C1766.6,-1128.6 1816.7,-1078.2 1857,-1031 1864.5,-1022.3 1872,-1012.7 1879.2,-1003.3"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1882.15,-1005.2 1885.3,-995.09 1876.53,-1001.03 1882.15,-1005.2"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1731.3,-1162.9C1766.6,-1128.6 1816.7,-1078.2 1857,-1031 1864.5,-1022.3 1872,-1012.7 1879.2,-1003.3"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1882.15,-1005.2 1885.3,-995.09 1876.53,-1001.03 1882.15,-1005.2"/>
 </a>
 </g>
 </g>
@@ -361,8 +361,8 @@
 </g>
 <!-- tradr_uol -->
 <g id="node18" class="node"><title>tradr_uol</title>
-<g id="a_node18"><a xlink:href="https://github.com/LCAS/tradr_uol.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, boost, class_loader, dynamic_reconfigure, eigen, geometry_msgs, interactive_markers, joy, laser_geometry, libpcl&#45;all, libpcl&#45;all&#45;dev, message_filters, message_generation, message_runtime, nav_msgs, nodelet, octomap, octomap_msgs, octomap_ros, qtbase5&#45;dev, roscpp, rosgraph, rospack, rospy, rviz, sensor_msgs, std_msgs, std_srvs, tf, topic_tools, visualization_msgs, xacro">
-<polygon fill="none" stroke="#aa0000" points="1613,-1031 1610,-1035 1589,-1035 1586,-1031 1479,-1031 1479,-873 1613,-873 1613,-1031"/>
+<g id="a_node18"><a xlink:href="https://github.com/LCAS/tradr_uol.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, catkin, class_loader, dynamic_reconfigure, geometry_msgs, interactive_markers, joy, laser_geometry, message_filters, message_generation, message_runtime, nav_msgs, nodelet, octomap, octomap_msgs, octomap_ros, roscpp, rosgraph, rospack, rospy, rviz, sensor_msgs, std_msgs, std_srvs, tf, topic_tools, visualization_msgs, xacro">
+<polygon fill="none" stroke="#00aa00" points="1613,-1031 1610,-1035 1589,-1035 1586,-1031 1479,-1031 1479,-873 1613,-873 1613,-1031"/>
 <text text-anchor="start" x="1487" y="-1016.8" font-family="Times,serif" font-weight="bold" font-size="14.00">tradr_uol</text>
 <text text-anchor="start" x="1487" y="-1007.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="1492" y="-1007.6" font-family="Times,serif" font-style="italic" font-size="8.00">exploration_msgs</text>
@@ -408,8 +408,8 @@
  &#160;tradr_uol
  &#160;depth_sensors
  &#160;franka_ros_lcas">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M1663.4,-1162.8C1644.7,-1129.3 1617.8,-1081.4 1594.6,-1039.8"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1597.58,-1037.97 1589.6,-1031 1591.5,-1041.42 1597.58,-1037.97"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1663.4,-1162.8C1644.7,-1129.3 1617.8,-1081.4 1594.6,-1039.8"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1597.58,-1037.97 1589.6,-1031 1591.5,-1041.42 1597.58,-1037.97"/>
 </a>
 </g>
 </g>
