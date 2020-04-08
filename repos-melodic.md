@@ -842,11 +842,12 @@ depends on these other repositories: [`whycon`](#whycon)
 | ------- | ---------- | ------- | ------- |
 | [`snap_cart_control`](): _The snap_cart_control package_ | sergi |  | TODO |
 | [`obstacle_avoidance`](): _The obstacle_avoidance package_ | Marc Hanheide |  | TODO |
-| [`whycon_loc`](): _The whycon_loc package_ | Marc Hanheide | Marc Hanheide | TODO |
+| [`snap_cart_teleoperation`](): _The snap_cart_teleoperation package_ | sergi |  | TODO |
 | [`mqtt_bridge`](http://www.ros.org/wiki/mqtt_bridge): _The mqtt_bridge package_ | Marc Hanheide | Junya Hayashi | MIT |
+| [`snap_cart_localisation`](): _The snap_cart_localisation package_ | sergi |  | TODO |
 | [`snap_cart_gazebo`](): _The snap_cart_gazebo package_ | sergi |  | TODO |
 | [`obstacle_detection`](): _The obstacle_detection package_ | Marc Hanheide |  | TODO |
-| [`snap_teleop`](): _The snap_teleop package_ | Marc Hanheide |  | TODO |
+| [`snap_cart_navigation`](): _The snap_cart_navigation package_ | sergi |  | TODO |
 | [`snap_cart_driver`](https://www.snapfulfil.com/solutions/snapcart/): _The snap_cart_driver package is used to interface with the motors on the snap cart._ | Richard Voice |  | TODO |
 | [`snap_cart_description`](): _The snap_cart_description package_ | sergi |  | TODO |
 ---
@@ -1183,7 +1184,7 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-twist-mux ros-melodic-thorvald-can-devices ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.3.0-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.3.1-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/Thorvald.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/)
 
