@@ -2386,7 +2386,7 @@ Install using `apt install ros-kinetic-velodyne-pointcloud-oru`.
 
 <img src="ubuntu.svg" height="12px"/> released version: **`1.5.5-1`** (via release repository: https://github.com/LCAS/velodyne-release.git)
 
-<img src="git.svg" height="12px"/> source code: https://github.com/dan11003/velodyne_pointcloud_oru (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/dan11003/velodyne_pointcloud_oru.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64/)
 
 
 

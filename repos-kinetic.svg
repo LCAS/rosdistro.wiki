@@ -434,7 +434,7 @@
 </g>
 <!-- velodyne_oru -->
 <g id="node18" class="node"><title>velodyne_oru</title>
-<g id="a_node18"><a xlink:href="https://github.com/dan11003/velodyne_pointcloud_oru" xlink:title="externals dependencies: angles, catkin, diagnostic_updater, dynamic_reconfigure, nodelet, roscpp, roslaunch, roslib, roslint, rostest, rosunit, sensor_msgs, tf, tf2_ros, velodyne, velodyne_driver, velodyne_msgs">
+<g id="a_node18"><a xlink:href="https://github.com/dan11003/velodyne_pointcloud_oru.git" xlink:title="externals dependencies: angles, catkin, diagnostic_updater, dynamic_reconfigure, nodelet, roscpp, roslaunch, roslib, roslint, rostest, rosunit, sensor_msgs, tf, tf2_ros, velodyne, velodyne_driver, velodyne_msgs">
 <polygon fill="none" stroke="#00aa00" points="3340.03,-1059 3337.03,-1063 3316.03,-1063 3313.03,-1059 3239.03,-1059 3239.03,-1021 3340.03,-1021 3340.03,-1059"/>
 <text text-anchor="start" x="3247.03" y="-1044.8" font-family="Times,serif" font-weight="bold" font-size="14.00">velodyne_oru</text>
 <text text-anchor="start" x="3247.03" y="-1035.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
@@ -445,7 +445,7 @@
 </g>
 <!-- ndt_tools&#45;&gt;velodyne_oru -->
 <g id="edge11" class="edge"><title>ndt_tools&#45;&gt;velodyne_oru</title>
-<g id="a_edge11"><a xlink:href="https://github.com/dan11003/velodyne_pointcloud_oru" xlink:title="&quot;ndt_tools&quot; requires:
+<g id="a_edge11"><a xlink:href="https://github.com/dan11003/velodyne_pointcloud_oru.git" xlink:title="&quot;ndt_tools&quot; requires:
  &#160;velodyne_oru
  &#160;ndt_core">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M3320.03,-1404.9C3316.43,-1355.2 3309.43,-1260 3302.53,-1179 3299.23,-1141.1 3295.03,-1097.4 3292.33,-1069.5"/>
@@ -455,7 +455,7 @@
 </g>
 <!-- ndt_core&#45;&gt;velodyne_oru -->
 <g id="edge12" class="edge"><title>ndt_core&#45;&gt;velodyne_oru</title>
-<g id="a_edge12"><a xlink:href="https://github.com/dan11003/velodyne_pointcloud_oru" xlink:title="&quot;ndt_core&quot; requires:
+<g id="a_edge12"><a xlink:href="https://github.com/dan11003/velodyne_pointcloud_oru.git" xlink:title="&quot;ndt_core&quot; requires:
  &#160;velodyne_oru">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M3263.53,-1182.8C3269.73,-1148.9 3278.63,-1099.9 3284.33,-1069.3"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="3287.81,-1069.76 3286.13,-1059.3 3280.92,-1068.52 3287.81,-1069.76"/>

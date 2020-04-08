@@ -1699,7 +1699,7 @@
 </g>
 <!-- velodyne_oru -->
 <g id="node57" class="node"><title>velodyne_oru</title>
-<g id="a_node57"><a xlink:href="https://github.com/dan11003/velodyne_pointcloud_oru" xlink:title="externals dependencies: angles, catkin, diagnostic_updater, dynamic_reconfigure, nodelet, roscpp, roslaunch, roslib, roslint, rostest, rosunit, sensor_msgs, tf, tf2_ros, velodyne, velodyne_driver, velodyne_msgs">
+<g id="a_node57"><a xlink:href="https://github.com/dan11003/velodyne_pointcloud_oru.git" xlink:title="externals dependencies: angles, catkin, diagnostic_updater, dynamic_reconfigure, nodelet, roscpp, roslaunch, roslib, roslint, rostest, rosunit, sensor_msgs, tf, tf2_ros, velodyne, velodyne_driver, velodyne_msgs">
 <polygon fill="none" stroke="#00aa00" points="3865.5,-1225 3862.5,-1229 3841.5,-1229 3838.5,-1225 3764.5,-1225 3764.5,-1187 3865.5,-1187 3865.5,-1225"/>
 <text text-anchor="start" x="3772.5" y="-1210.8" font-family="Times,serif" font-weight="bold" font-size="14.00">velodyne_oru</text>
 <text text-anchor="start" x="3772.5" y="-1201.6" font-family="Times,serif" font-size="8.00"> &#160;</text>

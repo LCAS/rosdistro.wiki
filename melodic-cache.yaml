@@ -6917,7 +6917,7 @@ repositories:
     requires_repositories: !!set {}
     status: released
     type: git
-    url: https://github.com/dan11003/velodyne_pointcloud_oru
+    url: https://github.com/dan11003/velodyne_pointcloud_oru.git
     version: master
   whycon:
     external_dependencies: !!set
