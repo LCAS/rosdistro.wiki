@@ -1,5 +1,6 @@
 * [Home (Using the L-CAS distribution)](https://github.com/LCAS/rosdistro/wiki)
     * [[Releasing Packages]]
+    * rosdistro index status: ![Validate rosdistro](https://github.com/LCAS/rosdistro/workflows/Validate%20rosdistro/badge.svg?branch=master)
     * [batch install of L-CAS distribution on a fresh machine](https://github.com/LCAS/rosdistro/wiki#batch-install)
     * [developer setting](https://github.com/LCAS/rosdistro/wiki#developing-in-the-l-cas-environment)
 * ROS Kinetic (on Ubuntu 16.04LTS)
