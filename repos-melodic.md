@@ -503,6 +503,7 @@ depends on these other repositories: [`um7`](#um7)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
 , [`strands_navigation`](#strands_navigation)
+, [`topological_navigation`](#topological_navigation)
 , [`slackeros`](#slackeros)
 , [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
 , [`sentor`](#sentor)
@@ -622,13 +623,13 @@ Install using `apt install ros-melodic-rosduct`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-polytunnel-navigation-actions`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/SAGARobotics/AgriNav-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.3-1`** (via release repository: https://github.com/SAGARobotics/AgriNav-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/AgriNav.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64/)
 
 
 ## Repository dependencies
-depends on these other repositories: [`strands_navigation`](#strands_navigation)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
 
 
 
@@ -968,7 +969,8 @@ Install using `apt install ros-melodic-sim-clock ros-melodic-prism-strands ros-m
 
 
 ## Repository dependencies
-depends on these other repositories: [`strands_navigation`](#strands_navigation)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
+, [`strands_navigation`](#strands_navigation)
 , [`strands_apps`](#strands_apps)
 
 
@@ -1035,7 +1037,7 @@ Install using `apt install ros-melodic-calibrate-chest ros-melodic-param-loader 
 
 # strands_navigation
 ## Install from released Ubuntu packages
-Install using `apt install ros-melodic-topological-rviz-tools ros-melodic-monitored-navigation ros-melodic-pose-initialiser ros-melodic-strands-navigation ros-melodic-strands-navigation-msgs ros-melodic-topological-navigation ros-melodic-emergency-behaviours ros-melodic-nav-goals-generator ros-melodic-topological-utils ros-melodic-topological-logging-manager ros-melodic-joy-map-saver`.
+Install using `apt install ros-melodic-topological-rviz-tools ros-melodic-monitored-navigation ros-melodic-pose-initialiser ros-melodic-strands-navigation ros-melodic-strands-navigation-msgs ros-melodic-emergency-behaviours ros-melodic-nav-goals-generator ros-melodic-topological-logging-manager ros-melodic-joy-map-saver`.
 
 <img src="ubuntu.svg" height="12px"/> released version: **`1.1.0-1`** (via release repository: https://github.com/strands-project-releases/strands_navigation.git)
 
@@ -1043,11 +1045,9 @@ Install using `apt install ros-melodic-topological-rviz-tools ros-melodic-monito
 
 
 ## Repository dependencies
-depends on these other repositories: [`strands_morse`](#strands_morse)
-, [`fremen`](#fremen)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
 , [`strands_apps`](#strands_apps)
 , [`strands_movebase`](#strands_movebase)
-, [`scitos_apps`](#scitos_apps)
 
 
 
@@ -1060,10 +1060,8 @@ depends on these other repositories: [`strands_morse`](#strands_morse)
 | [`pose_initialiser`](https://github.com/strands-project/strands_navigation): _The pose_initialiser package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`strands_navigation`](): _The strands_navigation package_ | Bruno Lacerda |  | MIT |
 | [`strands_navigation_msgs`](http://www/): _The strands_navigation_msgs package_ | Bruno Lacerda | Bruno Lacerda | MIT |
-| [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`emergency_behaviours`](): _The emergency_behaviours package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`nav_goals_generator`](): _The nav_goals_generator package_ | Lars Kunze | Lars Kunze | MIT |
-| [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
 | [`topological_logging_manager`](https://github.com/strands-project/strands_navigation): _The topological_logging_manager package_ | cdondrup |  | MIT |
 | [`joy_map_saver`](https://github.com/strands-project/strands_navigation): _The map_saver package_ | Jaime Pulido Fentanes, Christian Dondrup | Christian Dondrup, Jaime Pulido Fentanes | MIT |
 ---
@@ -1211,19 +1209,19 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 ---
 
 # topological_navigation
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-topological-navigation ros-melodic-topological-utils`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-1`** (via release repository: https://github.com/lcas-releases/topological_navigation.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topological_navigation.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64/)
 
 
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: topological_navigation
-    uri: https://github.com/LCAS/topological_navigation.git
-    version: master
-```
+## Repository dependencies
+depends on these other repositories: [`fremen`](#fremen)
+, [`strands_navigation`](#strands_navigation)
+, [`scitos_apps`](#scitos_apps)
+, [`strands_morse`](#strands_morse)
 
 
 
@@ -1325,7 +1323,7 @@ Install using `apt install ros-melodic-um7`.
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`strands_navigation`](#strands_navigation)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
 , [`thorvald`](#thorvald)
 
 
