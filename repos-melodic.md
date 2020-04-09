@@ -1039,7 +1039,7 @@ Install using `apt install ros-melodic-calibrate-chest ros-melodic-param-loader 
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-topological-rviz-tools ros-melodic-monitored-navigation ros-melodic-pose-initialiser ros-melodic-strands-navigation ros-melodic-strands-navigation-msgs ros-melodic-emergency-behaviours ros-melodic-nav-goals-generator ros-melodic-topological-logging-manager ros-melodic-joy-map-saver`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.1.0-1`** (via release repository: https://github.com/strands-project-releases/strands_navigation.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.0-1`** (via release repository: https://github.com/strands-project-releases/strands_navigation.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_navigation.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64/)
 

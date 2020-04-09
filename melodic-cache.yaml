@@ -6429,7 +6429,7 @@ repositories:
       topological_logging_manager: *id177
       topological_rviz_tools: *id178
     release_url: https://github.com/strands-project-releases/strands_navigation.git
-    release_version: 1.1.0-1
+    release_version: 1.2.0-1
     required_by_repositories: !!set
       rasberry: null
       strands_executive: null
