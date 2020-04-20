@@ -740,7 +740,7 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-sentor`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.0.3-1`** (via release repository: https://github.com/lcas-releases/sentor.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.1.0-1`** (via release repository: https://github.com/lcas-releases/sentor.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sentor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sentor__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sentor__ubuntu_bionic_amd64/)
 
@@ -1037,9 +1037,9 @@ Install using `apt install ros-melodic-calibrate-chest ros-melodic-param-loader 
 
 # strands_navigation
 ## Install from released Ubuntu packages
-Install using `apt install ros-melodic-topological-rviz-tools ros-melodic-monitored-navigation ros-melodic-pose-initialiser ros-melodic-strands-navigation ros-melodic-strands-navigation-msgs ros-melodic-emergency-behaviours ros-melodic-nav-goals-generator ros-melodic-topological-logging-manager ros-melodic-joy-map-saver`.
+Install using `apt install ros-melodic-monitored-navigation ros-melodic-pose-initialiser ros-melodic-strands-navigation ros-melodic-strands-navigation-msgs ros-melodic-emergency-behaviours ros-melodic-nav-goals-generator ros-melodic-topological-logging-manager ros-melodic-joy-map-saver`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.2.0-1`** (via release repository: https://github.com/strands-project-releases/strands_navigation.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-1`** (via release repository: https://github.com/strands-project-releases/strands_navigation.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/strands-project/strands_navigation.git (branch: `indigo-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__strands_navigation__ubuntu_bionic_amd64/)
 
@@ -1055,7 +1055,6 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`topological_rviz_tools`](): _Topological map construction for strands_ | Michal Staniaszek | Michal Staniaszek | BSD |
 | [`monitored_navigation`](): _The monitored_navigation package_ | Bruno Lacerda |  | MIT |
 | [`pose_initialiser`](https://github.com/strands-project/strands_navigation): _The pose_initialiser package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`strands_navigation`](): _The strands_navigation package_ | Bruno Lacerda |  | MIT |
@@ -1210,9 +1209,9 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 
 # topological_navigation
 ## Install from released Ubuntu packages
-Install using `apt install ros-melodic-topological-navigation ros-melodic-topological-utils`.
+Install using `apt install ros-melodic-topological-navigation ros-melodic-topological-rviz-tools ros-melodic-topological-utils`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-1`** (via release repository: https://github.com/lcas-releases/topological_navigation.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.1.0-1`** (via release repository: https://github.com/lcas-releases/topological_navigation.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topological_navigation.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64/)
 
@@ -1230,6 +1229,7 @@ depends on these other repositories: [`fremen`](#fremen)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`topological_rviz_tools`](): _Topological map construction for strands_ | Michal Staniaszek | Michal Staniaszek | BSD |
 | [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
 ---
 
