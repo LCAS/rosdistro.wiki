@@ -492,7 +492,10 @@ depends on these other repositories: [`oru_navigation`](#oru_navigation)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`gazebo_contact_monitor`](#gazebo_contact_monitor)
+depends on these other repositories: [`spencer_people_tracking`](#spencer_people_tracking)
+, [`strands_qsr_lib`](#strands_qsr_lib)
+, [`strands_perception_people`](#strands_perception_people)
+, [`gazebo_contact_monitor`](#gazebo_contact_monitor)
 , [`oru_navigation`](#oru_navigation)
 
 
@@ -501,11 +504,12 @@ depends on these other repositories: [`gazebo_contact_monitor`](#gazebo_contact_
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_base_simulation`](): _Gazebo world configurations and simulated forklifts used in other packages._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| [`iliad_dynamic_constraints`](): _Contains several works regarding local alterations of speeds or constraints. dynamic_constraints_node.py captures trajectories from the execution node to the controller node and changes spatial and speed constraints. QSR2constraints_node.py analyzes and plots in rviz current qtc state and publishes speed restrictions based on those. QTCplot.py forks QSR2constraints_node state calculus and plotting._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| [`gazebo_plugin_actor_collision`](): _Gazebo plugin based on actor_collisions example in gazebo repo. See https://bitbucket.org/osrf/gazebo/src/56a38a853d94a21529218f094786ac1ad3b398a6/examples/plugins/actor_collisions/?at=gazebo8_8.6.0_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`iliad_citi_controller`](): _cititruck driver for manual control_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`iliad_human_aware_navigation`](): _The iliad_human_aware_navigation package_ | Manuel Fdez. | Manuel Fdez. | MIT |
+| [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`gazebo_plugin_actor_collision`](): _Gazebo plugin based on actor_collisions example in gazebo repo. See https://bitbucket.org/osrf/gazebo/src/56a38a853d94a21529218f094786ac1ad3b398a6/examples/plugins/actor_collisions/?at=gazebo8_8.6.0_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`iliad_base_simulation`](): _Gazebo world configurations and simulated forklifts used in other packages._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`iliad_hrsi`](): _Contains several works regarding local alterations of speeds or constraints. dynamic_constraints_node.py captures trajectories from the execution node to the controller node and changes spatial and speed constraints. QSR2constraints_node.py analyzes and plots in rviz current qtc state and publishes speed restrictions based on those. QTCplot.py forks QSR2constraints_node state calculus and plotting._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 ---
 
 # lcas_iliad_experiments
