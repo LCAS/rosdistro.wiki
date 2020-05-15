@@ -174,9 +174,6 @@ Install using `apt install ros-melodic-contact-monitor`.
     version: master
 ```
 
-## Repository dependencies
-depends on these other repositories: [`thorvald`](#thorvald)
-
 
 
 ## Included packages
@@ -185,10 +182,13 @@ depends on these other repositories: [`thorvald`](#thorvald)
 | ------- | ---------- | ------- | ------- |
 | [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
 | [`graspberry_bringup`](): _The graspberry_bringup package_ | Marc Hanheide |  | TODO |
+| [`graspberry_ikfast_scara_arm1_plugin`](): _The graspberry_ikfast_scara_arm1_plugin package_ | jaycee |  | TODO |
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
+| [`graspberry_control`](): _The graspberry_control package_ | jaycee |  | TODO |
+| [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
-| [`graspberry_planning`](): _The graspberry_planning package_ | Sariah Mghames |  | TODO |
-| [`graspberry_moveit`](): _The graspberry_moveit package_ | sariah |  | TODO |
+| [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the graspberry with the MoveIt! Motion Planning Framework_ | Jaycee | Jaycee | BSD |
+| [`graspberry_ikfast_scara_arm0_plugin`](): _The graspberry_ikfast_scara_arm0_plugin package_ | jaycee |  | TODO |
 ---
 
 # iai_kinect2
@@ -503,6 +503,7 @@ depends on these other repositories: [`um7`](#um7)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
 , [`strands_navigation`](#strands_navigation)
+, [`realsense_ros`](#realsense_ros)
 , [`topological_navigation`](#topological_navigation)
 , [`slackeros`](#slackeros)
 , [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
@@ -516,20 +517,30 @@ depends on these other repositories: [`um7`](#um7)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
-| [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
-| [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
+| [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the graspberry with the MoveIt! Motion Planning Framework_ | Jaycee | Jaycee | BSD |
+| [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
-| [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
-| [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
-| [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
-| [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
+| [`graspberry_bringup`](): _The graspberry_bringup package_ | Marc Hanheide |  | TODO |
+| [`graspberry_ikfast_scara_arm1_plugin`](): _The graspberry_ikfast_scara_arm1_plugin package_ | jaycee |  | TODO |
+| [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
 | [`toc`](): _The toc package_ | Marc Hanheide |  | MIT |
 | [`rasberry_uv`](): _The rasberry_uv package_ | marc-hanheide | gpdas | TODO |
 | [`rasberry_bringup`](): _The rasberry_bringup package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
 | [`rasberry_coordination`](): _The rasberry_coordination package_ | marc | gpdas | TODO |
 | [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
+| [`graspberry_ikfast_scara_arm0_plugin`](): _The graspberry_ikfast_scara_arm0_plugin package_ | jaycee |  | TODO |
+| [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
+| [`graspberry_control`](): _The graspberry_control package_ | jaycee |  | TODO |
+| [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
+| [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
+| [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+| [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
+| [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
+| [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
+| [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
+| [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
 ---
 
 # realsense_gazebo_plugin
@@ -844,11 +855,11 @@ depends on these other repositories: [`whycon`](#whycon)
 | [`snap_cart_control`](): _The snap_cart_control package_ | sergi |  | TODO |
 | [`obstacle_avoidance`](): _The obstacle_avoidance package_ | Marc Hanheide |  | TODO |
 | [`snap_cart_teleoperation`](): _The snap_cart_teleoperation package_ | sergi |  | TODO |
-| [`mqtt_bridge`](http://www.ros.org/wiki/mqtt_bridge): _The mqtt_bridge package_ | Marc Hanheide | Junya Hayashi | MIT |
 | [`snap_cart_localisation`](): _The snap_cart_localisation package_ | sergi |  | TODO |
 | [`snap_cart_gazebo`](): _The snap_cart_gazebo package_ | sergi |  | TODO |
 | [`obstacle_detection`](): _The obstacle_detection package_ | Marc Hanheide |  | TODO |
 | [`snap_cart_navigation`](): _The snap_cart_navigation package_ | sergi |  | TODO |
+| [`mqttros_interfaces`](): _The mqttros_interfaces package_ | sergi |  | TODO |
 | [`snap_cart_driver`](https://www.snapfulfil.com/solutions/snapcart/): _The snap_cart_driver package is used to interface with the motors on the snap cart._ | Richard Voice |  | TODO |
 | [`snap_cart_description`](): _The snap_cart_description package_ | sergi |  | TODO |
 ---
@@ -1205,6 +1216,58 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | [`thorvald_gazebo_plugins`](): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_simulator`](): _Metapackage for Thorvald II simulation software_ | Lars Grimstad |  | TODO |
 | [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+---
+
+# thorvald_uv
+<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/thorvald_uv.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald_uv__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald_uv__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: thorvald_uv
+    uri: https://github.com/SAGARobotics/thorvald_uv.git
+    version: master
+```
+
+## Repository dependencies
+depends on these other repositories: [`slackeros`](#slackeros)
+, [`persistent_topics`](#persistent_topics)
+, [`thorvald`](#thorvald)
+, [`sentor`](#sentor)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+---
+
+# topic_store
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-topic-store`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.4-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/RaymondKirk/topic_store.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/)
+
+
+## Repository dependencies
+depends on these other repositories: [`ros_numpy`](#ros_numpy)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`topic_store`](https://github.com/RaymondKirk/topic_store): _The topic_store package. Used for serialising common ROS topic messages to a database or filesystem._ | Raymond Kirk, Raymond Tunstill |  | MIT |
 ---
 
 # topological_navigation

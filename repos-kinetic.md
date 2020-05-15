@@ -267,6 +267,7 @@ depends on these other repositories: [`ndt_tools`](#ndt_tools)
 
 ## Repository dependencies
 depends on these other repositories: [`thorvald`](#thorvald)
+, [`realsense_ros`](#realsense_ros)
 
 
 
@@ -276,10 +277,13 @@ depends on these other repositories: [`thorvald`](#thorvald)
 | ------- | ---------- | ------- | ------- |
 | [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
 | [`graspberry_bringup`](): _The graspberry_bringup package_ | Marc Hanheide |  | TODO |
+| [`graspberry_ikfast_scara_arm1_plugin`](): _The graspberry_ikfast_scara_arm1_plugin package_ | jaycee |  | TODO |
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
+| [`graspberry_control`](): _The graspberry_control package_ | jaycee |  | TODO |
+| [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
-| [`graspberry_planning`](): _The graspberry_planning package_ | Sariah Mghames |  | TODO |
-| [`graspberry_moveit`](): _The graspberry_moveit package_ | sariah |  | TODO |
+| [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the graspberry with the MoveIt! Motion Planning Framework_ | Jaycee | Jaycee | BSD |
+| [`graspberry_ikfast_scara_arm0_plugin`](): _The graspberry_ikfast_scara_arm0_plugin package_ | jaycee |  | TODO |
 ---
 
 # iai_kinect2
