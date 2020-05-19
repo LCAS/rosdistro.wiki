@@ -172,7 +172,15 @@ Install using `apt install ros-melodic-contact-monitor`.
     local-name: graspberry
     uri: https://github.com/LCAS/GRASPberry.git
     version: master
+- git:
+    local-name: rasberry
+    uri: https://github.com/LCAS/RASberry.git
+    version: master
 ```
+
+## Repository dependencies
+depends on these other repositories: [`thorvald`](#thorvald)
+, [`rasberry`](#rasberry)
 
 
 
@@ -506,10 +514,10 @@ depends on these other repositories: [`um7`](#um7)
 , [`realsense_ros`](#realsense_ros)
 , [`topological_navigation`](#topological_navigation)
 , [`slackeros`](#slackeros)
-, [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
+, [`strands_perception_people`](#strands_perception_people)
 , [`sentor`](#sentor)
 , [`robot_pose_publisher`](#robot_pose_publisher)
-, [`strands_perception_people`](#strands_perception_people)
+, [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
 
 
 
@@ -521,9 +529,7 @@ depends on these other repositories: [`um7`](#um7)
 | [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`graspberry_bringup`](): _The graspberry_bringup package_ | Marc Hanheide |  | TODO |
 | [`graspberry_ikfast_scara_arm1_plugin`](): _The graspberry_ikfast_scara_arm1_plugin package_ | jaycee |  | TODO |
-| [`graspberry_gazebo`](): _The graspberry_gazebo package_ | Sariah Mghames |  | TODO |
 | [`toc`](): _The toc package_ | Marc Hanheide |  | MIT |
 | [`rasberry_uv`](): _The rasberry_uv package_ | marc-hanheide | gpdas | TODO |
 | [`rasberry_bringup`](): _The rasberry_bringup package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
@@ -594,6 +600,24 @@ Install using `apt install ros-melodic-robot-pose-publisher`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`robot_pose_publisher`](http://ros.org/wiki/robot_pose_publisher): _A Simple Node to Publish the Robot's Position Relative to the Map using TFs_ | Russell Toris | Russell Toris | BSD |
+---
+
+# roboticsgroup_gazebo_plugins
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-roboticsgroup-gazebo-plugins`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/lcas-releases/roboticsgroup_gazebo_plugins.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/roboticsgroup_gazebo_plugins.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__roboticsgroup_gazebo_plugins__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__roboticsgroup_gazebo_plugins__ubuntu_bionic_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`roboticsgroup_gazebo_plugins`](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins): _Collection of small gazebo plugins_ | Konstantinos Chatzilygeroudis | Marc Hanheide | BSD |
 ---
 
 # ros_numpy
