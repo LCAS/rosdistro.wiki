@@ -504,7 +504,8 @@ Install using `apt install ros-melodic-quadprogpp`.
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`um7`](#um7)
+depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsgroup_gazebo_plugins)
+, [`um7`](#um7)
 , [`rosduct`](#rosduct)
 , [`strands_executive`](#strands_executive)
 , [`gazebo_contact_monitor`](#gazebo_contact_monitor)

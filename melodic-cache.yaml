@@ -714,6 +714,7 @@ pkgs:
   graspberry_description: &id055
     authors: []
     deps: !!set
+      roboticsgroup_gazebo_plugins: null
       roscpp: null
       rospy: null
       thorvald_description: null
@@ -5971,6 +5972,7 @@ repositories:
       rasberry_people_perception: null
       realsense2_camera: null
       robot_pose_publisher: null
+      roboticsgroup_gazebo_plugins: null
       rosduct: null
       sentor: null
       slackeros: null
@@ -6018,6 +6020,7 @@ repositories:
       persistent_topics: null
       realsense_ros: null
       robot_pose_publisher: null
+      roboticsgroup_gazebo_plugins: null
       rosduct: null
       sentor: null
       slackeros: null
@@ -6117,7 +6120,8 @@ repositories:
       roboticsgroup_gazebo_plugins: *id080
     release_url: https://github.com/lcas-releases/roboticsgroup_gazebo_plugins.git
     release_version: 0.0.2-1
-    required_by_repositories: !!set {}
+    required_by_repositories: !!set
+      rasberry: null
     requires_repositories: !!set {}
     status: released
     type: git
