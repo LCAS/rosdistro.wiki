@@ -714,6 +714,7 @@ pkgs:
   graspberry_description: &id055
     authors: []
     deps: !!set
+      realsense_gazebo_plugin: null
       roboticsgroup_gazebo_plugins: null
       roscpp: null
       rospy: null
@@ -5971,6 +5972,7 @@ repositories:
       rasberry_optimise: null
       rasberry_people_perception: null
       realsense2_camera: null
+      realsense_gazebo_plugin: null
       robot_pose_publisher: null
       roboticsgroup_gazebo_plugins: null
       rosduct: null
@@ -6018,6 +6020,7 @@ repositories:
       gazebo_contact_monitor: null
       marvelmind_nav_lcas: null
       persistent_topics: null
+      realsense_gazebo_plugin: null
       realsense_ros: null
       robot_pose_publisher: null
       roboticsgroup_gazebo_plugins: null
@@ -6050,7 +6053,8 @@ repositories:
       realsense_gazebo_plugin: *id076
     release_url: https://github.com/lcas-releases/realsense_gazebo_plugin.git
     release_version: 0.0.1-1
-    required_by_repositories: !!set {}
+    required_by_repositories: !!set
+      rasberry: null
     requires_repositories: !!set {}
     status: released
     type: git
@@ -6184,7 +6188,7 @@ repositories:
     packages:
       polytunnel_navigation_actions: *id083
     release_url: https://github.com/SAGARobotics/AgriNav-release.git
-    release_version: 0.0.3-1
+    release_version: 0.1.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       topological_navigation: null

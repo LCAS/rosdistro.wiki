@@ -515,6 +515,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 , [`realsense_ros`](#realsense_ros)
 , [`topological_navigation`](#topological_navigation)
 , [`slackeros`](#slackeros)
+, [`realsense_gazebo_plugin`](#realsense_gazebo_plugin)
 , [`strands_perception_people`](#strands_perception_people)
 , [`sentor`](#sentor)
 , [`robot_pose_publisher`](#robot_pose_publisher)
@@ -659,7 +660,7 @@ Install using `apt install ros-melodic-rosduct`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-polytunnel-navigation-actions`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.3-1`** (via release repository: https://github.com/SAGARobotics/AgriNav-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/SAGARobotics/AgriNav-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/AgriNav.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64/)
 
