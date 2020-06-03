@@ -4931,6 +4931,8 @@ pkgs:
     - mhanheide
     - gpdas
     deps: !!set
+      catkin: null
+      kinect2_description: null
       map_server: null
       nav_msgs: null
       roscpp: null
@@ -4943,13 +4945,13 @@ pkgs:
       thorvald_twist_mux: null
       velodyne_description: null
       velodyne_gazebo_plugins: null
-    description: !!python/unicode 'The uol_cmp9767m_base package'
+    description: The uol_cmp9767m_base package
     license: TODO
     maintainers:
     - mhanheide
     name: uol_cmp9767m_base
     repository: uol_cmp9767m
-    status: source
+    status: released
     url: null
   uol_cmp9767m_tutorial: &id247
     authors:
@@ -4957,6 +4959,7 @@ pkgs:
     - gcielniak
     - gpdas
     deps: !!set
+      catkin: null
       cv_bridge: null
       geometry_msgs: null
       message_generation: null
@@ -4970,13 +4973,13 @@ pkgs:
       std_msgs: null
       topological_navigation: null
       uol_cmp9767m_base: null
-    description: !!python/unicode 'The uol_cmp9767m_tutorial package'
+    description: The uol_cmp9767m_tutorial package
     license: TODO
     maintainers:
     - mhanheide
     name: uol_cmp9767m_tutorial
     repository: uol_cmp9767m
-    status: source
+    status: released
     url: null
   upper_body_detector: &id194
     authors:
@@ -5248,6 +5251,7 @@ repositories:
     release_version: 0.1.0-1
     required_by_repositories: !!set
       ncnr_uol: null
+      uol_cmp9767m: null
     requires_repositories: !!set {}
     status: released
     type: git
@@ -7263,6 +7267,7 @@ repositories:
     version: indigo-devel
   uol_cmp9767m:
     external_dependencies: !!set
+      catkin: null
       cv_bridge: null
       geometry_msgs: null
       map_server: null
@@ -7279,6 +7284,7 @@ repositories:
       velodyne_description: null
       velodyne_gazebo_plugins: null
     internal_dependencies: !!set
+      kinect2_description: null
       thorvald_base: null
       thorvald_description: null
       thorvald_gazebo_plugins: null
@@ -7289,16 +7295,17 @@ repositories:
     packages:
       uol_cmp9767m_base: *id246
       uol_cmp9767m_tutorial: *id247
-    release_url: null
-    release_version: null
+    release_url: https://github.com/lcas-releases/CMP9767M.git
+    release_version: 0.6.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
+      depth_sensors: null
       thorvald: null
       topological_navigation: null
-    status: source
+    status: released
     type: git
     url: https://github.com/LCAS/CMP9767M.git
-    version: melodic-devel
+    version: master
   velodyne_oru:
     external_dependencies: !!set
       angles: null

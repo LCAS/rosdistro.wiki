@@ -2335,7 +2335,7 @@ Install using `apt install ros-kinetic-uol-cmp9767m-tutorial ros-kinetic-uol-cmp
 
 <img src="ubuntu.svg" height="12px"/> released version: **`0.5.3-1`** (via release repository: https://github.com/lcas-releases/CMP9767M.git)
 
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/CMP9767M.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/CMP9767M.git (branch: `kinetic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__uol_cmp9767m__ubuntu_xenial_amd64/)
 
 
 ## Repository dependencies

@@ -12216,7 +12216,7 @@ repositories:
     status: released
     type: git
     url: https://github.com/LCAS/CMP9767M.git
-    version: master
+    version: kinetic-devel
   v4r:
     external_dependencies: !!set
       assimp: null
