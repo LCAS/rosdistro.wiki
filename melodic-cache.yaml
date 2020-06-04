@@ -2210,6 +2210,8 @@ pkgs:
       rospy: null
       rviz: null
       sentor: null
+      sick_safetyscanners: null
+      sick_scan: null
       slackeros: null
       thorvald_base: null
       thorvald_description: null
@@ -5945,6 +5947,8 @@ repositories:
       rosserial: null
       rviz: null
       sensor_msgs: null
+      sick_safetyscanners: null
+      sick_scan: null
       socketcan_interface: null
       std_msgs: null
       std_srvs: null
