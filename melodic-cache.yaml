@@ -162,20 +162,19 @@ pkgs:
     authors:
     - Noam Dori
     deps: !!set
-      catkin: null
       dynamic_reconfigure: null
       message_generation: null
       message_runtime: null
+      realsense2-sdk: null
       roscpp: null
-      rostest: null
       std_msgs: null
-    description: The ddynamic_reconfigure package
+    description: !!python/unicode 'The ddynamic_reconfigure package'
     license: BSD
     maintainers:
     - Raymond Kirk
     name: ddynamic_reconfigure
     repository: realsense_ros
-    status: released
+    status: source
     url: null
   depth_sensors: &id005
     authors:
@@ -2525,29 +2524,36 @@ pkgs:
     - Sergey Dorodnicov
     - Doron Hirshberg
     deps: !!set
-      catkin: null
       cv_bridge: null
       ddynamic_reconfigure: null
       diagnostic_updater: null
+      eigen: null
       genmsg: null
       image_transport: null
       message_runtime: null
       nav_msgs: null
       nodelet: null
+      realsense2-sdk: null
       roscpp: null
       sensor_msgs: null
       std_msgs: null
       tf: null
-    description: RealSense Camera package allowing access to Intel 3D D400 cameras
+    description: !!python/unicode 'RealSense Camera package allowing access to Intel
+      3D D400 cameras'
     license: Apache 2.0
     maintainers:
     - Raymond Kirk
     name: realsense2_camera
     repository: realsense_ros
-    status: released
-    url: http://www.ros.org/wiki/RealSense
+    status: source
+    url: !!python/object/new:catkin_pkg.package.Url
+      state: !!python/tuple
+      - null
+      - type: website
+        url: http://www.ros.org/wiki/RealSense
   realsense2_framos_camera: &id077
     authors:
+    - Marc Hanheide
     - Sergey Dorodnicov
     - Doron Hirshberg
     deps: !!set
@@ -2557,7 +2563,7 @@ pkgs:
       eigen: null
       genmsg: null
       image_transport: null
-      librealsense2-framos: null
+      librealsense2_framos: null
       message_runtime: null
       nav_msgs: null
       nodelet: null
@@ -2566,12 +2572,12 @@ pkgs:
       sensor_msgs: null
       std_msgs: null
       tf: null
+      yaml-cpp: null
     description: !!python/unicode 'RealSense Camera package allowing access to Intel
       T265 Tracking module and SR300 and D400 3D cameras'
     license: Apache 2.0
     maintainers:
-    - Sergey Dorodnicov
-    - Doron Hirshberg
+    - Marc Hanheide
     name: realsense2_framos_camera
     repository: realsense_framos_ros
     status: source
@@ -5735,7 +5741,8 @@ repositories:
       librealsense2_framos: *id038
     release_url: https://github.com/lcas-releases/librealsense_framos.git
     release_version: 2.29.2-1
-    required_by_repositories: !!set {}
+    required_by_repositories: !!set
+      realsense_framos_ros: null
     requires_repositories: !!set {}
     status: released
     type: git
@@ -6143,7 +6150,6 @@ repositories:
       eigen: null
       genmsg: null
       image_transport: null
-      librealsense2-framos: null
       message_runtime: null
       nav_msgs: null
       nodelet: null
@@ -6153,8 +6159,10 @@ repositories:
       std_msgs: null
       tf: null
       xacro: null
+      yaml-cpp: null
     internal_dependencies: !!set
       ddynamic_reconfigure: null
+      librealsense2_framos: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64/
     packages:
       realsense2_framos_camera: *id077
@@ -6163,6 +6171,7 @@ repositories:
     release_version: null
     required_by_repositories: !!set {}
     requires_repositories: !!set
+      librealsense2_framos: null
       realsense_ros: null
     status: source
     type: git
@@ -6193,18 +6202,18 @@ repositories:
     version: master
   realsense_ros:
     external_dependencies: !!set
-      catkin: null
       cv_bridge: null
       diagnostic_updater: null
       dynamic_reconfigure: null
+      eigen: null
       genmsg: null
       image_transport: null
       message_generation: null
       message_runtime: null
       nav_msgs: null
       nodelet: null
+      realsense2-sdk: null
       roscpp: null
-      rostest: null
       sensor_msgs: null
       std_msgs: null
       tf: null
@@ -6213,13 +6222,13 @@ repositories:
     packages:
       ddynamic_reconfigure: *id080
       realsense2_camera: *id081
-    release_url: https://github.com/lcas-releases/realsense.git
-    release_version: 2.3.0-1
+    release_url: null
+    release_version: null
     required_by_repositories: !!set
       rasberry: null
       realsense_framos_ros: null
     requires_repositories: !!set {}
-    status: released
+    status: source
     type: git
     url: https://github.com/LCAS/realsense.git
     version: development

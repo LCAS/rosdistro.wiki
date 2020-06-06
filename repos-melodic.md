@@ -519,6 +519,10 @@ Install using `apt install ros-melodic-quadprogpp`.
     local-name: rasberry
     uri: https://github.com/LCAS/RASberry.git
     version: master
+- git:
+    local-name: realsense_ros
+    uri: https://github.com/LCAS/realsense.git
+    version: development
 ```
 
 ## Repository dependencies
@@ -582,10 +586,15 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
     local-name: realsense_framos_ros
     uri: https://github.com/LCAS/realsense.git
     version: framos
+- git:
+    local-name: realsense_ros
+    uri: https://github.com/LCAS/realsense.git
+    version: development
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`realsense_ros`](#realsense_ros)
+depends on these other repositories: [`librealsense2_framos`](#librealsense2_framos)
+, [`realsense_ros`](#realsense_ros)
 
 
 
@@ -594,7 +603,7 @@ depends on these other repositories: [`realsense_ros`](#realsense_ros)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`realsense2_framos_description`](http://www.ros.org/wiki/RealSense): _RealSense Camera description package for Intel 3D D400 cameras_ | Sergey Dorodnicov, Doron Hirshberg | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
-| [`realsense2_framos_camera`](http://www.ros.org/wiki/RealSense): _RealSense Camera package allowing access to Intel T265 Tracking module and SR300 and D400 3D cameras_ | Sergey Dorodnicov, Doron Hirshberg | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
+| [`realsense2_framos_camera`](http://www.ros.org/wiki/RealSense): _RealSense Camera package allowing access to Intel T265 Tracking module and SR300 and D400 3D cameras_ | Marc Hanheide | Marc Hanheide, Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
 ---
 
 # realsense_gazebo_plugin
@@ -616,13 +625,19 @@ Install using `apt install ros-melodic-realsense-gazebo-plugin`.
 ---
 
 # realsense_ros
-## Install from released Ubuntu packages
-Install using `apt install ros-melodic-ddynamic-reconfigure ros-melodic-realsense2-camera`.
-
-<img src="ubuntu.svg" height="12px"/> released version: **`2.3.0-1`** (via release repository: https://github.com/lcas-releases/realsense.git)
-
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense.git (branch: `development`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_ros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_ros__ubuntu_bionic_amd64/)
 
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: realsense_ros
+    uri: https://github.com/LCAS/realsense.git
+    version: development
+```
 
 
 
