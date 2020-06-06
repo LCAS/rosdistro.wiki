@@ -577,7 +577,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-realsense2-framos-description ros-melodic-realsense2-framos-camera`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`3.0.1-1`** (via release repository: https://github.com/lcas-releases/realsense_framos_ros.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`3.0.2-1`** (via release repository: https://github.com/lcas-releases/realsense_framos_ros.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense.git (branch: `framos`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64/)
 
