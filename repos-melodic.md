@@ -306,7 +306,7 @@ Install using `apt install ros-melodic-libfreenect2`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-librealsense2-framos`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.29.1-1`** (via release repository: https://github.com/lcas-releases/librealsense_framos.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.29.2-1`** (via release repository: https://github.com/lcas-releases/librealsense_framos.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/librealsense.git (branch: `v2.29-framos`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__librealsense2_framos__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__librealsense2_framos__ubuntu_bionic_amd64/)
 
@@ -567,6 +567,34 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
+---
+
+# realsense_framos_ros
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense.git (branch: `framos`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: realsense_framos_ros
+    uri: https://github.com/LCAS/realsense.git
+    version: framos
+```
+
+## Repository dependencies
+depends on these other repositories: [`realsense_ros`](#realsense_ros)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`realsense2_framos_description`](http://www.ros.org/wiki/RealSense): _RealSense Camera description package for Intel 3D D400 cameras_ | Sergey Dorodnicov, Doron Hirshberg | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
+| [`realsense2_framos_camera`](http://www.ros.org/wiki/RealSense): _RealSense Camera package allowing access to Intel T265 Tracking module and SR300 and D400 3D cameras_ | Sergey Dorodnicov, Doron Hirshberg | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
 ---
 
 # realsense_gazebo_plugin
