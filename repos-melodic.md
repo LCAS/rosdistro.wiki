@@ -577,7 +577,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-realsense2-framos-description ros-melodic-realsense2-framos-camera`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`3.0.0-1`** (via release repository: https://github.com/lcas-releases/realsense_framos_ros.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`3.0.1-1`** (via release repository: https://github.com/lcas-releases/realsense_framos_ros.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense.git (branch: `framos`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64/)
 
@@ -592,7 +592,7 @@ depends on these other repositories: [`librealsense2_framos`](#librealsense2_fra
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`realsense2_framos_description`](http://www.ros.org/wiki/RealSense): _RealSense Camera description package for Intel 3D D400 cameras_ | Sergey Dorodnicov, Doron Hirshberg | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
+| [`realsense2_framos_description`](http://www.ros.org/wiki/RealSense): _RealSense Camera description package for Intel 3D D400 cameras_ | Marc Hanheide | Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
 | [`realsense2_framos_camera`](http://www.ros.org/wiki/RealSense): _RealSense Camera package allowing access to Intel T265 Tracking module and SR300 and D400 3D cameras_ | Marc Hanheide | Marc Hanheide, Sergey Dorodnicov, Doron Hirshberg | Apache 2.0 |
 ---
 
