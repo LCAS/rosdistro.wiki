@@ -1633,8 +1633,8 @@
 </g>
 <!-- realsense_framos_ros -->
 <g id="node47" class="node"><title>realsense_framos_ros</title>
-<g id="a_node47"><a xlink:href="https://github.com/LCAS/realsense.git" xlink:title="externals dependencies: cv_bridge, diagnostic_updater, eigen, genmsg, image_transport, message_runtime, nav_msgs, nodelet, roscpp, rospack, sensor_msgs, std_msgs, tf, xacro, yaml&#45;cpp">
-<polygon fill="none" stroke="#aa0000" points="2487.5,-1259 2484.5,-1263 2463.5,-1263 2460.5,-1259 2345.5,-1259 2345.5,-1213 2487.5,-1213 2487.5,-1259"/>
+<g id="a_node47"><a xlink:href="https://github.com/LCAS/realsense.git" xlink:title="externals dependencies: catkin, cv_bridge, diagnostic_updater, genmsg, image_transport, message_runtime, nav_msgs, nodelet, roscpp, rospack, rosunit, sensor_msgs, std_msgs, tf, xacro">
+<polygon fill="none" stroke="#00aa00" points="2487.5,-1259 2484.5,-1263 2463.5,-1263 2460.5,-1259 2345.5,-1259 2345.5,-1213 2487.5,-1213 2487.5,-1259"/>
 <text text-anchor="start" x="2353.5" y="-1244.8" font-family="Times,serif" font-weight="bold" font-size="14.00">realsense_framos_ros</text>
 <text text-anchor="start" x="2353.5" y="-1235.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="2358.5" y="-1235.6" font-family="Times,serif" font-style="italic" font-size="8.00">realsense2_framos_camera</text>

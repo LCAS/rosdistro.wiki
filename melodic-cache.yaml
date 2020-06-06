@@ -2557,10 +2557,10 @@ pkgs:
     - Sergey Dorodnicov
     - Doron Hirshberg
     deps: !!set
+      catkin: null
       cv_bridge: null
       ddynamic_reconfigure: null
       diagnostic_updater: null
-      eigen: null
       genmsg: null
       image_transport: null
       librealsense2_framos: null
@@ -2572,40 +2572,32 @@ pkgs:
       sensor_msgs: null
       std_msgs: null
       tf: null
-      yaml-cpp: null
-    description: !!python/unicode 'RealSense Camera package allowing access to Intel
-      T265 Tracking module and SR300 and D400 3D cameras'
+    description: RealSense Camera package allowing access to Intel T265 Tracking module
+      and SR300 and D400 3D cameras
     license: Apache 2.0
     maintainers:
     - Marc Hanheide
     name: realsense2_framos_camera
     repository: realsense_framos_ros
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://www.ros.org/wiki/RealSense
+    status: released
+    url: http://www.ros.org/wiki/RealSense
   realsense2_framos_description: &id078
     authors:
     - Sergey Dorodnicov
     - Doron Hirshberg
     deps: !!set
+      catkin: null
+      rosunit: null
       xacro: null
-    description: !!python/unicode 'RealSense Camera description package for Intel
-      3D D400 cameras'
+    description: RealSense Camera description package for Intel 3D D400 cameras
     license: Apache 2.0
     maintainers:
     - Sergey Dorodnicov
     - Doron Hirshberg
     name: realsense2_framos_description
     repository: realsense_framos_ros
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://www.ros.org/wiki/RealSense
+    status: released
+    url: http://www.ros.org/wiki/RealSense
   realsense_gazebo_plugin: &id079
     authors:
     - Salah-Eddine Missri
@@ -6145,9 +6137,9 @@ repositories:
     version: master
   realsense_framos_ros:
     external_dependencies: !!set
+      catkin: null
       cv_bridge: null
       diagnostic_updater: null
-      eigen: null
       genmsg: null
       image_transport: null
       message_runtime: null
@@ -6155,11 +6147,11 @@ repositories:
       nodelet: null
       roscpp: null
       rospack: null
+      rosunit: null
       sensor_msgs: null
       std_msgs: null
       tf: null
       xacro: null
-      yaml-cpp: null
     internal_dependencies: !!set
       ddynamic_reconfigure: null
       librealsense2_framos: null
@@ -6167,13 +6159,13 @@ repositories:
     packages:
       realsense2_framos_camera: *id077
       realsense2_framos_description: *id078
-    release_url: null
-    release_version: null
+    release_url: https://github.com/lcas-releases/realsense_framos_ros.git
+    release_version: 3.0.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       librealsense2_framos: null
       realsense_ros: null
-    status: source
+    status: released
     type: git
     url: https://github.com/LCAS/realsense.git
     version: framos

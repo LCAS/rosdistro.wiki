@@ -574,23 +574,13 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 ---
 
 # realsense_framos_ros
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-realsense2-framos-description ros-melodic-realsense2-framos-camera`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`3.0.0-1`** (via release repository: https://github.com/lcas-releases/realsense_framos_ros.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense.git (branch: `framos`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_framos_ros__ubuntu_bionic_amd64/)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: realsense_framos_ros
-    uri: https://github.com/LCAS/realsense.git
-    version: framos
-- git:
-    local-name: realsense_ros
-    uri: https://github.com/LCAS/realsense.git
-    version: development
-```
 
 ## Repository dependencies
 depends on these other repositories: [`librealsense2_framos`](#librealsense2_framos)
