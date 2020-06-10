@@ -844,7 +844,7 @@ depends on these other repositories: [`depth_sensors`](#depth_sensors)
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-ndt-map ros-kinetic-ndt-generic ros-kinetic-ndt-rviz ros-kinetic-ndt-core ros-kinetic-ndt-visualisation ros-kinetic-ndt-registration`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.3.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ndt_core-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.3.1-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ndt_core-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/software/ndt_core.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_core__ubuntu_xenial_amd64/)
 
@@ -2382,7 +2382,7 @@ depends on these other repositories: [`velodyne_simulator8`](#velodyne_simulator
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-velodyne-pointcloud-oru`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.5.5-1`** (via release repository: https://github.com/LCAS/velodyne-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.5.6-2`** (via release repository: https://github.com/LCAS/velodyne-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/dan11003/velodyne_pointcloud_oru.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__velodyne_oru__ubuntu_xenial_amd64/)
 

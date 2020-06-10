@@ -3077,6 +3077,8 @@ pkgs:
       catkin: null
       cmake_modules: null
       laser_geometry: null
+      pcl_conversions: null
+      pcl_ros: null
       sensor_msgs: null
       tf_conversions: null
       velodyne_msgs: null
@@ -9913,7 +9915,7 @@ repositories:
       ndt_rviz: *id132
       ndt_visualisation: *id133
     release_url: https://gitsvn-nt.oru.se/iliad/software/releases/ndt_core-release.git
-    release_version: 2.3.0-1
+    release_version: 2.3.1-1
     required_by_repositories: !!set
       graph_map: null
       ndt_tools: null
@@ -12274,7 +12276,7 @@ repositories:
     packages:
       velodyne_pointcloud_oru: *id422
     release_url: https://github.com/LCAS/velodyne-release.git
-    release_version: 1.5.5-1
+    release_version: 1.5.6-2
     required_by_repositories: !!set
       ndt_core: null
       ndt_tools: null
