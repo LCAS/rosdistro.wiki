@@ -3029,7 +3029,6 @@ pkgs:
     - MalcolmMielle
     deps: !!set
       catkin: null
-      ndt_fuser: null
       ndt_map: null
       rviz: null
     description: The ndt_feature_finder package
@@ -9962,7 +9961,7 @@ repositories:
       ndt_offline: *id137
       ndt_tools: *id138
     release_url: https://gitsvn-nt.oru.se/iliad/software/releases/ndt_tools-release.git
-    release_version: 2.0.2-1
+    release_version: 2.0.3-1
     required_by_repositories: !!set
       graph_map: null
     requires_repositories: !!set

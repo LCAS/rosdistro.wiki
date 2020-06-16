@@ -870,7 +870,7 @@ depends on these other repositories: [`velodyne_oru`](#velodyne_oru)
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-ndt-fuser ros-kinetic-ndt-localization ros-kinetic-ndt-tools ros-kinetic-ndt-feature-finder ros-kinetic-ndt-offline`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.0.2-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ndt_tools-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.3-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ndt_tools-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/software/ndt_tools.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ndt_tools__ubuntu_xenial_amd64/)
 
