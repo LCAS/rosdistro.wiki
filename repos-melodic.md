@@ -600,7 +600,7 @@ depends on these other repositories: [`librealsense2_framos`](#librealsense2_fra
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-realsense-gazebo-plugin`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.1-1`** (via release repository: https://github.com/lcas-releases/realsense_gazebo_plugin.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/lcas-releases/realsense_gazebo_plugin.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/realsense_gazebo_plugin.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_gazebo_plugin__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__realsense_gazebo_plugin__ubuntu_bionic_amd64/)
 
