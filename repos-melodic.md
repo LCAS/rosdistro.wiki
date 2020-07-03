@@ -529,6 +529,7 @@ Install using `apt install ros-melodic-quadprogpp`.
 depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsgroup_gazebo_plugins)
 , [`um7`](#um7)
 , [`rosduct`](#rosduct)
+, [`whycon`](#whycon)
 , [`strands_executive`](#strands_executive)
 , [`gazebo_contact_monitor`](#gazebo_contact_monitor)
 , [`persistent_topics`](#persistent_topics)
@@ -560,16 +561,17 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`rasberry_coordination`](): _The rasberry_coordination package_ | marc | gpdas | TODO |
 | [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
 | [`graspberry_ikfast_scara_arm0_plugin`](): _The graspberry_ikfast_scara_arm0_plugin package_ | jaycee |  | TODO |
+| [`rasberry_docking`](): _The rasberry docking package for autonomous charging of Thorvald_ | Michael Hutchinson |  | MIT |
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
 | [`graspberry_control`](): _The graspberry_control package_ | jaycee |  | TODO |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
 | [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
 | [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
 | [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
-| [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
+| [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
+| [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
 ---
 
@@ -1330,7 +1332,7 @@ depends on these other repositories: [`slackeros`](#slackeros)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-topic-store`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.5-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.6-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/RaymondKirk/topic_store.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/)
 
