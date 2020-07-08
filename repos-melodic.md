@@ -32,6 +32,28 @@ Install using `apt install ros-melodic-acado`.
 | [`acado`](https://github.com/acado/acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 |
 ---
 
+# bacchus_lcas
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-bacchus-gazebo`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.1-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_lcas.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_lcas__ubuntu_bionic_amd64/)
+
+
+## Repository dependencies
+depends on these other repositories: [`thorvald`](#thorvald)
+, [`depth_sensors`](#depth_sensors)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`bacchus_gazebo`](): _The bacchus_gazebo package_ | mhanheide | mhanheide, gpdas | TODO |
+---
+
 # bayes_tracking
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-bayes-tracking`.
