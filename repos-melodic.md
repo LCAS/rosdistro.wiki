@@ -1354,7 +1354,7 @@ depends on these other repositories: [`slackeros`](#slackeros)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-topic-store`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.7-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.9-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/RaymondKirk/topic_store.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/)
 
