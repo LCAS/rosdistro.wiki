@@ -330,7 +330,7 @@ Install using `apt install ros-melodic-librealsense2-framos`.
 
 <img src="ubuntu.svg" height="12px"/> released version: **`2.29.2-1`** (via release repository: https://github.com/lcas-releases/librealsense_framos.git)
 
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/librealsense.git (branch: `v2.29-framos`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__librealsense2_framos__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__librealsense2_framos__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/librealsense.git (branch: `v2.33-framos`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__librealsense2_framos__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__librealsense2_framos__ubuntu_bionic_amd64/)
 
 
 
