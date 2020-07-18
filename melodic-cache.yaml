@@ -1176,14 +1176,15 @@ pkgs:
       support researchers, creative coders, and app developers in domains such as
       robotics, virtual reality, and the internet of things. Several often-requested
       features of RealSense(TM); devices are implemented in this project. Includes
-      the extensions for the FRAMOS camera
+      the extensions for the FRAMOS camera.
     license: Apache License, Version 2.0
     maintainers:
     - Marc Hanheide
+    - Nikolas Tsagkopoulos
     name: librealsense2_framos
     repository: librealsense2_framos
     status: released
-    url: https://github.com/IntelRealSense/librealsense/
+    url: https://github.com/LCAS/librealsense/
   marathon_reporter: &id154
     authors: ''
     deps: !!set
@@ -5812,7 +5813,7 @@ repositories:
     packages:
       librealsense2_framos: *id039
     release_url: https://github.com/lcas-releases/librealsense_framos.git
-    release_version: 2.29.2-1
+    release_version: 2.33.2-1
     required_by_repositories: !!set
       realsense_framos_ros: null
     requires_repositories: !!set {}

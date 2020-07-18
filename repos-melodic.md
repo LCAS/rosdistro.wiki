@@ -328,7 +328,7 @@ Install using `apt install ros-melodic-libfreenect2`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-librealsense2-framos`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.29.2-1`** (via release repository: https://github.com/lcas-releases/librealsense_framos.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.33.2-1`** (via release repository: https://github.com/lcas-releases/librealsense_framos.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/librealsense.git (branch: `v2.33-framos`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__librealsense2_framos__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__librealsense2_framos__ubuntu_bionic_amd64/)
 
@@ -339,7 +339,7 @@ Install using `apt install ros-melodic-librealsense2-framos`.
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`librealsense2_framos`](https://github.com/IntelRealSense/librealsense/): _Library for capturing data from the Intel(R) RealSense(TM) SR300, D400 Depth cameras and T2xx Tracking devices. This effort was initiated to better support researchers, creative coders, and app developers in domains such as robotics, virtual reality, and the internet of things. Several often-requested features of RealSense(TM); devices are implemented in this project. Includes the extensions for the FRAMOS camera_ | Marc Hanheide | Sergey Dorodnicov, Doron Hirshberg, Mark Horn, Reagan Lopez, Itay Carpis | Apache License, Version 2.0 |
+| [`librealsense2_framos`](https://github.com/LCAS/librealsense/): _Library for capturing data from the Intel(R) RealSense(TM) SR300, D400 Depth cameras and T2xx Tracking devices. This effort was initiated to better support researchers, creative coders, and app developers in domains such as robotics, virtual reality, and the internet of things. Several often-requested features of RealSense(TM); devices are implemented in this project. Includes the extensions for the FRAMOS camera._ | Marc Hanheide, Nikolas Tsagkopoulos | Sergey Dorodnicov, Doron Hirshberg, Mark Horn, Reagan Lopez, Itay Carpis | Apache License, Version 2.0 |
 ---
 
 # marvelmind_nav_lcas
