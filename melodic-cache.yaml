@@ -6247,7 +6247,7 @@ repositories:
       realsense2_framos_camera: *id079
       realsense2_framos_description: *id080
     release_url: https://github.com/lcas-releases/realsense_framos_ros.git
-    release_version: 3.0.2-1
+    release_version: 3.0.2-2
     required_by_repositories: !!set {}
     requires_repositories: !!set
       librealsense2_framos: null
