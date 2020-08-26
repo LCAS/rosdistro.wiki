@@ -966,19 +966,13 @@ depends on these other repositories: [`whycon`](#whycon)
 ---
 
 # spencer_people_tracking
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/spencer_people_tracking.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__spencer_people_tracking__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__spencer_people_tracking__ubuntu_bionic_amd64/)
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-spencer-perception-mocks ros-melodic-spencer-control-msgs ros-melodic-spencer-tracking-utils ros-melodic-srl-tracking-exporter ros-melodic-spencer-people-tracking-full ros-melodic-pcl-people-detector ros-melodic-spencer-leg-detector-wrapper ros-melodic-srl-tracking-logfile-import ros-melodic-spencer-group-tracking ros-melodic-spencer-tracking-msgs ros-melodic-spencer-detected-person-conversion ros-melodic-spencer-people-tracking-launch ros-melodic-rwth-ground-hog ros-melodic-srl-nearest-neighbor-tracker ros-melodic-spencer-social-relations ros-melodic-spencer-social-relation-msgs ros-melodic-spencer-tracking-rviz-plugin ros-melodic-rwth-ground-plane ros-melodic-spencer-tracking-metrics ros-melodic-spencer-bagfile-tools ros-melodic-srl-laser-segmentation ros-melodic-video-to-bagfile ros-melodic-spencer-diagnostics ros-melodic-srl-laser-detectors ros-melodic-srl-laser-features ros-melodic-track-annotation-tool ros-melodic-spencer-vision-msgs ros-melodic-spencer-human-attribute-msgs ros-melodic-rwth-perception-people-msgs ros-melodic-spencer-detected-person-association ros-melodic-rwth-upper-body-detector`.
 
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.0-1`** (via release repository: https://github.com/lcas-releases/spencer_people_tracking.git)
 
-## Install from source
+<img src="git.svg" height="12px"/> source code: https://github.com/spencer-project/spencer_people_tracking.git (branch: `melodic`)
 
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: spencer_people_tracking
-    uri: https://github.com/LCAS/spencer_people_tracking.git
-    version: master
-```
 
 
 
@@ -991,7 +985,7 @@ depends on these other repositories: [`whycon`](#whycon)
 | [`spencer_tracking_utils`](): _Utilities for filtering spencer_tracking_msgs/TrackedPersons output of a person tracker_ | Timm Linder |  | BSD |
 | [`srl_tracking_exporter`](): _Various exporters e.g. for SVG renderings_ | Timm Linder | Timm Linder | BSD |
 | [`spencer_people_tracking_full`](): _A metapackage which depends on all subpackages of the SPENCER People Tracking Framework._ | Timm Linder |  | BSD |
-| [`pcl_people_detector`](http://view.pointclouds.org/documentation/tutorials/ground_based_rgbd_people_detection.php#ground-based-rgbd-people-detection): _ROS wrapper for the ground-based people detector from the PCL library, based upon the implementation provided by M. Munaro, F. Basso and E. Menegatti. &quot;Tracking people within groups with RGB-D data&quot;. In Proceedings of the International Conference on Intelligent Robots and Systems (IROS) 2012, Vilamoura (Portugal), 2012._ | Timm Linder | Matteo Munaro, Timm Linder, Timm Linder | BSD |
+| [`pcl_people_detector`](http://view.pointclouds.org/documentation/tutorials/ground_based_rgbd_people_detection.php#ground-based-rgbd-people-detection): _ROS wrapper for the ground-based people detector from the PCL library, based upon the implementation provided by M. Munaro, F. Basso and E. Menegatti. "Tracking people within groups with RGB-D data". In Proceedings of the International Conference on Intelligent Robots and Systems (IROS) 2012, Vilamoura (Portugal), 2012._ | Timm Linder | Matteo Munaro, Timm Linder, Timm Linder | BSD |
 | [`spencer_leg_detector_wrapper`](): _Wrapper that integrates the leg_detector from wg-perception into the SPENCER people tracking framework. The leg_detector needs to be installed separately from https://github.com/wg-perception/people._ | Timm Linder | Timm Linder | BSD |
 | [`srl_tracking_logfile_import`](): _Imports old CARMEN logfiles containing laser scans and annotations, and allows to publish them as ROS topics_ | Timm Linder | Timm Linder | BSD |
 | [`spencer_group_tracking`](): _SPENCER components for tracking groups of persons_ | Timm Linder | Timm Linder | BSD |
@@ -1000,12 +994,12 @@ depends on these other repositories: [`whycon`](#whycon)
 | [`spencer_people_tracking_launch`](): _Launch files for multi-modal people tracking on the SPENCER robot platform_ | Timm Linder | Timm Linder, Stefan Breuers | BSD |
 | [`rwth_ground_hog`](http://www.vision.rwth-aachen.de/): _The ground_hog package_ | Christian Dondrup | Christian Dondrup, Dennis Mitzel | GPLv3 |
 | [`srl_nearest_neighbor_tracker`](): _Nearest-neighbor person tracker_ | Timm Linder | Timm Linder, Fabian Girrbach | BSD |
-| [`spencer_bagfile_tools`](): _spencer_bagfile_tools_ | Timm Linder |  | BSD |
+| [`spencer_social_relations`](): _Calculates various kinds of spencer_social_relation_msgs/SocialRelations from spencer_tracking_msgs/TrackedPersons_ | Timm Linder |  | BSD |
 | [`spencer_social_relation_msgs`](): _Messages used for Social Activity Detection and Social Relation Analysis_ | Timm Linder | Timm Linder | BSD |
 | [`spencer_tracking_rviz_plugin`](): _RViz plugin for visualizing tracked and detected persons and groups_ | Timm Linder | Timm Linder | BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane) |
 | [`rwth_ground_plane`](http://www.vision.rwth-aachen.de/): _The rwth_ground_plane package_ | Dennis Mitzel, Christian Dondrup | Christian Dondrup, Dennis Mitzel | BSD |
 | [`spencer_tracking_metrics`](): _Wrappers for CLEAR MOT and OSPA (multi-object tracking) metrics which use the SPENCER message definitions_ | Timm Linder | Timm Linder, Fabian Girrbach, Other authors (for actual CLEAR MOT and OSPA implementations) | For research use only (PyMot licensing is unclear) |
-| [`spencer_social_relations`](): _Calculates various kinds of spencer_social_relation_msgs/SocialRelations from spencer_tracking_msgs/TrackedPersons_ | Timm Linder |  | BSD |
+| [`spencer_bagfile_tools`](): _spencer_bagfile_tools_ | Timm Linder |  | BSD |
 | [`srl_laser_segmentation`](): _Messages and algorithms + ROS nodes for segmentation and annotation of laserscans_ | Timm Linder | Matthias Luber, Timm Linder | BSD |
 | [`video_to_bagfile`](): _Converts video files (e.g. *.mov, *.avi) into ROS bagfiles._ | Timm Linder |  | BSD |
 | [`spencer_diagnostics`](): _Easy-to-use diagnostic tools (e.g. MonitoredPublisher) that publish diagnostic_msgs/DiagnosticArray messages which can be processed by diagnostic_aggregator and displayed by rqt_runtime_monitor or rqt_robot_monitor._ | Timm Linder | Timm Linder | BSD |
@@ -1346,15 +1340,18 @@ depends on these other repositories: [`slackeros`](#slackeros)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`thorvald_garford_bringup`](): _The thorvald_garford_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+| [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
+| [`thorvald_home_gui`](): _The thorvald_uv_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 ---
 
 # topic_store
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-topic-store`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.1.0-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.1-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/RaymondKirk/topic_store.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/)
 

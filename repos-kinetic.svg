@@ -1353,7 +1353,7 @@
 </g>
 <!-- spencer_people_tracking -->
 <g id="node42" class="node"><title>spencer_people_tracking</title>
-<g id="a_node42"><a xlink:href="https://github.com/LCAS/spencer_people_tracking.git" xlink:title="externals dependencies: angles, camera_calibration_parsers, catkin, cmake_modules, compressed_depth_image_transport, compressed_image_transport, cv_bridge, diagnostic_msgs, diagnostic_updater, dynamic_reconfigure, eigen_conversions, geometry_msgs, image_geometry, image_transport, jsk_rviz_plugins, map_server, message_filters, message_generation, message_runtime, nav_msgs, nodelet, openni2_launch, pcl_conversions, rosbag, roscpp, roslib, rospy, rqt_gui, rqt_gui_py, rviz, sensor_msgs, std_msgs, tf, tf_conversions, visualization_msgs">
+<g id="a_node42"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="externals dependencies: angles, camera_calibration_parsers, catkin, cmake_modules, compressed_depth_image_transport, compressed_image_transport, cv_bridge, diagnostic_msgs, diagnostic_updater, dynamic_reconfigure, eigen_conversions, geometry_msgs, image_geometry, image_transport, jsk_rviz_plugins, map_server, message_filters, message_generation, message_runtime, nav_msgs, nodelet, openni2_launch, pcl_conversions, rosbag, roscpp, roslib, rospy, rqt_gui, rqt_gui_py, rviz, sensor_msgs, std_msgs, tf, tf_conversions, visualization_msgs">
 <polygon fill="none" stroke="#00aa00" points="1603,-1555 1600,-1559 1579,-1559 1576,-1555 1442,-1555 1442,-1277 1603,-1277 1603,-1555"/>
 <text text-anchor="start" x="1450" y="-1540.8" font-family="Times,serif" font-weight="bold" font-size="14.00">spencer_people_tracking</text>
 <text text-anchor="start" x="1450" y="-1531.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
@@ -1424,7 +1424,7 @@
 </g>
 <!-- iliad_human_perception&#45;&gt;spencer_people_tracking -->
 <g id="edge52" class="edge"><title>iliad_human_perception&#45;&gt;spencer_people_tracking</title>
-<g id="a_edge52"><a xlink:href="https://github.com/LCAS/spencer_people_tracking.git" xlink:title="&quot;iliad_human_perception&quot; requires:
+<g id="a_edge52"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="&quot;iliad_human_perception&quot; requires:
  &#160;spencer_people_tracking
  &#160;oru_navigation">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1666.7,-1638.7C1652.5,-1617.3 1630.4,-1584 1611.5,-1555 1610.6,-1553.6 1609.6,-1552.1 1608.7,-1550.7"/>
@@ -1571,7 +1571,7 @@
 </g>
 <!-- iliad_smu_package&#45;&gt;spencer_people_tracking -->
 <g id="edge58" class="edge"><title>iliad_smu_package&#45;&gt;spencer_people_tracking</title>
-<g id="a_edge58"><a xlink:href="https://github.com/LCAS/spencer_people_tracking.git" xlink:title="&quot;iliad_smu_package&quot; requires:
+<g id="a_edge58"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="&quot;iliad_smu_package&quot; requires:
  &#160;spencer_people_tracking">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1385.6,-1642.7C1397.2,-1623.7 1416.3,-1592.1 1436.7,-1558.5"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1439.72,-1560.27 1441.9,-1549.9 1433.73,-1556.65 1439.72,-1560.27"/>
@@ -1608,22 +1608,26 @@
 </g>
 <!-- lcas_iliad -->
 <g id="node50" class="node"><title>lcas_iliad</title>
-<g id="a_node50"><a xlink:href="https://github.com/LCAS/iliad.git" xlink:title="externals dependencies: base_local_planner, cmake_modules, costmap_2d, gazebo8, gazebo8_plugins, gazebo8_ros, geometry_msgs, joy, kvaser&#45;libcan, message_filters, nav_core, nav_msgs, pluginlib, python&#45;matplotlib, python&#45;numpy, python&#45;scipy, roscpp, rospy, std_msgs, teleop_twist_joy, tf, tf2, tf2_geometry_msgs, tf2_ros, uuid, visualization_msgs">
-<polygon fill="none" stroke="#aa0000" points="1292,-1701 1289,-1705 1268,-1705 1265,-1701 1171,-1701 1171,-1623 1292,-1623 1292,-1701"/>
-<text text-anchor="start" x="1179" y="-1686.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_iliad</text>
+<g id="a_node50"><a xlink:href="https://github.com/LCAS/iliad.git" xlink:title="externals dependencies: base_local_planner, cmake_modules, costmap_2d, fake_localization, gazebo8, gazebo8_plugins, gazebo8_ros, geometry_msgs, joy, kvaser&#45;libcan, map_server, message_filters, move_base, nav_core, nav_msgs, pluginlib, python&#45;matplotlib, python&#45;numpy, python&#45;scipy, roscpp, rospy, rospy_message_converter, std_msgs, teleop_twist_joy, tf, tf2, tf2_geometry_msgs, tf2_ros, uuid, visualization_msgs">
+<polygon fill="none" stroke="#aa0000" points="1292,-1709 1289,-1713 1268,-1713 1265,-1709 1171,-1709 1171,-1615 1292,-1615 1292,-1709"/>
+<text text-anchor="start" x="1179" y="-1694.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_iliad</text>
+<text text-anchor="start" x="1179" y="-1685.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1184" y="-1685.6" font-family="Times,serif" font-style="italic" font-size="8.00">gazebo_plugin_actor_collision</text>
 <text text-anchor="start" x="1179" y="-1677.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1677.6" font-family="Times,serif" font-style="italic" font-size="8.00">gazebo_plugin_actor_collision</text>
+<text text-anchor="start" x="1184" y="-1677.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_base_simulation</text>
 <text text-anchor="start" x="1179" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_base_simulation</text>
+<text text-anchor="start" x="1184" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_citi_controller</text>
 <text text-anchor="start" x="1179" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_citi_controller</text>
+<text text-anchor="start" x="1184" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_hrsi</text>
 <text text-anchor="start" x="1179" y="-1653.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1653.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_hrsi</text>
+<text text-anchor="start" x="1184" y="-1653.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_human_aware_navigation</text>
 <text text-anchor="start" x="1179" y="-1645.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1645.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_human_aware_navigation</text>
+<text text-anchor="start" x="1184" y="-1645.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_init_pose_manager</text>
 <text text-anchor="start" x="1179" y="-1637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="1184" y="-1637.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_oru_local_planner</text>
-<text text-anchor="start" x="1230" y="-1629.6" font-family="Times,serif" font-size="8.00"> </text>
+<text text-anchor="start" x="1179" y="-1629.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1184" y="-1629.6" font-family="Times,serif" font-style="italic" font-size="8.00">moving_actor_gazebo</text>
+<text text-anchor="start" x="1230" y="-1621.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -1635,7 +1639,7 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1260.9,-1622.7C1272.2,-1610.6 1286.2,-1598.4 1301.5,-1591 1426.4,-1530.6 1498.6,-1635.6 1611.5,-1555 1613.7,-1553.4 1615.8,-1551.8 1617.8,-1550.1"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1268.8,-1614.6C1278.5,-1605.4 1289.6,-1596.8 1301.5,-1591 1426.4,-1530.6 1498.6,-1635.6 1611.5,-1555 1613.7,-1553.4 1615.8,-1551.8 1617.8,-1550.1"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1620.48,-1552.38 1625.4,-1543 1615.7,-1547.27 1620.48,-1552.38"/>
 </a>
 </g>
@@ -1648,20 +1652,20 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1249.2,-1622.9C1272.1,-1573.3 1311.7,-1487.8 1331.9,-1444.3"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1335.13,-1445.65 1336.1,-1435.1 1328.76,-1442.74 1335.13,-1445.65"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1252.9,-1614.8C1276.2,-1564.4 1312.8,-1485.4 1331.9,-1444.2"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1335.14,-1445.54 1336.2,-1435 1328.79,-1442.58 1335.14,-1445.54"/>
 </a>
 </g>
 </g>
 <!-- lcas_iliad&#45;&gt;spencer_people_tracking -->
 <g id="edge62" class="edge"><title>lcas_iliad&#45;&gt;spencer_people_tracking</title>
-<g id="a_edge62"><a xlink:href="https://github.com/LCAS/spencer_people_tracking.git" xlink:title="&quot;lcas_iliad&quot; requires:
+<g id="a_edge62"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="&quot;lcas_iliad&quot; requires:
  &#160;spencer_people_tracking
  &#160;strands_qsr_lib
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1262.6,-1622.9C1273.8,-1611.2 1287.2,-1599.3 1301.5,-1591 1353.7,-1560.6 1383.7,-1590.6 1432.5,-1555 1433,-1554.6 1433.5,-1554.3 1434,-1553.9"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1270.7,-1614.9C1280,-1605.9 1290.5,-1597.4 1301.5,-1591 1353.7,-1560.6 1383.7,-1590.6 1432.5,-1555 1433,-1554.6 1433.5,-1554.3 1434,-1553.9"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1436.33,-1556.51 1441.9,-1547.5 1431.93,-1551.08 1436.33,-1556.51"/>
 </a>
 </g>
@@ -1689,7 +1693,7 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1199.2,-1622.9C1188.1,-1611.5 1175.1,-1599.7 1161.5,-1591 1123.2,-1566.3 1098.8,-1586.1 1065.5,-1555 1036.2,-1527.6 1019.4,-1484 1010.7,-1453.1"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1191.1,-1614.9C1182,-1606.2 1171.9,-1597.7 1161.5,-1591 1123.2,-1566.3 1098.8,-1586.1 1065.5,-1555 1036.2,-1527.6 1019.4,-1484 1010.7,-1453.1"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1014.01,-1451.93 1008,-1443.2 1007.25,-1453.77 1014.01,-1451.93"/>
 </a>
 </g>
@@ -1741,8 +1745,8 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1220.4,-1622.9C1210.9,-1590.4 1197,-1542.5 1185,-1501"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1188.29,-1499.8 1182.1,-1491.2 1181.58,-1501.78 1188.29,-1499.8"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1218.1,-1614.8C1208.8,-1582.9 1196.1,-1539.4 1185,-1501.4"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1188.22,-1499.95 1182.1,-1491.3 1181.5,-1501.88 1188.22,-1499.95"/>
 </a>
 </g>
 </g>
@@ -2297,7 +2301,7 @@
 </g>
 <!-- lcas_iliad_experiments&#45;&gt;spencer_people_tracking -->
 <g id="edge80" class="edge"><title>lcas_iliad_experiments&#45;&gt;spencer_people_tracking</title>
-<g id="a_edge80"><a xlink:href="https://github.com/LCAS/spencer_people_tracking.git" xlink:title="&quot;lcas_iliad_experiments&quot; requires:
+<g id="a_edge80"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="&quot;lcas_iliad_experiments&quot; requires:
  &#160;oru_navigation
  &#160;spencer_people_tracking
  &#160;strands_perception_people
@@ -3204,7 +3208,7 @@
 </g>
 <!-- rgbd_gpu_detector&#45;&gt;spencer_people_tracking -->
 <g id="edge126" class="edge"><title>rgbd_gpu_detector&#45;&gt;spencer_people_tracking</title>
-<g id="a_edge126"><a xlink:href="https://github.com/LCAS/spencer_people_tracking.git" xlink:title="&quot;rgbd_gpu_detector&quot; requires:
+<g id="a_edge126"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="&quot;rgbd_gpu_detector&quot; requires:
  &#160;spencer_people_tracking">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1520.7,-1642.7C1520.8,-1625 1521,-1596.3 1521.3,-1565.3"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1524.8,-1565.23 1521.4,-1555.2 1517.8,-1565.16 1524.8,-1565.23"/>

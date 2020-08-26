@@ -509,11 +509,13 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`iliad_citi_controller`](): _cititruck driver for manual control_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`moving_actor_gazebo`](): _The moving actor package_ | Marc Hanheide |  | BSD |
 | [`iliad_human_aware_navigation`](): _The iliad_human_aware_navigation package_ | Manuel Fdez. | Manuel Fdez. | MIT |
 | [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`gazebo_plugin_actor_collision`](): _Gazebo plugin based on actor_collisions example in gazebo repo. See https://bitbucket.org/osrf/gazebo/src/56a38a853d94a21529218f094786ac1ad3b398a6/examples/plugins/actor_collisions/?at=gazebo8_8.6.0_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`iliad_base_simulation`](): _Gazebo world configurations and simulated forklifts used in other packages._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`iliad_hrsi`](): _Contains several works regarding local alterations of speeds or constraints. dynamic_constraints_node.py captures trajectories from the execution node to the controller node and changes spatial and speed constraints. QSR2constraints_node.py analyzes and plots in rviz current qtc state and publishes speed restrictions based on those. QTCplot.py forks QSR2constraints_node state calculus and plotting._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`iliad_init_pose_manager`](): _This package helps to automatize pose initialization. It subscribes to a corrected odometry, storing the current position. If stopped, it will save the position in .ros folder. This position will be published to the initpose topic in next restart._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 ---
 
 # lcas_iliad_experiments
@@ -1638,9 +1640,9 @@ Install using `apt install ros-kinetic-slackeros`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-spencer-perception-mocks ros-kinetic-spencer-control-msgs ros-kinetic-spencer-tracking-utils ros-kinetic-srl-tracking-exporter ros-kinetic-spencer-people-tracking-full ros-kinetic-pcl-people-detector ros-kinetic-spencer-leg-detector-wrapper ros-kinetic-srl-tracking-logfile-import ros-kinetic-spencer-group-tracking ros-kinetic-spencer-tracking-msgs ros-kinetic-spencer-detected-person-conversion ros-kinetic-spencer-people-tracking-launch ros-kinetic-rwth-ground-hog ros-kinetic-srl-nearest-neighbor-tracker ros-kinetic-spencer-social-relations ros-kinetic-spencer-social-relation-msgs ros-kinetic-spencer-tracking-rviz-plugin ros-kinetic-rwth-ground-plane ros-kinetic-spencer-tracking-metrics ros-kinetic-spencer-bagfile-tools ros-kinetic-srl-laser-segmentation ros-kinetic-video-to-bagfile ros-kinetic-spencer-diagnostics ros-kinetic-srl-laser-detectors ros-kinetic-srl-laser-features ros-kinetic-track-annotation-tool ros-kinetic-spencer-vision-msgs ros-kinetic-spencer-human-attribute-msgs ros-kinetic-rwth-perception-people-msgs ros-kinetic-spencer-detected-person-association ros-kinetic-rwth-upper-body-detector`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.0.10-0`** (via release repository: https://github.com/lcas-releases/spencer_people_tracking.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.11-1`** (via release repository: https://github.com/lcas-releases/spencer_people_tracking.git)
 
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/spencer_people_tracking.git (branch: `master`)
+<img src="git.svg" height="12px"/> source code: https://github.com/spencer-project/spencer_people_tracking.git (branch: `kinetic`)
 
 
 

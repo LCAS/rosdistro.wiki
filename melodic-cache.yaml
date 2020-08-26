@@ -289,7 +289,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: null
-  exploration_msgs: &id233
+  exploration_msgs: &id236
     authors: ''
     deps: !!set
       catkin: null
@@ -878,14 +878,12 @@ pkgs:
       dynamic_reconfigure: null
       graspberry_description: null
       hardware_interface: null
-      joint_limits_interface: null
       message_generation: null
       roscpp: null
       rospy: null
       rosserial: null
       sensor_msgs: null
       socketcan_interface: null
-      urdf: null
     description: !!python/unicode 'The graspberry_robot package'
     license: TODO
     maintainers:
@@ -1391,7 +1389,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  ms_octomap_mapping: &id234
+  ms_octomap_mapping: &id237
     authors:
     - Armin Hornung
     deps: !!set
@@ -1407,7 +1405,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: http://ros.org/wiki/octomap_mapping
-  ms_octomap_server: &id235
+  ms_octomap_server: &id238
     authors:
     - Armin Hornung
     deps: !!set
@@ -1576,7 +1574,7 @@ pkgs:
     repository: ncnr_uol
     status: source
     url: null
-  networkanalysis_msgs: &id236
+  networkanalysis_msgs: &id239
     authors: ''
     deps: !!set
       actionlib: null
@@ -1595,7 +1593,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_launchers: &id237
+  nifti_launchers: &id240
     authors:
     - Francis Colas
     deps: !!set
@@ -1610,7 +1608,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_robot_description: &id238
+  nifti_robot_description: &id241
     authors: ''
     deps: !!set
       catkin: null
@@ -1630,7 +1628,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_robot_driver_msgs: &id239
+  nifti_robot_driver_msgs: &id242
     authors:
     - Francis Colas
     deps: !!set
@@ -1650,7 +1648,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_teleop: &id240
+  nifti_teleop: &id243
     authors:
     - Francis Colas
     - "Renaud Dub\xE9"
@@ -1781,7 +1779,7 @@ pkgs:
     repository: strands_movebase
     status: released
     url: null
-  patrolling_build_graph_msgs: &id241
+  patrolling_build_graph_msgs: &id244
     authors: ''
     deps: !!set
       catkin: null
@@ -1844,9 +1842,9 @@ pkgs:
     - Timm Linder
     - Timm Linder
     deps: !!set
+      catkin: null
       cmake_modules: null
       eigen_conversions: null
-      libopencv-dev: null
       pcl_conversions: null
       roscpp: null
       roslib: null
@@ -1854,22 +1852,18 @@ pkgs:
       spencer_vision_msgs: null
       tf_conversions: null
       visualization_msgs: null
-    description: !!python/unicode 'ROS wrapper for the ground-based people detector
-      from the PCL library, based upon the implementation provided by M. Munaro, F.
-      Basso and E. Menegatti. &quot;Tracking people within groups with RGB-D data&quot;.
-      In Proceedings of the International Conference on Intelligent Robots and Systems
-      (IROS) 2012, Vilamoura (Portugal), 2012.'
+    description: ROS wrapper for the ground-based people detector from the PCL library,
+      based upon the implementation provided by M. Munaro, F. Basso and E. Menegatti.
+      "Tracking people within groups with RGB-D data". In Proceedings of the International
+      Conference on Intelligent Robots and Systems (IROS) 2012, Vilamoura (Portugal),
+      2012.
     license: BSD
     maintainers:
     - Timm Linder
     name: pcl_people_detector
     repository: spencer_people_tracking
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://view.pointclouds.org/documentation/tutorials/ground_based_rgbd_people_detection.php#ground-based-rgbd-people-detection
+    status: released
+    url: http://view.pointclouds.org/documentation/tutorials/ground_based_rgbd_people_detection.php#ground-based-rgbd-people-detection
   pcl_ros_c11: &id051
     authors:
     - Open Perception
@@ -2719,7 +2713,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: null
-  robot_trajectory_saver_msgs: &id242
+  robot_trajectory_saver_msgs: &id245
     authors: ''
     deps: !!set
       actionlib: null
@@ -2821,8 +2815,8 @@ pkgs:
     - Christian Dondrup
     - Dennis Mitzel
     deps: !!set
+      catkin: null
       image_transport: null
-      libqt4-dev: null
       message_filters: null
       roscpp: null
       roslib: null
@@ -2831,23 +2825,20 @@ pkgs:
       spencer_diagnostics: null
       spencer_tracking_msgs: null
       std_msgs: null
-    description: !!python/unicode 'The ground_hog package'
+    description: The ground_hog package
     license: GPLv3
     maintainers:
     - Christian Dondrup
     name: rwth_ground_hog
     repository: spencer_people_tracking
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://www.vision.rwth-aachen.de/
+    status: released
+    url: http://www.vision.rwth-aachen.de/
   rwth_ground_plane: &id123
     authors:
     - Christian Dondrup
     - Dennis Mitzel
     deps: !!set
+      catkin: null
       cv_bridge: null
       image_transport: null
       message_filters: null
@@ -2858,49 +2849,43 @@ pkgs:
       spencer_diagnostics: null
       std_msgs: null
       tf: null
-    description: !!python/unicode 'The rwth_ground_plane package'
+    description: The rwth_ground_plane package
     license: BSD
     maintainers:
     - Dennis Mitzel
     - Christian Dondrup
     name: rwth_ground_plane
     repository: spencer_people_tracking
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://www.vision.rwth-aachen.de/
+    status: released
+    url: http://www.vision.rwth-aachen.de/
   rwth_perception_people_msgs: &id124
     authors:
     - Christian Dondrup
     - Dennis Mitzel
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_generation: null
       roslib: null
       std_msgs: null
-    description: !!python/unicode 'The rwth_perception_people_msgs package'
+    description: The rwth_perception_people_msgs package
     license: BSD
     maintainers:
     - Christian Dondrup
     name: rwth_perception_people_msgs
     repository: spencer_people_tracking
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://www.vision.rwth-aachen.de/
+    status: released
+    url: http://www.vision.rwth-aachen.de/
   rwth_upper_body_detector: &id125
     authors:
     - Christian Dondrup
     - Dennis Mitzel
     deps: !!set
+      catkin: null
       cv_bridge: null
       geometry_msgs: null
       image_transport: null
-      libqt4-dev: null
+      message_filters: null
       roscpp: null
       roslib: null
       rwth_perception_people_msgs: null
@@ -2908,18 +2893,15 @@ pkgs:
       spencer_diagnostics: null
       spencer_tracking_msgs: null
       std_msgs: null
-    description: !!python/unicode 'The upper_body_detector package'
+      visualization_msgs: null
+    description: The upper_body_detector package
     license: Academic/research use only
     maintainers:
     - Stefan Breuers
     name: rwth_upper_body_detector
     repository: spencer_people_tracking
-    status: source
-    url: !!python/object/new:catkin_pkg.package.Url
-      state: !!python/tuple
-      - null
-      - type: website
-        url: http://www.vision.rwth-aachen.de/
+    status: released
+    url: http://www.vision.rwth-aachen.de/
   scitos_apps: &id091
     authors:
     - Christian Dondrup
@@ -3496,9 +3478,10 @@ pkgs:
     status: released
     url: https://github.com/strands-project/strands_deployment
   spencer_bagfile_tools: &id126
-    authors: []
+    authors: ''
     deps: !!set
       camera_calibration_parsers: null
+      catkin: null
       compressed_depth_image_transport: null
       compressed_image_transport: null
       cv_bridge: null
@@ -3506,6 +3489,7 @@ pkgs:
       geometry_msgs: null
       image_geometry: null
       image_transport: null
+      jsk_topic_tools: null
       message_generation: null
       message_runtime: null
       nav_msgs: null
@@ -3515,35 +3499,36 @@ pkgs:
       sensor_msgs: null
       std_msgs: null
       tf: null
-    description: !!python/unicode 'spencer_bagfile_tools'
+    description: spencer_bagfile_tools
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_bagfile_tools
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_control_msgs: &id127
     authors:
     - Timm Linder
     deps: !!set
+      catkin: null
       message_generation: null
       message_runtime: null
       roscpp: null
       roslib: null
       std_msgs: null
-    description: !!python/unicode 'Messages used for controlling the SPENCER robot
-      platform.'
+    description: Messages used for controlling the SPENCER robot platform.
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_control_msgs
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_detected_person_association: &id128
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       cmake_modules: null
       eigen_conversions: null
       message_filters: null
@@ -3556,110 +3541,111 @@ pkgs:
       spencer_tracking_msgs: null
       std_msgs: null
       tf_conversions: null
-    description: !!python/unicode "Provides C++ nodelets for fusing spencer_tracking_msgs/DetectedPersons\
-      \ messages output\n    by different detectors, associating detected persons\
-      \ with tracked persons, and associating persons detected by a\n    single detector\
-      \ with fused detections in the form of spencer_tracking_msgs/CompositeDetectedPersons\
-      \ messages."
+    description: Provides C++ nodelets for fusing spencer_tracking_msgs/DetectedPersons
+      messages output by different detectors, associating detected persons with tracked
+      persons, and associating persons detected by a single detector with fused detections
+      in the form of spencer_tracking_msgs/CompositeDetectedPersons messages.
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_detected_person_association
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_detected_person_conversion: &id129
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       roslib: null
       rospy: null
       spencer_tracking_msgs: null
-    description: !!python/unicode "Converter scripts for converting geometry_msgs/PoseArray\
-      \ or people_msgs/PositionMeasurementArray\n    to spencer_tracking_msgs/DetectedPersons,\
-      \ and vice versa."
+    description: Converter scripts for converting geometry_msgs/PoseArray or people_msgs/PositionMeasurementArray
+      to spencer_tracking_msgs/DetectedPersons, and vice versa.
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_detected_person_conversion
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_diagnostics: &id130
     authors:
     - Timm Linder
     deps: !!set
+      catkin: null
       diagnostic_msgs: null
       diagnostic_updater: null
       roscpp: null
       roslib: null
       spencer_control_msgs: null
       tf: null
-    description: !!python/unicode "Easy-to-use diagnostic tools (e.g. MonitoredPublisher)\
-      \ that publish diagnostic_msgs/DiagnosticArray messages which can be processed\n\
-      \    by diagnostic_aggregator and displayed by rqt_runtime_monitor or rqt_robot_monitor."
+    description: Easy-to-use diagnostic tools (e.g. MonitoredPublisher) that publish
+      diagnostic_msgs/DiagnosticArray messages which can be processed by diagnostic_aggregator
+      and displayed by rqt_runtime_monitor or rqt_robot_monitor.
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_diagnostics
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_group_tracking: &id131
     authors:
     - Timm Linder
     deps: !!set
-      atlas: null
-      python-numpy: null
-      python-scipy: null
+      catkin: null
       roscpp: null
       roslib: null
       rospy: null
       spencer_social_relation_msgs: null
       spencer_tracking_msgs: null
       tf: null
-    description: !!python/unicode 'SPENCER components for tracking groups of persons'
+    description: SPENCER components for tracking groups of persons
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_group_tracking
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_human_attribute_msgs: &id132
     authors:
     - Timm Linder
     deps: !!set
+      catkin: null
       message_generation: null
       message_runtime: null
       roscpp: null
       roslib: null
       std_msgs: null
-    description: !!python/unicode 'Messages used for Human Attribute Recognition'
+    description: Messages used for Human Attribute Recognition
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_human_attribute_msgs
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_leg_detector_wrapper: &id133
     authors:
     - Timm Linder
     deps: !!set
+      catkin: null
       roslib: null
-    description: !!python/unicode "Wrapper that integrates the leg_detector from wg-perception\
-      \ into the SPENCER people tracking framework.\n    The leg_detector needs to\
-      \ be installed separately from https://github.com/wg-perception/people."
+    description: Wrapper that integrates the leg_detector from wg-perception into
+      the SPENCER people tracking framework. The leg_detector needs to be installed
+      separately from https://github.com/wg-perception/people.
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_leg_detector_wrapper
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_people_tracking_full: &id134
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       pcl_people_detector: null
       rwth_ground_hog: null
       rwth_ground_plane: null
@@ -3690,20 +3676,21 @@ pkgs:
       srl_tracking_logfile_import: null
       track_annotation_tool: null
       video_to_bagfile: null
-    description: !!python/unicode 'A metapackage which depends on all subpackages
-      of the SPENCER People Tracking Framework.'
+    description: A metapackage which depends on all subpackages of the SPENCER People
+      Tracking Framework.
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_people_tracking_full
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_people_tracking_launch: &id135
     authors:
     - Timm Linder
     - Stefan Breuers
     deps: !!set
+      catkin: null
       jsk_rviz_plugins: null
       map_server: null
       openni2_launch: null
@@ -3711,21 +3698,20 @@ pkgs:
       spencer_detected_person_association: null
       spencer_tracking_rviz_plugin: null
       srl_nearest_neighbor_tracker: null
-    description: !!python/unicode 'Launch files for multi-modal people tracking on
-      the SPENCER robot platform'
+    description: Launch files for multi-modal people tracking on the SPENCER robot
+      platform
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_people_tracking_launch
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_perception_mocks: &id136
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       geometry_msgs: null
-      python-numpy: null
-      python-scipy: null
       roscpp: null
       roslib: null
       rospy: null
@@ -3734,18 +3720,19 @@ pkgs:
       spencer_tracking_msgs: null
       spencer_vision_msgs: null
       std_msgs: null
-    description: !!python/unicode 'Perception Mock components for SPENCER'
+    description: Perception Mock components for SPENCER
     license: BSD
     maintainers:
     - Dr. Mock
     name: spencer_perception_mocks
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_social_relation_msgs: &id137
     authors:
     - Timm Linder
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -3754,37 +3741,34 @@ pkgs:
       roslib: null
       sensor_msgs: null
       std_msgs: null
-    description: !!python/unicode 'Messages used for Social Activity Detection and
-      Social Relation Analysis'
+    description: Messages used for Social Activity Detection and Social Relation Analysis
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_social_relation_msgs
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_social_relations: &id138
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       cmake_modules: null
       eigen_conversions: null
-      libsvm-dev: null
-      python-numpy: null
-      python-scipy: null
       roscpp: null
       roslib: null
       rospy: null
       spencer_social_relation_msgs: null
       spencer_tracking_msgs: null
       tf: null
-    description: !!python/unicode 'Calculates various kinds of spencer_social_relation_msgs/SocialRelations
-      from spencer_tracking_msgs/TrackedPersons'
+    description: Calculates various kinds of spencer_social_relation_msgs/SocialRelations
+      from spencer_tracking_msgs/TrackedPersons
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_social_relations
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_tracking_metrics: &id139
     authors:
@@ -3792,20 +3776,21 @@ pkgs:
     - Fabian Girrbach
     - Other authors (for actual CLEAR MOT and OSPA implementations)
     deps: !!set
+      catkin: null
       message_filters: null
       roslib: null
       rospy: null
       sensor_msgs: null
       spencer_tracking_msgs: null
       tf: null
-    description: !!python/unicode 'Wrappers for CLEAR MOT and OSPA (multi-object tracking)
-      metrics which use the SPENCER message definitions'
+    description: Wrappers for CLEAR MOT and OSPA (multi-object tracking) metrics which
+      use the SPENCER message definitions
     license: For research use only (PyMot licensing is unclear)
     maintainers:
     - Timm Linder
     name: spencer_tracking_metrics
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_tracking_msgs: &id140
     authors:
@@ -3813,13 +3798,14 @@ pkgs:
     - Stefan Breuers
     - Lucas Beyer
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
       roscpp: null
       roslib: null
       std_msgs: null
-    description: !!python/unicode 'Messages used for Person Detection and Tracking'
+    description: Messages used for Person Detection and Tracking
     license: BSD
     maintainers:
     - Timm Linder
@@ -3827,29 +3813,30 @@ pkgs:
     - Lucas Beyer
     name: spencer_tracking_msgs
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_tracking_rviz_plugin: &id141
     authors:
     - Timm Linder
     deps: !!set
+      catkin: null
       roslib: null
       rviz: null
       spencer_human_attribute_msgs: null
       spencer_social_relation_msgs: null
       spencer_tracking_msgs: null
-    description: !!python/unicode 'RViz plugin for visualizing tracked and detected
-      persons and groups'
+    description: RViz plugin for visualizing tracked and detected persons and groups
     license: BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane)
     maintainers:
     - Timm Linder
     name: spencer_tracking_rviz_plugin
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_tracking_utils: &id142
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       cmake_modules: null
       eigen_conversions: null
       nav_msgs: null
@@ -3858,14 +3845,14 @@ pkgs:
       rospy: null
       spencer_tracking_msgs: null
       tf: null
-    description: !!python/unicode 'Utilities for filtering spencer_tracking_msgs/TrackedPersons
-      output of a person tracker'
+    description: Utilities for filtering spencer_tracking_msgs/TrackedPersons output
+      of a person tracker
     license: BSD
     maintainers:
     - Timm Linder
     name: spencer_tracking_utils
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   spencer_vision_msgs: &id143
     authors:
@@ -3873,6 +3860,7 @@ pkgs:
     - Stefan Breuers
     - Lucas Beyer
     deps: !!set
+      catkin: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -3880,7 +3868,7 @@ pkgs:
       roslib: null
       sensor_msgs: null
       std_msgs: null
-    description: !!python/unicode 'Messages used for Vision-related tasks in SPENCER'
+    description: Messages used for Vision-related tasks in SPENCER
     license: BSD
     maintainers:
     - Lucas Beyer
@@ -3888,7 +3876,7 @@ pkgs:
     - Timm Linder
     name: spencer_vision_msgs
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   srl_laser_detectors: &id144
     authors:
@@ -3896,8 +3884,8 @@ pkgs:
     - Kai O. Arras
     - Timm Linder
     deps: !!set
+      catkin: null
       eigen_conversions: null
-      libopencv-dev: null
       message_filters: null
       message_generation: null
       message_runtime: null
@@ -3908,13 +3896,13 @@ pkgs:
       spencer_tracking_msgs: null
       srl_laser_features: null
       srl_laser_segmentation: null
-    description: !!python/unicode 'Person detectors for laser range data'
+    description: Person detectors for laser range data
     license: BSD
     maintainers:
     - Timm Linder
     name: srl_laser_detectors
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   srl_laser_features: &id145
     authors:
@@ -3922,24 +3910,25 @@ pkgs:
     - Matthias Luber
     - Timm Linder
     deps: !!set
+      catkin: null
       eigen_conversions: null
       roscpp: null
       roslib: null
-    description: !!python/unicode 'Features that can be calculated on segments of
-      laser range data, based upon the features described in Matthias Luber''s PhD
-      thesis'
+    description: Features that can be calculated on segments of laser range data,
+      based upon the features described in Matthias Luber's PhD thesis
     license: BSD
     maintainers:
     - Timm Linder
     name: srl_laser_features
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   srl_laser_segmentation: &id146
     authors:
     - Matthias Luber
     - Timm Linder
     deps: !!set
+      catkin: null
       eigen_conversions: null
       message_generation: null
       message_runtime: null
@@ -3949,14 +3938,14 @@ pkgs:
       spencer_tracking_msgs: null
       std_msgs: null
       visualization_msgs: null
-    description: !!python/unicode 'Messages and algorithms + ROS nodes for segmentation
-      and annotation of laserscans'
+    description: Messages and algorithms + ROS nodes for segmentation and annotation
+      of laserscans
     license: BSD
     maintainers:
     - Timm Linder
     name: srl_laser_segmentation
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   srl_nearest_neighbor_tracker: &id147
     authors:
@@ -3964,6 +3953,7 @@ pkgs:
     - Fabian Girrbach
     deps: !!set
       angles: null
+      catkin: null
       cmake_modules: null
       eigen_conversions: null
       roslib: null
@@ -3972,18 +3962,19 @@ pkgs:
       srl_laser_segmentation: null
       tf: null
       tf_conversions: null
-    description: !!python/unicode 'Nearest-neighbor person tracker'
+    description: Nearest-neighbor person tracker
     license: BSD
     maintainers:
     - Timm Linder
     name: srl_nearest_neighbor_tracker
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   srl_tracking_exporter: &id148
     authors:
     - Timm Linder
     deps: !!set
+      catkin: null
       eigen_conversions: null
       message_generation: null
       roslib: null
@@ -3991,32 +3982,33 @@ pkgs:
       spencer_tracking_msgs: null
       tf: null
       tf_conversions: null
-    description: !!python/unicode 'Various exporters e.g. for SVG renderings'
+    description: Various exporters e.g. for SVG renderings
     license: BSD
     maintainers:
     - Timm Linder
     name: srl_tracking_exporter
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   srl_tracking_logfile_import: &id149
     authors:
     - Timm Linder
     deps: !!set
+      catkin: null
       roslib: null
       rospy: null
       srl_laser_segmentation: null
       tf: null
-    description: !!python/unicode "Imports old CARMEN logfiles containing laser scans\
-      \ and annotations, and allows\n     to publish them as ROS topics"
+    description: Imports old CARMEN logfiles containing laser scans and annotations,
+      and allows to publish them as ROS topics
     license: BSD
     maintainers:
     - Timm Linder
     name: srl_tracking_logfile_import
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
-  stamped_msgs: &id243
+  stamped_msgs: &id246
     authors: ''
     deps: !!set
       catkin: null
@@ -4556,6 +4548,29 @@ pkgs:
     repository: thorvald
     status: released
     url: null
+  thorvald_garford_bringup: &id227
+    authors:
+    - Jaime Pulido Fentanes
+    deps: !!set
+      mongodb_store: null
+      persistent_topics: null
+      rospy: null
+      rviz: null
+      sentor: null
+      slackeros: null
+      thorvald_base: null
+      thorvald_description: null
+      thorvald_teleop: null
+      thorvald_twist_mux: null
+      urg_node: null
+    description: !!python/unicode 'The thorvald_garford_bringup package'
+    license: MIT
+    maintainers:
+    - Jaime Pulido Fentanes
+    name: thorvald_garford_bringup
+    repository: thorvald_uv
+    status: source
+    url: null
   thorvald_gazebo_plugins: &id221
     authors:
     - Lars Grimstad
@@ -4597,6 +4612,44 @@ pkgs:
     name: thorvald_gui
     repository: thorvald
     status: released
+    url: null
+  thorvald_home_gui: &id228
+    authors:
+    - Michael Hutchinson
+    deps: !!set
+      mongodb_store: null
+      persistent_topics: null
+      rospy: null
+      rviz: null
+      sentor: null
+      slackeros: null
+      thorvald_base: null
+      thorvald_description: null
+      thorvald_teleop: null
+      thorvald_twist_mux: null
+      urg_node: null
+    description: !!python/unicode 'The thorvald_uv_bringup package'
+    license: MIT
+    maintainers:
+    - Michael Hutchinson
+    name: thorvald_home_gui
+    repository: thorvald_uv
+    status: source
+    url: null
+  thorvald_hri: &id229
+    authors:
+    - Michael Hutchinson
+    deps: !!set
+      persistent_topics: null
+      rospy: null
+      sentor: null
+    description: !!python/unicode 'The Thorvald human robot interation package package'
+    license: MIT
+    maintainers:
+    - Michael Hutchinson
+    name: thorvald_hri
+    repository: thorvald_uv
+    status: source
     url: null
   thorvald_msgs: &id223
     authors:
@@ -4665,7 +4718,7 @@ pkgs:
     repository: thorvald
     status: released
     url: null
-  thorvald_uv_bringup: &id227
+  thorvald_uv_bringup: &id230
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -4688,7 +4741,7 @@ pkgs:
     repository: thorvald_uv
     status: source
     url: null
-  thorvald_uv_msgs: &id228
+  thorvald_uv_msgs: &id231
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -4735,7 +4788,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/scitos_apps
-  topic_store: &id229
+  topic_store: &id232
     authors: ''
     deps: !!set
       actionlib: null
@@ -4776,7 +4829,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: https://github.com/strands-project/strands_navigation
-  topological_navigation: &id230
+  topological_navigation: &id233
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -4830,7 +4883,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
-  topological_rviz_tools: &id231
+  topological_rviz_tools: &id234
     authors:
     - Michal Staniaszek
     deps: !!set
@@ -4850,7 +4903,7 @@ pkgs:
     repository: topological_navigation
     status: released
     url: null
-  topological_utils: &id232
+  topological_utils: &id235
     authors:
     - Jaime Pulido Fentanes
     - gpdas
@@ -4876,25 +4929,25 @@ pkgs:
     authors:
     - Timm Linder
     deps: !!set
-      libqt4: null
-      libqt4-dev: null
-      qt4-qmake: null
+      catkin: null
+      pluginlib: null
+      python_qt_binding: null
       roslib: null
       rqt_gui: null
       rqt_gui_py: null
       rviz: null
       spencer_human_attribute_msgs: null
       spencer_tracking_msgs: null
-    description: !!python/unicode 'Standalone tool and supplementary RViz plugin for
-      annotating person tracks'
+    description: Standalone tool and supplementary RViz plugin for annotating person
+      tracks
     license: BSD; CC BY 3.0 (Fugue Icons by Yusuke Kamiyamane)
     maintainers:
     - Timm Linder
     name: track_annotation_tool
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
-  tradr_path_planner: &id244
+  tradr_path_planner: &id247
     authors: ''
     deps: !!set
       actionlib: null
@@ -4926,7 +4979,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_path_planner_rviz_wp_plugin: &id245
+  tradr_path_planner_rviz_wp_plugin: &id248
     authors: ''
     deps: !!set
       catkin: null
@@ -4956,7 +5009,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_trajectory_control: &id246
+  tradr_trajectory_control: &id249
     authors: ''
     deps: !!set
       actionlib: null
@@ -4984,7 +5037,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_trajectory_control_msgs: &id247
+  tradr_trajectory_control_msgs: &id250
     authors: ''
     deps: !!set
       actionlib: null
@@ -5010,7 +5063,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  twitter_bootstrap: &id249
+  twitter_bootstrap: &id252
     authors: ''
     deps: !!set
       catkin: null
@@ -5025,7 +5078,7 @@ pkgs:
     repository: twitter_bootstrap
     status: released
     url: http://getbootstrap.com
-  um7: &id250
+  um7: &id253
     authors:
     - Mike Purvis
     - Alex Brown
@@ -5052,7 +5105,7 @@ pkgs:
     repository: um7
     status: released
     url: null
-  uol_cmp9767m_base: &id251
+  uol_cmp9767m_base: &id254
     authors:
     - mhanheide
     - gpdas
@@ -5079,7 +5132,7 @@ pkgs:
     repository: uol_cmp9767m
     status: released
     url: null
-  uol_cmp9767m_tutorial: &id252
+  uol_cmp9767m_tutorial: &id255
     authors:
     - mhanheide
     - gcielniak
@@ -5132,7 +5185,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  velodyne_pointcloud_oru: &id253
+  velodyne_pointcloud_oru: &id256
     authors: ''
     deps: !!set
       angles: null
@@ -5162,22 +5215,22 @@ pkgs:
     status: released
     url: https://github.com/dan11003/velodyne_pointcloud_oru
   video_to_bagfile: &id151
-    authors: []
+    authors: ''
     deps: !!set
+      catkin: null
       cv_bridge: null
       image_transport: null
       rosbag: null
       roscpp: null
       roslib: null
       rospy: null
-    description: !!python/unicode 'Converts video files (e.g. *.mov, *.avi) into ROS
-      bagfiles.'
+    description: Converts video files (e.g. *.mov, *.avi) into ROS bagfiles.
     license: BSD
     maintainers:
     - Timm Linder
     name: video_to_bagfile
     repository: spencer_people_tracking
-    status: source
+    status: released
     url: null
   vision_people_logging: &id200
     authors:
@@ -5263,7 +5316,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
-  whycon_ros: &id254
+  whycon_ros: &id257
     authors:
     - Tom Krajnik
     deps: !!set
@@ -5286,7 +5339,7 @@ pkgs:
     repository: whycon
     status: released
     url: https://github.com/gestom/whycon-orig
-  wireless_network_msgs: &id248
+  wireless_network_msgs: &id251
     authors:
     - Ramviyas Parasuraman
     - Sergio Caccamo
@@ -6085,7 +6138,6 @@ repositories:
       gmapping: null
       hardware_interface: null
       ira_laser_tools: null
-      joint_limits_interface: null
       joint_state_controller: null
       joint_state_publisher: null
       joint_trajectory_controller: null
@@ -6132,7 +6184,6 @@ repositories:
       tf_conversions: null
       topic_tools: null
       trajectory_msgs: null
-      urdf: null
       urg_node: null
       xacro: null
       xsens_driver: null
@@ -6697,8 +6748,8 @@ repositories:
   spencer_people_tracking:
     external_dependencies: !!set
       angles: null
-      atlas: null
       camera_calibration_parsers: null
+      catkin: null
       cmake_modules: null
       compressed_depth_image_transport: null
       compressed_image_transport: null
@@ -6711,10 +6762,7 @@ repositories:
       image_geometry: null
       image_transport: null
       jsk_rviz_plugins: null
-      libopencv-dev: null
-      libqt4: null
-      libqt4-dev: null
-      libsvm-dev: null
+      jsk_topic_tools: null
       map_server: null
       message_filters: null
       message_generation: null
@@ -6723,9 +6771,8 @@ repositories:
       nodelet: null
       openni2_launch: null
       pcl_conversions: null
-      python-numpy: null
-      python-scipy: null
-      qt4-qmake: null
+      pluginlib: null
+      python_qt_binding: null
       rosbag: null
       roscpp: null
       roslib: null
@@ -6739,7 +6786,7 @@ repositories:
       tf_conversions: null
       visualization_msgs: null
     internal_dependencies: !!set {}
-    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__spencer_people_tracking__ubuntu_bionic_amd64/
+    jenkins_job: null
     packages:
       pcl_people_detector: *id121
       rwth_ground_hog: *id122
@@ -6772,14 +6819,14 @@ repositories:
       srl_tracking_logfile_import: *id149
       track_annotation_tool: *id150
       video_to_bagfile: *id151
-    release_url: null
-    release_version: null
+    release_url: https://github.com/lcas-releases/spencer_people_tracking.git
+    release_version: 1.2.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
-    status: source
+    status: released
     type: git
-    url: https://github.com/LCAS/spencer_people_tracking.git
-    version: master
+    url: https://github.com/spencer-project/spencer_people_tracking.git
+    version: melodic
   steering_functions:
     external_dependencies: !!set
       catkin: null
@@ -7277,8 +7324,11 @@ repositories:
       thorvald_twist_mux: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald_uv__ubuntu_bionic_amd64/
     packages:
-      thorvald_uv_bringup: *id227
-      thorvald_uv_msgs: *id228
+      thorvald_garford_bringup: *id227
+      thorvald_home_gui: *id228
+      thorvald_hri: *id229
+      thorvald_uv_bringup: *id230
+      thorvald_uv_msgs: *id231
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
@@ -7306,9 +7356,9 @@ repositories:
       ros_numpy: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/
     packages:
-      topic_store: *id229
+      topic_store: *id232
     release_url: https://github.com/lcas-releases/topic_store.git
-    release_version: 0.1.0-1
+    release_version: 0.1.1-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       ros_numpy: null
@@ -7348,9 +7398,9 @@ repositories:
       topological_navigation: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64/
     packages:
-      topological_navigation: *id230
-      topological_rviz_tools: *id231
-      topological_utils: *id232
+      topological_navigation: *id233
+      topological_rviz_tools: *id234
+      topological_utils: *id235
     release_url: https://github.com/lcas-releases/topological_navigation.git
     release_version: 2.1.0-1
     required_by_repositories: !!set
@@ -7412,22 +7462,22 @@ repositories:
       wireless_network_msgs: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__tradr_uol__ubuntu_bionic_amd64/
     packages:
-      exploration_msgs: *id233
-      ms_octomap_mapping: *id234
-      ms_octomap_server: *id235
-      networkanalysis_msgs: *id236
-      nifti_launchers: *id237
-      nifti_robot_description: *id238
-      nifti_robot_driver_msgs: *id239
-      nifti_teleop: *id240
-      patrolling_build_graph_msgs: *id241
-      robot_trajectory_saver_msgs: *id242
-      stamped_msgs: *id243
-      tradr_path_planner: *id244
-      tradr_path_planner_rviz_wp_plugin: *id245
-      tradr_trajectory_control: *id246
-      tradr_trajectory_control_msgs: *id247
-      wireless_network_msgs: *id248
+      exploration_msgs: *id236
+      ms_octomap_mapping: *id237
+      ms_octomap_server: *id238
+      networkanalysis_msgs: *id239
+      nifti_launchers: *id240
+      nifti_robot_description: *id241
+      nifti_robot_driver_msgs: *id242
+      nifti_teleop: *id243
+      patrolling_build_graph_msgs: *id244
+      robot_trajectory_saver_msgs: *id245
+      stamped_msgs: *id246
+      tradr_path_planner: *id247
+      tradr_path_planner_rviz_wp_plugin: *id248
+      tradr_trajectory_control: *id249
+      tradr_trajectory_control_msgs: *id250
+      wireless_network_msgs: *id251
     release_url: https://github.com/lcas-releases/tradr_uol.git
     release_version: 1.1.0-1
     required_by_repositories: !!set
@@ -7446,7 +7496,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      twitter_bootstrap: *id249
+      twitter_bootstrap: *id252
     release_url: https://github.com/strands-project-releases/twitter_bootstrap.git
     release_version: 0.0.3-1
     required_by_repositories: !!set
@@ -7472,7 +7522,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      um7: *id250
+      um7: *id253
     release_url: https://github.com/lcas-releases/um7.git
     release_version: 0.0.6-1
     required_by_repositories: !!set
@@ -7510,8 +7560,8 @@ repositories:
       uol_cmp9767m_base: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64/
     packages:
-      uol_cmp9767m_base: *id251
-      uol_cmp9767m_tutorial: *id252
+      uol_cmp9767m_base: *id254
+      uol_cmp9767m_tutorial: *id255
     release_url: https://github.com/lcas-releases/CMP9767M.git
     release_version: 0.6.0-1
     required_by_repositories: !!set {}
@@ -7545,7 +7595,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/
     packages:
-      velodyne_pointcloud_oru: *id253
+      velodyne_pointcloud_oru: *id256
     release_url: https://github.com/LCAS/velodyne-release.git
     release_version: 1.5.6-1
     required_by_repositories: !!set {}
@@ -7570,7 +7620,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/
     packages:
-      whycon_ros: *id254
+      whycon_ros: *id257
     release_url: https://github.com/strands-project-releases/whycon.git
     release_version: 2.3.0-1
     required_by_repositories: !!set
