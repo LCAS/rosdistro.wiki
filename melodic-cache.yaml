@@ -6820,7 +6820,7 @@ repositories:
       track_annotation_tool: *id150
       video_to_bagfile: *id151
     release_url: https://github.com/lcas-releases/spencer_people_tracking.git
-    release_version: 1.2.0-1
+    release_version: 1.2.1-1
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
     status: released

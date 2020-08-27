@@ -969,7 +969,7 @@ depends on these other repositories: [`whycon`](#whycon)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-spencer-perception-mocks ros-melodic-spencer-control-msgs ros-melodic-spencer-tracking-utils ros-melodic-srl-tracking-exporter ros-melodic-spencer-people-tracking-full ros-melodic-pcl-people-detector ros-melodic-spencer-leg-detector-wrapper ros-melodic-srl-tracking-logfile-import ros-melodic-spencer-group-tracking ros-melodic-spencer-tracking-msgs ros-melodic-spencer-detected-person-conversion ros-melodic-spencer-people-tracking-launch ros-melodic-rwth-ground-hog ros-melodic-srl-nearest-neighbor-tracker ros-melodic-spencer-social-relations ros-melodic-spencer-social-relation-msgs ros-melodic-spencer-tracking-rviz-plugin ros-melodic-rwth-ground-plane ros-melodic-spencer-tracking-metrics ros-melodic-spencer-bagfile-tools ros-melodic-srl-laser-segmentation ros-melodic-video-to-bagfile ros-melodic-spencer-diagnostics ros-melodic-srl-laser-detectors ros-melodic-srl-laser-features ros-melodic-track-annotation-tool ros-melodic-spencer-vision-msgs ros-melodic-spencer-human-attribute-msgs ros-melodic-rwth-perception-people-msgs ros-melodic-spencer-detected-person-association ros-melodic-rwth-upper-body-detector`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.2.0-1`** (via release repository: https://github.com/lcas-releases/spencer_people_tracking.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.1-1`** (via release repository: https://github.com/lcas-releases/spencer_people_tracking.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/spencer-project/spencer_people_tracking.git (branch: `melodic`)
 
