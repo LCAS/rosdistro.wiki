@@ -4446,13 +4446,9 @@ pkgs:
     deps: !!set
       angles: null
       catkin: null
-      cob_generic_can: null
-      cob_utilities: null
       control_msgs: null
       diagnostic_msgs: null
       geometry_msgs: null
-      libntcan: null
-      libpcan: null
       message_generation: null
       message_runtime: null
       nav_msgs: null
@@ -4466,9 +4462,8 @@ pkgs:
       thorvald_can_devices: null
       thorvald_description: null
       thorvald_msgs: null
-    description: This package handles communication between ros and the robot's CANopen
-      network. CAN communication is by means of a PCAN-USB adapter and the excellent
-      cob_generic_can package
+    description: This package handles communication between ros and the thorvald mobile
+      base
     license: Proprietary
     maintainers:
     - Lars Grimstad
@@ -4503,11 +4498,11 @@ pkgs:
     deps: !!set
       angles: null
       catkin: null
-      cob_generic_can: null
-      cob_utilities: null
+      message_generation: null
+      message_runtime: null
       roscpp: null
-    description: This package provide an interface for motor drives (and soon also
-      one for batteries) connected to a CAN network.
+      std_msgs: null
+    description: This package provide an interfaces for motor drives and batteries.
     license: Proprietary
     maintainers:
     - Lars Grimstad
@@ -7243,8 +7238,6 @@ repositories:
       amcl: null
       angles: null
       catkin: null
-      cob_generic_can: null
-      cob_utilities: null
       control_msgs: null
       controller_manager: null
       diagnostic_msgs: null
@@ -7254,8 +7247,6 @@ repositories:
       gazebo_ros: null
       geometry_msgs: null
       joy: null
-      libntcan: null
-      libpcan: null
       map_server: null
       message_generation: null
       message_runtime: null
@@ -7292,7 +7283,7 @@ repositories:
       thorvald_teleop: *id225
       thorvald_twist_mux: *id226
     release_url: https://github.com/SAGARobotics/thorvald-releases.git
-    release_version: 1.3.2-1
+    release_version: 2.0.0-1
     required_by_repositories: !!set
       bacchus_lcas: null
       graspberry: null

@@ -1287,7 +1287,7 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-twist-mux ros-melodic-thorvald-can-devices ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.3.2-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/Thorvald.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/)
 
@@ -1299,13 +1299,13 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`thorvald_msgs`](): _The thorvald_msgs package_ | Lars Grimstad | Lars Grimstad | Proprietary |
-| [`thorvald_base`](): _This package handles communication between ros and the robot's CANopen network. CAN communication is by means of a PCAN-USB adapter and the excellent cob_generic_can package_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_base`](): _This package handles communication between ros and the thorvald mobile base_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_teleop`](): _This package converts joy messages into velocity commands for the Thorvald robotic platform_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_gui`](): _GUIs for the Thorvald II robot_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_description`](): _A package for generating Thorvald II model descriptions_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald`](): _Metapackage for Thorvald II software_ | Lars Grimstad |  | TODO |
 | [`thorvald_twist_mux`](): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO |
-| [`thorvald_can_devices`](): _This package provide an interface for motor drives (and soon also one for batteries) connected to a CAN network._ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_can_devices`](): _This package provide an interfaces for motor drives and batteries._ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_example_robots`](): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_bringup`](): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_gazebo_plugins`](): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |

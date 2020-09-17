@@ -34,7 +34,7 @@
 </g>
 <!-- thorvald -->
 <g id="node3" class="node"><title>thorvald</title>
-<g id="a_node3"><a xlink:href="https://github.com/SAGARobotics/Thorvald.git" xlink:title="externals dependencies: actionlib_msgs, amcl, angles, catkin, cob_generic_can, cob_utilities, control_msgs, controller_manager, diagnostic_msgs, dynamic_reconfigure, fake_localization, gazebo_plugins, gazebo_ros, geometry_msgs, joy, libntcan, libpcan, map_server, message_generation, message_runtime, move_base, nav_msgs, pluginlib, robot_localization, robot_state_publisher, roscpp, rospy, rqt_gui, rqt_gui_py, sensor_msgs, serial, std_msgs, std_srvs, tf, twist_mux, xacro">
+<g id="a_node3"><a xlink:href="https://github.com/SAGARobotics/Thorvald.git" xlink:title="externals dependencies: actionlib_msgs, amcl, angles, catkin, control_msgs, controller_manager, diagnostic_msgs, dynamic_reconfigure, fake_localization, gazebo_plugins, gazebo_ros, geometry_msgs, joy, map_server, message_generation, message_runtime, move_base, nav_msgs, pluginlib, robot_localization, robot_state_publisher, roscpp, rospy, rqt_gui, rqt_gui_py, sensor_msgs, serial, std_msgs, std_srvs, tf, twist_mux, xacro">
 <polygon fill="none" stroke="#00aa00" points="2025,-1085 2022,-1089 2001,-1089 1998,-1085 1923,-1085 1923,-951 2025,-951 2025,-1085"/>
 <text text-anchor="start" x="1931" y="-1070.8" font-family="Times,serif" font-weight="bold" font-size="14.00">thorvald</text>
 <text text-anchor="start" x="1931" y="-1061.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
