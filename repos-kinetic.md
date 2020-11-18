@@ -508,7 +508,6 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_citi_controller`](): _cititruck driver for manual control_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`moving_actor_gazebo`](): _The moving actor package_ | Marc Hanheide |  | BSD |
 | [`iliad_human_aware_navigation`](): _The iliad_human_aware_navigation package_ | Manuel Fdez. | Manuel Fdez. | MIT |
 | [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |

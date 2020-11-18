@@ -34,15 +34,16 @@ Install using `apt install ros-melodic-acado`.
 
 # bacchus_lcas
 ## Install from released Ubuntu packages
-Install using `apt install ros-melodic-bacchus-gazebo`.
+Install using `apt install ros-melodic-bacchus-gazebo ros-melodic-bacchus-move-base`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.1-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.2.1-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_lcas.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_lcas__ubuntu_bionic_amd64/)
 
 
 ## Repository dependencies
 depends on these other repositories: [`thorvald`](#thorvald)
+, [`robot_pose_publisher`](#robot_pose_publisher)
 , [`depth_sensors`](#depth_sensors)
 
 
@@ -52,6 +53,7 @@ depends on these other repositories: [`thorvald`](#thorvald)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`bacchus_gazebo`](): _The bacchus_gazebo package_ | mhanheide | mhanheide, gpdas | TODO |
+| [`bacchus_move_base`](): _The bacchus_move_base package_ | Sergi Molina mellado | Sergi Molina Mellado | MIT |
 ---
 
 # bayes_tracking
@@ -573,6 +575,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the graspberry with the MoveIt! Motion Planning Framework_ | Jaycee | Jaycee | BSD |
+| [`rasberry_apps`](): _The rasberry_apps package_ | Jaime Pulido Fentanes |  | TODO |
 | [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
@@ -584,11 +587,13 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
 | [`graspberry_ikfast_scara_arm0_plugin`](): _The graspberry_ikfast_scara_arm0_plugin package_ | jaycee |  | TODO |
 | [`rasberry_docking`](): _The rasberry docking package for autonomous charging of Thorvald_ | Michael Hutchinson |  | MIT |
+| [`rasberry_calibration`](): _The rasberry_calibration package for calibrating Thorvald._ | Nikolas Tsagkopoulos |  | MIT |
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
-| [`graspberry_control`](): _The graspberry_control package_ | jaycee |  | TODO |
+| [`graspberry_control`](): _The graspberry_control package_ | Rob Belshaw |  | TODO |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
 | [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
 | [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+| [`graspberry_controllers`](): _The graspberry_controllers package_ | Rob Belshaw |  | TODO |
 | [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
@@ -750,6 +755,40 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`polytunnel_navigation_actions`](): _The polytunnel_navigation_actions package_ | Jaime Pulido Fentanes |  | See License |
+---
+
+# saga_apps
+<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/SagaApps.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_apps__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_apps__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: saga_apps
+    uri: https://github.com/SAGARobotics/SagaApps.git
+    version: master
+```
+
+## Repository dependencies
+depends on these other repositories: [`slackeros`](#slackeros)
+, [`persistent_topics`](#persistent_topics)
+, [`thorvald`](#thorvald)
+, [`sentor`](#sentor)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`thorvald_garford_bringup`](): _The thorvald_garford_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+| [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
+| [`thorvald_home_gui`](): _The thorvald_uv_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 ---
 
 # sandbox
@@ -1311,40 +1350,6 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | [`thorvald_gazebo_plugins`](): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_simulator`](): _Metapackage for Thorvald II simulation software_ | Lars Grimstad |  | TODO |
 | [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
----
-
-# thorvald_uv
-<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/thorvald_uv.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald_uv__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald_uv__ubuntu_bionic_amd64/)
-
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: thorvald_uv
-    uri: https://github.com/SAGARobotics/thorvald_uv.git
-    version: master
-```
-
-## Repository dependencies
-depends on these other repositories: [`slackeros`](#slackeros)
-, [`persistent_topics`](#persistent_topics)
-, [`thorvald`](#thorvald)
-, [`sentor`](#sentor)
-
-
-
-## Included packages
-
-| package | maintainer | authors | licence |
-| ------- | ---------- | ------- | ------- |
-| [`thorvald_garford_bringup`](): _The thorvald_garford_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
-| [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
-| [`thorvald_home_gui`](): _The thorvald_uv_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 ---
 
 # topic_store
