@@ -30,14 +30,18 @@ pkgs:
     - mhanheide
     - gpdas
     deps: !!set
+      bacchus_move_base: null
       catkin: null
+      gazebo_ros: null
       kinect2_description: null
       map_server: null
       nav_msgs: null
       roscpp: null
       rospy: null
+      rviz: null
       sensor_msgs: null
       std_msgs: null
+      tf: null
       thorvald_base: null
       thorvald_description: null
       thorvald_gazebo_plugins: null
@@ -5449,11 +5453,13 @@ repositories:
     external_dependencies: !!set
       catkin: null
       dwa_local_planner: null
+      gazebo_ros: null
       map_server: null
       move_base: null
       nav_msgs: null
       roscpp: null
       rospy: null
+      rviz: null
       sensor_msgs: null
       std_msgs: null
       teb_local_planner: null
@@ -5461,6 +5467,7 @@ repositories:
       velodyne_description: null
       velodyne_gazebo_plugins: null
     internal_dependencies: !!set
+      bacchus_move_base: null
       kinect2_description: null
       robot_pose_publisher: null
       thorvald_base: null
@@ -5472,7 +5479,7 @@ repositories:
       bacchus_gazebo: *id002
       bacchus_move_base: *id003
     release_url: https://github.com/lcas-releases/bacchus_lcas.git
-    release_version: 0.2.1-1
+    release_version: 0.2.2-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       depth_sensors: null

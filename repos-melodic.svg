@@ -23,7 +23,7 @@
 </g>
 <!-- bacchus_lcas -->
 <g id="node2" class="node"><title>bacchus_lcas</title>
-<g id="a_node2"><a xlink:href="https://github.com/LCAS/bacchus_lcas.git" xlink:title="externals dependencies: catkin, dwa_local_planner, map_server, move_base, nav_msgs, roscpp, rospy, sensor_msgs, std_msgs, teb_local_planner, tf, velodyne_description, velodyne_gazebo_plugins">
+<g id="a_node2"><a xlink:href="https://github.com/LCAS/bacchus_lcas.git" xlink:title="externals dependencies: catkin, dwa_local_planner, gazebo_ros, map_server, move_base, nav_msgs, roscpp, rospy, rviz, sensor_msgs, std_msgs, teb_local_planner, tf, velodyne_description, velodyne_gazebo_plugins">
 <polygon fill="none" stroke="#00aa00" points="577.04,-1275 574.04,-1279 553.04,-1279 550.04,-1275 485.04,-1275 485.04,-1229 577.04,-1229 577.04,-1275"/>
 <text text-anchor="start" x="493.04" y="-1260.8" font-family="Times,serif" font-weight="bold" font-size="14.00">bacchus_lcas</text>
 <text text-anchor="start" x="493.04" y="-1251.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
