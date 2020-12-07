@@ -2605,6 +2605,7 @@ pkgs:
     authors: []
     deps: !!set
       bayes_people_tracker: null
+      bayesian_topological_localisation: null
       geometry_msgs: null
       marvelmind_nav: null
       message_generation: null
@@ -6295,6 +6296,7 @@ repositories:
       xsens_driver: null
     internal_dependencies: !!set
       bayes_people_tracker: null
+      bayesian_topological_localisation: null
       contact_monitor: null
       graspberry_description: null
       graspberry_planning_basic: null
