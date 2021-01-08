@@ -256,7 +256,7 @@
 </g>
 <!-- rasberry -->
 <g id="node12" class="node"><title>rasberry</title>
-<g id="a_node12"><a xlink:href="https://github.com/LCAS/RASberry.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, amcl, apriltag_ros, camera_calibration, control_msgs, controller_interface, controller_manager, dwa_local_planner, dynamic_reconfigure, effort_controllers, eigen_conversions, fake_localization, gazebo_msgs, gazebo_plugins, gazebo_ros, gazebo_ros_control, geometry_msgs, gmapping, hardware_interface, ira_laser_tools, joint_state_controller, joint_state_publisher, joint_trajectory_controller, liblapack&#45;dev, map_server, message_filters, message_generation, message_runtime, mongodb_store, move_base, move_base_msgs, moveit_core, moveit_fake_controller_manager, moveit_kinematics, moveit_planners_ompl, moveit_ros_move_group, moveit_ros_visualization, moveit_setup_assistant, nav_msgs, nmea_msgs, nmea_navsat_driver, pluginlib, python&#45;serial, python&#45;webpy, robot_localization, robot_state_publisher, rosbag, rosbridge_server, roscpp, roslib, rospy, rosserial, rviz, sensor_msgs, sick_safetyscanners, sick_scan, socketcan_interface, std_msgs, std_srvs, teb_local_planner, tf, tf2_eigen, tf2_kdl, tf_conversions, topic_tools, trajectory_msgs, urdf, urg_node, xacro, xsens_driver">
+<g id="a_node12"><a xlink:href="https://github.com/LCAS/RASberry.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, amcl, apriltag_ros, camera_calibration, control_msgs, controller_interface, controller_manager, dwa_local_planner, dynamic_reconfigure, effort_controllers, eigen_conversions, fake_localization, gazebo_msgs, gazebo_plugins, gazebo_ros, gazebo_ros_control, geometry_msgs, gmapping, hardware_interface, hector_gazebo_plugins, ira_laser_tools, joint_state_controller, joint_state_publisher, joint_trajectory_controller, liblapack&#45;dev, map_server, message_filters, message_generation, message_runtime, mongodb_store, move_base, move_base_msgs, moveit_core, moveit_fake_controller_manager, moveit_kinematics, moveit_planners_ompl, moveit_ros_move_group, moveit_ros_visualization, moveit_setup_assistant, nav_msgs, nmea_msgs, nmea_navsat_driver, pluginlib, python&#45;serial, python&#45;webpy, robot_localization, robot_state_publisher, rosbag, rosbridge_server, roscpp, roslib, rospy, rosserial, rviz, sensor_msgs, sick_safetyscanners, sick_scan, socketcan_interface, std_msgs, std_srvs, teb_local_planner, tf, tf2_eigen, tf2_kdl, tf_conversions, topic_tools, trajectory_msgs, urdf, urg_node, xacro, xsens_driver">
 <polygon fill="none" stroke="#aa0000" points="1520.39,-1379 1517.39,-1383 1496.39,-1383 1493.39,-1379 1378.39,-1379 1378.39,-1141 1520.39,-1141 1520.39,-1379"/>
 <text text-anchor="start" x="1386.39" y="-1364.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rasberry</text>
 <text text-anchor="start" x="1386.39" y="-1355.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
@@ -1807,19 +1807,21 @@
 <!-- saga_apps -->
 <g id="node52" class="node"><title>saga_apps</title>
 <g id="a_node52"><a xlink:href="https://github.com/SAGARobotics/SagaApps.git" xlink:title="externals dependencies: message_generation, message_runtime, mongodb_store, rospy, rviz, std_msgs, urg_node">
-<polygon fill="none" stroke="#aa0000" points="928.875,-1295 925.875,-1299 904.875,-1299 901.875,-1295 825.875,-1295 825.875,-1225 928.875,-1225 928.875,-1295"/>
-<text text-anchor="start" x="833.875" y="-1280.8" font-family="Times,serif" font-weight="bold" font-size="14.00">saga_apps</text>
-<text text-anchor="start" x="833.875" y="-1271.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="838.875" y="-1271.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_garford_bringup</text>
-<text text-anchor="start" x="833.875" y="-1263.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="838.875" y="-1263.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_home_gui</text>
-<text text-anchor="start" x="833.875" y="-1255.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="838.875" y="-1255.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_hri</text>
-<text text-anchor="start" x="833.875" y="-1247.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="838.875" y="-1247.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_uv_bringup</text>
-<text text-anchor="start" x="833.875" y="-1239.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="838.875" y="-1239.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_uv_msgs</text>
-<text text-anchor="start" x="875.875" y="-1231.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="928.875,-1299 925.875,-1303 904.875,-1303 901.875,-1299 825.875,-1299 825.875,-1221 928.875,-1221 928.875,-1299"/>
+<text text-anchor="start" x="833.875" y="-1284.8" font-family="Times,serif" font-weight="bold" font-size="14.00">saga_apps</text>
+<text text-anchor="start" x="833.875" y="-1275.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="838.875" y="-1275.6" font-family="Times,serif" font-style="italic" font-size="8.00">saga_apps_utils</text>
+<text text-anchor="start" x="833.875" y="-1267.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="838.875" y="-1267.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_garford_bringup</text>
+<text text-anchor="start" x="833.875" y="-1259.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="838.875" y="-1259.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_home_gui</text>
+<text text-anchor="start" x="833.875" y="-1251.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="838.875" y="-1251.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_hri</text>
+<text text-anchor="start" x="833.875" y="-1243.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="838.875" y="-1243.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_uv_bringup</text>
+<text text-anchor="start" x="833.875" y="-1235.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="838.875" y="-1235.6" font-family="Times,serif" font-style="italic" font-size="8.00">thorvald_uv_msgs</text>
+<text text-anchor="start" x="875.875" y="-1227.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -1830,7 +1832,7 @@
  &#160;persistent_topics
  &#160;thorvald
  &#160;sentor">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M850.365,-1224.8C825.775,-1193.7 788.515,-1146.3 756.375,-1105 755.465,-1103.8 754.535,-1102.6 753.605,-1101.4"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M847.185,-1220.8C822.645,-1189.7 787.165,-1144.6 756.375,-1105 755.465,-1103.8 754.535,-1102.6 753.605,-1101.4"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="756.291,-1099.15 747.395,-1093.4 750.762,-1103.45 756.291,-1099.15"/>
 </a>
 </g>
@@ -1842,8 +1844,8 @@
  &#160;persistent_topics
  &#160;thorvald
  &#160;sentor">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M869.265,-1224.8C858.355,-1178.8 839.165,-1097.8 829.055,-1055.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="832.417,-1054.11 826.685,-1045.2 825.609,-1055.74 832.417,-1054.11"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M868.355,-1220.9C857.315,-1174.4 838.865,-1096.5 829.025,-1055"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="832.388,-1054.02 826.665,-1045.1 825.579,-1055.64 832.388,-1054.02"/>
 </a>
 </g>
 </g>
@@ -1854,8 +1856,8 @@
  &#160;persistent_topics
  &#160;thorvald
  &#160;sentor">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M885.495,-1224.8C896.405,-1178.8 915.595,-1097.8 925.705,-1055.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="929.15,-1055.74 928.075,-1045.2 922.343,-1054.11 929.15,-1055.74"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M886.405,-1220.9C897.445,-1174.4 915.895,-1096.5 925.735,-1055"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="929.18,-1055.64 928.095,-1045.1 922.371,-1054.02 929.18,-1055.64"/>
 </a>
 </g>
 </g>
@@ -1866,7 +1868,7 @@
  &#160;persistent_topics
  &#160;thorvald
  &#160;sentor">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M901.205,-1225C922.195,-1194.3 952.985,-1147.6 976.375,-1105 985.385,-1088.6 994.215,-1069.5 1000.87,-1054.3"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M903.925,-1221C924.795,-1190.4 953.975,-1145.8 976.375,-1105 985.385,-1088.6 994.215,-1069.5 1000.87,-1054.3"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1004.14,-1055.57 1004.89,-1045 997.714,-1052.79 1004.14,-1055.57"/>
 </a>
 </g>

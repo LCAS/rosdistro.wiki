@@ -1665,6 +1665,7 @@ pkgs:
     - Manuel Fernandez-Carmona
     deps: !!set
       contact_monitor: null
+      gazebo_ros: null
     description: !!python/unicode 'Gazebo world configurations and simulated forklifts
       used in other packages.'
     license: BSD
@@ -9389,6 +9390,7 @@ repositories:
       gazebo8: null
       gazebo8_plugins: null
       gazebo8_ros: null
+      gazebo_ros: null
       geometry_msgs: null
       map_server: null
       message_filters: null

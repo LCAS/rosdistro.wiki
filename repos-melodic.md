@@ -785,10 +785,11 @@ depends on these other repositories: [`slackeros`](#slackeros)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`thorvald_garford_bringup`](): _The thorvald_garford_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
 | [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 | [`thorvald_home_gui`](): _The thorvald_uv_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
+| [`saga_apps_utils`](): _The saga_apps_utils package_ | jpfentanes@sagarobotics.com |  | Copyright Saga Robotics |
+| [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
 ---
 
 # sandbox
