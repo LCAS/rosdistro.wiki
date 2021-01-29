@@ -509,6 +509,7 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`moving_actor_gazebo`](): _The moving actor package_ | Marc Hanheide |  | BSD |
+| [`iliad_goal_manager`](): _The iliad_goal_manager package_ | Sergi Molina |  | TODO |
 | [`iliad_human_aware_navigation`](): _The iliad_human_aware_navigation package_ | Manuel Fdez. | Manuel Fdez. | MIT |
 | [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`gazebo_plugin_actor_collision`](): _Gazebo plugin based on actor_collisions example in gazebo repo. See https://bitbucket.org/osrf/gazebo/src/56a38a853d94a21529218f094786ac1ad3b398a6/examples/plugins/actor_collisions/?at=gazebo8_8.6.0_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |

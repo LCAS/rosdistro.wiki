@@ -362,6 +362,24 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 | [`marvelmind_nav`](http://marvelmind.com): _Marvelmind local navigation system_ | Marc Hanheide | smoker77 | BSD |
 ---
 
+# mqtt_bridge_lcas
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-mqtt-bridge`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.0-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/mqtt_bridge.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`mqtt_bridge`](http://www.ros.org/wiki/mqtt_bridge): _The mqtt_bridge package_ | Marc Hanheide | Junya Hayashi, Marc Hanheide | MIT |
+---
+
 # ncnr_uol
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ncnr.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ncnr_uol__ubuntu_bionic_amd64/)
 
@@ -567,6 +585,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 , [`sentor`](#sentor)
 , [`robot_pose_publisher`](#robot_pose_publisher)
 , [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
+, [`strands_webtools`](#strands_webtools)
 
 
 
@@ -574,18 +593,16 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the graspberry with the MoveIt! Motion Planning Framework_ | Jaycee | Jaycee | BSD |
+| [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_apps`](): _The rasberry_apps package_ | Jaime Pulido Fentanes |  | TODO |
 | [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`graspberry_ikfast_scara_arm1_plugin`](): _The graspberry_ikfast_scara_arm1_plugin package_ | jaycee |  | TODO |
 | [`toc`](): _The toc package_ | Marc Hanheide |  | MIT |
 | [`rasberry_uv`](): _The rasberry_uv package_ | marc-hanheide | gpdas | TODO |
 | [`rasberry_bringup`](): _The rasberry_bringup package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
 | [`rasberry_coordination`](): _The rasberry_coordination package_ | marc | gpdas | TODO |
 | [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
-| [`graspberry_ikfast_scara_arm0_plugin`](): _The graspberry_ikfast_scara_arm0_plugin package_ | jaycee |  | TODO |
 | [`rasberry_docking`](): _The rasberry docking package for autonomous charging of Thorvald_ | Michael Hutchinson |  | MIT |
 | [`rasberry_calibration`](): _The rasberry_calibration package for calibrating Thorvald._ | Nikolas Tsagkopoulos |  | MIT |
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
@@ -597,6 +614,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
+| [`scara_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
