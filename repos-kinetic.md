@@ -801,6 +801,25 @@ Install using `apt install ros-kinetic-mongodb-store-msgs ros-kinetic-libmongocx
 | [`mongodb_log`](http://ros.org/wiki/mongodb_log): _The mongodb_log package_ | Marc Hanheide | Tim Niemueller | GPLv2 |
 ---
 
+# mqtt_bridge_lcas
+## Install from released Ubuntu packages
+Install using `apt install ros-kinetic-mqtt-bridge`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.0-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
+
+
+## Repository dependencies
+depends on these other repositories: [`rosbridge_suite_lcas`](#rosbridge_suite_lcas)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`mqtt_bridge`](http://www.ros.org/wiki/mqtt_bridge): _The mqtt_bridge package_ | Marc Hanheide | Junya Hayashi, Marc Hanheide | MIT |
+---
+
 # ncnr_uol
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ncnr.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ncnr_uol__ubuntu_xenial_amd64/)
 

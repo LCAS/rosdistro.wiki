@@ -6040,7 +6040,7 @@ repositories:
     packages:
       mqtt_bridge: *id044
     release_url: https://github.com/lcas-releases/mqtt_bridge.git
-    release_version: 1.0.1-1
+    release_version: 1.2.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
     status: released
