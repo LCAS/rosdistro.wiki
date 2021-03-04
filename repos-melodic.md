@@ -593,11 +593,14 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`gantry_arm_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_apps`](): _The rasberry_apps package_ | Jaime Pulido Fentanes |  | TODO |
 | [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
+| [`harvester_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
+| [`graspberry_planning`](): _The graspberry_planning package_ | nando |  | TODO |
 | [`toc`](): _The toc package_ | Marc Hanheide |  | MIT |
 | [`rasberry_uv`](): _The rasberry_uv package_ | marc-hanheide | gpdas | TODO |
 | [`rasberry_bringup`](): _The rasberry_bringup package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
@@ -615,6 +618,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`scara_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
+| [`scara_arm_ikfast_plugin`](): _IKFast plugin for scara_arm_ | Fernando Caponetto |  | BSD |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
@@ -808,6 +812,35 @@ depends on these other repositories: [`slackeros`](#slackeros)
 | [`saga_apps_utils`](): _The saga_apps_utils package_ | jpfentanes@sagarobotics.com |  | Copyright Saga Robotics |
 | [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+---
+
+# saga_people_detection
+<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/people-detection.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_people_detection__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_people_detection__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: saga_people_detection
+    uri: https://github.com/SAGARobotics/people-detection.git
+    version: master
+```
+
+## Repository dependencies
+depends on these other repositories: [`strands_perception_people`](#strands_perception_people)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`bayes_tracker_launch`](): _The bayes_tracker_launch package_ | rishabh |  | TODO |
+| [`leg_detector_launch`](): _The leg_detector_launch package_ | rishabh |  | TODO |
+| [`people_safety_filter`](): _The people_safety_filter package_ | Rishabh Madan |  | MIT |
 ---
 
 # sandbox
@@ -1497,7 +1530,7 @@ Install using `apt install ros-melodic-um7`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-uol-cmp9767m-tutorial ros-melodic-uol-cmp9767m-base`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.6.0-1`** (via release repository: https://github.com/lcas-releases/CMP9767M.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.6.1-1`** (via release repository: https://github.com/lcas-releases/CMP9767M.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/CMP9767M.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64/)
 
