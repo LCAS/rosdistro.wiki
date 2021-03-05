@@ -838,7 +838,7 @@ depends on these other repositories: [`strands_perception_people`](#strands_perc
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`bayes_tracker_launch`](): _The bayes_tracker_launch package_ | rishabh |  | TODO |
+| [`saga_people_tracking_launch`](): _The saga_people_tracking_launch package_ | rishabh |  | TODO |
 | [`leg_detector_launch`](): _The leg_detector_launch package_ | rishabh |  | TODO |
 | [`people_safety_filter`](): _The people_safety_filter package_ | Rishabh Madan |  | MIT |
 ---

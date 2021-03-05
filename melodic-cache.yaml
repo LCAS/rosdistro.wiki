@@ -120,18 +120,6 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  bayes_tracker_launch: &id105
-    authors: []
-    deps: !!set
-      bayes_people_tracker: null
-    description: !!python/unicode 'The bayes_tracker_launch package'
-    license: TODO
-    maintainers:
-    - rishabh
-    name: bayes_tracker_launch
-    repository: saga_people_detection
-    status: source
-    url: null
   bayes_tracking: &id004
     authors:
     - Nicola Bellotto
@@ -1295,7 +1283,7 @@ pkgs:
     repository: depth_sensors
     status: released
     url: https://github.com/brml/depth_sensors
-  leg_detector_launch: &id106
+  leg_detector_launch: &id105
     authors: []
     deps: !!set
       dynamic_reconfigure: null
@@ -2076,7 +2064,7 @@ pkgs:
     repository: perception_pcl_c11
     status: released
     url: http://ros.org/wiki/perception_pcl
-  people_safety_filter: &id107
+  people_safety_filter: &id106
     authors: []
     deps: !!set
       rospy: null
@@ -3139,6 +3127,18 @@ pkgs:
     - jpfentanes@sagarobotics.com
     name: saga_apps_utils
     repository: saga_apps
+    status: source
+    url: null
+  saga_people_tracking_launch: &id107
+    authors: []
+    deps: !!set
+      bayes_people_tracker: null
+    description: !!python/unicode 'The saga_people_tracking_launch package'
+    license: TODO
+    maintainers:
+    - rishabh
+    name: saga_people_tracking_launch
+    repository: saga_people_detection
     status: source
     url: null
   scara_arm_gripper_moveit_config: &id086
@@ -6816,9 +6816,9 @@ repositories:
       bayes_people_tracker: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_people_detection__ubuntu_bionic_amd64/
     packages:
-      bayes_tracker_launch: *id105
-      leg_detector_launch: *id106
-      people_safety_filter: *id107
+      leg_detector_launch: *id105
+      people_safety_filter: *id106
+      saga_people_tracking_launch: *id107
     release_url: null
     release_version: null
     required_by_repositories: !!set {}
