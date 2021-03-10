@@ -366,7 +366,7 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-mqtt-bridge`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.2.0-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.1-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/mqtt_bridge.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64/)
 
@@ -812,35 +812,6 @@ depends on these other repositories: [`slackeros`](#slackeros)
 | [`saga_apps_utils`](): _The saga_apps_utils package_ | jpfentanes@sagarobotics.com |  | Copyright Saga Robotics |
 | [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
----
-
-# saga_people_detection
-<img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/people-detection.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_people_detection__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_people_detection__ubuntu_bionic_amd64/)
-
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: saga_people_detection
-    uri: https://github.com/SAGARobotics/people-detection.git
-    version: master
-```
-
-## Repository dependencies
-depends on these other repositories: [`strands_perception_people`](#strands_perception_people)
-
-
-
-## Included packages
-
-| package | maintainer | authors | licence |
-| ------- | ---------- | ------- | ------- |
-| [`saga_people_tracking_launch`](): _The saga_people_tracking_launch package_ | rishabh |  | TODO |
-| [`leg_detector_launch`](): _The leg_detector_launch package_ | rishabh |  | TODO |
-| [`people_safety_filter`](): _The people_safety_filter package_ | Rishabh Madan |  | MIT |
 ---
 
 # sandbox
