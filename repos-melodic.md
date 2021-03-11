@@ -366,7 +366,7 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-mqtt-bridge`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.2.1-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.2.2-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/mqtt_bridge.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64/)
 
