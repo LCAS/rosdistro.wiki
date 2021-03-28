@@ -758,9 +758,9 @@ Install using `apt install ros-kinetic-marvelmind-nav`.
 
 # mod_ros
 ## Install from released Ubuntu packages
-Install using `apt install ros-kinetic-gmmtmap-ros ros-kinetic-cliffmap-rviz-plugin ros-kinetic-cliffmap-ros ros-kinetic-stefmap-ros ros-kinetic-stefmap-rviz-plugin ros-kinetic-gmmtmap-rviz-plugin ros-kinetic-pedsim-scenarios`.
+Install using `apt install ros-kinetic-gmmtmap-ros ros-kinetic-cliffmap-rviz-plugin ros-kinetic-cliffmap-ros ros-kinetic-whytemap-ros ros-kinetic-stefmap-ros ros-kinetic-stefmap-rviz-plugin ros-kinetic-gmmtmap-rviz-plugin ros-kinetic-pedsim-scenarios`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.0.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`3.0.1-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/ksatyaki/mod_ros.git (branch: `master`)
 
@@ -774,6 +774,7 @@ Install using `apt install ros-kinetic-gmmtmap-ros ros-kinetic-cliffmap-rviz-plu
 | [`gmmtmap_ros`](): _Implementation of GMMT-maps and ros interfaces_ | Chittaranjan Swaminathan |  | LGPLv3 |
 | [`cliffmap_rviz_plugin`](): _Provides an RViz plugin for cliffmaps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
 | [`cliffmap_ros`](): _The cliffmap_ros package_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
+| [`whytemap_ros`](): _The whytemap package_ | Chittaranjan Srinivas Swaminathan | Tomas Vintr | LGPLv3 |
 | [`stefmap_ros`](): _The stefmap_ros package_ | sergi |  | TODO |
 | [`stefmap_rviz_plugin`](): _Provides an RViz plugin for stefmaps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
 | [`gmmtmap_rviz_plugin`](): _Provides an RViz plugin for GMMT-maps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
@@ -917,7 +918,7 @@ depends on these other repositories: [`velodyne_oru`](#velodyne_oru)
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-ompl-planners-ros ros-kinetic-ompl-mod-objectives`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.0.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ompl_planners.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ompl_planners.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/ksatyaki/ompl_planners.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64/)
 

@@ -574,6 +574,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 , [`whycon`](#whycon)
 , [`strands_executive`](#strands_executive)
 , [`gazebo_contact_monitor`](#gazebo_contact_monitor)
+, [`mqtt_bridge_lcas`](#mqtt_bridge_lcas)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
 , [`strands_navigation`](#strands_navigation)
@@ -607,6 +608,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`rasberry_coordination`](): _The rasberry_coordination package_ | marc | gpdas | TODO |
 | [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
 | [`rasberry_docking`](): _The rasberry docking package for autonomous charging of Thorvald_ | Michael Hutchinson |  | MIT |
+| [`harvester_tall_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_calibration`](): _The rasberry_calibration package for calibrating Thorvald._ | Nikolas Tsagkopoulos |  | MIT |
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
 | [`graspberry_control`](): _The graspberry_control package_ | Rob Belshaw |  | TODO |
@@ -618,6 +620,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`scara_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
+| [`rasberry_communications`](): _The rasberry_communications package_ | marc | gpdas | MIT |
 | [`scara_arm_ikfast_plugin`](): _IKFast plugin for scara_arm_ | Fernando Caponetto |  | BSD |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
@@ -1006,9 +1009,6 @@ Install using `apt install ros-melodic-slackeros`.
     version: melodic-devel
 ```
 
-## Repository dependencies
-depends on these other repositories: [`whycon`](#whycon)
-
 
 
 ## Included packages
@@ -1022,6 +1022,7 @@ depends on these other repositories: [`whycon`](#whycon)
 | [`snap_cart_gazebo`](): _The snap_cart_gazebo package_ | sergi |  | TODO |
 | [`obstacle_detection`](): _The obstacle_detection package_ | Marc Hanheide |  | TODO |
 | [`snap_cart_navigation`](): _The snap_cart_navigation package_ | sergi |  | TODO |
+| [`snap_cart_visualisation`](): _The snap_cart_visualisation package_ | sergi |  | TODO |
 | [`mqttros_interfaces`](): _The mqttros_interfaces package_ | sergi |  | TODO |
 | [`snap_cart_driver`](https://www.snapfulfil.com/solutions/snapcart/): _The snap_cart_driver package is used to interface with the motors on the snap cart._ | Richard Voice |  | TODO |
 | [`snap_cart_description`](): _The snap_cart_description package_ | sergi |  | TODO |
