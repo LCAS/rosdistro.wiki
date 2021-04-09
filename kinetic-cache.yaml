@@ -1931,6 +1931,7 @@ pkgs:
       cliffmap_ros: null
       costmap_2d: null
       geometry_msgs: null
+      gmmtmap_ros: null
       jsk_recognition_msgs: null
       message_generation: null
       message_runtime: null
@@ -1947,6 +1948,7 @@ pkgs:
       roscpp: null
       std_msgs: null
       steering_functions: null
+      stefmap_ros: null
       tf: null
       visualization_msgs: null
     description: The iliad_smp_global_planner package
@@ -9354,6 +9356,7 @@ repositories:
       visualization_msgs: null
     internal_dependencies: !!set
       cliffmap_ros: null
+      gmmtmap_ros: null
       ompl_mod_objectives: null
       orunav_conversions: null
       orunav_generic: null
@@ -9361,11 +9364,12 @@ repositories:
       orunav_msgs: null
       orunav_rviz: null
       steering_functions: null
+      stefmap_ros: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64/
     packages:
       iliad_smp_global_planner: *id058
     release_url: https://github.com/LCAS/restricted-releases.git
-    release_version: 0.3.3-1
+    release_version: 0.4.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       mod_ros: null
