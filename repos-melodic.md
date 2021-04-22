@@ -595,7 +595,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`gantry_arm_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
-| [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
+| [`graspberry_logistics`](): _The graspberry_logistics package_ | Robert Belshaw |  | TODO |
 | [`rasberry_apps`](): _The rasberry_apps package_ | Jaime Pulido Fentanes |  | TODO |
 | [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
@@ -611,17 +611,19 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`harvester_tall_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_calibration`](): _The rasberry_calibration package for calibrating Thorvald._ | Nikolas Tsagkopoulos |  | MIT |
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
-| [`graspberry_control`](): _The graspberry_control package_ | Rob Belshaw |  | TODO |
+| [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
 | [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
 | [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
 | [`graspberry_controllers`](): _The graspberry_controllers package_ | Rob Belshaw |  | TODO |
 | [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
+| [`igus_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`scara_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_communications`](): _The rasberry_communications package_ | marc | gpdas | MIT |
 | [`scara_arm_ikfast_plugin`](): _IKFast plugin for scara_arm_ | Fernando Caponetto |  | BSD |
+| [`graspberry_strategy`](): _The graspberry_strategy package_ | Rob Belshaw |  | TODO |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
