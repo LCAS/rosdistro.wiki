@@ -512,8 +512,10 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 | [`iliad_goal_manager`](): _The iliad_goal_manager package_ | Sergi Molina |  | TODO |
 | [`iliad_human_aware_navigation`](): _The iliad_human_aware_navigation package_ | Manuel Fdez. | Manuel Fdez. | MIT |
 | [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`realtime_hrsi_situation_classifier`](): _The realtime_hrsi_situation_classifier package_ | sergi |  | TODO |
 | [`gazebo_plugin_actor_collision`](): _Gazebo plugin based on actor_collisions example in gazebo repo. See https://bitbucket.org/osrf/gazebo/src/56a38a853d94a21529218f094786ac1ad3b398a6/examples/plugins/actor_collisions/?at=gazebo8_8.6.0_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`iliad_base_simulation`](): _Gazebo world configurations and simulated forklifts used in other packages._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`hanp_filters`](): _the hanp_filters package_ | harmish khambhaita |  | BSD |
 | [`iliad_hrsi`](): _Contains several works regarding local alterations of speeds or constraints. dynamic_constraints_node.py captures trajectories from the execution node to the controller node and changes spatial and speed constraints. QSR2constraints_node.py analyzes and plots in rviz current qtc state and publishes speed restrictions based on those. QTCplot.py forks QSR2constraints_node state calculus and plotting._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`iliad_init_pose_manager`](): _This package helps to automatize pose initialization. It subscribes to a corrected odometry, storing the current position. If stopped, it will save the position in .ros folder. This position will be published to the initpose topic in next restart._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 ---
@@ -760,7 +762,7 @@ Install using `apt install ros-kinetic-marvelmind-nav`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-gmmtmap-ros ros-kinetic-cliffmap-rviz-plugin ros-kinetic-cliffmap-ros ros-kinetic-whytemap-ros ros-kinetic-stefmap-ros ros-kinetic-stefmap-rviz-plugin ros-kinetic-gmmtmap-rviz-plugin ros-kinetic-pedsim-scenarios`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`3.0.1-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`3.1.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/ksatyaki/mod_ros.git (branch: `master`)
 
@@ -775,7 +777,7 @@ Install using `apt install ros-kinetic-gmmtmap-ros ros-kinetic-cliffmap-rviz-plu
 | [`cliffmap_rviz_plugin`](): _Provides an RViz plugin for cliffmaps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
 | [`cliffmap_ros`](): _The cliffmap_ros package_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
 | [`whytemap_ros`](): _The whytemap package_ | Chittaranjan Srinivas Swaminathan | Tomas Vintr | LGPLv3 |
-| [`stefmap_ros`](): _The stefmap_ros package_ | sergi |  | TODO |
+| [`stefmap_ros`](): _The stefmap_ros package_ | sergi |  | LGPLv3 |
 | [`stefmap_rviz_plugin`](): _Provides an RViz plugin for stefmaps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
 | [`gmmtmap_rviz_plugin`](): _Provides an RViz plugin for GMMT-maps_ | Chittaranjan Srinivas Swaminathan |  | LGPLv3 |
 | [`pedsim_scenarios`](): _Some simulation scenarios for pedsim_ | Chittaranjan Swaminathan |  | LGPLv3 |
@@ -918,7 +920,7 @@ depends on these other repositories: [`velodyne_oru`](#velodyne_oru)
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-ompl-planners-ros ros-kinetic-ompl-mod-objectives`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ompl_planners.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.1.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/ompl_planners.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/ksatyaki/ompl_planners.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__ompl_planners__ubuntu_xenial_amd64/)
 

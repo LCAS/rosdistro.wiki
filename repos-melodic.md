@@ -599,6 +599,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`rasberry_apps`](): _The rasberry_apps package_ | Jaime Pulido Fentanes |  | TODO |
 | [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
+| [`moveit_tray_collision_gen`](): _The moveit_tray_collision_gen package_ | Rob |  | TODO |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
 | [`harvester_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`graspberry_planning`](): _The graspberry_planning package_ | nando |  | TODO |
@@ -613,8 +614,9 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
 | [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
-| [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
 | [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+| [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
+| [`rasberry_home_gui`](): _The thorvald_uv_bringup package_ | Sami Deiri | Sami Deiri | MIT |
 | [`graspberry_controllers`](): _The graspberry_controllers package_ | Rob Belshaw |  | TODO |
 | [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
 | [`igus_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |

@@ -46,13 +46,13 @@
 <!-- coordination_oru_ros -->
 <g id="node4" class="node"><title>coordination_oru_ros</title>
 <g id="a_node4"><a xlink:href="https://github.com/FedericoPecora/coordination_oru_ros.git" xlink:title="externals dependencies: catkin, message_generation, message_runtime, rosjava_build_tools, rosjava_messages, roslib">
-<polygon fill="none" stroke="#00aa00" points="2044.5,-1693 2041.5,-1697 2020.5,-1697 2017.5,-1693 1902.5,-1693 1902.5,-1647 2044.5,-1647 2044.5,-1693"/>
-<text text-anchor="start" x="1910.5" y="-1678.8" font-family="Times,serif" font-weight="bold" font-size="14.00">coordination_oru_ros</text>
-<text text-anchor="start" x="1910.5" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1915.5" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">coordination_oru_msgs</text>
-<text text-anchor="start" x="1910.5" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1915.5" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">coordination_oru_ros</text>
-<text text-anchor="start" x="1972" y="-1653.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#00aa00" points="2046.5,-1693 2043.5,-1697 2022.5,-1697 2019.5,-1693 1904.5,-1693 1904.5,-1647 2046.5,-1647 2046.5,-1693"/>
+<text text-anchor="start" x="1912.5" y="-1678.8" font-family="Times,serif" font-weight="bold" font-size="14.00">coordination_oru_ros</text>
+<text text-anchor="start" x="1912.5" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1917.5" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">coordination_oru_msgs</text>
+<text text-anchor="start" x="1912.5" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1917.5" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">coordination_oru_ros</text>
+<text text-anchor="start" x="1974" y="-1653.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -72,8 +72,8 @@
 <g id="a_edge1"><a xlink:href="None" xlink:title="&quot;coordination_oru_ros&quot; requires:
  &#160;genjava
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1950.8,-1646.8C1935.3,-1632.3 1914,-1613.4 1893.5,-1599 1866.5,-1580 1849.5,-1588.5 1828.5,-1563 1802.2,-1531.2 1791.1,-1483.5 1786.6,-1453.4"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1790.02,-1452.54 1785.2,-1443.1 1783.08,-1453.48 1790.02,-1452.54"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1952.8,-1646.7C1937.4,-1632.2 1916.1,-1613.3 1895.5,-1599 1867.7,-1579.7 1850.2,-1588.9 1828.5,-1563 1802,-1531.3 1791,-1483.7 1786.5,-1453.4"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1789.93,-1452.63 1785.1,-1443.2 1782.99,-1453.58 1789.93,-1452.63"/>
 </a>
 </g>
 </g>
@@ -147,8 +147,8 @@
 <g id="a_edge2"><a xlink:href="https://github.com/OrebroUniversity/navigation_oru-release.git" xlink:title="&quot;coordination_oru_ros&quot; requires:
  &#160;genjava
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1953.9,-1646.9C1938.8,-1631.3 1916.8,-1611 1893.5,-1599 1832.6,-1567.5 1796.8,-1606.1 1743.5,-1563 1741.7,-1561.5 1739.9,-1560 1738.2,-1558.4"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1740.55,-1555.8 1731,-1551.2 1735.6,-1560.75 1740.55,-1555.8"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1955.9,-1646.9C1940.9,-1631.2 1918.8,-1611 1895.5,-1599 1833.8,-1567.2 1797.5,-1606.6 1743.5,-1563 1741.7,-1561.5 1739.9,-1560 1738.2,-1558.5"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1740.51,-1555.86 1731,-1551.2 1735.53,-1560.78 1740.51,-1555.86"/>
 </a>
 </g>
 </g>
@@ -465,27 +465,27 @@
 <!-- graspberry -->
 <g id="node19" class="node"><title>graspberry</title>
 <g id="a_node19"><a xlink:href="https://github.com/LCAS/GRASPberry.git" xlink:title="externals dependencies: actionlib, control_msgs, controller_manager, dynamic_reconfigure, effort_controllers, eigen_conversions, gazebo_ros, gazebo_ros_control, geometry_msgs, hardware_interface, joint_state_controller, joint_state_publisher, joint_trajectory_controller, liblapack&#45;dev, message_generation, message_runtime, moveit_core, moveit_fake_controller_manager, moveit_kinematics, moveit_planners_ompl, moveit_ros_move_group, moveit_ros_visualization, moveit_setup_assistant, pluginlib, robot_state_publisher, roscpp, rospy, rosserial, sensor_msgs, socketcan_interface, std_msgs, tf2_eigen, tf2_kdl, tf_conversions, trajectory_msgs, xacro">
-<polygon fill="none" stroke="#aa0000" points="812.5,-1721 809.5,-1725 788.5,-1725 785.5,-1721 670.5,-1721 670.5,-1619 812.5,-1619 812.5,-1721"/>
-<text text-anchor="start" x="678.5" y="-1706.8" font-family="Times,serif" font-weight="bold" font-size="14.00">graspberry</text>
-<text text-anchor="start" x="678.5" y="-1697.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1697.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_bringup</text>
-<text text-anchor="start" x="678.5" y="-1689.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1689.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_control</text>
-<text text-anchor="start" x="678.5" y="-1681.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1681.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_description</text>
-<text text-anchor="start" x="678.5" y="-1673.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1673.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_gazebo</text>
-<text text-anchor="start" x="678.5" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_ikfast_scara_arm0_plugin</text>
-<text text-anchor="start" x="678.5" y="-1657.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1657.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_ikfast_scara_arm1_plugin</text>
-<text text-anchor="start" x="678.5" y="-1649.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1649.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_moveit_config</text>
-<text text-anchor="start" x="678.5" y="-1641.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1641.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_planning_basic</text>
-<text text-anchor="start" x="678.5" y="-1633.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="683.5" y="-1633.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_robot</text>
-<text text-anchor="start" x="740" y="-1625.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="810.5,-1721 807.5,-1725 786.5,-1725 783.5,-1721 668.5,-1721 668.5,-1619 810.5,-1619 810.5,-1721"/>
+<text text-anchor="start" x="676.5" y="-1706.8" font-family="Times,serif" font-weight="bold" font-size="14.00">graspberry</text>
+<text text-anchor="start" x="676.5" y="-1697.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1697.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_bringup</text>
+<text text-anchor="start" x="676.5" y="-1689.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1689.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_control</text>
+<text text-anchor="start" x="676.5" y="-1681.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1681.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_description</text>
+<text text-anchor="start" x="676.5" y="-1673.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1673.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_gazebo</text>
+<text text-anchor="start" x="676.5" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_ikfast_scara_arm0_plugin</text>
+<text text-anchor="start" x="676.5" y="-1657.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1657.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_ikfast_scara_arm1_plugin</text>
+<text text-anchor="start" x="676.5" y="-1649.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1649.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_moveit_config</text>
+<text text-anchor="start" x="676.5" y="-1641.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1641.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_planning_basic</text>
+<text text-anchor="start" x="676.5" y="-1633.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="681.5" y="-1633.6" font-family="Times,serif" font-style="italic" font-size="8.00">graspberry_robot</text>
+<text text-anchor="start" x="738" y="-1625.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -529,8 +529,8 @@
 <g id="a_edge13"><a xlink:href="https://github.com/SAGARobotics/Thorvald.git" xlink:title="&quot;graspberry&quot; requires:
  &#160;thorvald
  &#160;realsense_ros">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M715.55,-1618.7C697.94,-1584.6 674.34,-1539 654.49,-1500.5"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="657.489,-1498.68 649.79,-1491.4 651.269,-1501.89 657.489,-1498.68"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M713.96,-1618.7C696.63,-1584.6 673.41,-1539 653.87,-1500.5"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="656.898,-1498.73 649.25,-1491.4 650.656,-1501.9 656.898,-1498.73"/>
 </a>
 </g>
 </g>
@@ -552,8 +552,8 @@
 <g id="a_edge14"><a xlink:href="https://github.com/LCAS/realsense.git" xlink:title="&quot;graspberry&quot; requires:
  &#160;thorvald
  &#160;realsense_ros">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M747.27,-1618.7C752.83,-1570.2 761.09,-1498.2 765.82,-1457.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="769.316,-1457.33 766.97,-1447 762.361,-1456.54 769.316,-1457.33"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M745.68,-1618.7C751.64,-1570.2 760.49,-1498.2 765.56,-1457.1"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="769.055,-1457.35 766.79,-1447 762.107,-1456.5 769.055,-1457.35"/>
 </a>
 </g>
 </g>
@@ -1329,13 +1329,13 @@
 <!-- iliad_human_perception -->
 <g id="node41" class="node"><title>iliad_human_perception</title>
 <g id="a_node41"><a xlink:href="https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git" xlink:title="externals dependencies: catkin, compressed_image_transport, image_geometry, message_generation, message_runtime, multimaster_fkie, nav_msgs, openni2_launch, rosbag, roscpp, rospy, rospy_message_converter, std_msgs, tf, velodyne_pointcloud">
-<polygon fill="none" stroke="#00aa00" points="1760.5,-1693 1757.5,-1697 1736.5,-1697 1733.5,-1693 1602.5,-1693 1602.5,-1647 1760.5,-1647 1760.5,-1693"/>
-<text text-anchor="start" x="1610.5" y="-1678.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_human_perception</text>
-<text text-anchor="start" x="1610.5" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1615.5" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_human_perception_launch</text>
-<text text-anchor="start" x="1610.5" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1615.5" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_leg_tracker</text>
-<text text-anchor="start" x="1680" y="-1653.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#00aa00" points="1762.5,-1693 1759.5,-1697 1738.5,-1697 1735.5,-1693 1604.5,-1693 1604.5,-1647 1762.5,-1647 1762.5,-1693"/>
+<text text-anchor="start" x="1612.5" y="-1678.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_human_perception</text>
+<text text-anchor="start" x="1612.5" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1617.5" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_human_perception_launch</text>
+<text text-anchor="start" x="1612.5" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1617.5" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_leg_tracker</text>
+<text text-anchor="start" x="1682" y="-1653.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -1344,8 +1344,8 @@
 <g id="a_edge51"><a xlink:href="https://github.com/OrebroUniversity/navigation_oru-release.git" xlink:title="&quot;iliad_human_perception&quot; requires:
  &#160;spencer_people_tracking
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1681.1,-1646.9C1680.8,-1626.7 1680.3,-1594.8 1679.7,-1561.5"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1683.2,-1561.17 1679.6,-1551.2 1676.2,-1561.23 1683.2,-1561.17"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1683,-1646.9C1682.5,-1626.7 1681.7,-1594.8 1680.9,-1561.5"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1684.39,-1561.09 1680.6,-1551.2 1677.39,-1561.3 1684.39,-1561.09"/>
 </a>
 </g>
 </g>
@@ -1425,8 +1425,8 @@
 <g id="a_edge52"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="&quot;iliad_human_perception&quot; requires:
  &#160;spencer_people_tracking
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1666.7,-1646.7C1652.5,-1625.3 1630.4,-1592 1611.5,-1563 1610.6,-1561.6 1609.6,-1560.1 1608.7,-1558.7"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1611.61,-1556.75 1603.2,-1550.3 1605.75,-1560.58 1611.61,-1556.75"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1668.2,-1646.8C1653.5,-1625.4 1630.8,-1592.1 1611.5,-1563 1610.6,-1561.6 1609.6,-1560.1 1608.6,-1558.7"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1611.51,-1556.75 1603.1,-1550.3 1605.65,-1560.58 1611.51,-1556.75"/>
 </a>
 </g>
 </g>
@@ -1444,11 +1444,11 @@
 <!-- iliad_smp -->
 <g id="node44" class="node"><title>iliad_smp</title>
 <g id="a_node44"><a xlink:href="https://gitsvn-nt.oru.se/palmieri/iliad_smp.git" xlink:title="externals dependencies: angles, base_local_planner, catkin, costmap_2d, geometry_msgs, jsk_recognition_msgs, message_generation, message_runtime, nav_core, nav_msgs, ompl, pluginlib, roscpp, std_msgs, tf, visualization_msgs">
-<polygon fill="none" stroke="#00aa00" points="2621,-1689 2618,-1693 2597,-1693 2594,-1689 2518,-1689 2518,-1651 2621,-1651 2621,-1689"/>
-<text text-anchor="start" x="2526" y="-1674.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_smp</text>
-<text text-anchor="start" x="2526" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2531" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_smp_global_planner</text>
-<text text-anchor="start" x="2568" y="-1657.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#00aa00" points="2620,-1689 2617,-1693 2596,-1693 2593,-1689 2517,-1689 2517,-1651 2620,-1651 2620,-1689"/>
+<text text-anchor="start" x="2525" y="-1674.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_smp</text>
+<text text-anchor="start" x="2525" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2530" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_smp_global_planner</text>
+<text text-anchor="start" x="2567" y="-1657.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -1459,7 +1459,7 @@
  &#160;steering_functions
  &#160;mod_ros
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2547.1,-1650.9C2524.9,-1634 2489,-1609.9 2453.5,-1599 2378,-1575.9 1809.2,-1606.8 1743.5,-1563 1741.2,-1561.5 1739,-1559.9 1736.9,-1558.2"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2546.4,-1650.9C2524.3,-1634 2488.8,-1609.9 2453.5,-1599 2378,-1575.8 1809.2,-1606.8 1743.5,-1563 1741.2,-1561.5 1739,-1559.9 1736.9,-1558.2"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1738.88,-1555.27 1729.1,-1551.2 1734.2,-1560.48 1738.88,-1555.27"/>
 </a>
 </g>
@@ -1484,7 +1484,7 @@
  &#160;steering_functions
  &#160;mod_ros
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2594.5,-1650.7C2619.7,-1631.2 2658.3,-1598.4 2683.5,-1563 2707,-1530 2724.4,-1486.5 2734.5,-1457.2"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2593.7,-1650.7C2619.1,-1631.3 2658.1,-1598.6 2683.5,-1563 2707.1,-1530 2724.5,-1486.5 2734.5,-1457.2"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2737.89,-1458.09 2737.7,-1447.5 2731.24,-1455.9 2737.89,-1458.09"/>
 </a>
 </g>
@@ -1507,14 +1507,14 @@
  &#160;steering_functions
  &#160;mod_ros
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2572.8,-1650.7C2580.4,-1608.3 2599.3,-1503.6 2608.4,-1453.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2611.85,-1453.66 2610.2,-1443.2 2604.97,-1452.41 2611.85,-1453.66"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2571.9,-1650.7C2579.7,-1608.3 2599,-1503.6 2608.3,-1453.1"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2611.75,-1453.66 2610.1,-1443.2 2604.87,-1452.41 2611.75,-1453.66"/>
 </a>
 </g>
 </g>
 <!-- mod_ros -->
 <g id="node47" class="node"><title>mod_ros</title>
-<g id="a_node47"><a xlink:href="https://github.com/ksatyaki/mod_ros.git" xlink:title="externals dependencies: catkin, dynamic_reconfigure, geometry_msgs, message_generation, message_runtime, roscpp, rospy, rviz, std_msgs, tf">
+<g id="a_node47"><a xlink:href="https://github.com/ksatyaki/mod_ros.git" xlink:title="externals dependencies: catkin, dynamic_reconfigure, geometry_msgs, message_generation, message_runtime, nav_msgs, roscpp, rospy, rviz, std_msgs, tf">
 <polygon fill="none" stroke="#00aa00" points="2730.5,-1249 2727.5,-1253 2706.5,-1253 2703.5,-1249 2638.5,-1249 2638.5,-1155 2730.5,-1155 2730.5,-1249"/>
 <text text-anchor="start" x="2646.5" y="-1234.8" font-family="Times,serif" font-weight="bold" font-size="14.00">mod_ros</text>
 <text text-anchor="start" x="2646.5" y="-1225.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
@@ -1544,7 +1544,7 @@
  &#160;steering_functions
  &#160;mod_ros
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2561.7,-1651C2538,-1593.1 2472.4,-1408.7 2543.5,-1285 2561.9,-1253.1 2598,-1232.4 2629,-1219.8"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2560.8,-1651C2537.3,-1593.1 2472.4,-1408.6 2543.5,-1285 2561.9,-1253.1 2598,-1232.4 2629,-1219.8"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2630.39,-1223.02 2638.5,-1216.2 2627.91,-1216.47 2630.39,-1223.02"/>
 </a>
 </g>
@@ -1561,11 +1561,11 @@
 <!-- iliad_smu_package -->
 <g id="node48" class="node"><title>iliad_smu_package</title>
 <g id="a_node48"><a xlink:href="https://gitsvn-nt.oru.se/mazin_hamad/iliad_smu_package.git" xlink:title="externals dependencies: eigen_conversions, geometry_msgs, message_generation, message_runtime, roscpp, rospy, speed_optimization_pkg, std_msgs, tf, tf_conversions, trajectory_msgs">
-<polygon fill="none" stroke="#aa0000" points="1438.5,-1689 1435.5,-1693 1414.5,-1693 1411.5,-1689 1310.5,-1689 1310.5,-1651 1438.5,-1651 1438.5,-1689"/>
-<text text-anchor="start" x="1318.5" y="-1674.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_smu_package</text>
-<text text-anchor="start" x="1318.5" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1323.5" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">smu_pkg</text>
-<text text-anchor="start" x="1373" y="-1657.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="1440.5,-1689 1437.5,-1693 1416.5,-1693 1413.5,-1689 1312.5,-1689 1312.5,-1651 1440.5,-1651 1440.5,-1689"/>
+<text text-anchor="start" x="1320.5" y="-1674.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_smu_package</text>
+<text text-anchor="start" x="1320.5" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1325.5" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">smu_pkg</text>
+<text text-anchor="start" x="1375" y="-1657.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -1573,27 +1573,27 @@
 <g id="edge58" class="edge"><title>iliad_smu_package&#45;&gt;spencer_people_tracking</title>
 <g id="a_edge58"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="&quot;iliad_smu_package&quot; requires:
  &#160;spencer_people_tracking">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1385.6,-1650.7C1397.2,-1631.7 1416.3,-1600.1 1436.7,-1566.5"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1439.72,-1568.27 1441.9,-1557.9 1433.73,-1564.65 1439.72,-1568.27"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1387.5,-1650.7C1398.6,-1632 1417,-1601.3 1436.6,-1568.5"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1439.74,-1570.07 1441.9,-1559.7 1433.74,-1566.46 1439.74,-1570.07"/>
 </a>
 </g>
 </g>
 <!-- kmo_interfaces -->
 <g id="node49" class="node"><title>kmo_interfaces</title>
 <g id="a_node49"><a xlink:href="https://gitsvn-nt.oru.se/marc-hanheide/kmo_interfaces.git" xlink:title="externals dependencies: catkin, cmake_modules, message_generation, nav_msgs, rosbag, rosconsole, roscpp, std_msgs, tf, tf_conversions, visualization_msgs">
-<polygon fill="none" stroke="#00aa00" points="1884.5,-1705 1881.5,-1709 1860.5,-1709 1857.5,-1705 1778.5,-1705 1778.5,-1635 1884.5,-1635 1884.5,-1705"/>
-<text text-anchor="start" x="1786.5" y="-1690.8" font-family="Times,serif" font-weight="bold" font-size="14.00">kmo_interfaces</text>
-<text text-anchor="start" x="1786.5" y="-1681.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1791.5" y="-1681.6" font-family="Times,serif" font-style="italic" font-size="8.00">kmo_cpi_interface</text>
-<text text-anchor="start" x="1786.5" y="-1673.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1791.5" y="-1673.6" font-family="Times,serif" font-style="italic" font-size="8.00">kmo_fork_control</text>
-<text text-anchor="start" x="1786.5" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1791.5" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">kmo_navserver</text>
-<text text-anchor="start" x="1786.5" y="-1657.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1791.5" y="-1657.6" font-family="Times,serif" font-style="italic" font-size="8.00">sick_s3x</text>
-<text text-anchor="start" x="1786.5" y="-1649.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1791.5" y="-1649.6" font-family="Times,serif" font-style="italic" font-size="8.00">vmc_navserver</text>
-<text text-anchor="start" x="1830" y="-1641.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#00aa00" points="1886.5,-1705 1883.5,-1709 1862.5,-1709 1859.5,-1705 1780.5,-1705 1780.5,-1635 1886.5,-1635 1886.5,-1705"/>
+<text text-anchor="start" x="1788.5" y="-1690.8" font-family="Times,serif" font-weight="bold" font-size="14.00">kmo_interfaces</text>
+<text text-anchor="start" x="1788.5" y="-1681.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1793.5" y="-1681.6" font-family="Times,serif" font-style="italic" font-size="8.00">kmo_cpi_interface</text>
+<text text-anchor="start" x="1788.5" y="-1673.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1793.5" y="-1673.6" font-family="Times,serif" font-style="italic" font-size="8.00">kmo_fork_control</text>
+<text text-anchor="start" x="1788.5" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1793.5" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">kmo_navserver</text>
+<text text-anchor="start" x="1788.5" y="-1657.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1793.5" y="-1657.6" font-family="Times,serif" font-style="italic" font-size="8.00">sick_s3x</text>
+<text text-anchor="start" x="1788.5" y="-1649.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1793.5" y="-1649.6" font-family="Times,serif" font-style="italic" font-size="8.00">vmc_navserver</text>
+<text text-anchor="start" x="1832" y="-1641.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -1601,33 +1601,37 @@
 <g id="edge59" class="edge"><title>kmo_interfaces&#45;&gt;oru_navigation</title>
 <g id="a_edge59"><a xlink:href="https://github.com/OrebroUniversity/navigation_oru-release.git" xlink:title="&quot;kmo_interfaces&quot; requires:
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1801.7,-1635C1780,-1609.9 1752.9,-1577.7 1743.5,-1563 1742.1,-1560.8 1740.7,-1558.6 1739.3,-1556.3"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1742.12,-1554.2 1734,-1547.4 1736.11,-1557.78 1742.12,-1554.2"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1802.8,-1634.8C1780.6,-1609.7 1753,-1577.7 1743.5,-1563 1742.1,-1560.9 1740.7,-1558.7 1739.4,-1556.5"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1742.33,-1554.59 1734.2,-1547.8 1736.33,-1558.18 1742.33,-1554.59"/>
 </a>
 </g>
 </g>
 <!-- lcas_iliad -->
 <g id="node50" class="node"><title>lcas_iliad</title>
-<g id="a_node50"><a xlink:href="https://github.com/LCAS/iliad.git" xlink:title="externals dependencies: base_local_planner, costmap_2d, fake_localization, gazebo8, gazebo8_plugins, gazebo8_ros, gazebo_ros, geometry_msgs, map_server, message_filters, message_generation, message_runtime, move_base, nav_core, nav_msgs, pluginlib, python&#45;matplotlib, python&#45;numpy, python&#45;scipy, roscpp, rospy, rospy_message_converter, std_msgs, tf, tf2, tf2_geometry_msgs, tf2_ros, uuid, visualization_msgs">
-<polygon fill="none" stroke="#aa0000" points="1292,-1717 1289,-1721 1268,-1721 1265,-1717 1171,-1717 1171,-1623 1292,-1623 1292,-1717"/>
-<text text-anchor="start" x="1179" y="-1702.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_iliad</text>
-<text text-anchor="start" x="1179" y="-1693.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1693.6" font-family="Times,serif" font-style="italic" font-size="8.00">gazebo_plugin_actor_collision</text>
-<text text-anchor="start" x="1179" y="-1685.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1685.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_base_simulation</text>
-<text text-anchor="start" x="1179" y="-1677.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1677.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_goal_manager</text>
-<text text-anchor="start" x="1179" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_hrsi</text>
-<text text-anchor="start" x="1179" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_human_aware_navigation</text>
-<text text-anchor="start" x="1179" y="-1653.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1653.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_init_pose_manager</text>
-<text text-anchor="start" x="1179" y="-1645.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1645.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_oru_local_planner</text>
-<text text-anchor="start" x="1179" y="-1637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1184" y="-1637.6" font-family="Times,serif" font-style="italic" font-size="8.00">moving_actor_gazebo</text>
-<text text-anchor="start" x="1230" y="-1629.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node50"><a xlink:href="https://github.com/LCAS/iliad.git" xlink:title="externals dependencies: base_local_planner, class_loader, costmap_2d, fake_localization, filters, gazebo8, gazebo8_plugins, gazebo8_ros, gazebo_ros, geometry_msgs, laser_filters, map_server, message_filters, message_generation, message_runtime, move_base, nav_core, nav_msgs, pluginlib, python&#45;matplotlib, python&#45;numpy, python&#45;scipy, roscpp, rospy, rospy_message_converter, sensor_msgs, std_msgs, tf, tf2, tf2_geometry_msgs, tf2_ros, uuid, visualization_msgs">
+<polygon fill="none" stroke="#aa0000" points="1294.5,-1725 1291.5,-1729 1270.5,-1729 1267.5,-1725 1166.5,-1725 1166.5,-1615 1294.5,-1615 1294.5,-1725"/>
+<text text-anchor="start" x="1174.5" y="-1710.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_iliad</text>
+<text text-anchor="start" x="1174.5" y="-1701.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1701.6" font-family="Times,serif" font-style="italic" font-size="8.00">gazebo_plugin_actor_collision</text>
+<text text-anchor="start" x="1174.5" y="-1693.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1693.6" font-family="Times,serif" font-style="italic" font-size="8.00">hanp_filters</text>
+<text text-anchor="start" x="1174.5" y="-1685.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1685.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_base_simulation</text>
+<text text-anchor="start" x="1174.5" y="-1677.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1677.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_goal_manager</text>
+<text text-anchor="start" x="1174.5" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_hrsi</text>
+<text text-anchor="start" x="1174.5" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_human_aware_navigation</text>
+<text text-anchor="start" x="1174.5" y="-1653.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1653.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_init_pose_manager</text>
+<text text-anchor="start" x="1174.5" y="-1645.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1645.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_oru_local_planner</text>
+<text text-anchor="start" x="1174.5" y="-1637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1637.6" font-family="Times,serif" font-style="italic" font-size="8.00">moving_actor_gazebo</text>
+<text text-anchor="start" x="1174.5" y="-1629.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1179.5" y="-1629.6" font-family="Times,serif" font-style="italic" font-size="8.00">realtime_hrsi_situation_classifier</text>
+<text text-anchor="start" x="1229" y="-1621.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -1639,7 +1643,7 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1268.8,-1622.6C1278.5,-1613.4 1289.6,-1604.8 1301.5,-1599 1426.4,-1538.6 1498.6,-1643.6 1611.5,-1563 1613.7,-1561.4 1615.8,-1559.8 1617.8,-1558.1"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1278.7,-1614.9C1286.4,-1608.7 1294.8,-1603.1 1303.5,-1599 1428.2,-1540.2 1499.4,-1643.1 1611.5,-1563 1613.7,-1561.4 1615.8,-1559.8 1617.8,-1558.1"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1620.48,-1560.38 1625.4,-1551 1615.7,-1555.27 1620.48,-1560.38"/>
 </a>
 </g>
@@ -1652,8 +1656,8 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1252.9,-1622.8C1276.2,-1572.4 1312.8,-1493.4 1331.9,-1452.2"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1335.14,-1453.54 1336.2,-1443 1328.79,-1450.58 1335.14,-1453.54"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1255.8,-1614.8C1279.3,-1564.5 1313.4,-1491.5 1331.7,-1452.4"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1334.98,-1453.65 1336,-1443.1 1328.63,-1450.71 1334.98,-1453.65"/>
 </a>
 </g>
 </g>
@@ -1665,7 +1669,7 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1270.7,-1622.9C1280,-1613.9 1290.5,-1605.4 1301.5,-1599 1353.7,-1568.6 1383.7,-1598.6 1432.5,-1563 1433,-1562.6 1433.5,-1562.3 1434,-1561.9"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1281,-1614.8C1288.1,-1608.9 1295.7,-1603.4 1303.5,-1599 1355.2,-1569.5 1384.5,-1598.2 1432.5,-1563 1433,-1562.6 1433.5,-1562.3 1434,-1561.9"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1436.33,-1564.51 1441.9,-1555.5 1431.93,-1559.08 1436.33,-1564.51"/>
 </a>
 </g>
@@ -1693,8 +1697,8 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1191.1,-1622.9C1182,-1614.2 1171.9,-1605.7 1161.5,-1599 1123.2,-1574.3 1098.8,-1594.1 1065.5,-1563 1036.2,-1535.6 1019.4,-1492 1010.7,-1461.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1014.01,-1459.93 1008,-1451.2 1007.25,-1461.77 1014.01,-1459.93"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1177.9,-1614.8C1171,-1609.1 1163.8,-1603.7 1156.5,-1599 1119.8,-1575.6 1097,-1593 1065.5,-1563 1036.4,-1535.4 1019.6,-1491.8 1010.8,-1461"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1014.11,-1459.83 1008.1,-1451.1 1007.35,-1461.67 1014.11,-1459.83"/>
 </a>
 </g>
 </g>
@@ -1745,8 +1749,8 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;oru_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1218.1,-1622.8C1208.8,-1590.9 1196.1,-1547.4 1185,-1509.4"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1188.22,-1507.95 1182.1,-1499.3 1181.5,-1509.88 1188.22,-1507.95"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1215,-1614.8C1206.1,-1583.8 1194.7,-1544.1 1184.6,-1509.1"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1187.94,-1508.04 1181.8,-1499.4 1181.21,-1509.98 1187.94,-1508.04"/>
 </a>
 </g>
 </g>
@@ -2014,35 +2018,35 @@
 <!-- strands_hri -->
 <g id="node56" class="node"><title>strands_hri</title>
 <g id="a_node56"><a xlink:href="https://github.com/strands-project/strands_hri.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, catkin, dwa_local_planner, dynamic_reconfigure, geometry_msgs, message_filters, message_generation, message_runtime, move_base_msgs, nav_msgs, roscpp, roslib, rospy, rostest, rosunit, sensor_msgs, std_msgs, std_srvs, tf">
-<polygon fill="none" stroke="#00aa00" points="985,-1737 982,-1741 961,-1741 958,-1737 856,-1737 856,-1603 985,-1603 985,-1737"/>
-<text text-anchor="start" x="864" y="-1722.8" font-family="Times,serif" font-weight="bold" font-size="14.00">strands_hri</text>
-<text text-anchor="start" x="864" y="-1713.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1713.6" font-family="Times,serif" font-style="italic" font-size="8.00">han_action_dispatcher</text>
-<text text-anchor="start" x="864" y="-1705.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1705.6" font-family="Times,serif" font-style="italic" font-size="8.00">hrsi_launch</text>
-<text text-anchor="start" x="864" y="-1697.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1697.6" font-family="Times,serif" font-style="italic" font-size="8.00">hrsi_representation</text>
-<text text-anchor="start" x="864" y="-1689.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1689.6" font-family="Times,serif" font-style="italic" font-size="8.00">hrsi_state_prediction</text>
-<text text-anchor="start" x="864" y="-1681.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1681.6" font-family="Times,serif" font-style="italic" font-size="8.00">hrsi_velocity_costmaps</text>
-<text text-anchor="start" x="864" y="-1673.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1673.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_gazing</text>
-<text text-anchor="start" x="864" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_hri</text>
-<text text-anchor="start" x="864" y="-1657.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1657.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_hri_launch</text>
-<text text-anchor="start" x="864" y="-1649.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1649.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_human_aware_navigation</text>
-<text text-anchor="start" x="864" y="-1641.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1641.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_human_following</text>
-<text text-anchor="start" x="864" y="-1633.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1633.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_interaction_behaviours</text>
-<text text-anchor="start" x="864" y="-1625.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1625.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_simple_follow_me</text>
-<text text-anchor="start" x="864" y="-1617.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="869" y="-1617.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_visualise_speech</text>
-<text text-anchor="start" x="919" y="-1609.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#00aa00" points="981,-1737 978,-1741 957,-1741 954,-1737 852,-1737 852,-1603 981,-1603 981,-1737"/>
+<text text-anchor="start" x="860" y="-1722.8" font-family="Times,serif" font-weight="bold" font-size="14.00">strands_hri</text>
+<text text-anchor="start" x="860" y="-1713.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1713.6" font-family="Times,serif" font-style="italic" font-size="8.00">han_action_dispatcher</text>
+<text text-anchor="start" x="860" y="-1705.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1705.6" font-family="Times,serif" font-style="italic" font-size="8.00">hrsi_launch</text>
+<text text-anchor="start" x="860" y="-1697.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1697.6" font-family="Times,serif" font-style="italic" font-size="8.00">hrsi_representation</text>
+<text text-anchor="start" x="860" y="-1689.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1689.6" font-family="Times,serif" font-style="italic" font-size="8.00">hrsi_state_prediction</text>
+<text text-anchor="start" x="860" y="-1681.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1681.6" font-family="Times,serif" font-style="italic" font-size="8.00">hrsi_velocity_costmaps</text>
+<text text-anchor="start" x="860" y="-1673.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1673.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_gazing</text>
+<text text-anchor="start" x="860" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_hri</text>
+<text text-anchor="start" x="860" y="-1657.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1657.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_hri_launch</text>
+<text text-anchor="start" x="860" y="-1649.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1649.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_human_aware_navigation</text>
+<text text-anchor="start" x="860" y="-1641.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1641.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_human_following</text>
+<text text-anchor="start" x="860" y="-1633.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1633.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_interaction_behaviours</text>
+<text text-anchor="start" x="860" y="-1625.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1625.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_simple_follow_me</text>
+<text text-anchor="start" x="860" y="-1617.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="865" y="-1617.6" font-family="Times,serif" font-style="italic" font-size="8.00">strands_visualise_speech</text>
+<text text-anchor="start" x="915" y="-1609.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -2057,8 +2061,8 @@
  &#160;strands_ui
  &#160;strands_hri
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M850.24,-1119.2C863.96,-1228.9 886.51,-1408.3 906.5,-1563 907.75,-1572.7 909.07,-1582.8 910.39,-1592.9"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="906.931,-1593.44 911.71,-1602.9 913.871,-1592.53 906.931,-1593.44"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M849.88,-1119.2C865.8,-1250.6 893.07,-1475.7 907.28,-1592.9"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="903.814,-1593.39 908.49,-1602.9 910.763,-1592.55 903.814,-1593.39"/>
 </a>
 </g>
 </g>
@@ -2125,7 +2129,7 @@
  &#160;strands_apps
  &#160;strands_perception_people
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M920.5,-1423C947.87,-1367.5 895.47,-1328.5 939.5,-1285 985.06,-1240 1162.2,-1259.1 1225.5,-1249 1331.5,-1232.1 1397.6,-1288.4 1462.5,-1203"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M920.5,-1423C948.32,-1367.7 895.47,-1328.5 939.5,-1285 985.06,-1240 1162.2,-1259.1 1225.5,-1249 1331.5,-1232.1 1397.6,-1288.4 1462.5,-1203"/>
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1462.5,-1201C1523.9,-1120.2 1309.6,-1200.7 1249.5,-1119 1172.4,-1014.2 1230.5,-957.05 1230.5,-827 1230.5,-827 1230.5,-827 1230.5,-699 1230.5,-651.32 1227.1,-304.06 1261.5,-271"/>
 </a>
 </g>
@@ -2194,8 +2198,8 @@
  &#160;strands_apps
  &#160;strands_perception_people
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M913.96,-1602.8C909.05,-1541.4 905.46,-1455 920.5,-1425"/>
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M920.5,-1423C948.23,-1367.6 930.6,-1346.3 939.5,-1285 956.83,-1165.8 980.13,-1137.5 980.5,-1017"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M911.15,-1602.8C907.33,-1541.3 905.22,-1454.9 920.5,-1425"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M920.5,-1423C948.68,-1367.9 930.6,-1346.3 939.5,-1285 956.83,-1165.8 980.13,-1137.5 980.5,-1017"/>
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M980.5,-1015C986.99,-873.31 971.98,-826.8 1037.5,-701"/>
 </a>
 </g>
@@ -2212,8 +2216,8 @@
  &#160;strands_apps
  &#160;strands_perception_people
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M942.69,-1603C958.04,-1557.3 977.88,-1498.3 990.4,-1461"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="993.859,-1461.69 993.73,-1451.1 987.224,-1459.46 993.859,-1461.69"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M939.77,-1603C955.87,-1557.3 976.67,-1498.3 989.81,-1461"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="993.276,-1461.69 993.3,-1451.1 986.674,-1459.37 993.276,-1461.69"/>
 </a>
 </g>
 </g>
@@ -2229,8 +2233,8 @@
  &#160;strands_apps
  &#160;strands_perception_people
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M985.43,-1605.8C988.44,-1603.4 991.47,-1601.1 994.5,-1599 1023,-1578.8 1038.2,-1586 1064.5,-1563 1082.6,-1547.2 1098.9,-1527.3 1112.8,-1507.6"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1115.85,-1509.33 1118.6,-1499.1 1110.07,-1505.39 1115.85,-1509.33"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M981.3,-1605C984.02,-1602.9 986.76,-1600.9 989.5,-1599 1019.9,-1577.9 1036.3,-1587 1064.5,-1563 1082.9,-1547.4 1099.4,-1527.4 1113.3,-1507.6"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1116.37,-1509.31 1119.2,-1499.1 1110.62,-1505.32 1116.37,-1509.31"/>
 </a>
 </g>
 </g>
@@ -2246,7 +2250,7 @@
  &#160;strands_apps
  &#160;strands_perception_people
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M883.43,-1602.8C877.36,-1589.9 871.69,-1576.2 867.5,-1563 829.76,-1443.9 852.58,-1407 825.5,-1285 808.83,-1209.9 794.46,-1193.8 776.5,-1119 765.74,-1074.2 767.78,-1062 757.5,-1017"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M881.69,-1602.9C875.91,-1589.9 870.5,-1576.2 866.5,-1563 830.36,-1443.5 852.36,-1407 825.5,-1285 808.96,-1209.9 794.46,-1193.8 776.5,-1119 765.74,-1074.2 767.78,-1062 757.5,-1017"/>
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M757.5,-1015C745.2,-962.43 717.16,-907.01 696.01,-870.08"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="698.846,-867.993 690.8,-861.1 692.791,-871.506 698.846,-867.993"/>
 </a>
@@ -2255,25 +2259,25 @@
 <!-- lcas_iliad_experiments -->
 <g id="node57" class="node"><title>lcas_iliad_experiments</title>
 <g id="a_node57"><a xlink:href="https://github.com/LCAS/iliad_experimental.git" xlink:title="externals dependencies: base_local_planner, cv_bridge, diagnostic_msgs, dynamic_reconfigure, gazebo8, gazebo8_ros, geometry_msgs, global_planner, grid_map_cv, grid_map_loader, grid_map_msgs, grid_map_ros, grid_map_visualization, jsk_rviz_plugins, map_server, message_generation, message_runtime, move_base, nav_core, nav_msgs, pluginlib, robot_pose_publisher, roscpp, rospy, sensor_msgs, std_msgs, std_srvs, teb_local_planner, tf, tf2_geometry_msgs, tf2_ros">
-<polygon fill="none" stroke="#aa0000" points="1153,-1717 1150,-1721 1129,-1721 1126,-1717 1004,-1717 1004,-1623 1153,-1623 1153,-1717"/>
-<text text-anchor="start" x="1012" y="-1702.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_iliad_experiments</text>
-<text text-anchor="start" x="1012" y="-1693.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1017" y="-1693.6" font-family="Times,serif" font-style="italic" font-size="8.00">constrain_maps</text>
-<text text-anchor="start" x="1012" y="-1685.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1017" y="-1685.6" font-family="Times,serif" font-style="italic" font-size="8.00">gazebo_plugin_binary_contact</text>
-<text text-anchor="start" x="1012" y="-1677.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1017" y="-1677.6" font-family="Times,serif" font-style="italic" font-size="8.00">hri_simulation</text>
-<text text-anchor="start" x="1012" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1017" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_global_planner</text>
-<text text-anchor="start" x="1012" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1017" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_human_local_navigation</text>
-<text text-anchor="start" x="1012" y="-1653.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1017" y="-1653.6" font-family="Times,serif" font-style="italic" font-size="8.00">nav_simulation</text>
-<text text-anchor="start" x="1012" y="-1645.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1017" y="-1645.6" font-family="Times,serif" font-style="italic" font-size="8.00">synthetic_qrs_interactions</text>
-<text text-anchor="start" x="1012" y="-1637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1017" y="-1637.6" font-family="Times,serif" font-style="italic" font-size="8.00">taros19_experiments</text>
-<text text-anchor="start" x="1077" y="-1629.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="1148,-1717 1145,-1721 1124,-1721 1121,-1717 999,-1717 999,-1623 1148,-1623 1148,-1717"/>
+<text text-anchor="start" x="1007" y="-1702.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_iliad_experiments</text>
+<text text-anchor="start" x="1007" y="-1693.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1012" y="-1693.6" font-family="Times,serif" font-style="italic" font-size="8.00">constrain_maps</text>
+<text text-anchor="start" x="1007" y="-1685.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1012" y="-1685.6" font-family="Times,serif" font-style="italic" font-size="8.00">gazebo_plugin_binary_contact</text>
+<text text-anchor="start" x="1007" y="-1677.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1012" y="-1677.6" font-family="Times,serif" font-style="italic" font-size="8.00">hri_simulation</text>
+<text text-anchor="start" x="1007" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1012" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_global_planner</text>
+<text text-anchor="start" x="1007" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1012" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_human_local_navigation</text>
+<text text-anchor="start" x="1007" y="-1653.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1012" y="-1653.6" font-family="Times,serif" font-style="italic" font-size="8.00">nav_simulation</text>
+<text text-anchor="start" x="1007" y="-1645.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1012" y="-1645.6" font-family="Times,serif" font-style="italic" font-size="8.00">synthetic_qrs_interactions</text>
+<text text-anchor="start" x="1007" y="-1637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1012" y="-1637.6" font-family="Times,serif" font-style="italic" font-size="8.00">taros19_experiments</text>
+<text text-anchor="start" x="1072" y="-1629.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -2285,7 +2289,7 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1123.4,-1622.6C1134.9,-1613.3 1147.9,-1604.6 1161.5,-1599 1254.3,-1560.8 1528.8,-1619.8 1611.5,-1563 1613.7,-1561.5 1615.8,-1559.9 1617.9,-1558.2"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1118.5,-1623C1130.3,-1613.5 1143.6,-1604.7 1157.5,-1599 1251.2,-1560.8 1528.1,-1620.3 1611.5,-1563 1613.7,-1561.5 1615.8,-1559.9 1617.9,-1558.2"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1620.45,-1560.61 1625.5,-1551.3 1615.74,-1555.43 1620.45,-1560.61"/>
 </a>
 </g>
@@ -2298,8 +2302,8 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1127.8,-1622.8C1138.5,-1614.2 1150,-1605.8 1161.5,-1599 1200,-1576.3 1220.8,-1591.2 1255.5,-1563 1292.4,-1533 1319.1,-1483.4 1333.1,-1452.6"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1336.37,-1453.86 1337.2,-1443.3 1329.96,-1451.04 1336.37,-1453.86"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1123.4,-1622.7C1134.2,-1614.1 1145.8,-1605.7 1157.5,-1599 1197.7,-1575.8 1219.3,-1592 1255.5,-1563 1292.7,-1533.3 1319.2,-1483.6 1333.2,-1452.7"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1336.47,-1453.96 1337.3,-1443.4 1330.06,-1451.14 1336.47,-1453.96"/>
 </a>
 </g>
 </g>
@@ -2311,7 +2315,7 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1124,-1622.8C1135.4,-1613.5 1148.2,-1604.9 1161.5,-1599 1272.6,-1549.9 1329.7,-1627.8 1432.5,-1563 1432.8,-1562.8 1433.1,-1562.6 1433.4,-1562.4"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1119.6,-1622.8C1131.2,-1613.5 1144.1,-1604.9 1157.5,-1599 1270.4,-1549.6 1328.2,-1628.6 1432.5,-1563 1432.8,-1562.8 1433.1,-1562.6 1433.4,-1562.4"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1435.51,-1565.2 1441.7,-1556.6 1431.5,-1559.46 1435.51,-1565.2"/>
 </a>
 </g>
@@ -2324,8 +2328,8 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1064.1,-1622.8C1049.5,-1575.7 1027,-1503.7 1013.7,-1460.8"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1016.98,-1459.56 1010.6,-1451.1 1010.31,-1461.69 1016.98,-1459.56"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1060.1,-1622.8C1046.4,-1575.7 1025.4,-1503.7 1012.9,-1460.8"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1016.24,-1459.74 1010.1,-1451.1 1009.51,-1461.68 1016.24,-1459.74"/>
 </a>
 </g>
 </g>
@@ -2337,8 +2341,8 @@
  &#160;strands_perception_people
  &#160;gazebo_contact_monitor
  &#160;strands_qsr_lib">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1094,-1622.8C1104.8,-1590.7 1119.5,-1547 1132.3,-1508.9"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1135.66,-1509.89 1135.5,-1499.3 1129.02,-1507.68 1135.66,-1509.89"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1090,-1622.8C1101.4,-1590.7 1117,-1547 1130.6,-1508.9"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1133.96,-1509.89 1134,-1499.3 1127.36,-1507.56 1133.96,-1509.89"/>
 </a>
 </g>
 </g>
@@ -2842,37 +2846,37 @@
 <!-- rasberry -->
 <g id="node78" class="node"><title>rasberry</title>
 <g id="a_node78"><a xlink:href="https://github.com/LCAS/RASberry.git" xlink:title="externals dependencies: actionlib, amcl, dwa_local_planner, dynamic_reconfigure, eband_local_planner, fake_localization, gazebo8_msgs, gazebo8_plugins, gazebo8_ros, geometry_msgs, gmapping, ira_laser_tools, map_server, message_filters, message_generation, message_runtime, move_base, nav_msgs, nmea_msgs, nmea_navsat_driver, python&#45;serial, python&#45;webpy, razor_imu_9dof, robot_localization, robot_pose_publisher, robot_state_publisher, rosbag, roscpp, roslib, rospy, rviz, sensor_msgs, std_msgs, std_srvs, teb_local_planner, tf, topic_tools, tuw_voronoi_graph, urg_node, xacro, xsens_driver">
-<polygon fill="none" stroke="#aa0000" points="2174,-1741 2171,-1745 2150,-1745 2147,-1741 2063,-1741 2063,-1599 2174,-1599 2174,-1741"/>
-<text text-anchor="start" x="2071" y="-1726.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rasberry</text>
-<text text-anchor="start" x="2071" y="-1717.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1717.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry</text>
-<text text-anchor="start" x="2071" y="-1709.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1709.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_bringup</text>
-<text text-anchor="start" x="2071" y="-1701.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1701.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_compliance</text>
-<text text-anchor="start" x="2071" y="-1693.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1693.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_coordination</text>
-<text text-anchor="start" x="2071" y="-1685.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1685.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_des</text>
-<text text-anchor="start" x="2071" y="-1677.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1677.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_gazebo</text>
-<text text-anchor="start" x="2071" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_han</text>
-<text text-anchor="start" x="2071" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_move_base</text>
-<text text-anchor="start" x="2071" y="-1653.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1653.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_navigation</text>
-<text text-anchor="start" x="2071" y="-1645.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1645.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_optimise</text>
-<text text-anchor="start" x="2071" y="-1637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1637.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_people_perception</text>
-<text text-anchor="start" x="2071" y="-1629.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1629.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_topological_utils</text>
-<text text-anchor="start" x="2071" y="-1621.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1621.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_uv</text>
-<text text-anchor="start" x="2071" y="-1613.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2076" y="-1613.6" font-family="Times,serif" font-style="italic" font-size="8.00">toc</text>
-<text text-anchor="start" x="2117" y="-1605.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="2176,-1741 2173,-1745 2152,-1745 2149,-1741 2065,-1741 2065,-1599 2176,-1599 2176,-1741"/>
+<text text-anchor="start" x="2073" y="-1726.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rasberry</text>
+<text text-anchor="start" x="2073" y="-1717.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1717.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry</text>
+<text text-anchor="start" x="2073" y="-1709.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1709.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_bringup</text>
+<text text-anchor="start" x="2073" y="-1701.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1701.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_compliance</text>
+<text text-anchor="start" x="2073" y="-1693.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1693.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_coordination</text>
+<text text-anchor="start" x="2073" y="-1685.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1685.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_des</text>
+<text text-anchor="start" x="2073" y="-1677.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1677.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_gazebo</text>
+<text text-anchor="start" x="2073" y="-1669.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1669.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_han</text>
+<text text-anchor="start" x="2073" y="-1661.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1661.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_move_base</text>
+<text text-anchor="start" x="2073" y="-1653.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1653.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_navigation</text>
+<text text-anchor="start" x="2073" y="-1645.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1645.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_optimise</text>
+<text text-anchor="start" x="2073" y="-1637.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1637.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_people_perception</text>
+<text text-anchor="start" x="2073" y="-1629.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1629.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_topological_utils</text>
+<text text-anchor="start" x="2073" y="-1621.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1621.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_uv</text>
+<text text-anchor="start" x="2073" y="-1613.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2078" y="-1613.6" font-family="Times,serif" font-style="italic" font-size="8.00">toc</text>
+<text text-anchor="start" x="2119" y="-1605.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -2893,7 +2897,7 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2174,-1642C2204.3,-1624.1 2239.3,-1597.5 2257.5,-1563 2294.9,-1492.2 2276.5,-1283.1 2276.5,-1203 2276.5,-1203 2276.5,-1203 2276.5,-577 2276.5,-441 2358.8,-379.25 2276.5,-271"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2176.3,-1641.2C2205.9,-1623.2 2239.8,-1596.8 2257.5,-1563 2294.7,-1492 2276.5,-1283.1 2276.5,-1203 2276.5,-1203 2276.5,-1203 2276.5,-577 2276.5,-441 2358.8,-379.25 2276.5,-271"/>
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M2276.5,-269C2165.6,-144.5 1697.8,-229.98 1517.3,-186.65"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1517.86,-183.179 1507.3,-184.06 1516.1,-189.956 1517.86,-183.179"/>
 </a>
@@ -2916,7 +2920,7 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2062.7,-1604.1C2059.7,-1602.2 2056.7,-1600.5 2053.5,-1599 1928.4,-1540.1 1551.7,-1632.9 1432.5,-1563 1390.7,-1538.5 1365.6,-1485.5 1353.4,-1452.8"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2064.7,-1604.1C2061.7,-1602.2 2058.7,-1600.5 2055.5,-1599 1930,-1539.9 1552.1,-1633.2 1432.5,-1563 1390.7,-1538.5 1365.6,-1485.5 1353.4,-1452.8"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1356.69,-1451.6 1350.1,-1443.3 1350.08,-1453.89 1356.69,-1451.6"/>
 </a>
 </g>
@@ -2938,7 +2942,7 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2062.8,-1604C2059.8,-1602.1 2056.7,-1600.4 2053.5,-1599 1917.8,-1537.6 844.91,-1633.1 713.5,-1563 687.18,-1549 666.32,-1524.3 650.73,-1499.8"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2064.8,-1604C2061.8,-1602.1 2058.7,-1600.4 2055.5,-1599 1919.6,-1537.5 845.11,-1633.2 713.5,-1563 687.18,-1549 666.32,-1524.3 650.73,-1499.8"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="653.626,-1497.83 645.44,-1491.1 647.645,-1501.46 653.626,-1497.83"/>
 </a>
 </g>
@@ -2960,7 +2964,7 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2174.2,-1647.1C2212,-1629.6 2260.4,-1601.5 2290.5,-1563 2315.7,-1530.7 2326.7,-1483.6 2331.3,-1453.6"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2176.4,-1646.5C2213.6,-1628.9 2260.9,-1601 2290.5,-1563 2315.7,-1530.6 2326.6,-1483.6 2331.3,-1453.6"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2334.81,-1453.78 2332.7,-1443.4 2327.87,-1452.83 2334.81,-1453.78"/>
 </a>
 </g>
@@ -2982,8 +2986,8 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2174,-1651.1C2239.7,-1629.1 2343.7,-1591.3 2373.5,-1563 2405.5,-1532.6 2423.8,-1483.5 2432.7,-1452.8"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2436.06,-1453.77 2435.3,-1443.2 2429.31,-1451.94 2436.06,-1453.77"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2176.2,-1650.9C2241.3,-1628.8 2344,-1591 2373.5,-1563 2405.5,-1532.6 2423.8,-1483.5 2432.6,-1452.8"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2435.99,-1453.67 2435.3,-1443.1 2429.25,-1451.8 2435.99,-1453.67"/>
 </a>
 </g>
 </g>
@@ -3004,7 +3008,7 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2062.9,-1604.9C2059.8,-1602.7 2056.7,-1600.8 2053.5,-1599 1977.5,-1557.1 1921.4,-1625.9 1861.5,-1563 1775.5,-1472.7 1881.8,-1395.2 1823.5,-1285 1798,-1236.9 1755.8,-1252.2 1732.5,-1203"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2064.9,-1604.9C2061.8,-1602.7 2058.7,-1600.8 2055.5,-1599 1978.7,-1556.7 1922,-1626.5 1861.5,-1563 1775.4,-1472.7 1881.8,-1395.2 1823.5,-1285 1798,-1236.9 1755.8,-1252.2 1732.5,-1203"/>
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1732.5,-1201C1723.1,-1181 1730.4,-1169.3 1713.5,-1155 1657.8,-1108 1609,-1166.3 1553.5,-1119 1429.1,-1013 1491.6,-923.59 1423.5,-775 1417.4,-761.69 1409.4,-747.8 1401.9,-735.7"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1404.83,-733.781 1396.5,-727.23 1398.92,-737.544 1404.83,-733.781"/>
 </a>
@@ -3092,7 +3096,7 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2062.7,-1604C2059.7,-1602.2 2056.7,-1600.5 2053.5,-1599 1892.4,-1524.4 1410.7,-1649.1 1255.5,-1563 1232.6,-1550.3 1214.1,-1529.5 1199.6,-1507.8"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2064.7,-1604C2061.7,-1602.2 2058.7,-1600.5 2055.5,-1599 1894,-1524.2 1411.1,-1649.3 1255.5,-1563 1232.6,-1550.3 1214.1,-1529.5 1199.6,-1507.8"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1202.4,-1505.68 1194.1,-1499.1 1196.49,-1509.42 1202.4,-1505.68"/>
 </a>
 </g>
@@ -3114,8 +3118,8 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2062.9,-1609.5C2050.1,-1594.7 2036.9,-1578.6 2025.5,-1563 1998.9,-1526.3 1973,-1480.6 1957.6,-1452.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1960.63,-1450.34 1952.9,-1443.1 1954.43,-1453.58 1960.63,-1450.34"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2064.8,-1608.9C2048.3,-1590.6 2032.7,-1572.8 2025.5,-1563 1998.7,-1526.5 1972.8,-1480.7 1957.6,-1452.1"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1960.59,-1450.28 1952.8,-1443.1 1954.42,-1453.57 1960.59,-1450.28"/>
 </a>
 </g>
 </g>
@@ -3147,8 +3151,8 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2102.1,-1598.8C2090.8,-1550.3 2076.3,-1488.4 2068.1,-1453.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2071.42,-1451.92 2065.7,-1443 2064.61,-1453.54 2071.42,-1451.92"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2103.5,-1598.8C2091.8,-1550.3 2076.8,-1488.4 2068.3,-1453.1"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2071.62,-1451.92 2065.9,-1443 2064.81,-1453.54 2071.62,-1451.92"/>
 </a>
 </g>
 </g>
@@ -3180,8 +3184,8 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2125.1,-1598.8C2129.7,-1550.3 2135.5,-1488.4 2138.9,-1453.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2142.4,-1453.27 2139.8,-1443 2135.43,-1452.65 2142.4,-1453.27"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2126.5,-1598.8C2130.7,-1550.3 2136,-1488.4 2139.1,-1453.1"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2142.6,-1453.25 2139.9,-1443 2135.62,-1452.69 2142.6,-1453.25"/>
 </a>
 </g>
 </g>
@@ -3213,19 +3217,19 @@
  &#160;sentor
  &#160;marvelmind_nav_lcas
  &#160;strands_executive">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M2167,-1598.8C2173.9,-1587.2 2180.3,-1575 2185.5,-1563 2201.3,-1526.5 2211.5,-1481.6 2216.8,-1453.1"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2220.29,-1453.46 2218.6,-1443 2213.4,-1452.23 2220.29,-1453.46"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2167.4,-1599C2174.1,-1587.3 2180.4,-1575 2185.5,-1563 2201,-1526.6 2211.2,-1482 2216.6,-1453.5"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2220.09,-1453.87 2218.5,-1443.4 2213.21,-1452.58 2220.09,-1453.87"/>
 </a>
 </g>
 </g>
 <!-- rgbd_gpu_detector -->
 <g id="node82" class="node"><title>rgbd_gpu_detector</title>
 <g id="a_node82"><a xlink:href="https://gitsvn-nt.oru.se/linder/rgbd_gpu_detector.git" xlink:title="externals dependencies: catkin, cmake_modules, cv_bridge, image_geometry, message_filters, message_generation, message_runtime, nodelet, roscpp, roslib, rospy, std_msgs">
-<polygon fill="none" stroke="#00aa00" points="1584,-1689 1581,-1693 1560,-1693 1557,-1689 1457,-1689 1457,-1651 1584,-1651 1584,-1689"/>
-<text text-anchor="start" x="1465" y="-1674.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rgbd_gpu_detector</text>
-<text text-anchor="start" x="1465" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1470" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">rgbd_gpu_person_detector</text>
-<text text-anchor="start" x="1519" y="-1657.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#00aa00" points="1586,-1689 1583,-1693 1562,-1693 1559,-1689 1459,-1689 1459,-1651 1586,-1651 1586,-1689"/>
+<text text-anchor="start" x="1467" y="-1674.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rgbd_gpu_detector</text>
+<text text-anchor="start" x="1467" y="-1665.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1472" y="-1665.6" font-family="Times,serif" font-style="italic" font-size="8.00">rgbd_gpu_person_detector</text>
+<text text-anchor="start" x="1521" y="-1657.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -3233,8 +3237,8 @@
 <g id="edge127" class="edge"><title>rgbd_gpu_detector&#45;&gt;spencer_people_tracking</title>
 <g id="a_edge127"><a xlink:href="https://github.com/spencer-project/spencer_people_tracking.git" xlink:title="&quot;rgbd_gpu_detector&quot; requires:
  &#160;spencer_people_tracking">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1520.7,-1650.7C1520.8,-1633 1521,-1604.3 1521.3,-1573.3"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1524.8,-1573.23 1521.4,-1563.2 1517.8,-1573.16 1524.8,-1573.23"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1522.5,-1650.7C1522.5,-1633 1522.5,-1604.3 1522.5,-1573.3"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1526,-1573.2 1522.5,-1563.2 1519,-1573.2 1526,-1573.2"/>
 </a>
 </g>
 </g>
