@@ -9892,7 +9892,7 @@ repositories:
       stefmap_rviz_plugin: *id121
       whytemap_ros: *id122
     release_url: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git
-    release_version: 3.1.0-1
+    release_version: 3.1.1-1
     required_by_repositories: !!set
       iliad_smp: null
       ompl_planners: null

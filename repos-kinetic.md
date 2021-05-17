@@ -762,7 +762,7 @@ Install using `apt install ros-kinetic-marvelmind-nav`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-gmmtmap-ros ros-kinetic-cliffmap-rviz-plugin ros-kinetic-cliffmap-ros ros-kinetic-whytemap-ros ros-kinetic-stefmap-ros ros-kinetic-stefmap-rviz-plugin ros-kinetic-gmmtmap-rviz-plugin ros-kinetic-pedsim-scenarios`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`3.1.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`3.1.1-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/ksatyaki/mod_ros.git (branch: `master`)
 
