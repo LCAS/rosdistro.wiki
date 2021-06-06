@@ -32,6 +32,29 @@ Install using `apt install ros-melodic-acado`.
 | [`acado`](https://github.com/acado/acado): _ACADO Toolkit_ | Marc Hanheide |  | LGPLv3 |
 ---
 
+# bacchus_internal
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_internal.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_internal__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_internal__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: bacchus_internal
+    uri: https://github.com/LCAS/bacchus_internal.git
+    version: master
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+---
+
 # bacchus_lcas
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-bacchus-gazebo ros-melodic-bacchus-move-base`.
@@ -813,12 +836,11 @@ depends on these other repositories: [`slackeros`](#slackeros)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`thorvald_garford_bringup`](): _The thorvald_garford_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
-| [`thorvald_home_gui`](): _The thorvald_uv_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 | [`saga_apps_utils`](): _The saga_apps_utils package_ | jpfentanes@sagarobotics.com |  | Copyright Saga Robotics |
 | [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+| [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
+| [`thorvald_home_gui`](): _The thorvald_uv_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 ---
 
 # sandbox
