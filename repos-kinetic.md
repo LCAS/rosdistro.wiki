@@ -510,12 +510,13 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 | ------- | ---------- | ------- | ------- |
 | [`moving_actor_gazebo`](): _The moving actor package_ | Marc Hanheide |  | BSD |
 | [`iliad_goal_manager`](): _The iliad_goal_manager package_ | Sergi Molina |  | TODO |
-| [`iliad_human_aware_navigation`](): _The iliad_human_aware_navigation package_ | Manuel Fdez. | Manuel Fdez. | MIT |
+| [`hanp_filters`](): _the hanp_filters package_ | harmish khambhaita |  | BSD |
 | [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
+| [`filter_robots`](): _The filter_robots package_ | sergi |  | TODO |
 | [`realtime_hrsi_situation_classifier`](): _The realtime_hrsi_situation_classifier package_ | sergi |  | TODO |
 | [`gazebo_plugin_actor_collision`](): _Gazebo plugin based on actor_collisions example in gazebo repo. See https://bitbucket.org/osrf/gazebo/src/56a38a853d94a21529218f094786ac1ad3b398a6/examples/plugins/actor_collisions/?at=gazebo8_8.6.0_ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`iliad_base_simulation`](): _Gazebo world configurations and simulated forklifts used in other packages._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
-| [`hanp_filters`](): _the hanp_filters package_ | harmish khambhaita |  | BSD |
+| [`iliad_human_aware_navigation`](): _The iliad_human_aware_navigation package_ | Manuel Fdez. | Manuel Fdez. | MIT |
 | [`iliad_hrsi`](): _Contains several works regarding local alterations of speeds or constraints. dynamic_constraints_node.py captures trajectories from the execution node to the controller node and changes spatial and speed constraints. QSR2constraints_node.py analyzes and plots in rviz current qtc state and publishes speed restrictions based on those. QTCplot.py forks QSR2constraints_node state calculus and plotting._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`iliad_init_pose_manager`](): _This package helps to automatize pose initialization. It subscribes to a corrected odometry, storing the current position. If stopped, it will save the position in .ros folder. This position will be published to the initpose topic in next restart._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 ---
@@ -762,7 +763,7 @@ Install using `apt install ros-kinetic-marvelmind-nav`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-gmmtmap-ros ros-kinetic-cliffmap-rviz-plugin ros-kinetic-cliffmap-ros ros-kinetic-whytemap-ros ros-kinetic-stefmap-ros ros-kinetic-stefmap-rviz-plugin ros-kinetic-gmmtmap-rviz-plugin ros-kinetic-pedsim-scenarios`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`3.1.3-2`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`3.2.0-1`** (via release repository: https://gitsvn-nt.oru.se/iliad/software/releases/cliffmap_ros-release.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/ksatyaki/mod_ros.git (branch: `master`)
 
