@@ -408,7 +408,7 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 ## Install from released Ubuntu packages
 Install using `apt install ros-kinetic-iliad-smp-global-planner`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.4.5-1`** (via release repository: https://github.com/LCAS/restricted-releases.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.4.6-1`** (via release repository: https://github.com/LCAS/restricted-releases.git)
 
 <img src="git.svg" height="12px"/> source code: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Kdev__iliad_smp__ubuntu_xenial_amd64/)
 
