@@ -648,7 +648,6 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`scara_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_communications`](): _The rasberry_communications package_ | marc | gpdas | MIT |
 | [`scara_arm_ikfast_plugin`](): _IKFast plugin for scara_arm_ | Fernando Caponetto |  | BSD |
-| [`graspberry_strategy`](): _The graspberry_strategy package_ | Rob Belshaw |  | TODO |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
