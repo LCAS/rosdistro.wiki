@@ -2544,6 +2544,7 @@ pkgs:
       roscpp: null
       roslib: null
       rospy: null
+      static_transform_mux: null
       topic_tools: null
       whycon_ros: null
       yaml-cpp: null
@@ -6560,6 +6561,7 @@ repositories:
       sick_safetyscanners: null
       sick_scan: null
       socketcan_interface: null
+      static_transform_mux: null
       std_msgs: null
       std_srvs: null
       teb_local_planner: null
