@@ -1373,9 +1373,9 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 
 # thorvald
 ## Install from released Ubuntu packages
-Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-twist-mux ros-melodic-thorvald-can-devices ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
+Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-extras ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-twist-mux ros-melodic-thorvald-can-devices ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.0.0-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.1.1-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/Thorvald.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/)
 
@@ -1390,6 +1390,7 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | [`thorvald_base`](): _This package handles communication between ros and the thorvald mobile base_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_teleop`](): _This package converts joy messages into velocity commands for the Thorvald robotic platform_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_gui`](): _GUIs for the Thorvald II robot_ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_extras`](): _The thorvald_extras package_ | Callum Small |  | Proprietary |
 | [`thorvald_description`](): _A package for generating Thorvald II model descriptions_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald`](): _Metapackage for Thorvald II software_ | Lars Grimstad |  | TODO |
 | [`thorvald_twist_mux`](): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO |
