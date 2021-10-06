@@ -33,7 +33,7 @@ Install using `apt install ros-melodic-acado`.
 ---
 
 # bacchus_internal
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_internal.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_internal__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_internal__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_internal.git (branch: `main`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_internal__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_internal__ubuntu_bionic_amd64/)
 
 
 ## Install from source
@@ -44,6 +44,36 @@ Install using `apt install ros-melodic-acado`.
 - git:
     local-name: bacchus_internal
     uri: https://github.com/LCAS/bacchus_internal.git
+    version: main
+```
+
+## Repository dependencies
+depends on these other repositories: [`slackeros`](#slackeros)
+, [`persistent_topics`](#persistent_topics)
+, [`thorvald`](#thorvald)
+, [`sentor`](#sentor)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`bacchus_bringup`](): _The bacchus_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
+---
+
+# bacchus_lcas
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_lcas.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_lcas__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: bacchus_lcas
+    uri: https://github.com/LCAS/bacchus_lcas.git
     version: master
 ```
 
@@ -53,15 +83,17 @@ Install using `apt install ros-melodic-acado`.
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`bacchus_gazebo`](): _The bacchus_gazebo package_ | mhanheide, Riccardo Polvara | mhanheide, gpdas | TODO |
+| [`bacchus_move_base`](): _The bacchus_move_base package_ | Sergi Molina mellado, Riccardo Polvara | Sergi Molina Mellado | MIT |
 ---
 
-# bacchus_lcas
+# bacchus_teaching
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-bacchus-gazebo ros-melodic-bacchus-move-base`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.2.2-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.3.0-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
 
-<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_lcas.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_lcas__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_lcas.git (branch: `teaching`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_teaching__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_teaching__ubuntu_bionic_amd64/)
 
 
 ## Repository dependencies
@@ -75,8 +107,8 @@ depends on these other repositories: [`thorvald`](#thorvald)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`bacchus_gazebo`](): _The bacchus_gazebo package_ | mhanheide | mhanheide, gpdas | TODO |
-| [`bacchus_move_base`](): _The bacchus_move_base package_ | Sergi Molina mellado | Sergi Molina Mellado | MIT |
+| [`bacchus_gazebo`](): _The bacchus_gazebo package_ | mhanheide, Riccardo Polvara | mhanheide, gpdas | MIT |
+| [`bacchus_move_base`](): _The bacchus_move_base package_ | Sergi Molina mellado, Riccardo Polvara | Sergi Molina Mellado | MIT |
 ---
 
 # bayes_tracking
@@ -137,6 +169,36 @@ Install using `apt install ros-melodic-depth-sensors ros-melodic-kinect-control 
 | [`senz3d_description`](https://github.com/brml/depth_sensors): _Description of Senz3d sensor. This package contains the URDF and meshes describing the Senz3d web camera._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
 | [`simple_description`](https://github.com/brml/depth_sensors): _Description of a very simple color camera for debugging purposes. This package contains the URDF describing a simple RGB camera._ | Manuel Fernandez | Marvin Ludersdorfer | BSD |
 | [`asus_description`](): _Description of Asus xtion pro live sensor._ | Manuel Fernandez | Manuel Fernandez | BSD |
+---
+
+# ecart_autonomy
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ecart_autonomy.git (branch: `main`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ecart_autonomy__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__ecart_autonomy__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: ecart_autonomy
+    uri: https://github.com/LCAS/ecart_autonomy.git
+    version: main
+```
+
+## Repository dependencies
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
+, [`thorvald`](#thorvald)
+, [`depth_sensors`](#depth_sensors)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`uol_cmp9767m_tutorial`](): _The uol_cmp9767m_tutorial package_ | mhanheide | mhanheide, gcielniak, gpdas | TODO |
+| [`uol_cmp9767m_base`](): _The uol_cmp9767m_base package_ | mhanheide | mhanheide, gpdas | TODO |
 ---
 
 # franka_ros_lcas
@@ -637,6 +699,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
 | [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
+| [`saga_arm_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
 | [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
 | [`rasberry_home_gui`](): _The thorvald_uv_bringup package_ | Sami Deiri | Sami Deiri | MIT |
@@ -1533,11 +1596,6 @@ Install using `apt install ros-melodic-uol-cmp9767m-tutorial ros-melodic-uol-cmp
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/CMP9767M.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64/)
 
-
-## Repository dependencies
-depends on these other repositories: [`topological_navigation`](#topological_navigation)
-, [`thorvald`](#thorvald)
-, [`depth_sensors`](#depth_sensors)
 
 
 
