@@ -1592,7 +1592,7 @@ Install using `apt install ros-melodic-um7`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-uol-cmp9767m-tutorial ros-melodic-uol-cmp9767m-base`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.6.1-1`** (via release repository: https://github.com/lcas-releases/CMP9767M.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.7.0-1`** (via release repository: https://github.com/lcas-releases/CMP9767M.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/CMP9767M.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64/)
 

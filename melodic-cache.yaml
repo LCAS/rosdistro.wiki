@@ -8175,6 +8175,8 @@ repositories:
         - mhanheide
         - gpdas
         deps: !!set
+          bacchus_gazebo: null
+          bacchus_move_base: null
           catkin: null
           kinect2_description: null
           map_server: null
@@ -8226,7 +8228,7 @@ repositories:
         status: released
         url: null
     release_url: https://github.com/lcas-releases/CMP9767M.git
-    release_version: 0.6.1-1
+    release_version: 0.7.0-1
     required_by_repositories: !!set {}
     requires_repositories: !!set {}
     status: released
