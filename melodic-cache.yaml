@@ -5973,7 +5973,7 @@ repositories:
       bacchus_gazebo: *id003
       bacchus_move_base: *id004
     release_url: https://github.com/lcas-releases/bacchus_lcas.git
-    release_version: 0.3.0-1
+    release_version: 0.3.1-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       depth_sensors: null
