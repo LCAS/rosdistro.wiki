@@ -83,7 +83,7 @@ depends on these other repositories: [`slackeros`](#slackeros)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`bacchus_gazebo`](): _The bacchus_gazebo package_ | mhanheide, Riccardo Polvara | mhanheide, gpdas | TODO |
+| [`bacchus_gazebo`](): _The bacchus_gazebo package_ | mhanheide, Riccardo Polvara | mhanheide, gpdas | MIT |
 | [`bacchus_move_base`](): _The bacchus_move_base package_ | Sergi Molina mellado, Riccardo Polvara | Sergi Molina Mellado | MIT |
 ---
 
@@ -91,7 +91,7 @@ depends on these other repositories: [`slackeros`](#slackeros)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-bacchus-gazebo ros-melodic-bacchus-move-base`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.3.1-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.3.2-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_lcas.git (branch: `teaching`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_teaching__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_teaching__ubuntu_bionic_amd64/)
 
@@ -1465,11 +1465,29 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | [`thorvald_2dnav`](): _The thorvald_2dnav package_ | Lars Grimstad | Lars Grimstad | Proprietary |
 ---
 
+# topic_compression
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-topic-compression`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/lcas-releases/topic_compression.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topic_compression.git (branch: `main`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_compression__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_compression__ubuntu_bionic_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`topic_compression`](https://github.com/RaymondKirk/topic_compression): _The topic_compression package. Used for compressing common ROS topic messages._ | Raymond Kirk, Raymond Tunstill |  | GNU GPLv3 |
+---
+
 # topic_store
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-topic-store`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.1.1-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.1.8-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/RaymondKirk/topic_store.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/)
 
@@ -1483,7 +1501,7 @@ depends on these other repositories: [`ros_numpy`](#ros_numpy)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`topic_store`](https://github.com/RaymondKirk/topic_store): _The topic_store package. Used for serialising common ROS topic messages to a database or filesystem._ | Raymond Kirk, Raymond Tunstill |  | MIT |
+| [`topic_store`](https://github.com/RaymondKirk/topic_store): _The topic_store package. Used for serialising common ROS topic messages to a database or filesystem._ | Raymond Kirk, Raymond Tunstill |  | GNU GPLv3 |
 ---
 
 # topological_navigation

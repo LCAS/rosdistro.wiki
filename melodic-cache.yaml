@@ -165,7 +165,7 @@ pkgs:
     repository: bayes_tracking
     status: released
     url: https://github.com/LCAS/bayestracking
-  bayesian_topological_localisation: &id255
+  bayesian_topological_localisation: &id256
     authors:
     - Francesco Del Duchetto
     deps: !!set
@@ -358,7 +358,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: null
-  exploration_msgs: &id260
+  exploration_msgs: &id261
     authors: ''
     deps: !!set
       catkin: null
@@ -1658,7 +1658,7 @@ pkgs:
     repository: snap_cart
     status: source
     url: null
-  ms_octomap_mapping: &id261
+  ms_octomap_mapping: &id262
     authors:
     - Armin Hornung
     deps: !!set
@@ -1674,7 +1674,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: http://ros.org/wiki/octomap_mapping
-  ms_octomap_server: &id262
+  ms_octomap_server: &id263
     authors:
     - Armin Hornung
     deps: !!set
@@ -1843,7 +1843,7 @@ pkgs:
     repository: ncnr_uol
     status: source
     url: null
-  networkanalysis_msgs: &id263
+  networkanalysis_msgs: &id264
     authors: ''
     deps: !!set
       actionlib: null
@@ -1862,7 +1862,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_launchers: &id264
+  nifti_launchers: &id265
     authors:
     - Francis Colas
     deps: !!set
@@ -1877,7 +1877,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_robot_description: &id265
+  nifti_robot_description: &id266
     authors: ''
     deps: !!set
       catkin: null
@@ -1897,7 +1897,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_robot_driver_msgs: &id266
+  nifti_robot_driver_msgs: &id267
     authors:
     - Francis Colas
     deps: !!set
@@ -1917,7 +1917,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  nifti_teleop: &id267
+  nifti_teleop: &id268
     authors:
     - Francis Colas
     - "Renaud Dub\xE9"
@@ -2048,7 +2048,7 @@ pkgs:
     repository: strands_movebase
     status: released
     url: null
-  patrolling_build_graph_msgs: &id268
+  patrolling_build_graph_msgs: &id269
     authors: ''
     deps: !!set
       catkin: null
@@ -3076,7 +3076,7 @@ pkgs:
     repository: strands_ui
     status: released
     url: null
-  robot_trajectory_saver_msgs: &id269
+  robot_trajectory_saver_msgs: &id270
     authors: ''
     deps: !!set
       actionlib: null
@@ -4471,7 +4471,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  stamped_msgs: &id270
+  stamped_msgs: &id271
     authors: ''
     deps: !!set
       catkin: null
@@ -5227,6 +5227,29 @@ pkgs:
     repository: rasberry
     status: source
     url: null
+  topic_compression: &id254
+    authors: ''
+    deps: !!set
+      catkin: null
+      cv_bridge: null
+      image_transport: null
+      message_generation: null
+      message_runtime: null
+      pybind11_catkin: null
+      roscpp: null
+      rospy: null
+      sensor_msgs: null
+      std_msgs: null
+    description: The topic_compression package. Used for compressing common ROS topic
+      messages.
+    license: GNU GPLv3
+    maintainers:
+    - Raymond Kirk
+    - Raymond Tunstill
+    name: topic_compression
+    repository: topic_compression
+    status: released
+    url: https://github.com/RaymondKirk/topic_compression
   topic_republisher: &id190
     authors: ''
     deps: !!set
@@ -5242,7 +5265,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: https://github.com/strands-project/scitos_apps
-  topic_store: &id254
+  topic_store: &id255
     authors: ''
     deps: !!set
       actionlib: null
@@ -5257,7 +5280,7 @@ pkgs:
       std_msgs: null
     description: The topic_store package. Used for serialising common ROS topic messages
       to a database or filesystem.
-    license: MIT
+    license: GNU GPLv3
     maintainers:
     - Raymond Kirk
     - Raymond Tunstill
@@ -5283,7 +5306,7 @@ pkgs:
     repository: strands_navigation
     status: released
     url: https://github.com/strands-project/strands_navigation
-  topological_navigation: &id256
+  topological_navigation: &id257
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -5319,7 +5342,7 @@ pkgs:
     repository: topological_navigation
     status: released
     url: null
-  topological_navigation_msgs: &id257
+  topological_navigation_msgs: &id258
     authors:
     - Adam Binch
     - Jaime Pulido Fentanes
@@ -5353,7 +5376,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
-  topological_rviz_tools: &id258
+  topological_rviz_tools: &id259
     authors:
     - Michal Staniaszek
     deps: !!set
@@ -5373,7 +5396,7 @@ pkgs:
     repository: topological_navigation
     status: released
     url: null
-  topological_utils: &id259
+  topological_utils: &id260
     authors:
     - Jaime Pulido Fentanes
     - gpdas
@@ -5417,7 +5440,7 @@ pkgs:
     repository: spencer_people_tracking
     status: released
     url: null
-  tradr_path_planner: &id271
+  tradr_path_planner: &id272
     authors: ''
     deps: !!set
       actionlib: null
@@ -5449,7 +5472,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_path_planner_rviz_wp_plugin: &id272
+  tradr_path_planner_rviz_wp_plugin: &id273
     authors: ''
     deps: !!set
       catkin: null
@@ -5479,7 +5502,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_trajectory_control: &id273
+  tradr_trajectory_control: &id274
     authors: ''
     deps: !!set
       actionlib: null
@@ -5507,7 +5530,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  tradr_trajectory_control_msgs: &id274
+  tradr_trajectory_control_msgs: &id275
     authors: ''
     deps: !!set
       actionlib: null
@@ -5533,7 +5556,7 @@ pkgs:
     repository: tradr_uol
     status: released
     url: null
-  twitter_bootstrap: &id276
+  twitter_bootstrap: &id277
     authors: ''
     deps: !!set
       catkin: null
@@ -5548,7 +5571,7 @@ pkgs:
     repository: twitter_bootstrap
     status: released
     url: http://getbootstrap.com
-  um7: &id277
+  um7: &id278
     authors:
     - Mike Purvis
     - Alex Brown
@@ -5653,7 +5676,7 @@ pkgs:
     repository: strands_perception_people
     status: released
     url: https://github.com/strands-project/strands_perception_people
-  velodyne_pointcloud_oru: &id278
+  velodyne_pointcloud_oru: &id279
     authors: ''
     deps: !!set
       angles: null
@@ -5784,7 +5807,7 @@ pkgs:
     repository: strands_apps
     status: released
     url: null
-  whycon_ros: &id279
+  whycon_ros: &id280
     authors:
     - Tom Krajnik
     deps: !!set
@@ -5807,7 +5830,7 @@ pkgs:
     repository: whycon
     status: released
     url: https://github.com/gestom/whycon-orig
-  wireless_network_msgs: &id275
+  wireless_network_msgs: &id276
     authors:
     - Ramviyas Parasuraman
     - Sergio Caccamo
@@ -5892,6 +5915,10 @@ repositories:
           kinect2_description: null
           map_server: null
           nav_msgs: null
+          rbvogui_control: null
+          rbvogui_description: null
+          rbvogui_gazebo: null
+          rbvogui_xl_2ur10_e_moveit: null
           roscpp: null
           rospy: null
           rviz: null
@@ -5902,11 +5929,12 @@ repositories:
           thorvald_description: null
           thorvald_gazebo_plugins: null
           thorvald_twist_mux: null
+          timed_roslaunch: null
           unzip: null
           velodyne_description: null
           velodyne_gazebo_plugins: null
         description: !!python/unicode 'The bacchus_gazebo package'
-        license: TODO
+        license: MIT
         maintainers:
         - mhanheide
         - Riccardo Polvara
@@ -5918,10 +5946,22 @@ repositories:
         authors:
         - Sergi Molina Mellado
         deps: !!set
+          ackermann_drive_controller: null
           dwa_local_planner: null
           ira_laser_tools: null
           move_base: null
+          omni_drive_controller: null
+          rbvogui_control: null
+          rbvogui_description: null
+          rbvogui_gazebo: null
+          rbvogui_localization: null
+          rbvogui_navigation: null
+          rcomponent: null
           robot_pose_publisher: null
+          robotnik_base_hw_sim: null
+          robotnik_msgs: null
+          robotnik_pad: null
+          robotnik_twist2ackermann: null
           teb_local_planner: null
           tf: null
         description: !!python/unicode 'The bacchus_move_base package'
@@ -5973,7 +6013,7 @@ repositories:
       bacchus_gazebo: *id003
       bacchus_move_base: *id004
     release_url: https://github.com/lcas-releases/bacchus_lcas.git
-    release_version: 0.3.1-1
+    release_version: 0.3.2-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       depth_sensors: null
@@ -7972,6 +8012,30 @@ repositories:
     type: git
     url: https://github.com/SAGARobotics/Thorvald.git
     version: melodic-devel
+  topic_compression:
+    external_dependencies: !!set
+      catkin: null
+      cv_bridge: null
+      image_transport: null
+      message_generation: null
+      message_runtime: null
+      pybind11_catkin: null
+      roscpp: null
+      rospy: null
+      sensor_msgs: null
+      std_msgs: null
+    internal_dependencies: !!set {}
+    jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_compression__ubuntu_bionic_amd64/
+    packages:
+      topic_compression: *id254
+    release_url: https://github.com/lcas-releases/topic_compression.git
+    release_version: 0.0.2-1
+    required_by_repositories: !!set {}
+    requires_repositories: !!set {}
+    status: released
+    type: git
+    url: https://github.com/LCAS/topic_compression.git
+    version: main
   topic_store:
     external_dependencies: !!set
       actionlib: null
@@ -7987,9 +8051,9 @@ repositories:
       ros_numpy: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/
     packages:
-      topic_store: *id254
+      topic_store: *id255
     release_url: https://github.com/lcas-releases/topic_store.git
-    release_version: 0.1.1-1
+    release_version: 0.1.8-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       ros_numpy: null
@@ -8029,11 +8093,11 @@ repositories:
       topological_navigation: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64/
     packages:
-      bayesian_topological_localisation: *id255
-      topological_navigation: *id256
-      topological_navigation_msgs: *id257
-      topological_rviz_tools: *id258
-      topological_utils: *id259
+      bayesian_topological_localisation: *id256
+      topological_navigation: *id257
+      topological_navigation_msgs: *id258
+      topological_rviz_tools: *id259
+      topological_utils: *id260
     release_url: https://github.com/lcas-releases/topological_navigation.git
     release_version: 2.3.0-1
     required_by_repositories: !!set
@@ -8095,22 +8159,22 @@ repositories:
       wireless_network_msgs: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__tradr_uol__ubuntu_bionic_amd64/
     packages:
-      exploration_msgs: *id260
-      ms_octomap_mapping: *id261
-      ms_octomap_server: *id262
-      networkanalysis_msgs: *id263
-      nifti_launchers: *id264
-      nifti_robot_description: *id265
-      nifti_robot_driver_msgs: *id266
-      nifti_teleop: *id267
-      patrolling_build_graph_msgs: *id268
-      robot_trajectory_saver_msgs: *id269
-      stamped_msgs: *id270
-      tradr_path_planner: *id271
-      tradr_path_planner_rviz_wp_plugin: *id272
-      tradr_trajectory_control: *id273
-      tradr_trajectory_control_msgs: *id274
-      wireless_network_msgs: *id275
+      exploration_msgs: *id261
+      ms_octomap_mapping: *id262
+      ms_octomap_server: *id263
+      networkanalysis_msgs: *id264
+      nifti_launchers: *id265
+      nifti_robot_description: *id266
+      nifti_robot_driver_msgs: *id267
+      nifti_teleop: *id268
+      patrolling_build_graph_msgs: *id269
+      robot_trajectory_saver_msgs: *id270
+      stamped_msgs: *id271
+      tradr_path_planner: *id272
+      tradr_path_planner_rviz_wp_plugin: *id273
+      tradr_trajectory_control: *id274
+      tradr_trajectory_control_msgs: *id275
+      wireless_network_msgs: *id276
     release_url: https://github.com/lcas-releases/tradr_uol.git
     release_version: 1.1.0-1
     required_by_repositories: !!set
@@ -8129,7 +8193,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      twitter_bootstrap: *id276
+      twitter_bootstrap: *id277
     release_url: https://github.com/strands-project-releases/twitter_bootstrap.git
     release_version: 0.0.3-1
     required_by_repositories: !!set
@@ -8155,7 +8219,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: null
     packages:
-      um7: *id277
+      um7: *id278
     release_url: https://github.com/lcas-releases/um7.git
     release_version: 0.0.6-1
     required_by_repositories: !!set
@@ -8257,7 +8321,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__velodyne_oru__ubuntu_bionic_amd64/
     packages:
-      velodyne_pointcloud_oru: *id278
+      velodyne_pointcloud_oru: *id279
     release_url: https://github.com/LCAS/velodyne-release.git
     release_version: 1.5.6-1
     required_by_repositories: !!set {}
@@ -8282,7 +8346,7 @@ repositories:
     internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__whycon__ubuntu_bionic_amd64/
     packages:
-      whycon_ros: *id279
+      whycon_ros: *id280
     release_url: https://github.com/strands-project-releases/whycon.git
     release_version: 2.3.0-1
     required_by_repositories: !!set
