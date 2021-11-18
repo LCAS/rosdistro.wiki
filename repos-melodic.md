@@ -354,7 +354,6 @@ depends on these other repositories: [`libfreenect2`](#libfreenect2)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
 # image_to_v4l2loopback
@@ -898,11 +897,13 @@ depends on these other repositories: [`slackeros`](#slackeros)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`thorvald_mqtt`](): _The thorvald_mqtt package_ | Ioannis Selinis | Ioannis Selinis | MIT |
+| [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
+| [`thorvald_monitors`](): _The thorvald_monitors package_ | Ioannis Selinis | Ioannis Selinis | MIT |
+| [`thorvald_home_gui`](): _The thorvald_home_gui package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 | [`saga_apps_utils`](): _The saga_apps_utils package_ | jpfentanes@sagarobotics.com |  | Copyright Saga Robotics |
 | [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
-| [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
-| [`thorvald_home_gui`](): _The thorvald_uv_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 ---
 
 # sandbox
@@ -1005,7 +1006,7 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-sentor`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.1.0-1`** (via release repository: https://github.com/lcas-releases/sentor.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.2.0-1`** (via release repository: https://github.com/lcas-releases/sentor.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/sentor.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sentor__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__sentor__ubuntu_bionic_amd64/)
 
@@ -1016,7 +1017,7 @@ Install using `apt install ros-melodic-sentor`.
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`sentor`](): _The sentor package, to check that sensor messages get published_ | Francesco Del Duchetto, Marc Hanheide | Francesco Del Duchetto | MIT |
+| [`sentor`](): _The sentor package, to monitor ROS messages_ | Francesco Del Duchetto, Adam Binch, Marc Hanheide | Francesco Del Duchetto, Adam Binch | MIT |
 ---
 
 # sicks300
