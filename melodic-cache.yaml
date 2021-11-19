@@ -2281,6 +2281,7 @@ pkgs:
       sensor_msgs: null
       std_srvs: null
       topological_navigation: null
+      topological_navigation_msgs: null
     description: The polytunnel_navigation_actions package
     license: See License
     maintainers:
@@ -2887,6 +2888,7 @@ pkgs:
       rviz: null
       std_msgs: null
       tf: null
+      topological_navigation: null
     description: !!python/unicode 'The rasberry_topological_utils package'
     license: TODO
     maintainers:
@@ -7144,11 +7146,12 @@ repositories:
       std_srvs: null
     internal_dependencies: !!set
       topological_navigation: null
+      topological_navigation_msgs: null
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__saga_agrinav__ubuntu_bionic_amd64/
     packages:
       polytunnel_navigation_actions: *id107
     release_url: https://github.com/SAGARobotics/AgriNav-release.git
-    release_version: 0.2.1-1
+    release_version: 0.2.2-1
     required_by_repositories: !!set {}
     requires_repositories: !!set
       topological_navigation: null
