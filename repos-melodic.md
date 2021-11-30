@@ -91,7 +91,7 @@ depends on these other repositories: [`slackeros`](#slackeros)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-bacchus-gazebo ros-melodic-bacchus-move-base`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.3.2-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.3.2-2`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_lcas.git (branch: `teaching`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_teaching__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_teaching__ubuntu_bionic_amd64/)
 
@@ -282,14 +282,14 @@ Install using `apt install ros-melodic-contact-monitor`.
     uri: https://github.com/LCAS/GRASPberry.git
     version: master
 - git:
-    local-name: rasberry
-    uri: https://github.com/LCAS/RASberry.git
-    version: master
+    local-name: realsense_ros
+    uri: https://github.com/LCAS/realsense.git
+    version: development
 ```
 
 ## Repository dependencies
 depends on these other repositories: [`thorvald`](#thorvald)
-, [`rasberry`](#rasberry)
+, [`realsense_ros`](#realsense_ros)
 
 
 
@@ -354,6 +354,7 @@ depends on these other repositories: [`libfreenect2`](#libfreenect2)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
 # image_to_v4l2loopback
@@ -645,15 +646,10 @@ Install using `apt install ros-melodic-quadprogpp`.
     local-name: rasberry
     uri: https://github.com/LCAS/RASberry.git
     version: master
-- git:
-    local-name: realsense_ros
-    uri: https://github.com/LCAS/realsense.git
-    version: development
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsgroup_gazebo_plugins)
-, [`um7`](#um7)
+depends on these other repositories: [`um7`](#um7)
 , [`rosduct`](#rosduct)
 , [`whycon`](#whycon)
 , [`strands_executive`](#strands_executive)
@@ -662,10 +658,8 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
 , [`strands_navigation`](#strands_navigation)
-, [`realsense_ros`](#realsense_ros)
 , [`topological_navigation`](#topological_navigation)
 , [`slackeros`](#slackeros)
-, [`realsense_gazebo_plugin`](#realsense_gazebo_plugin)
 , [`strands_perception_people`](#strands_perception_people)
 , [`sentor`](#sentor)
 , [`robot_pose_publisher`](#robot_pose_publisher)
@@ -678,41 +672,30 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`gantry_arm_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
-| [`graspberry_logistics`](): _The graspberry_logistics package_ | Robert Belshaw |  | TODO |
+| [`rasberry_core`](): _The rasberry_core package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
 | [`rasberry_apps`](): _The rasberry_apps package_ | Jaime Pulido Fentanes |  | TODO |
-| [`graspberry_planning_basic`](): _The graspberry_planning_basic package_ | Sariah Mghames |  | TODO |
+| [`rasberry_snapshots`](): _The rasberry_snapshots package_ | sadomqui |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
-| [`moveit_tray_collision_gen`](): _The moveit_tray_collision_gen package_ | Rob |  | TODO |
+| [`rasberry_core_sim`](): _The rasberry core sim package_ | Marc Hanheide |  | TODO |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
-| [`harvester_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
-| [`graspberry_planning`](): _The graspberry_planning package_ | nando |  | TODO |
 | [`toc`](): _The toc package_ | Marc Hanheide |  | MIT |
 | [`rasberry_uv`](): _The rasberry_uv package_ | marc-hanheide | gpdas | TODO |
 | [`rasberry_bringup`](): _The rasberry_bringup package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
 | [`rasberry_coordination`](): _The rasberry_coordination package_ | marc | gpdas | TODO |
 | [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
 | [`rasberry_docking`](): _The rasberry docking package for autonomous charging of Thorvald_ | Michael Hutchinson |  | MIT |
-| [`harvester_tall_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
 | [`rasberry_calibration`](): _The rasberry_calibration package for calibrating Thorvald._ | Nikolas Tsagkopoulos |  | MIT |
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
-| [`graspberry_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the thorvald_ii with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
-| [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
-| [`saga_arm_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
-| [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
-| [`graspberry_description`](): _The graspberry_description package_ | Sariah Mghames |  | TODO |
-| [`rasberry_home_gui`](): _The thorvald_uv_bringup package_ | Sami Deiri | Sami Deiri | MIT |
-| [`graspberry_controllers`](): _The graspberry_controllers package_ | Rob Belshaw |  | TODO |
-| [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
-| [`igus_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
-| [`graspberry_robot`](): _The graspberry_robot package_ | Pratik Somaiya |  | TODO |
-| [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
-| [`scara_arm_gripper_moveit_config`](http://moveit.ros.org/): _An automatically generated package with all the configuration and launch files for using the single_scara_arm with the MoveIt! Motion Planning Framework_ | Fernando Caponetto | Fernando Caponetto | BSD |
-| [`rasberry_communications`](): _The rasberry_communications package_ | marc | gpdas | MIT |
-| [`scara_arm_ikfast_plugin`](): _IKFast plugin for scara_arm_ | Fernando Caponetto |  | BSD |
-| [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
+| [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
+| [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
+| [`rasberry_home_gui`](): _The thorvald_uv_bringup package_ | Sami Deiri | Sami Deiri | MIT |
+| [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
+| [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
+| [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
+| [`rasberry_communications`](): _The rasberry_communications package_ | marc | gpdas | MIT |
+| [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
+| [`rasberry_uv_sim`](): _The rasberry uv sim package_ | Marc Hanheide |  | TODO |
 ---
 
 # realsense_framos_ros
@@ -900,7 +883,6 @@ depends on these other repositories: [`slackeros`](#slackeros)
 | [`thorvald_mqtt`](): _The thorvald_mqtt package_ | Ioannis Selinis | Ioannis Selinis | MIT |
 | [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 | [`thorvald_monitors`](): _The thorvald_monitors package_ | Ioannis Selinis | Ioannis Selinis | MIT |
-| [`thorvald_home_gui`](): _The thorvald_home_gui package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 | [`saga_apps_utils`](): _The saga_apps_utils package_ | jpfentanes@sagarobotics.com |  | Copyright Saga Robotics |
 | [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
@@ -1490,7 +1472,7 @@ Install using `apt install ros-melodic-topic-store`.
 
 <img src="ubuntu.svg" height="12px"/> released version: **`0.1.8-1`** (via release repository: https://github.com/lcas-releases/topic_store.git)
 
-<img src="git.svg" height="12px"/> source code: https://github.com/RaymondKirk/topic_store.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/)
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topic_store.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_store__ubuntu_bionic_amd64/)
 
 
 ## Repository dependencies

@@ -401,6 +401,7 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
 # iliad_smp
@@ -442,12 +443,16 @@ depends on these other repositories: [`ompl_planners`](#ompl_planners)
     version: master
 ```
 
+## Repository dependencies
+depends on these other repositories: [`spencer_people_tracking`](#spencer_people_tracking)
+
 
 
 ## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`smu_pkg`](): _The smu_pkg package_ | Mazin Hamad |  | BSD |
 ---
 
 # kmo_interfaces
@@ -733,6 +738,7 @@ depends on these other repositories: [`mongodb_store`](#mongodb_store)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`mapping_msgs`](): _The ILIAD mapping_msgs package_ | Martin Magnusson |  | TODO |
 ---
 
 # marvelmind_nav_lcas
