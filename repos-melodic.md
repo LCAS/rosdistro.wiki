@@ -48,7 +48,8 @@ Install using `apt install ros-melodic-acado`.
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`slackeros`](#slackeros)
+depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsgroup_gazebo_plugins)
+, [`slackeros`](#slackeros)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
 , [`sentor`](#sentor)
@@ -59,6 +60,7 @@ depends on these other repositories: [`slackeros`](#slackeros)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`bacchus_description`](): _The bacchus_description package_ | C Small |  | TODO |
 | [`bacchus_bringup`](): _The bacchus_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
 ---
 
@@ -187,9 +189,7 @@ Install using `apt install ros-melodic-depth-sensors ros-melodic-kinect-control 
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`topological_navigation`](#topological_navigation)
-, [`thorvald`](#thorvald)
-, [`depth_sensors`](#depth_sensors)
+depends on these other repositories: [`uol_cmp9767m`](#uol_cmp9767m)
 
 
 
@@ -197,8 +197,7 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`uol_cmp9767m_tutorial`](): _The uol_cmp9767m_tutorial package_ | mhanheide | mhanheide, gcielniak, gpdas | TODO |
-| [`uol_cmp9767m_base`](): _The uol_cmp9767m_base package_ | mhanheide | mhanheide, gpdas | TODO |
+| [`ecart_autonomy`](): _The ecart_autonomy package_ | jonathan |  | TODO |
 ---
 
 # franka_ros_lcas
@@ -1417,6 +1416,24 @@ depends on these other repositories: [`scitos_common`](#scitos_common)
 | [`strands_webtools`](): _Remote control our robots via a browser_ | Lars Kunze | Lars Kunze, Nick Hawes, Marc Hanheide | BSD |
 ---
 
+# swerve_steering_controller
+## Install from released Ubuntu packages
+Install using `apt install ros-melodic-swerve-steering-controller`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.1-1`** (via release repository: https://github.com/lcas-releases/swerve_steering_controller.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/swerve_steering_controller.git (branch: `main`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__swerve_steering_controller__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__swerve_steering_controller__ubuntu_bionic_amd64/)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`swerve_steering_controller`](): _The swerve_steering_controller package_ | Marc Hanheide | Mark Naeem | BSD |
+---
+
 # thorvald
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-extras ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-twist-mux ros-melodic-thorvald-can-devices ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
@@ -1593,10 +1610,16 @@ Install using `apt install ros-melodic-um7`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-uol-cmp9767m-tutorial ros-melodic-uol-cmp9767m-base`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.7.0-1`** (via release repository: https://github.com/lcas-releases/CMP9767M.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.7.1-1`** (via release repository: https://github.com/lcas-releases/CMP9767M.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/CMP9767M.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__uol_cmp9767m__ubuntu_bionic_amd64/)
 
+
+## Repository dependencies
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
+, [`thorvald`](#thorvald)
+, [`depth_sensors`](#depth_sensors)
+, [`bacchus_teaching`](#bacchus_teaching)
 
 
 
