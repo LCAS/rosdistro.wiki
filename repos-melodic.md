@@ -93,7 +93,7 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-bacchus-gazebo ros-melodic-bacchus-move-base`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.3.3-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.3.4-1`** (via release repository: https://github.com/lcas-releases/bacchus_lcas.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/bacchus_lcas.git (branch: `teaching`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_teaching__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__bacchus_teaching__ubuntu_bionic_amd64/)
 

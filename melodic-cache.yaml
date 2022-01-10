@@ -5899,7 +5899,7 @@ repositories:
       bacchus_gazebo: *id004
       bacchus_move_base: *id005
     release_url: https://github.com/lcas-releases/bacchus_lcas.git
-    release_version: 0.3.3-1
+    release_version: 0.3.4-1
     required_by_repositories: !!set
       uol_cmp9767m: null
     requires_repositories: !!set
