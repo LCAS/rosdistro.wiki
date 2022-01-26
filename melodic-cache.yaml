@@ -2796,6 +2796,8 @@ pkgs:
   rasberry_topological_utils: &id088
     authors: []
     deps: !!set
+      message_generation: null
+      message_runtime: null
       mongodb_store: null
       rasberry_navigation: null
       rospy: null
@@ -5186,12 +5188,13 @@ pkgs:
   topological_navigation: &id252
     authors:
     - Jaime Pulido Fentanes
+    - Adam Binch
+    - Francesco Del Duchetto
     deps: !!set
       actionlib: null
       actionlib_msgs: null
       catkin: null
       dwa_local_planner: null
-      fremenserver: null
       geometry_msgs: null
       message_generation: null
       message_runtime: null
@@ -5203,18 +5206,18 @@ pkgs:
       rospy_message_converter: null
       rostest: null
       rosunit: null
-      scitos_teleop: null
       sensor_msgs: null
       std_msgs: null
       std_srvs: null
-      strands_morse: null
-      strands_navigation_msgs: null
       tf: null
+      topological_navigation_msgs: null
       visualization_msgs: null
     description: The topological_navigation package
     license: MIT
     maintainers:
     - Jaime Pulido Fentanes
+    - Adam Binch
+    - Francesco Del Duchetto
     name: topological_navigation
     repository: topological_navigation
     status: released
@@ -5224,12 +5227,16 @@ pkgs:
     - Adam Binch
     - Jaime Pulido Fentanes
     deps: !!set
+      actionlib_msgs: null
       catkin: null
+      geometry_msgs: null
       message_generation: null
+      message_runtime: null
       std_msgs: null
     description: The topological_navigation_msgs package
     license: MIT
     maintainers:
+    - Adam Binch
     - Jaime Pulido Fentanes
     name: topological_navigation_msgs
     repository: topological_navigation
@@ -5264,8 +5271,8 @@ pkgs:
       roscpp: null
       rviz: null
       std_msgs: null
-      strands_navigation_msgs: null
-    description: Topological map construction for strands
+      topological_navigation_msgs: null
+    description: Topological map construction
     license: BSD
     maintainers:
     - Michal Staniaszek
@@ -5284,8 +5291,8 @@ pkgs:
       message_runtime: null
       mongodb_store: null
       rospy: null
-      strands_navigation_msgs: null
       topological_navigation: null
+      topological_rviz_tools: null
       visualization_msgs: null
     description: The topological_utils package
     license: MIT
@@ -6071,8 +6078,7 @@ repositories:
       frongoweb: *id030
     release_url: https://github.com/strands-project-releases/fremen.git
     release_version: 0.3.1-1
-    required_by_repositories: !!set
-      topological_navigation: null
+    required_by_repositories: !!set {}
     requires_repositories: !!set {}
     status: released
     type: git
@@ -6995,7 +7001,6 @@ repositories:
     release_version: 0.2.0-1
     required_by_repositories: !!set
       strands_morse: null
-      topological_navigation: null
     requires_repositories: !!set
       scitos_common: null
     status: released
@@ -7445,8 +7450,7 @@ repositories:
       strands_morse: *id194
     release_url: https://github.com/strands-project-releases/strands_morse.git
     release_version: 0.2.3-2
-    required_by_repositories: !!set
-      topological_navigation: null
+    required_by_repositories: !!set {}
     requires_repositories: !!set
       openni_wrapper: null
       scitos_apps: null
@@ -7548,7 +7552,6 @@ repositories:
       rasberry: null
       strands_executive: null
       strands_perception_people: null
-      topological_navigation: null
     requires_repositories: !!set
       strands_apps: null
       strands_movebase: null
@@ -7878,12 +7881,7 @@ repositories:
       std_srvs: null
       tf: null
       visualization_msgs: null
-    internal_dependencies: !!set
-      fremenserver: null
-      scitos_teleop: null
-      strands_morse: null
-      strands_navigation_msgs: null
-      topological_navigation: null
+    internal_dependencies: !!set {}
     jenkins_job: https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64/
     packages:
       bayesian_topological_localisation: *id251
@@ -7892,18 +7890,14 @@ repositories:
       topological_rviz_tools: *id254
       topological_utils: *id255
     release_url: https://github.com/lcas-releases/topological_navigation.git
-    release_version: 2.3.0-1
+    release_version: 2.4.0-1
     required_by_repositories: !!set
       rasberry: null
       saga_agrinav: null
       strands_executive: null
       strands_navigation: null
       uol_cmp9767m: null
-    requires_repositories: !!set
-      fremen: null
-      scitos_apps: null
-      strands_morse: null
-      strands_navigation: null
+    requires_repositories: !!set {}
     status: released
     type: git
     url: https://github.com/LCAS/topological_navigation.git

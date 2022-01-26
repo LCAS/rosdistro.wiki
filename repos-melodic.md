@@ -1508,16 +1508,10 @@ depends on these other repositories: [`ros_numpy`](#ros_numpy)
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-topological-navigation ros-melodic-topological-navigation-msgs ros-melodic-topological-rviz-tools ros-melodic-topological-utils ros-melodic-bayesian-topological-localisation`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.3.0-1`** (via release repository: https://github.com/lcas-releases/topological_navigation.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.4.0-1`** (via release repository: https://github.com/lcas-releases/topological_navigation.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topological_navigation.git (branch: `master`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topological_navigation__ubuntu_bionic_amd64/)
 
-
-## Repository dependencies
-depends on these other repositories: [`fremen`](#fremen)
-, [`strands_navigation`](#strands_navigation)
-, [`scitos_apps`](#scitos_apps)
-, [`strands_morse`](#strands_morse)
 
 
 
@@ -1525,9 +1519,9 @@ depends on these other repositories: [`fremen`](#fremen)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`topological_navigation_msgs`](): _The topological_navigation_msgs package_ | Jaime Pulido Fentanes | Adam Binch, Jaime Pulido Fentanes | MIT |
-| [`topological_rviz_tools`](): _Topological map construction for strands_ | Michal Staniaszek | Michal Staniaszek | BSD |
+| [`topological_navigation`](): _The topological_navigation package_ | Jaime Pulido Fentanes, Adam Binch, Francesco Del Duchetto | Jaime Pulido Fentanes, Adam Binch, Francesco Del Duchetto | MIT |
+| [`topological_navigation_msgs`](): _The topological_navigation_msgs package_ | Adam Binch, Jaime Pulido Fentanes | Adam Binch, Jaime Pulido Fentanes | MIT |
+| [`topological_rviz_tools`](): _Topological map construction_ | Michal Staniaszek | Michal Staniaszek | BSD |
 | [`topological_utils`](https://github.com/strands-project/strands_navigation): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes, gpdas | MIT |
 | [`bayesian_topological_localisation`](): _The bayesian_topological_localisation package_ | Francesco Del Duchetto | Francesco Del Duchetto | MIT |
 ---
