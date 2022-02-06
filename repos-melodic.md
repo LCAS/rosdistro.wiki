@@ -45,14 +45,23 @@ Install using `apt install ros-melodic-acado`.
     local-name: bacchus_internal
     uri: https://github.com/LCAS/bacchus_internal.git
     version: main
+- git:
+    local-name: rasberry
+    uri: https://github.com/LCAS/RASberry.git
+    version: master
 ```
 
 ## Repository dependencies
 depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsgroup_gazebo_plugins)
-, [`slackeros`](#slackeros)
+, [`saga_agrinav`](#saga_agrinav)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
+, [`topic_store`](#topic_store)
+, [`slackeros`](#slackeros)
 , [`sentor`](#sentor)
+, [`ros_numpy`](#ros_numpy)
+, [`rasberry`](#rasberry)
+, [`topic_compression`](#topic_compression)
 
 
 
@@ -61,7 +70,8 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`bacchus_description`](): _The bacchus_description package_ | C Small |  | TODO |
-| [`bacchus_bringup`](): _The bacchus_bringup package_ | Michael Hutchinson | Michael Hutchinson | MIT |
+| [`bacchus_data_collection`](): _The bacchus_data_collection package_ | Riccardo Polvara |  | MIT |
+| [`bacchus_bringup`](): _The bacchus_bringup package_ | Michael Hutchinson, Riccardo Polvara | Michael Hutchinson, Riccardo Polvara | MIT |
 ---
 
 # bacchus_lcas
@@ -653,6 +663,7 @@ depends on these other repositories: [`um7`](#um7)
 , [`whycon`](#whycon)
 , [`strands_executive`](#strands_executive)
 , [`gazebo_contact_monitor`](#gazebo_contact_monitor)
+, [`saga_agrinav`](#saga_agrinav)
 , [`mqtt_bridge_lcas`](#mqtt_bridge_lcas)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)

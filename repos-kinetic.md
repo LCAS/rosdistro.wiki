@@ -510,6 +510,7 @@ depends on these other repositories: [`spencer_people_tracking`](#spencer_people
 | ------- | ---------- | ------- | ------- |
 | [`moving_actor_gazebo`](): _The moving actor package_ | Marc Hanheide |  | BSD |
 | [`iliad_goal_manager`](): _The iliad_goal_manager package_ | Sergi Molina |  | TODO |
+| [`iliad_safety_metrics`](): _The iliad_safety_metrics package_ | sergi |  | TODO |
 | [`hanp_filters`](): _the hanp_filters package_ | harmish khambhaita |  | BSD |
 | [`iliad_oru_local_planner`](): _Uses ROS local planners to perform local changes to orunav trajectories._ | Manuel Fernandez-Carmona | Manuel Fernandez-Carmona | BSD |
 | [`filter_robots`](): _The filter_robots package_ | sergi |  | TODO |
