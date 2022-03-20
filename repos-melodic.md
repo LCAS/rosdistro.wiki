@@ -682,7 +682,7 @@ depends on these other repositories: [`um7`](#um7)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`rasberry_core`](): _The rasberry_core package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
+| [`rasberry_core`](): _The rasberry_core package_ | Marc Hanheide | Michael Robert Hutchinson, Marc Hanheide, gpdas | MIT |
 | [`rasberry_apps`](): _The rasberry_apps package_ | Jaime Pulido Fentanes |  | TODO |
 | [`rasberry_snapshots`](): _The rasberry_snapshots package_ | sadomqui |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
@@ -1447,9 +1447,9 @@ Install using `apt install ros-melodic-swerve-steering-controller`.
 
 # thorvald
 ## Install from released Ubuntu packages
-Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-extras ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-twist-mux ros-melodic-thorvald-can-devices ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
+Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base ros-melodic-thorvald-teleop ros-melodic-thorvald-gui ros-melodic-thorvald-extras ros-melodic-thorvald-description ros-melodic-thorvald ros-melodic-thorvald-imu ros-melodic-thorvald-can-devices ros-melodic-thorvald-twist-mux ros-melodic-thorvald-example-robots ros-melodic-thorvald-bringup ros-melodic-thorvald-gazebo-plugins ros-melodic-thorvald-simulator ros-melodic-thorvald-2dnav`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`2.1.1-1`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`2.2.0-2`** (via release repository: https://github.com/SAGARobotics/thorvald-releases.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/SAGARobotics/Thorvald.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__thorvald__ubuntu_bionic_amd64/)
 
@@ -1467,8 +1467,9 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 | [`thorvald_extras`](): _The thorvald_extras package_ | Callum Small |  | Proprietary |
 | [`thorvald_description`](): _A package for generating Thorvald II model descriptions_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald`](): _Metapackage for Thorvald II software_ | Lars Grimstad |  | TODO |
-| [`thorvald_twist_mux`](): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO |
+| [`thorvald_imu`](): _Example package for using http://wjwwood.io/serial/ library_ | Salvador Dominguez | Salvador Dominguez | BSD |
 | [`thorvald_can_devices`](): _This package provide an interfaces for motor drives and batteries._ | Lars Grimstad | Lars Grimstad | Proprietary |
+| [`thorvald_twist_mux`](): _The thorvald_twist_mux package_ | Lars Grimstad |  | TODO |
 | [`thorvald_example_robots`](): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_bringup`](): _Launch files for bringing up Thorvald II robots_ | Lars Grimstad | Lars Grimstad | Proprietary |
 | [`thorvald_gazebo_plugins`](): _The thorvald_gazebo_plugins package_ | Lars Grimstad | Lars Grimstad | Proprietary |
@@ -1480,7 +1481,7 @@ Install using `apt install ros-melodic-thorvald-msgs ros-melodic-thorvald-base r
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-topic-compression`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/lcas-releases/topic_compression.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.4-1`** (via release repository: https://github.com/lcas-releases/topic_compression.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topic_compression.git (branch: `main`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_compression__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__topic_compression__ubuntu_bionic_amd64/)
 
