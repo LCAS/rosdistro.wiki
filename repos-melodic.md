@@ -45,23 +45,16 @@ Install using `apt install ros-melodic-acado`.
     local-name: bacchus_internal
     uri: https://github.com/LCAS/bacchus_internal.git
     version: main
-- git:
-    local-name: rasberry
-    uri: https://github.com/LCAS/RASberry.git
-    version: master
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsgroup_gazebo_plugins)
-, [`saga_agrinav`](#saga_agrinav)
+depends on these other repositories: [`saga_agrinav`](#saga_agrinav)
 , [`persistent_topics`](#persistent_topics)
 , [`thorvald`](#thorvald)
-, [`topic_store`](#topic_store)
+, [`roboticsgroup_gazebo_plugins`](#roboticsgroup_gazebo_plugins)
 , [`slackeros`](#slackeros)
 , [`sentor`](#sentor)
 , [`ros_numpy`](#ros_numpy)
-, [`rasberry`](#rasberry)
-, [`topic_compression`](#topic_compression)
 
 
 
@@ -70,7 +63,8 @@ depends on these other repositories: [`roboticsgroup_gazebo_plugins`](#roboticsg
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`bacchus_description`](): _The bacchus_description package_ | C Small |  | TODO |
-| [`bacchus_data_collection`](): _The bacchus_data_collection package_ | Riccardo Polvara |  | MIT |
+| [`bacchus_crop_mapping`](): _The bacchus_crop_mapping package_ | Riccardo Polvara |  | MIT |
+| [`bacchus_localisation`](): _The bacchus_localisation package_ | sergi |  | TODO |
 | [`bacchus_bringup`](): _The bacchus_bringup package_ | Michael Hutchinson, Riccardo Polvara | Michael Hutchinson, Riccardo Polvara | MIT |
 ---
 
@@ -159,6 +153,31 @@ Install using `apt install ros-melodic-catkin-simple`.
 | [`catkin_simple`](): _catkin, simpler_ | Marc Hanheide | William Woodall, Dirk Thomas | BSD |
 ---
 
+# darko
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/DARKO.git (branch: `main`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__darko__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__darko__ubuntu_bionic_amd64/)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: darko
+    uri: https://github.com/LCAS/DARKO.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`causal_discovery`](): _The causal_discovery package_ | Luca Castri |  | TODO |
+| [`interactions_predict`](): _The interactions_predict package_ | Sariah Mghames |  | TODO |
+---
+
 # depth_sensors
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-depth-sensors ros-melodic-kinect-control ros-melodic-kinect2-description ros-melodic-kinect-description ros-melodic-senz3d-description ros-melodic-simple-description ros-melodic-asus-description`.
@@ -198,16 +217,19 @@ Install using `apt install ros-melodic-depth-sensors ros-melodic-kinect-control 
     version: main
 ```
 
-## Repository dependencies
-depends on these other repositories: [`uol_cmp9767m`](#uol_cmp9767m)
-
 
 
 ## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`ecart_autonomy`](): _The ecart_autonomy package_ | jonathan |  | TODO |
+| [`ecart_control`](): _The ecart_control package_ | ecart |  | TODO |
+| [`ecart_navigation`](): _The ecart_navigation package_ | ecart |  | TODO |
+| [`ecart_viz`](): _The ecart_viz package_ | ecart |  | TODO |
+| [`ecart_description`](): _The ecart_description package_ | ecart |  | TODO |
+| [`ecart_bringup`](): _The ecart_bringup package_ | ecart |  | TODO |
+| [`ecart_gazebo`](): _The ecart_gazebo package_ | ecart |  | TODO |
+| [`ecart_base`](): _The ecart_base package_ | ecart |  | TODO |
 ---
 
 # franka_ros_lcas
@@ -460,7 +482,7 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-mqtt-bridge`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.4.0-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.4.2-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/mqtt_bridge.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64/)
 
