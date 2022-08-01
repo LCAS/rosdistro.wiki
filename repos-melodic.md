@@ -64,6 +64,7 @@ depends on these other repositories: [`saga_agrinav`](#saga_agrinav)
 | ------- | ---------- | ------- | ------- |
 | [`bacchus_description`](): _The bacchus_description package_ | C Small |  | TODO |
 | [`bacchus_crop_mapping`](): _The bacchus_crop_mapping package_ | Riccardo Polvara |  | MIT |
+| [`bacchus_navigation`](): _The bacchus_navigation package_ | sergi |  | TODO |
 | [`bacchus_localisation`](): _The bacchus_localisation package_ | sergi |  | TODO |
 | [`bacchus_bringup`](): _The bacchus_bringup package_ | Michael Hutchinson, Riccardo Polvara | Michael Hutchinson, Riccardo Polvara | MIT |
 ---
@@ -482,7 +483,7 @@ Install using `apt install ros-melodic-marvelmind-nav`.
 ## Install from released Ubuntu packages
 Install using `apt install ros-melodic-mqtt-bridge`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.4.2-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.4.3-1`** (via release repository: https://github.com/lcas-releases/mqtt_bridge.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/mqtt_bridge.git (branch: `melodic-devel`) [![buildStatus](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64//badge/icon)](https://lcas.lincoln.ac.uk/buildfarm/job/Mdev__mqtt_bridge_lcas__ubuntu_bionic_amd64/)
 

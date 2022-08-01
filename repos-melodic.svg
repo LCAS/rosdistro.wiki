@@ -23,18 +23,20 @@
 </g>
 <!-- bacchus_internal -->
 <g id="node2" class="node"><title>bacchus_internal</title>
-<g id="a_node2"><a xlink:href="https://github.com/LCAS/bacchus_internal.git" xlink:title="externals dependencies: compressed_depth_image_transport, joint_state_publisher, message_filters, mongodb_store, python&#45;numpy, robot_localization, robot_state_publisher, rospy, rviz, sensor_msgs, std_msgs, urg_node">
-<polygon fill="none" stroke="#aa0000" points="560.5,-1071 557.5,-1075 536.5,-1075 533.5,-1071 444.5,-1071 444.5,-1009 560.5,-1009 560.5,-1071"/>
-<text text-anchor="start" x="452.5" y="-1056.8" font-family="Times,serif" font-weight="bold" font-size="14.00">bacchus_internal</text>
-<text text-anchor="start" x="452.5" y="-1047.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="457.5" y="-1047.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_bringup</text>
-<text text-anchor="start" x="452.5" y="-1039.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="457.5" y="-1039.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_crop_mapping</text>
-<text text-anchor="start" x="452.5" y="-1031.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="457.5" y="-1031.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_description</text>
-<text text-anchor="start" x="452.5" y="-1023.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="457.5" y="-1023.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_localisation</text>
-<text text-anchor="start" x="501" y="-1015.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node2"><a xlink:href="https://github.com/LCAS/bacchus_internal.git" xlink:title="externals dependencies: actionlib_msgs, compressed_depth_image_transport, geometry_msgs, joint_state_publisher, message_filters, message_generation, message_runtime, mongodb_store, python&#45;numpy, robot_localization, robot_state_publisher, rospy, rviz, sensor_msgs, std_msgs, urg_node">
+<polygon fill="none" stroke="#aa0000" points="560.5,-1075 557.5,-1079 536.5,-1079 533.5,-1075 444.5,-1075 444.5,-1005 560.5,-1005 560.5,-1075"/>
+<text text-anchor="start" x="452.5" y="-1060.8" font-family="Times,serif" font-weight="bold" font-size="14.00">bacchus_internal</text>
+<text text-anchor="start" x="452.5" y="-1051.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="457.5" y="-1051.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_bringup</text>
+<text text-anchor="start" x="452.5" y="-1043.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="457.5" y="-1043.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_crop_mapping</text>
+<text text-anchor="start" x="452.5" y="-1035.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="457.5" y="-1035.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_description</text>
+<text text-anchor="start" x="452.5" y="-1027.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="457.5" y="-1027.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_localisation</text>
+<text text-anchor="start" x="452.5" y="-1019.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="457.5" y="-1019.6" font-family="Times,serif" font-style="italic" font-size="8.00">bacchus_navigation</text>
+<text text-anchor="start" x="501" y="-1011.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -59,8 +61,8 @@
  &#160;slackeros
  &#160;sentor
  &#160;ros_numpy">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M502.5,-1008.8C502.5,-965.29 502.5,-885.59 502.5,-843.22"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="506,-843.05 502.5,-833.05 499,-843.05 506,-843.05"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M502.5,-1005C502.5,-960.83 502.5,-884.57 502.5,-843.38"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="506,-843.22 502.5,-833.22 499,-843.22 506,-843.22"/>
 </a>
 </g>
 </g>
@@ -85,8 +87,8 @@
  &#160;slackeros
  &#160;sentor
  &#160;ros_numpy">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M484.43,-1008.8C458.13,-964.83 409.71,-883.89 384.58,-841.88"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="387.436,-839.836 379.3,-833.05 381.428,-843.429 387.436,-839.836"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M482.15,-1005C455.4,-960.26 408.95,-882.62 384.54,-841.82"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="387.535,-840.008 379.4,-833.22 381.526,-843.599 387.535,-840.008"/>
 </a>
 </g>
 </g>
@@ -139,7 +141,7 @@
  &#160;slackeros
  &#160;sentor
  &#160;ros_numpy">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M519.69,-1008.9C536.68,-982.5 565.35,-945.7 601.5,-929 733.59,-867.98 1779.6,-956.52 1910.5,-893 1912.3,-892.13 1914,-891.19 1915.8,-890.19"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M522.41,-1004.8C539.66,-978.76 567.21,-944.84 601.5,-929 733.59,-867.98 1779.6,-956.52 1910.5,-893 1912.3,-892.13 1914,-891.19 1915.8,-890.19"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1917.73,-893.108 1924.1,-884.64 1913.84,-887.289 1917.73,-893.108"/>
 </a>
 </g>
@@ -165,7 +167,7 @@
  &#160;slackeros
  &#160;sentor
  &#160;ros_numpy">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M461.06,-1008.9C420.56,-979.45 357.19,-933.28 302.5,-893 278.07,-875.01 250.54,-854.56 229.81,-839.11"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M455.54,-1004.9C414.96,-975.37 354.77,-931.49 302.5,-893 278.07,-875.01 250.54,-854.56 229.81,-839.11"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="231.76,-836.198 221.65,-833.03 227.578,-841.811 231.76,-836.198"/>
 </a>
 </g>
@@ -191,7 +193,7 @@
  &#160;slackeros
  &#160;sentor
  &#160;ros_numpy">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M528.06,-1008.7C547.53,-986.12 575.36,-954.82 601.5,-929 618.75,-911.96 627.22,-911.83 642.5,-893 655.08,-877.51 666.11,-857.94 673.97,-842.28"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M531.41,-1004.8C550.64,-982.63 576.82,-953.38 601.5,-929 618.75,-911.96 627.22,-911.83 642.5,-893 655.08,-877.51 666.11,-857.94 673.97,-842.28"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="677.205,-843.631 678.45,-833.11 670.916,-840.559 677.205,-843.631"/>
 </a>
 </g>
@@ -217,7 +219,7 @@
  &#160;slackeros
  &#160;sentor
  &#160;ros_numpy">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M516.6,-1008.8C530.37,-979.3 551.92,-933.08 570.5,-893 578.27,-876.24 586.95,-857.44 593.84,-842.49"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M518.47,-1004.8C532.27,-975.22 552.74,-931.31 570.5,-893 578.27,-876.24 586.95,-857.44 593.84,-842.49"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="597.073,-843.837 598.08,-833.29 590.716,-840.907 597.073,-843.837"/>
 </a>
 </g>
