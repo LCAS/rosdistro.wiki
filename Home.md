@@ -10,7 +10,7 @@ The L-CAS repository needs to be enabled on your machine to install our software
 
 ## batch install
 
-The ['lcas-rosdistro.setup.bash`](https://github.com/LCAS/rosdistro/blob/master/lcas-rosdistro-setup.sh) script is an easy way to configure a system completely very quickly (does all the steps below):
+The ['lcas-rosdistro-ros2.bash`](https://github.com/LCAS/rosdistro/blob/master/lcas-rosdistro-ros2.sh) script is an easy way to configure a system completely very quickly (does all the steps below):
 
 To make it simple, just copy this and paste in your shell:
 
@@ -20,7 +20,7 @@ To make it simple, just copy this and paste in your shell:
 
 If the above has worked, there's no need to read any further.
 
-## manual install
+## manual install (OUTDATED)
 
 __The recommended installation is via [batch install](#batch-install) detailed above. Here are the manual steps (but it's quick and easy nonetheless).__
 
