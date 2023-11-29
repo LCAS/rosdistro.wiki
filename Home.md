@@ -16,7 +16,7 @@ To make it simple, just copy this and paste in your shell:
 
 1. `sudo ls` (this is just to cache you admin password for the next steps)
 1. `sudo apt-get update && sudo apt-get install curl` (curl is required for the next step)
-1. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -` (should install everything required)
+1. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-ros2.sh | bash -` (should install everything required)
 
 If the above has worked, there's no need to read any further.
 
