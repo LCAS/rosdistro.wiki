@@ -8,9 +8,18 @@ It also offers Continuous Integration services for software developed by [L-CAS]
 
 The L-CAS repository needs to be enabled on your machine to install our software in the most easy way. There is an easy [batch install](#batch-install) that carries out all steps on a freshly installed Ubuntu computer, or the [full manual install](#manual-install). Both steps don't really install any of our software (just enable the repositories), but allow you to then easily [install our packages](#installing-packages).
 
-## batch install
+## batch install (e.g. on a fresh computer)
+
+The main target platform is __Ubuntu 22.04LTS ("jammy")__ with __ROS2 humble__.
 
 The ['lcas-rosdistro-ros2.bash`](https://github.com/LCAS/rosdistro/blob/master/lcas-rosdistro-ros2.sh) script is an easy way to configure a system completely very quickly (does all the steps below):
+
+* add ROS2 repositories (and install the _ros-base_
+* enable our L-CAS repositories (so that our released packages can be installed easily)
+* enable CUDA repositotories, so that such dependencies can be resolves.
+* enable docker repository, to ease installation of docker where needed
+* enable gazebo repository
+* setup rosdep for L-CAS dependencies and set the ROSDISTRO_INDEX_URL to our L-CAS one
 
 To make it simple, just copy this and paste in your shell:
 
@@ -20,51 +29,52 @@ To make it simple, just copy this and paste in your shell:
 
 If the above has worked, there's no need to read any further.
 
-## manual install (OUTDATED)
+## manual install
 
 __The recommended installation is via [batch install](#batch-install) detailed above. Here are the manual steps (but it's quick and easy nonetheless).__
 
 These steps are for a system administrator who wants to install L-CAS' released packages:
 
-1. _probably can be skipped:_ [Install Ubuntu](https://ubuntu.com/download/desktop). Ensure you only install versions of Ubuntu supported by the L-CAS distribution. These are the LTS releases of Ubuntu for the amd64 architecture only! Currently we support Ubuntu 16.04 (ROS Kinetic) and Ubuntu 18.04 (ROS Melodic).
+1. _probably can be skipped:_ [Install Ubuntu](https://ubuntu.com/download/desktop). Ensure you only install versions of Ubuntu supported by the L-CAS distribution. These are the LTS releases of Ubuntu ! Currently we support Ubuntu 22.04 (ROS humble).
 
-1. Enable the generic ROS repositories: Details to be found under `1. Installation` at http://wiki.ros.org/kinetic/Installation/Ubuntu#Installation, but here the gist of it:
+1. Enable the generic ROS repositories: Details to be found under `1. Installation` at https://docs.ros.org/en/humble/Installation.html, but here the gist of it:
 
     ```
-    sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-    curl -sSL 'http://keyserver.ubuntu.com/pks/lookup?op=get&search=0xC1CF6E31E6BADE8868B172B4F42ED6FBAB17C654' | sudo apt-key add -
+    sudo apt install software-properties-common
+    sudo add-apt-repository universe
+    sudo apt update && sudo apt install curl -y
+    sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
     ```   
 
 1. Enable the L-CAS public repositories:
 
     ```
-    curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -
-    sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main
+    sudo sh -c 'echo "deb https://lcas.lincoln.ac.uk/apt/lcas $(lsb_release -sc) lcas" > /etc/apt/sources.list.d/lcas-latest.list' 
+    curl -s https://lcas.lincoln.ac.uk/apt/repo_signing.gpg | sudo apt-key add -
     ```
-1. _somewhat optional:_ Add the [NVIDIA (CUDA) repositories](https://developer.nvidia.com/cuda-downloads). This is only needed for Ubuntu 18.04 and only if you intend to install packages that depend on CUDA. Safe bet if using Ubuntu 18.04 is to just enable these as well (won't hurt) and then also all packages requiring CUDA are available. Detailed instructions are [here](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork), but this will do:
-
-    ```
-    curl -s https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub | sudo apt-key add - 
-    sudo add-apt-repository "deb http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/ /"
-    ```
-       
       
 1. update your index: 
 
    ```sudo apt-get update```
 
+1. configure L-CAS rosdep:
+    1. Initialise the rosdep system globally: `sudo rosdep init`
+    1. overwrite with L-CAS dependencies: 
+        ```
+        sudo curl -o /etc/ros/rosdep/sources.list.d/20-default.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/20-default.list
+        sudo curl -o /etc/ros/rosdep/sources.list.d/50-lcas.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/50-lcas.list
+        ```
+    1. `rosdep update`
+
+
 ### restricted repositories
-Some packages are *not* released publicly, but sit in their own restricted repository. That repository can be added *in addition* to the one above with:
 
-```sudo apt-add-repository https://restricted:PASSWORD@lcas.lincoln.ac.uk/ubuntu/restricted```
-
-Obviously, `PASSWORD` will not be published here, request it from marc@hanheide.net if you believe you should have it. Also, please not you need to have `apt-transport-https` installed beforehand, e.g. by `sudo apt-get install apt-transport-https`.
+_to be added_
 
 ## Installing packages
 
 * install any packages you want using `sudo apt-get install <pkg-name>`
-    * For *our* packages available for ROS kinetic on Ubuntu 16.04LTS, see [released packages 'kinetic'](repos-kinetic)
-    * For *our* packages available for ROS melodic on Ubuntu 18.04LTS, see [released packages 'melodic'](repos-melodic)
 * If you have some workspace with code of ROS packages, the following command will install all required dependencies (_ONLY IF you have enabled `rosdep` as indicated [below](#developing-in-the-l-cas-environment)_). This command recursively finds all `package.xml` in your current source tree, starting from `.`, and installs the corresponding apt packages:
     ```
     rosdep update && rosdep install --from-paths . -i -y
@@ -80,17 +90,6 @@ __DISCLAIMER: If you just want to use L-CAS software, no need to read further th
 # Developing in the L-CAS environment
 
 We assume the previous steps of installing packages to have completed successfully here. The following is for anyone _developing_ (hacking, compiling, debugging, testing,...) software in L-CAS. To all `rosdep` to automatically resolve package names etc a few more configurations are necessary. Again, if you have run the [batch installer](#batch-install), then this is already done for you.
-
-## One time setup on a computer (by sys admin)
-
-In order to resolve packages that are _not_ in the official ROS repositories, but in L-CAS' own, you need to make `rosdep` aware of this. 
-
-1. Initialise the rosdep system globally: `sudo rosdep init`
-1. overwrite with L-CAS dependencies: 
-    ```
-    sudo curl -o /etc/ros/rosdep/sources.list.d/20-default.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/20-default.list
-    sudo curl -o /etc/ros/rosdep/sources.list.d/50-lcas.list https://raw.githubusercontent.com/LCAS/rosdistro/master/rosdep/sources.list.d/50-lcas.list
-    ```
 
 ## One time setup in a user's account (for a developer)
 
