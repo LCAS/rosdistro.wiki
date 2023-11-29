@@ -1,17 +1,14 @@
 * [Home (Using the L-CAS distribution)](https://github.com/LCAS/rosdistro/wiki)
-    * [[Releasing Packages]]
-    * rosdistro index status: ![Validate rosdistro](https://github.com/LCAS/rosdistro/workflows/Validate%20rosdistro/badge.svg?branch=master)
-    * [batch install of L-CAS distribution on a fresh machine](https://github.com/LCAS/rosdistro/wiki#batch-install)
-    * [developer setting](https://github.com/LCAS/rosdistro/wiki#developing-in-the-l-cas-environment)
-* ROS Kinetic (on Ubuntu 16.04LTS)
-  * [Overview of L-CAS' released repositories and packages for ROS kinetic](repos-kinetic)
-  * [All known ROS kinetic packages, including L-CAS'](https://lcas.lincoln.ac.uk/status_page/ros_kinetic_default.html)
-  * [LCAS Repository Status](http://lcas.lincoln.ac.uk/status_page/kinetic_default.html)
-  * Cache Job: [![Build Status](https://lcas.lincoln.ac.uk/buildfarm/buildStatus/icon?job=kinetic_rosdistro-cache)](https://lcas.lincoln.ac.uk/buildfarm/job/kinetic_rosdistro-cache)
-* ROS Melodic (on Ubuntu 18.04LTS)
+  * [[Releasing Packages]]
+  * rosdistro index status: [![Validate rosdistro](https://github.com/LCAS/rosdistro/actions/workflows/build_test.yaml/badge.svg?branch=master)](https://github.com/LCAS/rosdistro/actions/workflows/build_test.yaml)
+  * [batch install of L-CAS distribution on a fresh machine](https://github.com/LCAS/rosdistro/wiki#batch-install)
+  * [developer setting](https://github.com/LCAS/rosdistro/wiki#developing-in-the-l-cas-environment)
+  * Cache Job: [![Generate Cache](https://github.com/LCAS/rosdistro/actions/workflows/build_cache.yaml/badge.svg)](https://github.com/LCAS/rosdistro/actions/workflows/build_cache.yaml)
+* ROS2 Humble (on Ubuntu 22.04LTS, actively developed)
+* ROS1 Melodic (on Ubuntu 18.04LTS, no longer developed)
+  * How to use our old [[ROS1]] distribution
   * [Overview of L-CAS' released repositories and packages for ROS melodic](repos-melodic)
   * [All known ROS melodic packages, including L-CAS'](https://lcas.lincoln.ac.uk/status_page/ros_melodic_default.html)
   * [LCAS Repository Status](http://lcas.lincoln.ac.uk/status_page/melodic_default.html)
-  * Cache Job: [![Build Status](https://lcas.lincoln.ac.uk/buildfarm/buildStatus/icon?job=melodic_rosdistro-cache)](https://lcas.lincoln.ac.uk/buildfarm/job/melodic_rosdistro-cache)
 
-* [Using the L-CAS Docker image to test clean builds](https://github.com/LCAS/rosdistro/wiki/using-docker-to-emulate-build-farm-builds)
+
