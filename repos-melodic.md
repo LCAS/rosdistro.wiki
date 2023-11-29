@@ -62,11 +62,12 @@ depends on these other repositories: [`saga_agrinav`](#saga_agrinav)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`bacchus_bringup`](): _The bacchus_bringup package_ | Michael Hutchinson, Riccardo Polvara | Michael Hutchinson, Riccardo Polvara | MIT |
+| [`bacchus_localisation`](): _The bacchus_localisation package_ | sergi |  | TODO |
 | [`bacchus_description`](): _The bacchus_description package_ | C Small |  | TODO |
 | [`bacchus_crop_mapping`](): _The bacchus_crop_mapping package_ | Riccardo Polvara |  | MIT |
-| [`bacchus_navigation`](): _The bacchus_navigation package_ | sergi |  | TODO |
-| [`bacchus_localisation`](): _The bacchus_localisation package_ | sergi |  | TODO |
-| [`bacchus_bringup`](): _The bacchus_bringup package_ | Michael Hutchinson, Riccardo Polvara | Michael Hutchinson, Riccardo Polvara | MIT |
+| [`bacchus_data_collection`](): _The bacchus_data_collection package_ | sergi |  | TODO |
+| [`thorvald_battery_time_estimation`](): _The thorvald_battery_time_estimation package_ | sergi |  | TODO |
 ---
 
 # bacchus_lcas
@@ -721,14 +722,16 @@ depends on these other repositories: [`um7`](#um7)
 | [`rasberry_han`](): _This packages provides some people aware navigation nodes_ | Jose Mayoral |  | MIT |
 | [`rasberry_compliance`](): _The rasberry_compliance package_ | pratik |  | TODO |
 | [`rasberry_people_perception`](): _The rasberry_people_perception package_ | vicky |  | TODO |
-| [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
 | [`rasberry_home_gui`](): _The thorvald_uv_bringup package_ | Sami Deiri | Sami Deiri | MIT |
+| [`rasberry_monitors`](): _The rasberry_monitors package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
 | [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
 | [`rasberry_communications`](): _The rasberry_communications package_ | marc | gpdas | MIT |
+| [`rasberry_scheduling`](): _The rasberry_scheduling package_ | marc | gpdas | MIT |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`rasberry_uv_sim`](): _The rasberry uv sim package_ | Marc Hanheide |  | TODO |
+| [`rasberry_interfacing`](): _The rasberry_interfacing package_ | marc | gpdas | MIT |
 ---
 
 # realsense_framos_ros
@@ -901,24 +904,12 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
     version: master
 ```
 
-## Repository dependencies
-depends on these other repositories: [`slackeros`](#slackeros)
-, [`persistent_topics`](#persistent_topics)
-, [`thorvald`](#thorvald)
-, [`sentor`](#sentor)
-
 
 
 ## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`thorvald_mqtt`](): _The thorvald_mqtt package_ | Ioannis Selinis | Ioannis Selinis | MIT |
-| [`thorvald_hri`](): _The Thorvald human robot interation package package_ | Michael Hutchinson | Michael Hutchinson | MIT |
-| [`thorvald_monitors`](): _The thorvald_monitors package_ | Ioannis Selinis | Ioannis Selinis | MIT |
-| [`saga_apps_utils`](): _The saga_apps_utils package_ | jpfentanes@sagarobotics.com |  | Copyright Saga Robotics |
-| [`thorvald_uv_bringup`](): _The thorvald_uv_bringup package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
-| [`thorvald_uv_msgs`](): _The thorvald_uv_msgs package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | TODO |
 ---
 
 # sandbox
