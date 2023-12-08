@@ -5,6 +5,7 @@
   * [developer setting](https://github.com/LCAS/rosdistro/wiki#developing-in-the-l-cas-environment)
   * Cache Job: [![Generate Cache](https://github.com/LCAS/rosdistro/actions/workflows/build_cache.yaml/badge.svg)](https://github.com/LCAS/rosdistro/actions/workflows/build_cache.yaml)
 * ROS2 Humble (on Ubuntu 22.04LTS, actively developed)
+  * [Overview of L-CAS' released repositories and packages for ROS melodic](humble)
 * ROS1 Melodic (on Ubuntu 18.04LTS, no longer developed)
   * How to use our old [[ROS1]] distribution
   * [Overview of L-CAS' released repositories and packages for ROS melodic](repos-melodic)
