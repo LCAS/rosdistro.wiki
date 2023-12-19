@@ -62,11 +62,10 @@ after having enabled the repositories.
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`dogtooth_base`](): _TODO: Package description_ | Hariharan Arunachalam |  | TODO: License declaration |
-| [`dogtooth_control`](): _Dogtooth controller package_ | ibrahim |  | MIT |
-| [`dogtooth_controller`](): _Controller for a Dogtooth Robot._ | Hariharan Arunachalam |  | Apache License 2.0 |
-| [`dogtooth_description`](): _URDF Description package for dogtooth_ | ibrahim |  | MIT |
-| [`dogtooth_gazebo`](): _TODO: Package description_ | kasm-user |  | TODO: License declaration |
+| [`dogtooth_base`](): _TODO: Package description_ | Hariharan Arunachalam | Hariharan Arunachalam | TODO: License declaration |
+| [`dogtooth_controller`](): _Controller for a Dogtooth Robot._ | Hariharan Arunachalam | Dr.-Ing. Denis Štogl, Hariharan Arunachalam | Apache License 2.0 |
+| [`dogtooth_description`](): _URDF Description package for dogtooth_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | MIT |
+| [`dogtooth_gazebo`](): _TODO: Package description_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | TODO: License declaration |
 ---
 
 # limo_ros2

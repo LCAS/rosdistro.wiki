@@ -23,19 +23,17 @@
 <g id="node2" class="node">
 <title>dogtooth_robot</title>
 <g id="a_node2"><a xlink:href="https://github.com/LCAS/dogtooth_robot.git" xlink:title="externals dependencies: backward_ros, controller_interface, generate_parameter_library, geometry_msgs, hardware_interface, nav_msgs, pluginlib, rclcpp, rclcpp_lifecycle, rcpputils, realtime_tools, tf2, tf2_msgs">
-<polygon fill="none" stroke="#aa0000" points="393.58,-132.15 390.58,-136.15 369.58,-136.15 366.58,-132.15 257.58,-132.15 257.58,-62.15 393.58,-62.15 393.58,-132.15"/>
-<text text-anchor="start" x="265.58" y="-117.95" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_robot</text>
-<text text-anchor="start" x="265.58" y="-108.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="270.58" y="-108.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_base</text>
-<text text-anchor="start" x="265.58" y="-100.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="270.58" y="-100.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_control</text>
-<text text-anchor="start" x="265.58" y="-92.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="270.58" y="-92.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_controller</text>
-<text text-anchor="start" x="265.58" y="-84.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="270.58" y="-84.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_description</text>
-<text text-anchor="start" x="265.58" y="-76.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="270.58" y="-76.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_gazebo</text>
-<text text-anchor="start" x="324.08" y="-68.75" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="393.58,-128.15 390.58,-132.15 369.58,-132.15 366.58,-128.15 257.58,-128.15 257.58,-66.15 393.58,-66.15 393.58,-128.15"/>
+<text text-anchor="start" x="265.58" y="-113.95" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_robot</text>
+<text text-anchor="start" x="265.58" y="-104.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="270.58" y="-104.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_base</text>
+<text text-anchor="start" x="265.58" y="-96.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="270.58" y="-96.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_controller</text>
+<text text-anchor="start" x="265.58" y="-88.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="270.58" y="-88.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_description</text>
+<text text-anchor="start" x="265.58" y="-80.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="270.58" y="-80.75" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_gazebo</text>
+<text text-anchor="start" x="324.08" y="-72.75" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
