@@ -145,9 +145,9 @@ Install using `apt install ros-humble-colcon-test-pkg`.
 
 # topological_navigation
 ## Install from released Ubuntu packages
-Install using `apt install ros-humble-bayesian-topological-localisation ros-humble-topological-navigation ros-humble-topological-navigation-msgs ros-humble-topological-utils`.
+Install using `apt install ros-humble-topological-navigation ros-humble-topological-navigation-msgs ros-humble-topological-utils`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`3.0.4-1`** (via release repository: https://github.com/lcas-releases/topological_navigation.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`3.0.5-1`** (via release repository: https://github.com/lcas-releases/topological_navigation.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/topological_navigation.git (branch: `humble-dev`)
 
@@ -158,7 +158,6 @@ Install using `apt install ros-humble-bayesian-topological-localisation ros-humb
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`bayesian_topological_localisation`](): _The ros2 bayesian_topological_localisation package_ | Francesco Del Duchetto, James R Heselden | Francesco Del Duchetto | MIT |
 | [`topological_navigation`](): _The ros2 topological_navigation package_ | Adam Binch, Marc Hanheide, James R Heselden | Jaime Pulido Fentanes, Adam Binch, Francesco Del Duchetto | MIT |
 | [`topological_navigation_msgs`](): _The ros2 topological_navigation_msgs package_ | Adam Binch, Jaime Pulido Fentanes, James R Heselden | Adam Binch, Jaime Pulido Fentanes | MIT |
 | [`topological_utils`](): _The ros2 topological_utils package_ | Jaime Pulido Fentanes, Marc Hanheide, James R Heselden | Jaime Pulido Fentanes, Gautham P Das | MIT |

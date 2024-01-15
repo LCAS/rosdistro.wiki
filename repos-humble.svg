@@ -95,17 +95,15 @@
 <g id="node6" class="node">
 <title>topological_navigation</title>
 <g id="a_node6"><a xlink:href="https://github.com/LCAS/topological_navigation.git" xlink:title="externals dependencies: action_msgs, actionlib_msgs, ament_cmake, ament_copyright, ament_flake8, ament_pep257, builtin_interfaces, geometry_msgs, launch_pytest, nav_msgs, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, tf_transformations, visualization_msgs">
-<polygon fill="none" stroke="#00aa00" points="1121.81,-128.15 1118.81,-132.15 1097.81,-132.15 1094.81,-128.15 928.81,-128.15 928.81,-66.15 1121.81,-66.15 1121.81,-128.15"/>
-<text text-anchor="start" x="936.81" y="-113.95" font-family="Times,serif" font-weight="bold" font-size="14.00">topological_navigation</text>
-<text text-anchor="start" x="936.81" y="-104.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="941.81" y="-104.75" font-family="Times,serif" font-style="italic" font-size="8.00">bayesian_topological_localisation</text>
-<text text-anchor="start" x="936.81" y="-96.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="941.81" y="-96.75" font-family="Times,serif" font-style="italic" font-size="8.00">topological_navigation</text>
-<text text-anchor="start" x="936.81" y="-88.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="941.81" y="-88.75" font-family="Times,serif" font-style="italic" font-size="8.00">topological_navigation_msgs</text>
-<text text-anchor="start" x="936.81" y="-80.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="941.81" y="-80.75" font-family="Times,serif" font-style="italic" font-size="8.00">topological_utils</text>
-<text text-anchor="start" x="1023.81" y="-72.75" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#00aa00" points="1121.81,-124.15 1118.81,-128.15 1097.81,-128.15 1094.81,-124.15 928.81,-124.15 928.81,-70.15 1121.81,-70.15 1121.81,-124.15"/>
+<text text-anchor="start" x="936.81" y="-109.95" font-family="Times,serif" font-weight="bold" font-size="14.00">topological_navigation</text>
+<text text-anchor="start" x="936.81" y="-100.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="941.81" y="-100.75" font-family="Times,serif" font-style="italic" font-size="8.00">topological_navigation</text>
+<text text-anchor="start" x="936.81" y="-92.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="941.81" y="-92.75" font-family="Times,serif" font-style="italic" font-size="8.00">topological_navigation_msgs</text>
+<text text-anchor="start" x="936.81" y="-84.75" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="941.81" y="-84.75" font-family="Times,serif" font-style="italic" font-size="8.00">topological_utils</text>
+<text text-anchor="start" x="1023.81" y="-76.75" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
