@@ -591,9 +591,11 @@
 <!-- iliad_sandbox -->
 <g id="node26" class="node"><title>iliad_sandbox</title>
 <g id="a_node26"><a xlink:href="https://gitsvn-nt.oru.se/iliad/software/private_sandbox.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="3191.01,-1360 3188.01,-1364 3167.01,-1364 3164.01,-1360 3094.01,-1360 3094.01,-1324 3191.01,-1324 3191.01,-1360"/>
-<text text-anchor="start" x="3102.01" y="-1342.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_sandbox</text>
-<text text-anchor="start" x="3141.01" y="-1333.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="3191.01,-1361 3188.01,-1365 3167.01,-1365 3164.01,-1361 3094.01,-1361 3094.01,-1323 3191.01,-1323 3191.01,-1361"/>
+<text text-anchor="start" x="3102.01" y="-1346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">iliad_sandbox</text>
+<text text-anchor="start" x="3102.01" y="-1337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3107.01" y="-1337.6" font-family="Times,serif" font-style="italic" font-size="8.00">iliad_sandbox</text>
+<text text-anchor="start" x="3141.01" y="-1329.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>

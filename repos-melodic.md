@@ -387,6 +387,7 @@ depends on these other repositories: [`libfreenect2`](#libfreenect2)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`iliad_sandbox`](): _The iliad_sandbox package_ | marc |  | TODO |
 ---
 
 # image_to_v4l2loopback
