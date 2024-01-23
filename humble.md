@@ -68,6 +68,9 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`dogtooth_pltf_bringup`](): _TODO: Package description_ | hariharan |  | TODO: License declaration |
+| [`dogtooth_pltf_description`](): _TODO: Package description_ | hariharan |  | TODO: License declaration |
+| [`dogtooth_pltf_gazebo`](): _TODO: Package description_ | hariharan |  | TODO: License declaration |
 ---
 
 # dogtooth_robot

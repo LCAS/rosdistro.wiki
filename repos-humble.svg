@@ -50,9 +50,15 @@
 <g id="node3" class="node">
 <title>dogtooth_platform</title>
 <g id="a_node3"><a xlink:href="https://github.com/LCAS/dogtooth_platform.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="791,-464 788,-468 767,-468 764,-464 629,-464 629,-428 791,-428 791,-464"/>
-<text text-anchor="start" x="637" y="-446.8" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_platform</text>
-<text text-anchor="start" x="708.5" y="-437.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="791,-473 788,-477 767,-477 764,-473 629,-473 629,-419 791,-419 791,-473"/>
+<text text-anchor="start" x="637" y="-458.8" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_platform</text>
+<text text-anchor="start" x="637" y="-449.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="642" y="-449.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_bringup</text>
+<text text-anchor="start" x="637" y="-441.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="642" y="-441.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_description</text>
+<text text-anchor="start" x="637" y="-433.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="642" y="-433.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_gazebo</text>
+<text text-anchor="start" x="708.5" y="-425.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
