@@ -513,12 +513,26 @@ Install using `apt install ros-melodic-mqtt-bridge`.
     version: melodic-devel
 ```
 
+## Repository dependencies
+depends on these other repositories: [`quadprogpp`](#quadprogpp)
+, [`thorvald`](#thorvald)
+, [`tradr_uol`](#tradr_uol)
+, [`depth_sensors`](#depth_sensors)
+, [`franka_ros_lcas`](#franka_ros_lcas)
+
 
 
 ## Included packages
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`ncnr_gazebo_plugins`](): _The ncnr_gazebo_plugins package_ | Riccardo Polvara | Riccardo Polvara | MIT |
+| [`grasping_via_gripper_workspace_spheres`](): _Grasping algorithm using gripper workspace spheres_ | Marc Hanheide, Mohamed Sorour, Riccardo Polvara |  | Apache 2.0 |
+| [`ncnr_description`](): _The ncnr_description package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+| [`ncnr_logging`](): _The ncnr_logging package_ | Riccardo Polvara |  | MIT |
+| [`sl_lcas`](): _The sl_lcas package_ | Marc Hanheide |  | TODO |
+| [`ncnr_navigation`](): _The ncnr_navigation package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
+| [`ncnr_gazebo`](): _The ncnr_gazebo package_ | Marc Hanheide, Riccardo Polvara | Marc Hanheide, Riccardo Polvara | MIT |
 ---
 
 # openni_wrapper
