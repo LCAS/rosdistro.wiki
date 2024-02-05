@@ -142,8 +142,8 @@
 <!-- libfranka_lcas -->
 <g id="node7" class="node">
 <title>libfranka_lcas</title>
-<g id="a_node7"><a xlink:href="https://github.com/LCAS/libfranka.git" xlink:title="externals dependencies: eigen, libpoco&#45;dev">
-<polygon fill="none" stroke="#aa0000" points="1550.01,-374 1547.01,-378 1526.01,-378 1523.01,-374 1424.01,-374 1424.01,-336 1550.01,-336 1550.01,-374"/>
+<g id="a_node7"><a xlink:href="https://github.com/LCAS/libfranka.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#00aa00" points="1550.01,-374 1547.01,-378 1526.01,-378 1523.01,-374 1424.01,-374 1424.01,-336 1550.01,-336 1550.01,-374"/>
 <text text-anchor="start" x="1432.01" y="-359.8" font-family="Times,serif" font-weight="bold" font-size="14.00">libfranka_lcas</text>
 <text text-anchor="start" x="1432.01" y="-350.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="1437.01" y="-350.6" font-family="Times,serif" font-style="italic" font-size="8.00">libfranka</text>
