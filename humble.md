@@ -131,7 +131,6 @@ depends on these other repositories: [`limo_ros2`](#limo_ros2)
 | [`cmp3103m_ros2_code_fragments`](): _CMP3103 example code_ | Jonathan Cox, Marc Hanheide |  | MIT |
 | [`uol_tidybot`](): _CMP3103 teaching and assessment relevant package_ | Marc Hanheide |  | Apache-2.0 |
 | [`uol_tidybot_control`](): _Basic Diff drive robot control_ | op |  | TODO: License declaration |
-| [`uol_turtlebot_control`](): _Basic Diff drive robot control_ | op |  | TODO: License declaration |
 | [`uol_turtlebot_simulator`](https://github.com/LCAS/teaching): _The uol_turtlebot_simulator package_ | Marc Hanheide | Christian Dondrup | TODO |
 ---
 
