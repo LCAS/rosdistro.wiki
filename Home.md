@@ -6,6 +6,8 @@ It also offers Continuous Integration services for software developed by [L-CAS]
 
 # Using the L-CAS repository
 
+![Current Structure of the Repository](https://lcas.lincoln.ac.uk/apt/aptly_graph.png)
+
 The L-CAS repository needs to be enabled on your machine to install our software in the most easy way. There is an easy [batch install](#batch-install) that carries out all steps on a freshly installed Ubuntu computer, or the [full manual install](#manual-install). Both steps don't really install any of our software (just enable the repositories), but allow you to then easily [install our packages](#installing-packages).
 
 ## batch install (e.g. on a fresh computer)
