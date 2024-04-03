@@ -1,7 +1,6 @@
 Your branch is up to date with 'origin/humble-dev'.
 Your branch is up to date with 'origin/main'.
 Your branch is up to date with 'origin/main'.
-Your branch is up to date with 'origin/master'.
 Your branch is up to date with 'origin/2324-devel'.
 Your branch is up to date with 'origin/humble'.
 Your branch is up to date with 'origin/main'.
@@ -102,19 +101,13 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 ---
 
 # hunter_ros2
+## Install from released Ubuntu packages
+Install using `apt install ros-humble-hunter-base ros-humble-hunter-msgs`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.2-1`** (via release repository: https://github.com/lcas-releases/hunter_ros2.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/hunter_ros2.git (branch: `master`)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: hunter_ros2
-    uri: https://github.com/LCAS/hunter_ros2.git
-    version: master
-```
 
 ## Repository dependencies
 depends on these other repositories: [`ugv_sdk_ros2`](#ugv_sdk_ros2)
@@ -125,8 +118,8 @@ depends on these other repositories: [`ugv_sdk_ros2`](#ugv_sdk_ros2)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`hunter_base`](): _Hunter Base_ | TODO | TODO | BSD |
 | [`hunter_msgs`](): _Messages for Mobile Robots from Weston Robot/AgileX Robotics_ | TODO | TODO | BSD |
-| [`hunter_base`](): _TODO: Package description_ | TODO | TODO | BSD |
 ---
 
 # lcas_teaching

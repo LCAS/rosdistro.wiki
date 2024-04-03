@@ -83,8 +83,8 @@
 <!-- hunter_ros2 -->
 <g id="node5" class="node">
 <title>hunter_ros2</title>
-<g id="a_node5"><a xlink:href="https://github.com/LCAS/hunter_ros2.git" xlink:title="externals dependencies: geometry_msgs, nav_msgs, rclcpp, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, tf2, tf2_geometry_msgs, tf2_ros">
-<polygon fill="none" stroke="#aa0000" points="1271.48,-391 1268.48,-395 1247.48,-395 1244.48,-391 1158.48,-391 1158.48,-345 1271.48,-345 1271.48,-391"/>
+<g id="a_node5"><a xlink:href="https://github.com/LCAS/hunter_ros2.git" xlink:title="externals dependencies: ament_cmake, ament_lint_auto, ament_lint_common, geometry_msgs, nav_msgs, rclcpp, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, tf2, tf2_geometry_msgs, tf2_ros">
+<polygon fill="none" stroke="#00aa00" points="1271.48,-391 1268.48,-395 1247.48,-395 1244.48,-391 1158.48,-391 1158.48,-345 1271.48,-345 1271.48,-391"/>
 <text text-anchor="start" x="1166.48" y="-376.8" font-family="Times,serif" font-weight="bold" font-size="14.00">hunter_ros2</text>
 <text text-anchor="start" x="1166.48" y="-367.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="1171.48" y="-367.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_base</text>
