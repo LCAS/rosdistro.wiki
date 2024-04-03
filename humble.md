@@ -279,7 +279,7 @@ Install using `apt install ros-humble-topological-navigation ros-humble-topologi
 ## Install from released Ubuntu packages
 Install using `apt install ros-humble-ugv-sdk`.
 
-<img src="ubuntu.svg" height="12px"/> released version: **`1.0.0-1`** (via release repository: https://github.com/lcas-releases/ugv_sdk.git)
+<img src="ubuntu.svg" height="12px"/> released version: **`1.0.1-1`** (via release repository: https://github.com/lcas-releases/ugv_sdk.git)
 
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ugv_sdk.git (branch: `main`)
 
