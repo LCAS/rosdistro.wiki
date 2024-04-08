@@ -1,6 +1,7 @@
 Your branch is up to date with 'origin/humble-dev'.
 Your branch is up to date with 'origin/main'.
 Your branch is up to date with 'origin/main'.
+Your branch is up to date with 'origin/main'.
 Your branch is up to date with 'origin/2324-devel'.
 Your branch is up to date with 'origin/humble'.
 Your branch is up to date with 'origin/main'.
@@ -98,6 +99,34 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | [`dogtooth_controller`](): _Controller for a Dogtooth Robot._ | Hariharan Arunachalam | Dr.-Ing. Denis Štogl, Hariharan Arunachalam | Apache License 2.0 |
 | [`dogtooth_description`](): _URDF Description package for dogtooth_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | MIT |
 | [`dogtooth_gazebo`](): _TODO: Package description_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | TODO: License declaration |
+---
+
+# hunter_robot
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/hunter_robot.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: hunter_robot
+    uri: https://github.com/LCAS/hunter_robot.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`hunter_controller`](): _Controller for a Hunter Robot._ | Hariharan Arunachalam | Dr.-Ing. Denis Štogl, Hariharan Arunachalam | Apache License 2.0 |
+| [`hunter_description`](): _TODO: Package description_ | paul |  | TODO: License declaration |
+| [`hunter_gazebo`](): _TODO: Package description_ | paul |  | TODO: License declaration |
+| [`hunter_msgs`](): _Messages for Mobile Robots from Weston Robot/AgileX Robotics_ | TODO | TODO | BSD |
+| [`hunter_base`](): _TODO: Package description_ | TODO | TODO | BSD |
 ---
 
 # hunter_ros2
