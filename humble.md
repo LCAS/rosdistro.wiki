@@ -123,10 +123,8 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`hunter_controller`](): _Controller for a Hunter Robot._ | Hariharan Arunachalam | Dr.-Ing. Denis Štogl, Hariharan Arunachalam | Apache License 2.0 |
-| [`hunter_description`](): _TODO: Package description_ | paul |  | TODO: License declaration |
-| [`hunter_gazebo`](): _TODO: Package description_ | paul |  | TODO: License declaration |
-| [`hunter_msgs`](): _Messages for Mobile Robots from Weston Robot/AgileX Robotics_ | TODO | TODO | BSD |
-| [`hunter_base`](): _TODO: Package description_ | TODO | TODO | BSD |
+| [`hunter_description`](): _URDF Description package for hunter_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | MIT |
+| [`hunter_gazebo`](): _TODO: Package description_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | TODO: License declaration |
 ---
 
 # hunter_ros2
