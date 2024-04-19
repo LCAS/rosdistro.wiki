@@ -61,7 +61,14 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
     local-name: dogtooth_platform
     uri: https://github.com/LCAS/dogtooth_platform.git
     version: main
+- git:
+    local-name: dogtooth_robot
+    uri: https://github.com/LCAS/dogtooth_robot.git
+    version: main
 ```
+
+## Repository dependencies
+depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 
 
 
