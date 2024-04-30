@@ -5,7 +5,7 @@
  -->
 <!-- Pages: 1 -->
 <svg width="9000pt" height="1470pt"
- viewBox="0.00 0.00 1080.00 176.38" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="graph0" class="graph" transform="scale(0.38 0.38) rotate(0) translate(4 548)">
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-548 3375.98,-548 3375.98,4 -4,4"/>
 <text text-anchor="start" x="1551.78" y="-4.8" font-family="Times,serif" font-weight="bold" font-size="14.00">Dependency Graph of Repositories</text>
