@@ -39,8 +39,6 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`common`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
-| [`decomp_ros_msgs`](): _The decomp_ros_msgs package_ | sikang, Geesara |  | TODO |
-| [`decomp_rviz_plugins`](): _The decomp_rviz_plugins package_ | sikang, Geesara |  | TODO |
 | [`edtm_layer`](): _The spatio-temporal 3D obstacle costmap package_ | Steve Macenski |  | LGPL v2.1 |
 | [`mpc_local_planner_examples`](http://wiki.ros.org/mpc_local_planner_examples): _The mpc_local_planner_examples package_ | Christoph Rösmann | Christoph Rösmann | BSD |
 | [`mpc_local_planner_msgs`](http://wiki.ros.org/mpc_local_planner_msgs): _This package provides message types that are used by the package mpc_local_planner_ | Christoph Rösmann | Christoph Rösmann | GPLv3 |
@@ -51,22 +49,15 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | [`robot_pose_localization`](): _The ROS 2 robot_pose_localization package_ | Geesara | Geesara, Geesara | Apache License 2.0 |
 | [`ros2_viz_tools`](): _The ros2_viz_tools package_ | Wei Wang, Geesara |  | MIT |
 | [`rownav_msgs`](): _A package containing message definitions for rownav_local_planner._ | Vinnam Kim |  | Apache License 2.0 |
-| [`slam_ekf`](): _TODO: Package description_ | ji |  | TODO: License declaration |
 | [`spatio_temporal_voxel_layer`](): _The spatio-temporal 3D obstacle costmap package_ | Steve Macenski |  | LGPL v2.1 |
-| [`teb_msgs`](): _A package containing message definitions for teb_local_planner._ | Vinnam Kim |  | Apache License 2.0 |
-| [`teb_local_planner`](http://wiki.ros.org/teb_local_planner): _The teb_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. The underlying method called Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime._ | Christoph Rösmann | Christoph Rösmann | BSD |
-| [`tinyspline_ros`](): _The tinyspline_ros package_ | pryre, Geesara |  | TODO |
 | [`planning_common_utility`](): _The planning_common_utility package_ | Wei Wang, Geesara |  | MIT |
 | [`behavioral_controller`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
-| [`mpc_local_planner`](http://wiki.ros.org/mpc_local_planner): _The mpc_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. It provides a generic and versatile model predictive control implementation with minimum-time and quadratic-form receding-horizon configurations._ | Christoph Rösmann | Christoph Rösmann | GPLv3 |
 | [`nav2_robot_behavior`](): _nav2_robot_behavior_ | Geesara Kulathunga |  | MIT |
 | [`nav2_rownav_planner`](): _TODO_ | Steve Macenski, Carlos Orduno |  | Apache-2.0, BSD-3-Clause |
 | [`rownav_local_planner`](http://wiki.ros.org/rownav_local_planner): _The rownav_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. The underlying method called Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime._ | Christoph Rösmann | Christoph Rösmann | BSD |
-| [`vehicle_model`](): _vehicle_model_ | HKUST_UAV_GROUP |  | TODO |
-| [`forward_simulator`](): _forward_simulator_ | HKUST_UAV_GROUP |  | TODO |
-| [`motion_predictor`](): _motion_predictor_ | HKUST_UAV_GROUP |  | TODO |
-| [`semantic_map_manager`](): _semantic_map_manager_ | HKUST_UAV_GROUP |  | TODO |
-| [`voronoi_layer`](): _The spatio-temporal 3D obstacle costmap package_ | Steve Macenski |  | LGPL v2.1 |
+| [`teb_msgs`](): _A package containing message definitions for teb_local_planner._ | Vinnam Kim |  | Apache License 2.0 |
+| [`teb_local_planner`](http://wiki.ros.org/teb_local_planner): _The teb_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. The underlying method called Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime._ | Christoph Rösmann | Christoph Rösmann | BSD |
+| [`mpc_local_planner`](http://wiki.ros.org/mpc_local_planner): _The mpc_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. It provides a generic and versatile model predictive control implementation with minimum-time and quadratic-form receding-horizon configurations._ | Christoph Rösmann | Christoph Rösmann | GPLv3 |
 ---
 
 # aoc_tomato_farm
