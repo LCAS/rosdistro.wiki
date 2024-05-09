@@ -235,7 +235,15 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
     local-name: hunter_platform
     uri: https://github.com/LCAS/hunter_platform.git
     version: main
+- git:
+    local-name: hunter_robot
+    uri: https://github.com/LCAS/hunter_robot.git
+    version: main
 ```
+
+## Repository dependencies
+depends on these other repositories: [`hunter_robot`](#hunter_robot)
+, [`hunter_ros2`](#hunter_ros2)
 
 
 
@@ -269,7 +277,6 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`hunter_controller`](): _Controller for a Hunter Robot._ | Hariharan Arunachalam | Dr.-Ing. Denis Štogl, Hariharan Arunachalam | Apache License 2.0 |
 | [`hunter_description`](): _URDF Description package for hunter_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | MIT |
 | [`hunter_gazebo`](): _TODO: Package description_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | TODO: License declaration |
 ---
