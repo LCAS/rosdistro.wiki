@@ -38,9 +38,8 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`common`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
+| [`common_utility`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
 | [`edtm_layer`](): _The spatio-temporal 3D obstacle costmap package_ | Steve Macenski |  | LGPL v2.1 |
-| [`mpc_local_planner_examples`](http://wiki.ros.org/mpc_local_planner_examples): _The mpc_local_planner_examples package_ | Christoph Rösmann | Christoph Rösmann | BSD |
 | [`mpc_local_planner_msgs`](http://wiki.ros.org/mpc_local_planner_msgs): _This package provides message types that are used by the package mpc_local_planner_ | Christoph Rösmann | Christoph Rösmann | GPLv3 |
 | [`perception_msgs`](): _A package containing message definitions for rownav_local_planner._ | Geesara |  | Apache License 2.0 |
 | [`euclidean_cluster`](): _The euclidean_cluster package_ | Geesara |  | Apache License 2.0 |
@@ -51,12 +50,13 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | [`rownav_msgs`](): _A package containing message definitions for rownav_local_planner._ | Vinnam Kim |  | Apache License 2.0 |
 | [`slam_ekf`](): _TODO: Package description_ | ji |  | TODO: License declaration |
 | [`spatio_temporal_voxel_layer`](): _The spatio-temporal 3D obstacle costmap package_ | Steve Macenski |  | LGPL v2.1 |
+| [`path_search_common_utility`](): _The path_search_common_utility package_ | Geesara |  | MIT |
 | [`planning_common_utility`](): _The planning_common_utility package_ | Wei Wang, Geesara |  | MIT |
 | [`behavioral_controller`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
-| [`mpc_local_planner`](http://wiki.ros.org/mpc_local_planner): _The mpc_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. It provides a generic and versatile model predictive control implementation with minimum-time and quadratic-form receding-horizon configurations._ | Christoph Rösmann | Christoph Rösmann | GPLv3 |
 | [`nav2_robot_behavior`](): _nav2_robot_behavior_ | Geesara Kulathunga |  | MIT |
 | [`nav2_rownav_planner`](): _TODO_ | Steve Macenski, Carlos Orduno |  | Apache-2.0, BSD-3-Clause |
 | [`rownav_local_planner`](http://wiki.ros.org/rownav_local_planner): _The rownav_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. The underlying method called Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime._ | Geesara | Christoph Rösmann, Geesara | BSD |
+| [`mpc_local_planner`](http://wiki.ros.org/mpc_local_planner): _The mpc_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. It provides a generic and versatile model predictive control implementation with minimum-time and quadratic-form receding-horizon configurations._ | Geesara | Christoph Rösmann, Geesara | GPLv3 |
 ---
 
 # aoc_tomato_farm
@@ -241,8 +241,8 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_robot`](#hunter_robot)
-, [`hunter_ros2`](#hunter_ros2)
+depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
+, [`hunter_robot`](#hunter_robot)
 
 
 
