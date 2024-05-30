@@ -924,7 +924,7 @@
 </g>
 <!-- rasberry -->
 <g id="node40" class="node"><title>rasberry</title>
-<g id="a_node40"><a xlink:href="https://github.com/LCAS/RASberry.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, amcl, apriltag_ros, camera_calibration, control_msgs, cv_bridge, dwa_local_planner, dynamic_reconfigure, effort_controllers, espeak, fake_localization, gazebo_msgs, gazebo_plugins, gazebo_ros, gazebo_ros_control, geometry_msgs, gmapping, hector_gazebo_plugins, ira_laser_tools, joint_state_controller, joint_trajectory_controller, laser_filters, map_server, message_filters, message_generation, message_runtime, mongodb_store, mosquitto, move_base, move_base_msgs, nav_msgs, net&#45;tools, nmea_msgs, nmea_navsat_driver, python&#45;serial, python&#45;webpy, rasberry_data_collection, robot_localization, robot_state_publisher, roboticsgroup_upatras_gazebo_plugins, rosbag, rosbag_snapshot, rosbag_snapshot_msgs, rosbridge_server, roscpp, roslib, rospy, rospy_message_converter, rviz, sensor_msgs, sick_safetyscanners, sick_scan, static_transform_mux, std_msgs, std_srvs, teb_local_planner, tf, topic_tools, trajectory_msgs, urg_node, velodyne, xacro, xsens_driver, yaml&#45;cpp">
+<g id="a_node40"><a xlink:href="https://github.com/LCAS/RASberry.git" xlink:title="externals dependencies: actionlib, actionlib_msgs, amcl, apriltag_ros, camera_calibration, control_msgs, cv_bridge, diagnostic_msgs, dwa_local_planner, dynamic_reconfigure, effort_controllers, fake_localization, gazebo_msgs, gazebo_plugins, gazebo_ros, gazebo_ros_control, geometry_msgs, gmapping, hector_gazebo_plugins, ira_laser_tools, joint_state_controller, joint_trajectory_controller, laser_filters, map_server, message_filters, message_generation, message_runtime, mongodb_store, mosquitto, move_base, move_base_msgs, nav_msgs, net&#45;tools, nmea_msgs, nmea_navsat_driver, python&#45;serial, python&#45;webpy, python&#45;websocket, rasberry_coordination, rasberry_data_collection, robot_localization, robot_state_publisher, roboticsgroup_upatras_gazebo_plugins, rosbag, rosbag_snapshot, rosbag_snapshot_msgs, rosbridge_server, roscpp, roslib, rospy, rospy_message_converter, rviz, sensor_msgs, sick_safetyscanners, sick_scan, static_transform_mux, std_msgs, std_srvs, teb_local_planner, tf, topic_tools, trajectory_msgs, urg_node, velodyne, xacro, xsens_driver, yaml&#45;cpp">
 <polygon fill="none" stroke="#aa0000" points="1075.06,-1167 1072.06,-1171 1051.06,-1171 1048.06,-1167 964.062,-1167 964.062,-929 1075.06,-929 1075.06,-1167"/>
 <text text-anchor="start" x="972.062" y="-1152.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rasberry</text>
 <text text-anchor="start" x="972.062" y="-1143.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
@@ -936,43 +936,43 @@
 <text text-anchor="start" x="972.062" y="-1119.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="977.062" y="-1119.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_calibration</text>
 <text text-anchor="start" x="972.062" y="-1111.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1111.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_communications</text>
+<text text-anchor="start" x="977.062" y="-1111.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_compliance</text>
 <text text-anchor="start" x="972.062" y="-1103.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1103.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_compliance</text>
+<text text-anchor="start" x="977.062" y="-1103.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_core</text>
 <text text-anchor="start" x="972.062" y="-1095.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1095.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_coordination</text>
+<text text-anchor="start" x="977.062" y="-1095.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_core_sim</text>
 <text text-anchor="start" x="972.062" y="-1087.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1087.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_core</text>
+<text text-anchor="start" x="977.062" y="-1087.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_des</text>
 <text text-anchor="start" x="972.062" y="-1079.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1079.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_core_sim</text>
+<text text-anchor="start" x="977.062" y="-1079.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_docking</text>
 <text text-anchor="start" x="972.062" y="-1071.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1071.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_des</text>
+<text text-anchor="start" x="977.062" y="-1071.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_gazebo</text>
 <text text-anchor="start" x="972.062" y="-1063.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1063.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_docking</text>
+<text text-anchor="start" x="977.062" y="-1063.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_han</text>
 <text text-anchor="start" x="972.062" y="-1055.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1055.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_gazebo</text>
+<text text-anchor="start" x="977.062" y="-1055.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_home_gui</text>
 <text text-anchor="start" x="972.062" y="-1047.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1047.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_han</text>
+<text text-anchor="start" x="977.062" y="-1047.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_interfacing</text>
 <text text-anchor="start" x="972.062" y="-1039.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1039.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_home_gui</text>
+<text text-anchor="start" x="977.062" y="-1039.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_monitors</text>
 <text text-anchor="start" x="972.062" y="-1031.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1031.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_interfacing</text>
+<text text-anchor="start" x="977.062" y="-1031.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_move_base</text>
 <text text-anchor="start" x="972.062" y="-1023.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1023.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_monitors</text>
+<text text-anchor="start" x="977.062" y="-1023.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_navigation</text>
 <text text-anchor="start" x="972.062" y="-1015.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1015.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_move_base</text>
+<text text-anchor="start" x="977.062" y="-1015.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_networking</text>
 <text text-anchor="start" x="972.062" y="-1007.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-1007.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_navigation</text>
+<text text-anchor="start" x="977.062" y="-1007.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_optimise</text>
 <text text-anchor="start" x="972.062" y="-999.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-999.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_optimise</text>
+<text text-anchor="start" x="977.062" y="-999.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_people_perception</text>
 <text text-anchor="start" x="972.062" y="-991.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-991.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_people_perception</text>
+<text text-anchor="start" x="977.062" y="-991.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_scheduling</text>
 <text text-anchor="start" x="972.062" y="-983.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-983.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_scheduling</text>
+<text text-anchor="start" x="977.062" y="-983.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_snapshots</text>
 <text text-anchor="start" x="972.062" y="-975.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-975.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_snapshots</text>
+<text text-anchor="start" x="977.062" y="-975.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_topological_utils</text>
 <text text-anchor="start" x="972.062" y="-967.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="977.062" y="-967.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_topological_utils</text>
+<text text-anchor="start" x="977.062" y="-967.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_transportation</text>
 <text text-anchor="start" x="972.062" y="-959.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="977.062" y="-959.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_uv</text>
 <text text-anchor="start" x="972.062" y="-951.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
@@ -998,10 +998,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1075.21,-1033.4C1153.51,-1012.4 1298.21,-966.64 1402.51,-893 1422.41,-878.98 1440.51,-858.15 1453.11,-841.54"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1456.08,-843.42 1459.21,-833.3 1450.45,-839.255 1456.08,-843.42"/>
@@ -1023,10 +1023,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1075.51,-1018C1127.51,-989.62 1206.01,-943.48 1266.51,-893 1285.21,-877.42 1303.61,-857.01 1317.01,-840.97"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1319.91,-842.957 1323.61,-833.03 1314.53,-838.483 1319.91,-842.957"/>
@@ -1048,10 +1048,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1075.41,-1033.1C1177.01,-1008.4 1399.31,-956.71 1589.51,-929 1775.81,-901.87 1836.51,-962.16 2011.51,-893 2025.41,-887.55 2038.81,-879.5 2051.11,-870.63"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2053.53,-873.191 2059.41,-864.38 2049.32,-867.599 2053.53,-873.191"/>
@@ -1073,10 +1073,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1075.11,-1044C1177.51,-1035.8 1398.51,-1005.3 1539.51,-893 1555.81,-880.04 1567.11,-859.34 1574.21,-842.51"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1577.49,-843.73 1577.81,-833.14 1570.96,-841.219 1577.49,-843.73"/>
@@ -1098,10 +1098,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1075.51,-1039.1C1209.21,-1019.2 1542.41,-963.71 1627.51,-893 1642.71,-880.37 1651.91,-859.92 1657.11,-843.13"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1660.55,-843.825 1659.91,-833.25 1653.82,-841.917 1660.55,-843.825"/>
@@ -1123,10 +1123,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1075.31,-1020.9C1124.21,-995.15 1193.31,-951.26 1232.51,-893 1273.01,-833.04 1224.31,-789.76 1271.51,-735 1334.31,-662.26 1474.11,-749.04 1471.51,-653"/>
 </a>
@@ -1147,10 +1147,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M963.932,-1045.8C790.682,-1040.6 266.102,-1015.1 160.562,-893 0,-707.33 183.952,-582.95 142.562,-341"/>
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M142.562,-339C135.145,-291.12 94.535,-297.58 75.559,-253 52.3466,-198.46 25.89,-171.72 56.559,-121"/>
@@ -1174,10 +1174,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M963.792,-1043.8C843.182,-1034.9 551.712,-1002.8 337.562,-893 312.192,-880 288.322,-857.98 271.862,-840.64"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="274.198,-838.012 264.832,-833.06 269.066,-842.772 274.198,-838.012"/>
@@ -1199,10 +1199,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M964.002,-1039.3C865.342,-1023.7 655.432,-982.06 501.562,-893 478.182,-879.47 456.252,-857.97 440.972,-840.97"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="443.245,-838.254 434.022,-833.04 437.981,-842.867 443.245,-838.254"/>
@@ -1224,10 +1224,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M963.992,-1033.5C885.842,-1012.6 741.402,-966.9 637.562,-893 617.862,-878.99 600.092,-858.16 587.652,-841.55"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="590.37,-839.336 581.662,-833.3 584.705,-843.448 590.37,-839.336"/>
@@ -1260,10 +1260,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M964.002,-1031.9C896.102,-1010.9 781.382,-966.91 709.562,-893 695.962,-879 686.862,-858.94 681.212,-842.67"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="684.528,-841.549 678.122,-833.11 677.867,-843.702 684.528,-841.549"/>
@@ -1296,10 +1296,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M963.892,-1020.7C912.742,-994.32 837.522,-949.49 787.562,-893 774.602,-878.35 764.792,-858.62 758.252,-842.67"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="761.496,-841.355 754.602,-833.31 754.974,-843.898 761.496,-841.355"/>
@@ -1332,10 +1332,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M963.972,-998.5C933.152,-969.85 895.522,-931.65 867.562,-893 856.292,-877.42 846.402,-858.23 839.272,-842.78"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="842.282,-840.938 835.002,-833.24 835.893,-843.797 842.282,-840.938"/>
@@ -1380,10 +1380,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1075.21,-957.97C1094.71,-926.72 1116.01,-892.71 1132.91,-865.7"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1135.9,-867.529 1138.21,-857.19 1129.95,-863.828 1135.9,-867.529"/>
@@ -1430,10 +1430,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M1051.01,-928.88C1053.51,-916.82 1055.81,-904.7 1057.51,-893 1067.11,-830.59 1070.61,-758.15 1071.91,-709.32"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1075.41,-709.338 1072.11,-699.27 1068.41,-709.198 1075.41,-709.338"/>
@@ -1492,10 +1492,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M990.562,-928.96C987.732,-917.48 984.922,-906.02 982.222,-895.04"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="985.565,-893.977 979.782,-885.1 978.767,-895.646 985.565,-893.977"/>
@@ -1528,10 +1528,10 @@
  &#160;strands_navigation
  &#160;topological_navigation
  &#160;slackeros
- &#160;strands_perception_people
+ &#160;marvelmind_nav_lcas
  &#160;sentor
  &#160;robot_pose_publisher
- &#160;marvelmind_nav_lcas
+ &#160;strands_perception_people
  &#160;strands_webtools">
 <path fill="none" stroke="#00aa00" stroke-width="2" d="M142.562,-339C137.234,-307.88 138.215,-271.54 139.901,-247.08"/>
 <polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="143.395,-247.29 140.678,-237.05 136.416,-246.75 143.395,-247.29"/>

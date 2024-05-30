@@ -2593,32 +2593,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_communications: &id084
-    authors:
-    - gpdas
-    deps: !!set
-      actionlib_msgs: null
-      marvelmind_nav: null
-      mosquitto: null
-      mqtt_bridge: null
-      nav_msgs: null
-      rosbridge_server: null
-      rosduct: null
-      std_msgs: null
-      std_srvs: null
-      strands_navigation_msgs: null
-      thorvald_base: null
-      topic_tools: null
-      topological_navigation: null
-    description: !!python/unicode 'The rasberry_communications package'
-    license: MIT
-    maintainers:
-    - marc
-    name: rasberry_communications
-    repository: rasberry
-    status: source
-    url: null
-  rasberry_compliance: &id085
+  rasberry_compliance: &id084
     authors: []
     deps: !!set
       geometry_msgs: null
@@ -2633,35 +2608,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_coordination: &id086
-    authors:
-    - gpdas
-    deps: !!set
-      actionlib: null
-      espeak: null
-      geometry_msgs: null
-      message_generation: null
-      message_runtime: null
-      rasberry_des: null
-      rasberry_people_perception: null
-      rosbridge_server: null
-      rosduct: null
-      rospy: null
-      std_msgs: null
-      std_srvs: null
-      strands_executive_msgs: null
-      strands_navigation_msgs: null
-      topic_tools: null
-      topological_navigation: null
-    description: !!python/unicode 'The rasberry_coordination package'
-    license: TODO
-    maintainers:
-    - marc
-    name: rasberry_coordination
-    repository: rasberry
-    status: source
-    url: null
-  rasberry_core: &id087
+  rasberry_core: &id085
     authors:
     - Michael Robert Hutchinson
     - Marc Hanheide
@@ -2700,7 +2647,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_core_sim: &id088
+  rasberry_core_sim: &id086
     authors: []
     deps: !!set
       rasberry_core: null
@@ -2713,7 +2660,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_des: &id089
+  rasberry_des: &id087
     authors:
     - gpdas
     deps: !!set
@@ -2728,7 +2675,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_docking: &id090
+  rasberry_docking: &id088
     authors: []
     deps: !!set
       actionlib: null
@@ -2749,7 +2696,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_gazebo: &id091
+  rasberry_gazebo: &id089
     authors:
     - Marc Hanheide
     - Adam Binch
@@ -2788,7 +2735,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_han: &id092
+  rasberry_han: &id090
     authors: []
     deps: !!set
       bayes_people_tracker: null
@@ -2807,7 +2754,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_home_gui: &id093
+  rasberry_home_gui: &id091
     authors:
     - Sami Deiri
     deps: !!set
@@ -2830,7 +2777,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_interfacing: &id094
+  rasberry_interfacing: &id092
     authors:
     - gpdas
     deps: !!set
@@ -2838,6 +2785,7 @@ pkgs:
       marvelmind_nav: null
       mqtt_bridge: null
       nav_msgs: null
+      python-websocket: null
       rosbridge_server: null
       rosduct: null
       std_msgs: null
@@ -2854,7 +2802,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_monitors: &id095
+  rasberry_monitors: &id093
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -2874,7 +2822,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_move_base: &id096
+  rasberry_move_base: &id094
     authors:
     - Jaime Pulido Fentanes
     deps: !!set
@@ -2891,7 +2839,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_navigation: &id097
+  rasberry_navigation: &id095
     authors: []
     deps: !!set
       amcl: null
@@ -2920,7 +2868,32 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_optimise: &id098
+  rasberry_networking: &id096
+    authors:
+    - gpdas
+    deps: !!set
+      actionlib_msgs: null
+      marvelmind_nav: null
+      mosquitto: null
+      mqtt_bridge: null
+      nav_msgs: null
+      rosbridge_server: null
+      rosduct: null
+      std_msgs: null
+      std_srvs: null
+      strands_navigation_msgs: null
+      thorvald_base: null
+      topic_tools: null
+      topological_navigation: null
+    description: !!python/unicode 'The rasberry_networking package'
+    license: MIT
+    maintainers:
+    - marc
+    name: rasberry_networking
+    repository: rasberry
+    status: source
+    url: null
+  rasberry_optimise: &id097
     authors: []
     deps: !!set
       actionlib: null
@@ -2952,7 +2925,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_people_perception: &id099
+  rasberry_people_perception: &id098
     authors: []
     deps: !!set
       bayes_people_tracker: null
@@ -2975,15 +2948,18 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_scheduling: &id100
+  rasberry_scheduling: &id099
     authors:
     - gpdas
     deps: !!set
       actionlib_msgs: null
+      diagnostic_msgs: null
+      geometry_msgs: null
       marvelmind_nav: null
       message_generation: null
       mqtt_bridge: null
       nav_msgs: null
+      rasberry_coordination: null
       rosbridge_server: null
       rosduct: null
       std_msgs: null
@@ -3000,7 +2976,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_snapshots: &id101
+  rasberry_snapshots: &id100
     authors: []
     deps: !!set
       message_generation: null
@@ -3017,7 +2993,7 @@ pkgs:
     repository: rasberry
     status: source
     url: null
-  rasberry_topological_utils: &id102
+  rasberry_topological_utils: &id101
     authors: []
     deps: !!set
       message_generation: null
@@ -3034,6 +3010,31 @@ pkgs:
     maintainers:
     - Adam Binch
     name: rasberry_topological_utils
+    repository: rasberry
+    status: source
+    url: null
+  rasberry_transportation: &id102
+    authors:
+    - gpdas
+    deps: !!set
+      actionlib_msgs: null
+      marvelmind_nav: null
+      message_generation: null
+      mqtt_bridge: null
+      nav_msgs: null
+      rosbridge_server: null
+      rosduct: null
+      std_msgs: null
+      std_srvs: null
+      strands_navigation_msgs: null
+      thorvald_base: null
+      topic_tools: null
+      topological_navigation: null
+    description: !!python/unicode 'The rasberry_transportation package'
+    license: MIT
+    maintainers:
+    - marc
+    name: rasberry_transportation
     repository: rasberry
     status: source
     url: null
@@ -6770,10 +6771,10 @@ repositories:
       camera_calibration: null
       control_msgs: null
       cv_bridge: null
+      diagnostic_msgs: null
       dwa_local_planner: null
       dynamic_reconfigure: null
       effort_controllers: null
-      espeak: null
       fake_localization: null
       gazebo_msgs: null
       gazebo_plugins: null
@@ -6800,6 +6801,8 @@ repositories:
       nmea_navsat_driver: null
       python-serial: null
       python-webpy: null
+      python-websocket: null
+      rasberry_coordination: null
       rasberry_data_collection: null
       robot_localization: null
       robot_state_publisher: null
@@ -6837,7 +6840,6 @@ repositories:
       persistent_topics: null
       polytunnel_navigation_actions: null
       rasberry_bringup: null
-      rasberry_coordination: null
       rasberry_des: null
       rasberry_docking: null
       rasberry_gazebo: null
@@ -6872,25 +6874,25 @@ repositories:
       rasberry_apps: *id081
       rasberry_bringup: *id082
       rasberry_calibration: *id083
-      rasberry_communications: *id084
-      rasberry_compliance: *id085
-      rasberry_coordination: *id086
-      rasberry_core: *id087
-      rasberry_core_sim: *id088
-      rasberry_des: *id089
-      rasberry_docking: *id090
-      rasberry_gazebo: *id091
-      rasberry_han: *id092
-      rasberry_home_gui: *id093
-      rasberry_interfacing: *id094
-      rasberry_monitors: *id095
-      rasberry_move_base: *id096
-      rasberry_navigation: *id097
-      rasberry_optimise: *id098
-      rasberry_people_perception: *id099
-      rasberry_scheduling: *id100
-      rasberry_snapshots: *id101
-      rasberry_topological_utils: *id102
+      rasberry_compliance: *id084
+      rasberry_core: *id085
+      rasberry_core_sim: *id086
+      rasberry_des: *id087
+      rasberry_docking: *id088
+      rasberry_gazebo: *id089
+      rasberry_han: *id090
+      rasberry_home_gui: *id091
+      rasberry_interfacing: *id092
+      rasberry_monitors: *id093
+      rasberry_move_base: *id094
+      rasberry_navigation: *id095
+      rasberry_networking: *id096
+      rasberry_optimise: *id097
+      rasberry_people_perception: *id098
+      rasberry_scheduling: *id099
+      rasberry_snapshots: *id100
+      rasberry_topological_utils: *id101
+      rasberry_transportation: *id102
       rasberry_uv: *id103
       rasberry_uv_sim: *id104
       toc: *id105

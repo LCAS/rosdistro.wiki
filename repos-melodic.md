@@ -694,10 +694,10 @@ depends on these other repositories: [`um7`](#um7)
 , [`strands_navigation`](#strands_navigation)
 , [`topological_navigation`](#topological_navigation)
 , [`slackeros`](#slackeros)
-, [`strands_perception_people`](#strands_perception_people)
+, [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
 , [`sentor`](#sentor)
 , [`robot_pose_publisher`](#robot_pose_publisher)
-, [`marvelmind_nav_lcas`](#marvelmind_nav_lcas)
+, [`strands_perception_people`](#strands_perception_people)
 , [`strands_webtools`](#strands_webtools)
 
 
@@ -711,11 +711,12 @@ depends on these other repositories: [`um7`](#um7)
 | [`rasberry_snapshots`](): _The rasberry_snapshots package_ | sadomqui |  | TODO |
 | [`rasberry_navigation`](): _The rasberry_navigation package_ | Marc Hanheide |  | MIT |
 | [`rasberry_core_sim`](): _The rasberry core sim package_ | Marc Hanheide |  | TODO |
+| [`rasberry_transportation`](): _The rasberry_transportation package_ | marc | gpdas | MIT |
 | [`rasberry_optimise`](): _The rasberry_optimise package_ | adam |  | TODO |
+| [`rasberry_networking`](): _The rasberry_networking package_ | marc | gpdas | MIT |
 | [`toc`](): _The toc package_ | Marc Hanheide |  | MIT |
 | [`rasberry_uv`](): _The rasberry_uv package_ | marc-hanheide | gpdas | TODO |
 | [`rasberry_bringup`](): _The rasberry_bringup package_ | Marc Hanheide | Marc Hanheide, gpdas | MIT |
-| [`rasberry_coordination`](): _The rasberry_coordination package_ | marc | gpdas | TODO |
 | [`rasberry`](): _The rasberry package_ | Marc Hanheide |  | TODO |
 | [`rasberry_docking`](): _The rasberry docking package for autonomous charging of Thorvald_ | Michael Hutchinson |  | MIT |
 | [`rasberry_calibration`](): _The rasberry_calibration package for calibrating Thorvald._ | Nikolas Tsagkopoulos |  | MIT |
@@ -727,7 +728,6 @@ depends on these other repositories: [`um7`](#um7)
 | [`rasberry_gazebo`](): _The rasberry_gazebo package_ | Marc Hanheide | Marc Hanheide, Adam Binch, Jaime Pulido Fentanes | MIT |
 | [`rasberry_topological_utils`](): _The rasberry_topological_utils package_ | Adam Binch |  | TODO |
 | [`rasberry_des`](): _The rasberry_des package_ | gpdas | gpdas | TODO |
-| [`rasberry_communications`](): _The rasberry_communications package_ | marc | gpdas | MIT |
 | [`rasberry_scheduling`](): _The rasberry_scheduling package_ | marc | gpdas | MIT |
 | [`rasberry_move_base`](): _The rasberry_move_base package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT |
 | [`rasberry_uv_sim`](): _The rasberry uv sim package_ | Marc Hanheide |  | TODO |
