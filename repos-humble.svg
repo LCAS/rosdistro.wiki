@@ -12,7 +12,7 @@
 <!-- aoc_navigation -->
 <g id="node1" class="node">
 <title>aoc_navigation</title>
-<g id="a_node1"><a xlink:href="https://github.com/LCAS/aoc_navigation.git" xlink:title="externals dependencies: action_msgs, angles, behaviortree_cpp_v3, builtin_interfaces, costmap_converter, costmap_converter_msgs, curl, cv_bridge, decomp_ros_msgs, decomp_rviz_plugins, diagnostic_updater, dwb_critics, eigen, geometry_msgs, grid_map_core, grid_map_msgs, grid_map_ros, image_transport, interactive_markers, kindr_ros, laser_geometry, libopenexr&#45;dev, libopenvdb, libopenvdb&#45;dev, libpcl&#45;all, message_filters, nav2_behavior_tree, nav2_behaviors, nav2_bringup, nav2_common, nav2_core, nav2_costmap_2d, nav2_msgs, nav2_util, nav_2d_utils, nav_msgs, pcl_conversions, pcl_msgs, pcl_ros, pluginlib, point_cloud_msg_wrapper, rcl_interfaces, rclcpp, rclcpp_action, rclcpp_components, rclcpp_lifecycle, rclpy, rosidl_default_generators, rosidl_default_runtime, rosidl_runtime_cpp, sensor_msgs, std_msgs, std_srvs, tf2, tf2_eigen, tf2_geometry_msgs, tf2_ros, tf2_sensor_msgs, tinyspline_ros, visualization_msgs, yaml&#45;cpp">
+<g id="a_node1"><a xlink:href="https://github.com/LCAS/aoc_navigation.git" xlink:title="externals dependencies: action_msgs, angles, behaviortree_cpp_v3, builtin_interfaces, costmap_converter, costmap_converter_msgs, curl, cv_bridge, decomp_ros_msgs, decomp_rviz_plugins, diagnostic_updater, dwb_critics, eigen, geometry_msgs, grid_map_core, grid_map_msgs, grid_map_ros, image_transport, interactive_markers, kindr_ros, laser_geometry, libopenexr&#45;dev, libopenvdb, libopenvdb&#45;dev, libpcl&#45;all, message_filters, nav2_behavior_tree, nav2_behaviors, nav2_bringup, nav2_common, nav2_core, nav2_costmap_2d, nav2_msgs, nav2_util, nav_2d_utils, nav_msgs, pcl_conversions, pcl_msgs, pcl_ros, pluginlib, point_cloud_msg_wrapper, rcl_interfaces, rclcpp, rclcpp_action, rclcpp_components, rclcpp_lifecycle, rclpy, rosidl_default_generators, rosidl_default_runtime, rosidl_runtime_cpp, sensor_msgs, std_msgs, std_srvs, tf2, tf2_eigen, tf2_geometry_msgs, tf2_ros, tf2_sensor_msgs, visualization_msgs, voronoi_layer, yaml&#45;cpp">
 <polygon fill="none" stroke="#aa0000" points="133,-555 130,-559 109,-559 106,-555 0,-555 0,-373 133,-373 133,-555"/>
 <text text-anchor="start" x="8" y="-540.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_navigation</text>
 <text text-anchor="start" x="8" y="-531.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
@@ -85,12 +85,14 @@
 <!-- aoc_tomato_farm -->
 <g id="node3" class="node">
 <title>aoc_tomato_farm</title>
-<g id="a_node3"><a xlink:href="https://github.com/LCAS/aoc_tomato_farm.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="790,-483 787,-487 766,-487 763,-483 641,-483 641,-445 790,-445 790,-483"/>
-<text text-anchor="start" x="649" y="-468.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_tomato_farm</text>
-<text text-anchor="start" x="649" y="-459.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="654" y="-459.6" font-family="Times,serif" font-style="italic" font-size="8.00">environment_template</text>
-<text text-anchor="start" x="714" y="-451.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node3"><a xlink:href="https://github.com/LCAS/aoc_tomato_farm.git" xlink:title="externals dependencies: rclcpp">
+<polygon fill="none" stroke="#aa0000" points="790,-487 787,-491 766,-491 763,-487 641,-487 641,-441 790,-441 790,-487"/>
+<text text-anchor="start" x="649" y="-472.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_tomato_farm</text>
+<text text-anchor="start" x="649" y="-463.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="654" y="-463.6" font-family="Times,serif" font-style="italic" font-size="8.00">gz_tomato_farm_generator</text>
+<text text-anchor="start" x="649" y="-455.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="654" y="-455.6" font-family="Times,serif" font-style="italic" font-size="8.00">tomato_farm_simulator</text>
+<text text-anchor="start" x="714" y="-447.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>

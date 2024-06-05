@@ -50,10 +50,10 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | [`rownav_msgs`](): _A package containing message definitions for rownav_local_planner._ | Vinnam Kim |  | Apache License 2.0 |
 | [`slam_ekf`](): _TODO: Package description_ | ji |  | TODO: License declaration |
 | [`spatio_temporal_voxel_layer`](): _The spatio-temporal 3D obstacle costmap package_ | Steve Macenski |  | LGPL v2.1 |
-| [`path_search_common_utility`](): _The path_search_common_utility package_ | Geesara |  | MIT |
 | [`planning_common_utility`](): _The planning_common_utility package_ | Wei Wang, Geesara |  | MIT |
-| [`behavioral_controller`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
 | [`nav2_robot_behavior`](): _nav2_robot_behavior_ | Geesara Kulathunga |  | MIT |
+| [`path_search_common_utility`](): _The path_search_common_utility package_ | Geesara |  | MIT |
+| [`behavioral_controller`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
 | [`nav2_rownav_planner`](): _TODO_ | Steve Macenski, Carlos Orduno |  | Apache-2.0, BSD-3-Clause |
 | [`rownav_local_planner`](http://wiki.ros.org/rownav_local_planner): _The rownav_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. The underlying method called Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime._ | Geesara | Christoph Rösmann, Geesara | BSD |
 | [`mpc_local_planner`](http://wiki.ros.org/mpc_local_planner): _The mpc_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. It provides a generic and versatile model predictive control implementation with minimum-time and quadratic-form receding-horizon configurations._ | Geesara | Christoph Rösmann, Geesara | GPLv3 |
@@ -80,7 +80,8 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
-| [`environment_template`](): _Template package for describing an agricultural enviornment_ | james |  | TODO: License declaration |
+| [`gz_tomato_farm_generator`](): _This package generates tomato farm data._ | paul | azazdeaz, paul, ayilmaz | MIT |
+| [`tomato_farm_simulator`](): _Tomato farm/glasshouse simulator package for Gazebo and Unity_ | paul | ayilmaz | MIT |
 ---
 
 # bayesian_topological_localisation
