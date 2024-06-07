@@ -242,8 +242,8 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
-, [`hunter_robot`](#hunter_robot)
+depends on these other repositories: [`hunter_robot`](#hunter_robot)
+, [`hunter_ros2`](#hunter_ros2)
 
 
 
@@ -450,19 +450,13 @@ Install using `apt install ros-humble-topological-navigation ros-humble-topologi
 ---
 
 # trimble_gnss_driver_ros2
+## Install from released Ubuntu packages
+Install using `apt install ros-humble-trimble-gnss-driver-ros2`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.0.1-1`** (via release repository: https://github.com/lcas-releases/trimble_gnss_driver_ros2.git)
+
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/trimble_gnss_driver_ros2.git (branch: `ros2`)
 
-
-## Install from source
-
-`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
-
-```
-- git:
-    local-name: trimble_gnss_driver_ros2
-    uri: https://github.com/LCAS/trimble_gnss_driver_ros2.git
-    version: ros2
-```
 
 
 
