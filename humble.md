@@ -242,8 +242,8 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_robot`](#hunter_robot)
-, [`hunter_ros2`](#hunter_ros2)
+depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
+, [`hunter_robot`](#hunter_robot)
 
 
 
@@ -447,6 +447,30 @@ Install using `apt install ros-humble-topological-navigation ros-humble-topologi
 | [`topological_navigation`](): _The ros2 topological_navigation package_ | Adam Binch, Marc Hanheide, James R Heselden | Jaime Pulido Fentanes, Adam Binch, Francesco Del Duchetto | MIT |
 | [`topological_navigation_msgs`](): _The ros2 topological_navigation_msgs package_ | Adam Binch, Jaime Pulido Fentanes, James R Heselden | Adam Binch, Jaime Pulido Fentanes | MIT |
 | [`topological_utils`](): _The ros2 topological_utils package_ | Jaime Pulido Fentanes, Marc Hanheide, James R Heselden | Jaime Pulido Fentanes, Gautham P Das | MIT |
+---
+
+# trimble_gnss_driver_ros2
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/trimble_gnss_driver_ros2.git (branch: `ros2`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: trimble_gnss_driver_ros2
+    uri: https://github.com/LCAS/trimble_gnss_driver_ros2.git
+    version: ros2
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`trimble_gnss_driver_ros2`](): _Trimble RTK-GNSS driver package for ROS2_ | Geesara, Ibrahim | Geesara | Apache License 2.0 |
 ---
 
 # ugv_sdk_ros2
