@@ -39,7 +39,6 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`common_utility`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
-| [`edtm_layer`](): _The spatio-temporal 3D obstacle costmap package_ | Steve Macenski |  | LGPL v2.1 |
 | [`mpc_local_planner_msgs`](http://wiki.ros.org/mpc_local_planner_msgs): _This package provides message types that are used by the package mpc_local_planner_ | Christoph Rösmann | Christoph Rösmann | GPLv3 |
 | [`perception_msgs`](): _A package containing message definitions for rownav_local_planner._ | Geesara |  | Apache License 2.0 |
 | [`euclidean_cluster`](): _The euclidean_cluster package_ | Geesara |  | Apache License 2.0 |
