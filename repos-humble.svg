@@ -276,8 +276,8 @@
 <!-- kiss_icp -->
 <g id="node13" class="node">
 <title>kiss_icp</title>
-<g id="a_node13"><a xlink:href="https://github.com/LCAS/kiss-icp.git" xlink:title="externals dependencies: ament_cmake, geometry_msgs, nav_msgs, rclcpp, rclcpp_components, rcutils, ros2launch, rviz2, sensor_msgs, sophus, std_msgs, tf2_ros">
-<polygon fill="none" stroke="#00aa00" points="1511.5,-349 1508.5,-353 1487.5,-353 1484.5,-349 1433.5,-349 1433.5,-311 1511.5,-311 1511.5,-349"/>
+<g id="a_node13"><a xlink:href="https://github.com/LCAS/kiss-icp.git" xlink:title="externals dependencies: eigen, geometry_msgs, nav_msgs, rclcpp, rclcpp_components, rcutils, robin&#45;map&#45;dev, ros2launch, rviz2, sensor_msgs, sophus, std_msgs, tbb, tf2_ros">
+<polygon fill="none" stroke="#aa0000" points="1511.5,-349 1508.5,-353 1487.5,-353 1484.5,-349 1433.5,-349 1433.5,-311 1511.5,-311 1511.5,-349"/>
 <text text-anchor="start" x="1441.5" y="-334.8" font-family="Times,serif" font-weight="bold" font-size="14.00">kiss_icp</text>
 <text text-anchor="start" x="1441.5" y="-325.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
 <text text-anchor="start" x="1446.5" y="-325.6" font-family="Times,serif" font-style="italic" font-size="8.00">kiss_icp</text>

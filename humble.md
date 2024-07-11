@@ -304,13 +304,19 @@ depends on these other repositories: [`ugv_sdk_ros2`](#ugv_sdk_ros2)
 ---
 
 # kiss_icp
-## Install from released Ubuntu packages
-Install using `apt install ros-humble-kiss-icp`.
-
-<img src="ubuntu.svg" height="12px"/> released version: **`0.4.1-1`** (via release repository: https://github.com/lcas-releases/kiss-icp.git)
-
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/kiss-icp.git (branch: `main`)
 
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: kiss_icp
+    uri: https://github.com/LCAS/kiss-icp.git
+    version: main
+```
 
 
 
