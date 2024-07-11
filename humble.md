@@ -242,8 +242,8 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_robot`](#hunter_robot)
-, [`hunter_ros2`](#hunter_ros2)
+depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
+, [`hunter_robot`](#hunter_robot)
 
 
 
@@ -301,6 +301,24 @@ depends on these other repositories: [`ugv_sdk_ros2`](#ugv_sdk_ros2)
 | ------- | ---------- | ------- | ------- |
 | [`hunter_base`](): _Hunter Base_ | TODO | TODO | BSD |
 | [`hunter_msgs`](): _Messages for Mobile Robots from Weston Robot/AgileX Robotics_ | TODO | TODO | BSD |
+---
+
+# kiss_icp
+## Install from released Ubuntu packages
+Install using `apt install ros-humble-kiss-icp`.
+
+<img src="ubuntu.svg" height="12px"/> released version: **`0.4.1-1`** (via release repository: https://github.com/lcas-releases/kiss-icp.git)
+
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/kiss-icp.git (branch: `main`)
+
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`kiss_icp`](): _KISS-ICP ROS 2 Wrapper_ | ivizzo |  | MIT |
 ---
 
 # lcas_teaching
