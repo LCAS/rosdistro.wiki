@@ -402,7 +402,7 @@ Install using `apt install ros-humble-libfranka`.
 | [`astra_camera_msgs`](): _A package containing orbbec camera messages definitions._ | Joe Dong |  | all copyrights reserved |
 | [`astra_camera`](): _TODO: Package description_ | Joe Dong |  | TODO: License declaration |
 | [`limo_description`](): _TODO: Package description_ | q |  | TODO: License declaration |
-| [`limo_gazebosim`](): _TODO: Package description_ | ros |  | TODO: License declaration |
+| [`limo_gazebosim`](): _The Gazebo simulation of the AgileX Limo Robot_ | Marc Hanheide |  | Apache License 2.0 |
 | [`limo_msgs`](): _message for limo base_ | tx |  | BSD |
 | [`limo_base`](): _The limo base ros2 package_ | tangxi |  | Apache License 2.0 |
 | [`limo_bringup`](): _The limo_bringup package_ | qie |  | TODO: License declaration |
