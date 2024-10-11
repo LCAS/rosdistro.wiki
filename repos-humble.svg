@@ -136,18 +136,20 @@
 <!-- dogtooth_robot -->
 <g id="node6" class="node">
 <title>dogtooth_robot</title>
-<g id="a_node6"><a xlink:href="https://github.com/LCAS/dogtooth_robot.git" xlink:title="externals dependencies: backward_ros, controller_interface, controller_manager, diff_drive_controller, generate_parameter_library, geometry_msgs, hardware_interface, joint_state_broadcaster, joint_state_publisher, nav_msgs, pluginlib, rclcpp, rclcpp_lifecycle, rcpputils, realtime_tools, robot_state_publisher, ros2_control, tf2, tf2_msgs, xacro">
-<polygon fill="none" stroke="#aa0000" points="821.5,-191 818.5,-195 797.5,-195 794.5,-191 685.5,-191 685.5,-129 821.5,-129 821.5,-191"/>
-<text text-anchor="start" x="693.5" y="-176.8" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_robot</text>
-<text text-anchor="start" x="693.5" y="-167.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="698.5" y="-167.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_base</text>
-<text text-anchor="start" x="693.5" y="-159.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="698.5" y="-159.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_controller</text>
-<text text-anchor="start" x="693.5" y="-151.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="698.5" y="-151.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_description</text>
-<text text-anchor="start" x="693.5" y="-143.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="698.5" y="-143.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_gazebo</text>
-<text text-anchor="start" x="752" y="-135.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node6"><a xlink:href="https://github.com/LCAS/dogtooth_robot.git" xlink:title="externals dependencies: action_msgs, backward_ros, builtin_interfaces, controller_interface, controller_manager, diff_drive_controller, generate_parameter_library, geometry_msgs, hardware_interface, joint_state_broadcaster, joint_state_publisher, nav_msgs, pluginlib, rclcpp, rclcpp_lifecycle, rcpputils, realtime_tools, robot_state_publisher, ros2_control, rosidl_default_runtime, std_msgs, tf2, tf2_msgs, xacro">
+<polygon fill="none" stroke="#aa0000" points="821.5,-195 818.5,-199 797.5,-199 794.5,-195 685.5,-195 685.5,-125 821.5,-125 821.5,-195"/>
+<text text-anchor="start" x="693.5" y="-180.8" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_robot</text>
+<text text-anchor="start" x="693.5" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="698.5" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_base</text>
+<text text-anchor="start" x="693.5" y="-163.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="698.5" y="-163.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_controller</text>
+<text text-anchor="start" x="693.5" y="-155.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="698.5" y="-155.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_description</text>
+<text text-anchor="start" x="693.5" y="-147.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="698.5" y="-147.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_gazebo</text>
+<text text-anchor="start" x="693.5" y="-139.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="698.5" y="-139.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_msgs</text>
+<text text-anchor="start" x="752" y="-131.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -155,8 +157,8 @@
 <g id="edge3" class="edge">
 <title>dogtooth_platform&#45;&gt;dogtooth_robot</title>
 <g id="a_edge3"><a xlink:href="https://github.com/LCAS/dogtooth_robot.git" xlink:title="&quot;dogtooth_platform&quot; requires:&#10; &#160;dogtooth_robot">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M753.5,-331.84C753.5,-298.55 753.5,-240.68 753.5,-201.63"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="757,-201.14 753.5,-191.14 750,-201.14 757,-201.14"/>
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M753.5,-331.84C753.5,-299.56 753.5,-244.17 753.5,-205.23"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="757,-205.22 753.5,-195.22 750,-205.22 757,-205.22"/>
 </a>
 </g>
 </g>

@@ -166,9 +166,10 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`dogtooth_base`](): _TODO: Package description_ | Hariharan Arunachalam | Hariharan Arunachalam | TODO: License declaration |
-| [`dogtooth_controller`](): _Controller for a Dogtooth Robot._ | Hariharan Arunachalam | Dr.-Ing. Denis Štogl, Hariharan Arunachalam | Apache License 2.0 |
 | [`dogtooth_description`](): _URDF Description package for dogtooth_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | MIT |
 | [`dogtooth_gazebo`](): _TODO: Package description_ | ibrahim, Hariharan Arunachalam | Hariharan Arunachalam | TODO: License declaration |
+| [`dogtooth_msgs`](): _Message and service types: custom messages and services for Dogtooth packages for ROS2_ | Geesara | Geesara | Apache 2.0 |
+| [`dogtooth_controller`](): _Controller for a Dogtooth Robot._ | Hariharan Arunachalam | Dr.-Ing. Denis Štogl, Hariharan Arunachalam | Apache License 2.0 |
 ---
 
 # flir_camera_driver
