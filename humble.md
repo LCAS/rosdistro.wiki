@@ -14,6 +14,110 @@ after having enabled the repositories.
 
 ---
 
+# SegmentAnything3D
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/SegmentAnything3D.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: SegmentAnything3D
+    uri: https://github.com/LCAS/SegmentAnything3D.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+---
+
+# aoc_calibration
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/aoc_calibration.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: aoc_calibration
+    uri: https://github.com/LCAS/aoc_calibration.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`aoc_camera_calibrator`](): _AOC camera calibration package_ | ayilmaz |  | Apache 2.0 |
+---
+
+# aoc_distro
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/aoc_distro.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: aoc_distro
+    uri: https://github.com/LCAS/aoc_distro.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+---
+
+# aoc_hri_ros2_pkg
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/aoc_hri_ros2_pkg.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: aoc_hri_ros2_pkg
+    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
+    version: main
+- git:
+    local-name: ultralytics_ros
+    uri: https://github.com/LCAS/ultralytics_ros.git
+    version: humble-devel
+```
+
+## Repository dependencies
+depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`human_lidar_det_uol`](): _TODO: Package description_ | prabuddhi |  | Apache-2.0 |
+| [`human_rgbd_det_uol`](): _Human RGB-D detection package_ | Your Name |  | Apache-2.0 |
+| [`human_tracker_uol`](): _TODO: Package description_ | prabuddhi |  | Apache-2.0 |
+| [`human_camlidar_det_uol`](): _Human RGB-D detection package_ | Your Name |  | Apache-2.0 |
+---
+
 # aoc_navigation
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/aoc_navigation.git (branch: `humble_dev`)
 
@@ -59,6 +163,29 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | [`mpc_local_planner`](http://wiki.ros.org/mpc_local_planner): _The mpc_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. It provides a generic and versatile model predictive control implementation with minimum-time and quadratic-form receding-horizon configurations._ | Geesara | Christoph Rösmann, Geesara | GPLv3 |
 ---
 
+# aoc_safety
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/aoc_safety.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: aoc_safety
+    uri: https://github.com/LCAS/aoc_safety.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+---
+
 # aoc_tomato_farm
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/aoc_tomato_farm.git (branch: `main`)
 
@@ -82,6 +209,30 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | ------- | ---------- | ------- | ------- |
 | [`gz_tomato_farm_generator`](): _This package generates tomato farm data._ | paul | azazdeaz, paul, ayilmaz | MIT |
 | [`tomato_farm_simulator`](): _Tomato farm/glasshouse simulator package for Gazebo and Unity_ | paul | ayilmaz | MIT |
+---
+
+# autonomy_metrics_logger
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/autonomy_metrics_logger.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: autonomy_metrics_logger
+    uri: https://github.com/LCAS/autonomy_metrics_logger.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`autonomy_metrics`](): _A centralized package provides a logging node designed to track and record all operational events of robots_ | Ibrahim |  | Apache 2.0 |
 ---
 
 # bayesian_topological_localisation
@@ -199,6 +350,66 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 | [`spinnaker_synchronized_camera_driver`](): _ROS2 driver for synchronized flir cameras using the Spinnaker SDK_ | Bernd Pfrommer |  | Apache-2 |
 ---
 
+# franka_arm_ros2
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/franka_arm_ros2.git (branch: `humble`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: franka_arm_ros2
+    uri: https://github.com/LCAS/franka_arm_ros2.git
+    version: humble
+```
+
+## Repository dependencies
+depends on these other repositories: [`libfranka_lcas`](#libfranka_lcas)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`franka_bringup`](): _Package with launch files and run-time configurations for using Franka Emika research robots with ros2_control_ | Franka Emika GmbH |  | Apache 2.0 |
+| [`franka_description`](): _franka_description contains URDF files and meshes of Franka Emika robots_ | Franka Emika GmbH | Franka Emika GmbH | Apache 2.0 |
+| [`franka_moveit_config`](): _Contains Moveit2 configuration files for Franka Emika research robots_ | Franka Emika GmbH |  | Apache 2.0 |
+| [`franka_msgs`](): _franka_msgs provides messages and actions specific to Franka Emika research robots_ | Franka Emika GmbH | Franka Emika GmbH | Apache 2.0 |
+| [`franka_control2`](): _TODO: Package description_ | mirmi |  | Apache-2.0 |
+| [`franka_example_controllers`](): _&gt;franka_example_controllers provides example code for controlling Franka Emika research robots with ros2_control_ | Franka Emika GmbH |  | Apache 2.0 |
+| [`franka_gripper`](): _This package implements the franka gripper of type Franka Hand for the use in ROS2_ | Franka Emika GmbH |  | Apache 2.0 |
+| [`franka_hardware`](): _franka_hardware provides hardware interfaces for using Franka Emika research robots with ros2_control_ | Franka Emika GmbH |  | Apache 2.0 |
+| [`franka_semantic_components`](): _TODO: Package description_ | mirmi |  | Apache-2.0 |
+| [`franka_robot_state_broadcaster`](): _Broadcaster to publish FrankaState_ | Seongjin Bien |  | Apache-2.0 |
+---
+
+# fruit_detector
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/fruit_detector.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: fruit_detector
+    uri: https://github.com/LCAS/fruit_detector.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`aoc_fruit_detector`](): _AOC Fruit Detector package, part of Agri-OpenCore (AOC) project_ | A.Yilmaz |  | Apache-2.0 |
+---
+
 # human_detection_rgbd_camera
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/human_detection_rgbd_camera.git (branch: `main`)
 
@@ -212,7 +423,14 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
     local-name: human_detection_rgbd_camera
     uri: https://github.com/LCAS/human_detection_rgbd_camera.git
     version: main
+- git:
+    local-name: ultralytics_ros
+    uri: https://github.com/LCAS/ultralytics_ros.git
+    version: humble-devel
 ```
+
+## Repository dependencies
+depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
 
 
 
@@ -243,8 +461,8 @@ depends on these other repositories: [`dogtooth_robot`](#dogtooth_robot)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_robot`](#hunter_robot)
-, [`hunter_ros2`](#hunter_ros2)
+depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
+, [`hunter_robot`](#hunter_robot)
 
 
 
@@ -436,6 +654,109 @@ Install using `apt install ros-humble-libfranka`.
 | [`ros2_livox_simulation`](): _TODO: Package description_ | rsc, Lihan Chen |  | TODO: License declaration |
 ---
 
+# moveit2_commander_recorder
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/moveit2_commander_recorder.git (branch: `humble-dev`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: moveit2_commander_recorder
+    uri: https://github.com/LCAS/moveit2_commander_recorder.git
+    version: humble-dev
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`moveit2_commander_recorder`](): _Moveit2-based next pose command for Franka Arm_ | ayilmaz | ayilmaz | Apache 2.0 |
+---
+
+# pcl_density_estimator
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/pcl_density_estimator.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: pcl_density_estimator
+    uri: https://github.com/LCAS/pcl_density_estimator.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`pcl_density_estimator`](): _ROS2 package for point cloud density estimation using PCL_ | ayilmaz |  | Apache License 2.0 |
+---
+
+# ros2_topic_monitor
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ros2_topic_monitor.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: ros2_topic_monitor
+    uri: https://github.com/LCAS/ros2_topic_monitor.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`ros2_topic_monitor`](): _ROS2 package to monitor multiple topics and update a GUI_ | ibrahim hroob |  | Apache License 2.0 |
+---
+
+# ros2_zed_multi_camera
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ros2_zed_multi_camera.git (branch: `master`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: ros2_zed_multi_camera
+    uri: https://github.com/LCAS/ros2_zed_multi_camera.git
+    version: master
+- git:
+    local-name: zed_ros2_wrapper
+    uri: https://github.com/LCAS/zed-ros2-wrapper.git
+    version: master
+```
+
+## Repository dependencies
+depends on these other repositories: [`zed_ros2_wrapper`](#zed_ros2_wrapper)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`zed_multi_camera`](https://www.stereolabs.com/): _This package is a tutorial showing how to configure a multi-camera system._ | STEREOLABS |  | Apache License 2.0 |
+---
+
 # sandbox
 ## Install from released Ubuntu packages
 Install using `apt install ros-humble-colcon-test-pkg`.
@@ -452,6 +773,30 @@ Install using `apt install ros-humble-colcon-test-pkg`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`colcon_test_pkg`](): _sandbox_ | Marc Hanheide | Marc Hanheide | MIT |
+---
+
+# scans_merger
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/scans_merger.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: scans_merger
+    uri: https://github.com/LCAS/scans_merger.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`scans_merger`](): _A ROS 2 package for merging multiple point cloud scan topics into a single point cloud output._ | ibrahim |  | Apache-2.0 |
 ---
 
 # topological_navigation
@@ -508,6 +853,54 @@ Install using `apt install ros-humble-ugv-sdk`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`ugv_sdk`](https://www.westonrobot.com/): _Weston Robot Platform SDK_ | Ruixiang Du | Ruixiang Du | BSD |
+---
+
+# ultralytics_ros
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/ultralytics_ros.git (branch: `humble-devel`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: ultralytics_ros
+    uri: https://github.com/LCAS/ultralytics_ros.git
+    version: humble-devel
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`ultralytics_ros`](): _The ultralytics_ros package_ | Alpaca-zip |  | AGPL-3.0 |
+---
+
+# viewpoint_generator
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/viewpoint_generator.git (branch: `humble-dev`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: viewpoint_generator
+    uri: https://github.com/LCAS/viewpoint_generator.git
+    version: humble-dev
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`viewpoint_generator`](): _Publish Lattice points (viewpoints array) for robot arm_ | Abdurrahman Yilmaz |  | Apache 2.0 |
 ---
 
 # zed_ros2_wrapper
