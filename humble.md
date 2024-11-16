@@ -74,7 +74,25 @@ after having enabled the repositories.
     local-name: aoc_distro
     uri: https://github.com/LCAS/aoc_distro.git
     version: main
+- git:
+    local-name: ros2_topic_monitor
+    uri: https://github.com/LCAS/ros2_topic_monitor.git
+    version: main
+- git:
+    local-name: scans_merger
+    uri: https://github.com/LCAS/scans_merger.git
+    version: main
+- git:
+    local-name: pcl_density_estimator
+    uri: https://github.com/LCAS/pcl_density_estimator.git
+    version: main
 ```
+
+## Repository dependencies
+depends on these other repositories: [`ros2_topic_monitor`](#ros2_topic_monitor)
+, [`scans_merger`](#scans_merger)
+, [`pcl_density_estimator`](#pcl_density_estimator)
+, [`topological_navigation`](#topological_navigation)
 
 
 
@@ -82,6 +100,7 @@ after having enabled the repositories.
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`aoc_distro`](): _The aoc_distro package is a distribution package that integrates multiple dependencies for an autonomous operations system._ | Ibrahim Hroob |  | Apache-2.0 |
 ---
 
 # aoc_hri_ros2_pkg
@@ -184,6 +203,30 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+---
+
+# aoc_strawberry_scenario
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/aoc_strawberry_scenario.git (branch: `humble_dev`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: aoc_strawberry_scenario
+    uri: https://github.com/LCAS/aoc_strawberry_scenario.git
+    version: humble_dev
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`aoc_strawberry_scenario_bringup`](): _The aoc_strawberry_scenario_bringup package_ | Geesara Kulathunga | GPrathap | MIT |
 ---
 
 # aoc_tomato_farm
@@ -461,8 +504,8 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
-, [`hunter_robot`](#hunter_robot)
+depends on these other repositories: [`hunter_robot`](#hunter_robot)
+, [`hunter_ros2`](#hunter_ros2)
 
 
 
