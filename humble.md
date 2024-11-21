@@ -75,75 +75,75 @@ after having enabled the repositories.
     uri: https://github.com/LCAS/aoc_distro.git
     version: main
 - git:
-    local-name: fruit_detector
-    uri: https://github.com/LCAS/fruit_detector.git
+    local-name: pcl_density_estimator
+    uri: https://github.com/LCAS/pcl_density_estimator.git
     version: main
 - git:
     local-name: aoc_calibration
     uri: https://github.com/LCAS/aoc_calibration.git
     version: main
 - git:
-    local-name: dogtooth_platform
-    uri: https://github.com/LCAS/dogtooth_platform.git
-    version: main
-- git:
     local-name: viewpoint_generator
     uri: https://github.com/LCAS/viewpoint_generator.git
     version: humble-dev
 - git:
-    local-name: aoc_tomato_farm
-    uri: https://github.com/LCAS/aoc_tomato_farm.git
-    version: main
-- git:
-    local-name: hunter_platform
-    uri: https://github.com/LCAS/hunter_platform.git
-    version: main
-- git:
-    local-name: aoc_hri_ros2_pkg
-    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
-    version: main
-- git:
-    local-name: human_detection_rgbd_camera
-    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
+    local-name: ros2_topic_monitor
+    uri: https://github.com/LCAS/ros2_topic_monitor.git
     version: main
 - git:
     local-name: scans_merger
     uri: https://github.com/LCAS/scans_merger.git
     version: main
 - git:
+    local-name: aoc_tomato_farm
+    uri: https://github.com/LCAS/aoc_tomato_farm.git
+    version: main
+- git:
+    local-name: fruit_detector
+    uri: https://github.com/LCAS/fruit_detector.git
+    version: main
+- git:
     local-name: autonomy_metrics_logger
     uri: https://github.com/LCAS/autonomy_metrics_logger.git
+    version: main
+- git:
+    local-name: hunter_platform
+    uri: https://github.com/LCAS/hunter_platform.git
     version: main
 - git:
     local-name: aoc_strawberry_scenario
     uri: https://github.com/LCAS/aoc_strawberry_scenario.git
     version: humble_dev
 - git:
-    local-name: ros2_topic_monitor
-    uri: https://github.com/LCAS/ros2_topic_monitor.git
+    local-name: human_detection_rgbd_camera
+    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
     version: main
 - git:
-    local-name: pcl_density_estimator
-    uri: https://github.com/LCAS/pcl_density_estimator.git
+    local-name: dogtooth_platform
+    uri: https://github.com/LCAS/dogtooth_platform.git
+    version: main
+- git:
+    local-name: aoc_hri_ros2_pkg
+    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
     version: main
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`fruit_detector`](#fruit_detector)
-, [`aoc_calibration`](#aoc_calibration)
-, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
-, [`dogtooth_platform`](#dogtooth_platform)
-, [`viewpoint_generator`](#viewpoint_generator)
-, [`aoc_tomato_farm`](#aoc_tomato_farm)
-, [`hunter_platform`](#hunter_platform)
-, [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
-, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
-, [`scans_merger`](#scans_merger)
-, [`autonomy_metrics_logger`](#autonomy_metrics_logger)
-, [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
-, [`ros2_topic_monitor`](#ros2_topic_monitor)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
 , [`pcl_density_estimator`](#pcl_density_estimator)
-, [`topological_navigation`](#topological_navigation)
+, [`aoc_calibration`](#aoc_calibration)
+, [`viewpoint_generator`](#viewpoint_generator)
+, [`ros2_topic_monitor`](#ros2_topic_monitor)
+, [`scans_merger`](#scans_merger)
+, [`aoc_tomato_farm`](#aoc_tomato_farm)
+, [`fruit_detector`](#fruit_detector)
+, [`autonomy_metrics_logger`](#autonomy_metrics_logger)
+, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
+, [`hunter_platform`](#hunter_platform)
+, [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
+, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
+, [`dogtooth_platform`](#dogtooth_platform)
+, [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
 
 
 
@@ -555,8 +555,8 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
-, [`hunter_robot`](#hunter_robot)
+depends on these other repositories: [`hunter_robot`](#hunter_robot)
+, [`hunter_ros2`](#hunter_ros2)
 
 
 
