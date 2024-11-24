@@ -75,44 +75,16 @@ after having enabled the repositories.
     uri: https://github.com/LCAS/aoc_distro.git
     version: main
 - git:
-    local-name: ros2_topic_monitor
-    uri: https://github.com/LCAS/ros2_topic_monitor.git
-    version: main
-- git:
-    local-name: fruit_detector
-    uri: https://github.com/LCAS/fruit_detector.git
-    version: main
-- git:
-    local-name: dogtooth_platform
-    uri: https://github.com/LCAS/dogtooth_platform.git
-    version: main
-- git:
-    local-name: aoc_tomato_farm
-    uri: https://github.com/LCAS/aoc_tomato_farm.git
+    local-name: hunter_platform
+    uri: https://github.com/LCAS/hunter_platform.git
     version: main
 - git:
     local-name: scans_merger
     uri: https://github.com/LCAS/scans_merger.git
     version: main
 - git:
-    local-name: viewpoint_generator
-    uri: https://github.com/LCAS/viewpoint_generator.git
-    version: humble-dev
-- git:
-    local-name: human_detection_rgbd_camera
-    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
-    version: main
-- git:
-    local-name: hunter_platform
-    uri: https://github.com/LCAS/hunter_platform.git
-    version: main
-- git:
     local-name: aoc_hri_ros2_pkg
     uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
-    version: main
-- git:
-    local-name: autonomy_metrics_logger
-    uri: https://github.com/LCAS/autonomy_metrics_logger.git
     version: main
 - git:
     local-name: aoc_calibration
@@ -123,27 +95,55 @@ after having enabled the repositories.
     uri: https://github.com/LCAS/pcl_density_estimator.git
     version: main
 - git:
+    local-name: ros2_topic_monitor
+    uri: https://github.com/LCAS/ros2_topic_monitor.git
+    version: main
+- git:
+    local-name: autonomy_metrics_logger
+    uri: https://github.com/LCAS/autonomy_metrics_logger.git
+    version: main
+- git:
+    local-name: aoc_tomato_farm
+    uri: https://github.com/LCAS/aoc_tomato_farm.git
+    version: main
+- git:
+    local-name: volumetric_viewpoint_planner
+    uri: https://github.com/LCAS/volumetric_viewpoint_planner.git
+    version: main
+- git:
     local-name: aoc_strawberry_scenario
     uri: https://github.com/LCAS/aoc_strawberry_scenario.git
     version: humble_dev
+- git:
+    local-name: dogtooth_platform
+    uri: https://github.com/LCAS/dogtooth_platform.git
+    version: main
+- git:
+    local-name: human_detection_rgbd_camera
+    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
+    version: main
+- git:
+    local-name: fruit_detector
+    uri: https://github.com/LCAS/fruit_detector.git
+    version: main
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`ros2_topic_monitor`](#ros2_topic_monitor)
-, [`fruit_detector`](#fruit_detector)
-, [`dogtooth_platform`](#dogtooth_platform)
-, [`aoc_tomato_farm`](#aoc_tomato_farm)
-, [`scans_merger`](#scans_merger)
-, [`viewpoint_generator`](#viewpoint_generator)
+depends on these other repositories: [`hunter_platform`](#hunter_platform)
 , [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
-, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
-, [`hunter_platform`](#hunter_platform)
+, [`scans_merger`](#scans_merger)
 , [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
-, [`autonomy_metrics_logger`](#autonomy_metrics_logger)
 , [`aoc_calibration`](#aoc_calibration)
 , [`pcl_density_estimator`](#pcl_density_estimator)
+, [`ros2_topic_monitor`](#ros2_topic_monitor)
+, [`autonomy_metrics_logger`](#autonomy_metrics_logger)
 , [`topological_navigation`](#topological_navigation)
+, [`aoc_tomato_farm`](#aoc_tomato_farm)
+, [`volumetric_viewpoint_planner`](#volumetric_viewpoint_planner)
 , [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
+, [`dogtooth_platform`](#dogtooth_platform)
+, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
+, [`fruit_detector`](#fruit_detector)
 
 
 
@@ -201,10 +201,35 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
     local-name: aoc_navigation
     uri: https://github.com/LCAS/aoc_navigation.git
     version: humble_dev
+- git:
+    local-name: decomp_ros
+    uri: https://github.com/LCAS/DecompROS.git
+    version: v0.0.0
+- git:
+    local-name: tinyspline_ros
+    uri: https://github.com/LCAS/tinyspline_ros.git
+    version: humble_dev
+- git:
+    local-name: kindr_humble
+    uri: https://github.com/LCAS/kindr_humble.git
+    version: v0.0.1
+- git:
+    local-name: point_cloud_msg_wrapper
+    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
+    version: master
+- git:
+    local-name: costmap_converter
+    uri: https://github.com/rst-tu-dortmund/costmap_converter.git
+    version: 0.1.2
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`topological_navigation`](#topological_navigation)
+depends on these other repositories: [`decomp_ros`](#decomp_ros)
+, [`tinyspline_ros`](#tinyspline_ros)
+, [`kindr_humble`](#kindr_humble)
+, [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
+, [`topological_navigation`](#topological_navigation)
+, [`costmap_converter`](#costmap_converter)
 
 
 
@@ -273,12 +298,17 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
     local-name: aoc_navigation
     uri: https://github.com/LCAS/aoc_navigation.git
     version: humble_dev
+- git:
+    local-name: point_cloud_msg_wrapper
+    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
+    version: master
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
-, [`topological_navigation`](#topological_navigation)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
 , [`aoc_navigation`](#aoc_navigation)
+, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
+, [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
 
 
 
@@ -363,6 +393,56 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`bayesian_topological_localisation`](): _The ros2 bayesian_topological_localisation package_ | Francesco Del Duchetto, James R Heselden | Francesco Del Duchetto | MIT |
+---
+
+# costmap_converter
+<img src="git.svg" height="12px"/> source code: https://github.com/rst-tu-dortmund/costmap_converter.git (branch: `0.1.2`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: costmap_converter
+    uri: https://github.com/rst-tu-dortmund/costmap_converter.git
+    version: 0.1.2
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`costmap_converter_msgs`](): _Package containing message types for costmap conversion_ | Christoph Rösmann |  | BSD |
+| [`costmap_converter`](http://wiki.ros.org/costmap_converter): _A ros package that includes plugins and nodes to convert occupied costmap2d cells to primitive types._ | Christoph Rösmann | Christoph Rösmann, Franz Albers, Otniel Rinaldo | BSD |
+---
+
+# decomp_ros
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/DecompROS.git (branch: `v0.0.0`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: decomp_ros
+    uri: https://github.com/LCAS/DecompROS.git
+    version: v0.0.0
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`decomp_ros_msgs`](): _The decomp_ros_msgs package_ | sikang, Geesara |  | TODO |
+| [`decomp_rviz_plugins`](): _The decomp_rviz_plugins package_ | sikang, Geesara |  | TODO |
 ---
 
 # dogtooth_platform
@@ -513,6 +593,30 @@ depends on these other repositories: [`libfranka_lcas`](#libfranka_lcas)
 | [`aoc_fruit_detector`](): _AOC Fruit Detector package, part of Agri-OpenCore (AOC) project_ | A.Yilmaz |  | Apache-2.0 |
 ---
 
+# gofar_navigation
+<img src="git.svg" height="12px"/> source code: https://github.com/amieo-ra/gofar_navigation (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: gofar_navigation
+    uri: https://github.com/amieo-ra/gofar_navigation
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`gofar_navigation_msgs`](): _A package containing message definitions for rownav_local_planner._ | Geesara |  | Apache License 2.0 |
+---
+
 # human_detection_rgbd_camera
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/human_detection_rgbd_camera.git (branch: `main`)
 
@@ -564,8 +668,8 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_robot`](#hunter_robot)
-, [`hunter_ros2`](#hunter_ros2)
+depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
+, [`hunter_robot`](#hunter_robot)
 
 
 
@@ -623,6 +727,33 @@ depends on these other repositories: [`ugv_sdk_ros2`](#ugv_sdk_ros2)
 | ------- | ---------- | ------- | ------- |
 | [`hunter_base`](): _Hunter Base_ | TODO | TODO | BSD |
 | [`hunter_msgs`](): _Messages for Mobile Robots from Weston Robot/AgileX Robotics_ | TODO | TODO | BSD |
+---
+
+# kindr_humble
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/kindr_humble.git (branch: `v0.0.1`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: kindr_humble
+    uri: https://github.com/LCAS/kindr_humble.git
+    version: v0.0.1
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`kindr_msgs`](https://github.com/anybotics/kindr_ros): _Kindr common msgs_ | Remo Diethelm, Philipp Leemann | Peter Fankhauser | BSD |
+| [`kindr_ros`](https://github.com/anybotics/kindr_ros): _The kindr_ros package_ | Remo Diethelm, Philipp Leemann | Christian Gehring | BSD |
+| [`kindr_rviz_plugins`](https://github.com/anybotics/kindr_ros): _Plugins for visualizing kindr objects in rviz._ | Remo Diethelm, Philipp Leemann | Remo Diethelm | BSD |
+| [`multi_dof_joint_trajectory_rviz_plugins`](https://github.com/anybotics/kindr_ros): _Plugins for visualizing trajectory_msgs/MultiDOFJointTrajectory in rviz._ | Remo Diethelm, Samuel Bachmann | Remo Diethelm | BSD |
 ---
 
 # kiss_icp
@@ -757,6 +888,84 @@ Install using `apt install ros-humble-libfranka`.
 | [`ros2_livox_simulation`](): _TODO: Package description_ | rsc, Lihan Chen |  | TODO: License declaration |
 ---
 
+# livox_laser_simulation_ros2
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/livox_laser_simulation_ros2 (branch: `v0.0.0`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: livox_laser_simulation_ros2
+    uri: https://github.com/LCAS/livox_laser_simulation_ros2
+    version: v0.0.0
+- git:
+    local-name: livox_ros_driver2
+    uri: https://github.com/LCAS/livox_ros_driver2.git
+    version: v0.0.0
+```
+
+## Repository dependencies
+depends on these other repositories: [`livox_ros_driver2`](#livox_ros_driver2)
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`ros2_livox_simulation`](): _TODO: Package description_ | rsc, Lihan Chen |  | TODO: License declaration |
+---
+
+# livox_ros_driver2
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/livox_ros_driver2.git (branch: `v0.0.0`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: livox_ros_driver2
+    uri: https://github.com/LCAS/livox_ros_driver2.git
+    version: v0.0.0
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`livox_ros_driver2`](): _The ROS device driver for Livox 3D LiDARs, for ROS2_ | feng |  | MIT |
+---
+
+# meshroom_CLI
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/meshroom_CLI.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: meshroom_CLI
+    uri: https://github.com/LCAS/meshroom_CLI.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+---
+
 # moveit2_commander_recorder
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/moveit2_commander_recorder.git (branch: `humble-dev`)
 
@@ -781,6 +990,30 @@ Install using `apt install ros-humble-libfranka`.
 | [`moveit2_commander_recorder`](): _Moveit2-based next pose command for Franka Arm_ | ayilmaz | ayilmaz | Apache 2.0 |
 ---
 
+# mqtt_ros2
+<img src="git.svg" height="12px"/> source code: https://github.com/amieo-ra/mqtt_ros2 (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: mqtt_ros2
+    uri: https://github.com/amieo-ra/mqtt_ros2
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`mqtt_ros2`](): _A package to allow the ROS2 Hunter to communicate to the Coordinator via mqtt_ | Amie |  | Apache License 2.0 |
+---
+
 # pcl_density_estimator
 <img src="git.svg" height="12px"/> source code: https://github.com/LCAS/pcl_density_estimator.git (branch: `main`)
 
@@ -803,6 +1036,54 @@ Install using `apt install ros-humble-libfranka`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`pcl_density_estimator`](): _ROS2 package for point cloud density estimation using PCL_ | ayilmaz |  | Apache License 2.0 |
+---
+
+# point_cloud_msg_wrapper
+<img src="git.svg" height="12px"/> source code: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git (branch: `master`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: point_cloud_msg_wrapper
+    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
+    version: master
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`point_cloud_msg_wrapper`](): _A point cloud message wrapper that allows for simple and safe PointCloud2 msg usage_ | Apex.AI, Inc. | Igor Bogoslavskyi, M. Fatih Cırıt | Apache 2.0 |
+---
+
+# rasberry_coordination
+<img src="git.svg" height="12px"/> source code: https://github.com/amieo-ra/rasberry_coordination (branch: `master`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: rasberry_coordination
+    uri: https://github.com/amieo-ra/rasberry_coordination
+    version: master
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`rasberry_coordination`](): _A package containing message definitions for rownav_local_planner._ | Geesara |  | Apache License 2.0 |
 ---
 
 # ros2_topic_monitor
@@ -860,6 +1141,31 @@ depends on these other repositories: [`zed_ros2_wrapper`](#zed_ros2_wrapper)
 | [`zed_multi_camera`](https://www.stereolabs.com/): _This package is a tutorial showing how to configure a multi-camera system._ | STEREOLABS |  | Apache License 2.0 |
 ---
 
+# rviz_2d_overlay_plugins
+<img src="git.svg" height="12px"/> source code: https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins.git (branch: `1.3.0`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: rviz_2d_overlay_plugins
+    uri: https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins.git
+    version: 1.3.0
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`rviz_2d_overlay_msgs`](): _Messages describing 2D overlays for RVIZ, extracted/derived from the jsk_visualization ROS1 packege._ | Team Spatzenhirn |  | BSD-3-Clause |
+| [`rviz_2d_overlay_plugins`](): _RViz2 plugin for 2D overlays in the 3D view. Mainly a ROS2 port of the JSK overlay plugin (https://github.com/jsk-ros-pkg/jsk_visualization)._ | Team Spatzenhirn, Jonas Otto, Dominik Authaler |  | BSD-3-Clause |
+---
+
 # sandbox
 ## Install from released Ubuntu packages
 Install using `apt install ros-humble-colcon-test-pkg`.
@@ -900,6 +1206,30 @@ Install using `apt install ros-humble-colcon-test-pkg`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`scans_merger`](): _A ROS 2 package for merging multiple point cloud scan topics into a single point cloud output._ | ibrahim |  | Apache-2.0 |
+---
+
+# tinyspline_ros
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/tinyspline_ros.git (branch: `humble_dev`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: tinyspline_ros
+    uri: https://github.com/LCAS/tinyspline_ros.git
+    version: humble_dev
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`tinyspline_ros`](): _The tinyspline_ros package_ | pryre, Geesara |  | TODO |
 ---
 
 # topological_navigation
@@ -1003,6 +1333,31 @@ Install using `apt install ros-humble-ugv-sdk`.
 
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
+| [`viewpoint_generator`](): _Publish Lattice points (viewpoints array) for robot arm_ | Abdurrahman Yilmaz |  | Apache 2.0 |
+---
+
+# volumetric_viewpoint_planner
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/volumetric_viewpoint_planner.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: volumetric_viewpoint_planner
+    uri: https://github.com/LCAS/volumetric_viewpoint_planner.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`moveit2_commander_recorder`](): _Moveit2-based next pose command for Franka Arm_ | ayilmaz | ayilmaz | Apache 2.0 |
 | [`viewpoint_generator`](): _Publish Lattice points (viewpoints array) for robot arm_ | Abdurrahman Yilmaz |  | Apache 2.0 |
 ---
 
