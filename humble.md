@@ -75,36 +75,48 @@ after having enabled the repositories.
     uri: https://github.com/LCAS/aoc_distro.git
     version: main
 - git:
-    local-name: hunter_platform
-    uri: https://github.com/LCAS/hunter_platform.git
-    version: main
-- git:
-    local-name: pcl_density_estimator
-    uri: https://github.com/LCAS/pcl_density_estimator.git
-    version: main
-- git:
-    local-name: human_detection_rgbd_camera
-    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
-    version: main
-- git:
     local-name: aoc_calibration
     uri: https://github.com/LCAS/aoc_calibration.git
-    version: main
-- git:
-    local-name: autonomy_metrics_logger
-    uri: https://github.com/LCAS/autonomy_metrics_logger.git
-    version: main
-- git:
-    local-name: dogtooth_platform
-    uri: https://github.com/LCAS/dogtooth_platform.git
     version: main
 - git:
     local-name: ros2_topic_monitor
     uri: https://github.com/LCAS/ros2_topic_monitor.git
     version: main
 - git:
+    local-name: aoc_strawberry_scenario
+    uri: https://github.com/LCAS/aoc_strawberry_scenario.git
+    version: humble_dev
+- git:
+    local-name: dogtooth_platform
+    uri: https://github.com/LCAS/dogtooth_platform.git
+    version: main
+- git:
+    local-name: autonomy_metrics_logger
+    uri: https://github.com/LCAS/autonomy_metrics_logger.git
+    version: main
+- git:
+    local-name: pcl_density_estimator
+    uri: https://github.com/LCAS/pcl_density_estimator.git
+    version: main
+- git:
+    local-name: aoc_hri_ros2_pkg
+    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
+    version: main
+- git:
+    local-name: scans_merger
+    uri: https://github.com/LCAS/scans_merger.git
+    version: main
+- git:
     local-name: fruit_detector
     uri: https://github.com/LCAS/fruit_detector.git
+    version: main
+- git:
+    local-name: hunter_platform
+    uri: https://github.com/LCAS/hunter_platform.git
+    version: main
+- git:
+    local-name: human_detection_rgbd_camera
+    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
     version: main
 - git:
     local-name: aoc_tomato_farm
@@ -114,36 +126,24 @@ after having enabled the repositories.
     local-name: volumetric_viewpoint_planner
     uri: https://github.com/LCAS/volumetric_viewpoint_planner.git
     version: main
-- git:
-    local-name: scans_merger
-    uri: https://github.com/LCAS/scans_merger.git
-    version: main
-- git:
-    local-name: aoc_hri_ros2_pkg
-    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
-    version: main
-- git:
-    local-name: aoc_strawberry_scenario
-    uri: https://github.com/LCAS/aoc_strawberry_scenario.git
-    version: humble_dev
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_platform`](#hunter_platform)
-, [`topological_navigation`](#topological_navigation)
-, [`pcl_density_estimator`](#pcl_density_estimator)
-, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
-, [`aoc_calibration`](#aoc_calibration)
-, [`autonomy_metrics_logger`](#autonomy_metrics_logger)
-, [`dogtooth_platform`](#dogtooth_platform)
+depends on these other repositories: [`aoc_calibration`](#aoc_calibration)
 , [`ros2_topic_monitor`](#ros2_topic_monitor)
+, [`topological_navigation`](#topological_navigation)
+, [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
+, [`dogtooth_platform`](#dogtooth_platform)
+, [`autonomy_metrics_logger`](#autonomy_metrics_logger)
+, [`pcl_density_estimator`](#pcl_density_estimator)
+, [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
+, [`scans_merger`](#scans_merger)
 , [`fruit_detector`](#fruit_detector)
+, [`hunter_platform`](#hunter_platform)
+, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
 , [`aoc_tomato_farm`](#aoc_tomato_farm)
 , [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
 , [`volumetric_viewpoint_planner`](#volumetric_viewpoint_planner)
-, [`scans_merger`](#scans_merger)
-, [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
-, [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
 
 
 
@@ -202,34 +202,34 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
     uri: https://github.com/LCAS/aoc_navigation.git
     version: humble_dev
 - git:
-    local-name: tinyspline_ros
-    uri: https://github.com/LCAS/tinyspline_ros.git
-    version: humble_dev
-- git:
     local-name: decomp_ros
     uri: https://github.com/LCAS/DecompROS.git
     version: v0.0.0
-- git:
-    local-name: point_cloud_msg_wrapper
-    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
-    version: master
 - git:
     local-name: kindr_humble
     uri: https://github.com/LCAS/kindr_humble.git
     version: v0.0.1
 - git:
+    local-name: tinyspline_ros
+    uri: https://github.com/LCAS/tinyspline_ros.git
+    version: humble_dev
+- git:
     local-name: costmap_converter
     uri: https://github.com/rst-tu-dortmund/costmap_converter.git
     version: 0.1.2
+- git:
+    local-name: point_cloud_msg_wrapper
+    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
+    version: master
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`tinyspline_ros`](#tinyspline_ros)
-, [`decomp_ros`](#decomp_ros)
+depends on these other repositories: [`decomp_ros`](#decomp_ros)
+, [`kindr_humble`](#kindr_humble)
+, [`tinyspline_ros`](#tinyspline_ros)
+, [`costmap_converter`](#costmap_converter)
 , [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
 , [`topological_navigation`](#topological_navigation)
-, [`kindr_humble`](#kindr_humble)
-, [`costmap_converter`](#costmap_converter)
 
 
 
@@ -238,8 +238,6 @@ depends on these other repositories: [`tinyspline_ros`](#tinyspline_ros)
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`common_utility`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
-| [`goal_position_checker`](): _Goal Position checker_ | Geesara |  | Apache-2.0 |
-| [`mpc_local_planner_msgs`](http://wiki.ros.org/mpc_local_planner_msgs): _This package provides message types that are used by the package mpc_local_planner_ | Christoph Rösmann | Christoph Rösmann | GPLv3 |
 | [`perception_msgs`](): _A package containing message definitions for rownav_local_planner._ | Geesara |  | Apache License 2.0 |
 | [`euclidean_cluster`](): _The euclidean_cluster package_ | Geesara |  | Apache License 2.0 |
 | [`pointcloud_processing`](): _The ROS 2 pointcloud_processing package_ | Geseara | Geesara, Geesara, William Woodall | Apache License 2.0 |
@@ -255,7 +253,6 @@ depends on these other repositories: [`tinyspline_ros`](#tinyspline_ros)
 | [`behavioral_controller`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
 | [`nav2_rownav_planner`](): _TODO_ | Steve Macenski, Carlos Orduno |  | Apache-2.0, BSD-3-Clause |
 | [`rownav_local_planner`](http://wiki.ros.org/rownav_local_planner): _The rownav_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. The underlying method called Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime._ | Geesara | Christoph Rösmann, Geesara | BSD |
-| [`mpc_local_planner`](http://wiki.ros.org/mpc_local_planner): _The mpc_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. It provides a generic and versatile model predictive control implementation with minimum-time and quadratic-form receding-horizon configurations._ | Geesara | Christoph Rösmann, Geesara | GPLv3 |
 ---
 
 # aoc_safety
@@ -305,10 +302,10 @@ depends on these other repositories: [`tinyspline_ros`](#tinyspline_ros)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`aoc_navigation`](#aoc_navigation)
-, [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
+depends on these other repositories: [`topological_navigation`](#topological_navigation)
 , [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
-, [`topological_navigation`](#topological_navigation)
+, [`aoc_navigation`](#aoc_navigation)
+, [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
 
 
 
@@ -1196,6 +1193,30 @@ Install using `apt install ros-humble-colcon-test-pkg`.
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`scans_merger`](): _A ROS 2 package for merging multiple point cloud scan topics into a single point cloud output._ | ibrahim |  | Apache-2.0 |
+---
+
+# teach_repeat
+<img src="git.svg" height="12px"/> source code: https://github.com/LCAS/teach_repeat.git (branch: `main`)
+
+
+## Install from source
+
+`rosinstall` definition (including any unreleased dependencies), to be used with [`wstool`](http://wiki.ros.org/wstool):
+
+```
+- git:
+    local-name: teach_repeat
+    uri: https://github.com/LCAS/teach_repeat.git
+    version: main
+```
+
+
+
+## Included packages
+
+| package | maintainer | authors | licence |
+| ------- | ---------- | ------- | ------- |
+| [`teach_repeat`](): _TODO: Package description_ | root |  | Apache-2.0 |
 ---
 
 # tinyspline_ros
