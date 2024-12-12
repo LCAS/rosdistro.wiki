@@ -75,75 +75,75 @@ after having enabled the repositories.
     uri: https://github.com/LCAS/aoc_distro.git
     version: main
 - git:
-    local-name: aoc_strawberry_scenario
-    uri: https://github.com/LCAS/aoc_strawberry_scenario.git
-    version: humble_dev
-- git:
-    local-name: aoc_tomato_farm
-    uri: https://github.com/LCAS/aoc_tomato_farm.git
-    version: main
-- git:
     local-name: aoc_calibration
     uri: https://github.com/LCAS/aoc_calibration.git
-    version: main
-- git:
-    local-name: scans_merger
-    uri: https://github.com/LCAS/scans_merger.git
-    version: main
-- git:
-    local-name: aoc_hri_ros2_pkg
-    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
-    version: main
-- git:
-    local-name: ros2_topic_monitor
-    uri: https://github.com/LCAS/ros2_topic_monitor.git
-    version: main
-- git:
-    local-name: human_detection_rgbd_camera
-    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
-    version: main
-- git:
-    local-name: dogtooth_platform
-    uri: https://github.com/LCAS/dogtooth_platform.git
-    version: main
-- git:
-    local-name: volumetric_viewpoint_planner
-    uri: https://github.com/LCAS/volumetric_viewpoint_planner.git
     version: main
 - git:
     local-name: hunter_platform
     uri: https://github.com/LCAS/hunter_platform.git
     version: main
 - git:
+    local-name: ros2_topic_monitor
+    uri: https://github.com/LCAS/ros2_topic_monitor.git
+    version: main
+- git:
     local-name: fruit_detector
     uri: https://github.com/LCAS/fruit_detector.git
     version: main
+- git:
+    local-name: aoc_strawberry_scenario
+    uri: https://github.com/LCAS/aoc_strawberry_scenario.git
+    version: humble_dev
 - git:
     local-name: pcl_density_estimator
     uri: https://github.com/LCAS/pcl_density_estimator.git
     version: main
 - git:
+    local-name: dogtooth_platform
+    uri: https://github.com/LCAS/dogtooth_platform.git
+    version: main
+- git:
+    local-name: aoc_hri_ros2_pkg
+    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
+    version: main
+- git:
+    local-name: scans_merger
+    uri: https://github.com/LCAS/scans_merger.git
+    version: main
+- git:
+    local-name: aoc_tomato_farm
+    uri: https://github.com/LCAS/aoc_tomato_farm.git
+    version: main
+- git:
+    local-name: volumetric_viewpoint_planner
+    uri: https://github.com/LCAS/volumetric_viewpoint_planner.git
+    version: main
+- git:
     local-name: autonomy_metrics_logger
     uri: https://github.com/LCAS/autonomy_metrics_logger.git
+    version: main
+- git:
+    local-name: human_detection_rgbd_camera
+    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
     version: main
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
-, [`aoc_tomato_farm`](#aoc_tomato_farm)
-, [`aoc_calibration`](#aoc_calibration)
-, [`scans_merger`](#scans_merger)
-, [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
-, [`ros2_topic_monitor`](#ros2_topic_monitor)
-, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
-, [`dogtooth_platform`](#dogtooth_platform)
-, [`volumetric_viewpoint_planner`](#volumetric_viewpoint_planner)
+depends on these other repositories: [`aoc_calibration`](#aoc_calibration)
 , [`hunter_platform`](#hunter_platform)
+, [`ros2_topic_monitor`](#ros2_topic_monitor)
 , [`fruit_detector`](#fruit_detector)
+, [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
 , [`pcl_density_estimator`](#pcl_density_estimator)
+, [`dogtooth_platform`](#dogtooth_platform)
+, [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
+, [`scans_merger`](#scans_merger)
 , [`topological_navigation`](#topological_navigation)
-, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
+, [`aoc_tomato_farm`](#aoc_tomato_farm)
+, [`volumetric_viewpoint_planner`](#volumetric_viewpoint_planner)
 , [`autonomy_metrics_logger`](#autonomy_metrics_logger)
+, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
+, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
 
 
 
@@ -202,10 +202,6 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
     uri: https://github.com/LCAS/aoc_navigation.git
     version: humble_dev
 - git:
-    local-name: point_cloud_msg_wrapper
-    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
-    version: master
-- git:
     local-name: tinyspline_ros
     uri: https://github.com/LCAS/tinyspline_ros.git
     version: humble_dev
@@ -214,22 +210,26 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
     uri: https://github.com/rst-tu-dortmund/costmap_converter.git
     version: 0.1.2
 - git:
-    local-name: decomp_ros
-    uri: https://github.com/LCAS/DecompROS.git
-    version: v0.0.0
-- git:
     local-name: kindr_humble
     uri: https://github.com/LCAS/kindr_humble.git
     version: v0.0.1
+- git:
+    local-name: point_cloud_msg_wrapper
+    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
+    version: master
+- git:
+    local-name: decomp_ros
+    uri: https://github.com/LCAS/DecompROS.git
+    version: v0.0.0
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
-, [`tinyspline_ros`](#tinyspline_ros)
+depends on these other repositories: [`tinyspline_ros`](#tinyspline_ros)
 , [`costmap_converter`](#costmap_converter)
-, [`decomp_ros`](#decomp_ros)
 , [`topological_navigation`](#topological_navigation)
 , [`kindr_humble`](#kindr_humble)
+, [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
+, [`decomp_ros`](#decomp_ros)
 
 
 
@@ -302,8 +302,8 @@ depends on these other repositories: [`point_cloud_msg_wrapper`](#point_cloud_ms
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`topological_navigation`](#topological_navigation)
-, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
+depends on these other repositories: [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
+, [`topological_navigation`](#topological_navigation)
 , [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
 , [`aoc_navigation`](#aoc_navigation)
 
