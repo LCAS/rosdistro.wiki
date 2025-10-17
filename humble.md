@@ -79,29 +79,9 @@ after having enabled the repositories.
     uri: https://github.com/LCAS/aoc_calibration.git
     version: main
 - git:
-    local-name: aoc_hri_ros2_pkg
-    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
+    local-name: volumetric_viewpoint_planner
+    uri: https://github.com/LCAS/volumetric_viewpoint_planner.git
     version: main
-- git:
-    local-name: human_detection_rgbd_camera
-    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
-    version: main
-- git:
-    local-name: ros2_topic_monitor
-    uri: https://github.com/LCAS/ros2_topic_monitor.git
-    version: main
-- git:
-    local-name: aoc_tomato_farm
-    uri: https://github.com/LCAS/aoc_tomato_farm.git
-    version: main
-- git:
-    local-name: autonomy_metrics_logger
-    uri: https://github.com/LCAS/autonomy_metrics_logger.git
-    version: main
-- git:
-    local-name: aoc_strawberry_scenario
-    uri: https://github.com/LCAS/aoc_strawberry_scenario.git
-    version: humble_dev
 - git:
     local-name: fruit_detector
     uri: https://github.com/LCAS/fruit_detector.git
@@ -109,14 +89,6 @@ after having enabled the repositories.
 - git:
     local-name: pcl_density_estimator
     uri: https://github.com/LCAS/pcl_density_estimator.git
-    version: main
-- git:
-    local-name: volumetric_viewpoint_planner
-    uri: https://github.com/LCAS/volumetric_viewpoint_planner.git
-    version: main
-- git:
-    local-name: hunter_platform
-    uri: https://github.com/LCAS/hunter_platform.git
     version: main
 - git:
     local-name: dogtooth_platform
@@ -127,28 +99,56 @@ after having enabled the repositories.
     uri: https://github.com/LCAS/environment_template.git
     version: main
 - git:
+    local-name: hunter_platform
+    uri: https://github.com/LCAS/hunter_platform.git
+    version: main
+- git:
+    local-name: ros2_topic_monitor
+    uri: https://github.com/LCAS/ros2_topic_monitor.git
+    version: main
+- git:
     local-name: scans_merger
     uri: https://github.com/LCAS/scans_merger.git
+    version: main
+- git:
+    local-name: autonomy_metrics_logger
+    uri: https://github.com/LCAS/autonomy_metrics_logger.git
+    version: main
+- git:
+    local-name: aoc_strawberry_scenario
+    uri: https://github.com/LCAS/aoc_strawberry_scenario.git
+    version: humble_dev
+- git:
+    local-name: aoc_tomato_farm
+    uri: https://github.com/LCAS/aoc_tomato_farm.git
+    version: main
+- git:
+    local-name: aoc_hri_ros2_pkg
+    uri: https://github.com/LCAS/aoc_hri_ros2_pkg.git
+    version: main
+- git:
+    local-name: human_detection_rgbd_camera
+    uri: https://github.com/LCAS/human_detection_rgbd_camera.git
     version: main
 ```
 
 ## Repository dependencies
 depends on these other repositories: [`aoc_calibration`](#aoc_calibration)
-, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
-, [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
-, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
+, [`volumetric_viewpoint_planner`](#volumetric_viewpoint_planner)
 , [`topological_navigation`](#topological_navigation)
-, [`ros2_topic_monitor`](#ros2_topic_monitor)
-, [`aoc_tomato_farm`](#aoc_tomato_farm)
-, [`autonomy_metrics_logger`](#autonomy_metrics_logger)
-, [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
 , [`fruit_detector`](#fruit_detector)
 , [`pcl_density_estimator`](#pcl_density_estimator)
-, [`volumetric_viewpoint_planner`](#volumetric_viewpoint_planner)
-, [`hunter_platform`](#hunter_platform)
 , [`dogtooth_platform`](#dogtooth_platform)
 , [`environment_template`](#environment_template)
+, [`hunter_platform`](#hunter_platform)
+, [`ros2_topic_monitor`](#ros2_topic_monitor)
+, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
 , [`scans_merger`](#scans_merger)
+, [`autonomy_metrics_logger`](#autonomy_metrics_logger)
+, [`aoc_strawberry_scenario`](#aoc_strawberry_scenario)
+, [`aoc_tomato_farm`](#aoc_tomato_farm)
+, [`aoc_hri_ros2_pkg`](#aoc_hri_ros2_pkg)
+, [`human_detection_rgbd_camera`](#human_detection_rgbd_camera)
 
 
 
@@ -211,17 +211,13 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
     uri: https://github.com/rst-tu-dortmund/costmap_converter.git
     version: 0.1.2
 - git:
-    local-name: point_cloud_msg_wrapper
-    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
-    version: master
-- git:
     local-name: tinyspline_ros
     uri: https://github.com/LCAS/tinyspline_ros.git
     version: humble_dev
 - git:
-    local-name: kindr_humble
-    uri: https://github.com/LCAS/kindr_humble.git
-    version: v0.0.1
+    local-name: point_cloud_msg_wrapper
+    uri: https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git
+    version: master
 - git:
     local-name: decomp_ros
     uri: https://github.com/LCAS/DecompROS.git
@@ -229,11 +225,9 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`topological_navigation`](#topological_navigation)
-, [`costmap_converter`](#costmap_converter)
-, [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
+depends on these other repositories: [`costmap_converter`](#costmap_converter)
 , [`tinyspline_ros`](#tinyspline_ros)
-, [`kindr_humble`](#kindr_humble)
+, [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
 , [`decomp_ros`](#decomp_ros)
 
 
@@ -243,21 +237,20 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 | package | maintainer | authors | licence |
 | ------- | ---------- | ------- | ------- |
 | [`common_utility`](): _Common Utility_ | Geesara |  | Apache-2.0 |
+| [`nav2_rownav_planner`](): _AOC variant of nav2_navfn_planner_ | Steve Macenski, Carlos Orduno |  | Apache-2.0, BSD-3-Clause |
 | [`perception_msgs`](): _A package containing message definitions for rownav_local_planner._ | Geesara |  | Apache License 2.0 |
 | [`euclidean_cluster`](): _The euclidean_cluster package_ | Geesara |  | Apache License 2.0 |
 | [`pointcloud_processing`](): _The ROS 2 pointcloud_processing package_ | Geseara | Geesara, Geesara, William Woodall | Apache License 2.0 |
 | [`robot_behavior_msg`](): _robot_behavior_msg_ | Ibrahim Hroob | Geesara Kulathunga | Apache 2.0 |
 | [`robot_pose_localization`](): _The ROS 2 robot_pose_localization package_ | Geesara | Geesara, Geesara | Apache License 2.0 |
 | [`ros2_viz_tools`](): _The ros2_viz_tools package_ | Wei Wang, Geesara |  | MIT |
-| [`rownav_msgs`](): _A package containing message definitions for rownav_local_planner._ | Vinnam Kim |  | Apache License 2.0 |
-| [`slam_ekf`](): _TODO: Package description_ | ji |  | TODO: License declaration |
-| [`spatio_temporal_voxel_layer`](): _The spatio-temporal 3D obstacle costmap package_ | Steve Macenski |  | LGPL v2.1 |
 | [`planning_common_utility`](): _The planning_common_utility package_ | Wei Wang, Geesara |  | MIT |
 | [`nav2_robot_behavior`](): _BoundaryChecker: A ROS 2 Behavior Tree node for ensuring robot safety by monitoring boundaries and detecting potential collisions during navigation._ | Ibrahim Hroob | Geesara Kulathunga | Apache 2.0 |
 | [`path_search_common_utility`](): _The path_search_common_utility package_ | Geesara |  | MIT |
 | [`behavioral_controller`](): _Behavioral Controller_ | Geesara |  | Apache-2.0 |
-| [`nav2_rownav_planner`](): _TODO_ | Steve Macenski, Carlos Orduno |  | Apache-2.0, BSD-3-Clause |
+| [`rownav_msgs`](): _A package containing message definitions for rownav_local_planner._ | Vinnam Kim |  | Apache License 2.0 |
 | [`rownav_local_planner`](http://wiki.ros.org/rownav_local_planner): _The rownav_local_planner package implements a plugin to the base_local_planner of the 2D navigation stack. The underlying method called Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime._ | Geesara | Christoph Rösmann, Geesara | BSD |
+| [`slam_ekf`](): _TODO: Package description_ | ji |  | TODO: License declaration |
 ---
 
 # aoc_robot_boundary_checker
@@ -330,10 +323,10 @@ depends on these other repositories: [`topological_navigation`](#topological_nav
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`topological_navigation`](#topological_navigation)
+depends on these other repositories: [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
+, [`topological_navigation`](#topological_navigation)
 , [`point_cloud_msg_wrapper`](#point_cloud_msg_wrapper)
 , [`aoc_navigation`](#aoc_navigation)
-, [`trimble_gnss_driver_ros2`](#trimble_gnss_driver_ros2)
 
 
 
@@ -717,9 +710,9 @@ depends on these other repositories: [`ultralytics_ros`](#ultralytics_ros)
 ```
 
 ## Repository dependencies
-depends on these other repositories: [`hunter_ros2`](#hunter_ros2)
+depends on these other repositories: [`hunter_robot`](#hunter_robot)
+, [`hunter_ros2`](#hunter_ros2)
 , [`livox_laser_simulation_ros2`](#livox_laser_simulation_ros2)
-, [`hunter_robot`](#hunter_robot)
 
 
 
