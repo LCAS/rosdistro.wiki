@@ -7,15 +7,15 @@
 <svg width="9000pt" height="814pt"
  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="graph0" class="graph" transform="scale(1.48 1.48) rotate(0) translate(4 547)">
-<polygon fill="white" stroke="transparent" points="-4,4 -4,-547 6090,-547 6090,4 -4,4"/>
-<text text-anchor="start" x="2906.5" y="-4.8" font-family="Times,serif" font-weight="bold" font-size="14.00">Dependency Graph of Repositories</text>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-547 6089,-547 6089,4 -4,4"/>
+<text text-anchor="start" x="2906" y="-4.8" font-family="Times,serif" font-weight="bold" font-size="14.00">Dependency Graph of Repositories</text>
 <!-- SegmentAnything3D -->
 <g id="node1" class="node">
 <title>SegmentAnything3D</title>
 <g id="a_node1"><a xlink:href="https://github.com/LCAS/SegmentAnything3D.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="699,-506 696,-510 675,-510 672,-506 524,-506 524,-470 699,-470 699,-506"/>
-<text text-anchor="start" x="532" y="-488.8" font-family="Times,serif" font-weight="bold" font-size="14.00">segmentanything3d</text>
-<text text-anchor="start" x="610" y="-479.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="1494,-506 1491,-510 1470,-510 1467,-506 1319,-506 1319,-470 1494,-470 1494,-506"/>
+<text text-anchor="start" x="1327" y="-488.8" font-family="Times,serif" font-weight="bold" font-size="14.00">segmentanything3d</text>
+<text text-anchor="start" x="1405" y="-479.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -23,11 +23,11 @@
 <g id="node2" class="node">
 <title>aoc_calibration</title>
 <g id="a_node2"><a xlink:href="https://github.com/LCAS/aoc_calibration.git" xlink:title="externals dependencies: image_pipeline, rclcpp, sensor_msgs">
-<polygon fill="none" stroke="#aa0000" points="135,-361 132,-365 111,-365 108,-361 0,-361 0,-323 135,-323 135,-361"/>
-<text text-anchor="start" x="8" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_calibration</text>
-<text text-anchor="start" x="8" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="13" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">aoc_camera_calibrator</text>
-<text text-anchor="start" x="66" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="2606,-361 2603,-365 2582,-365 2579,-361 2471,-361 2471,-323 2606,-323 2606,-361"/>
+<text text-anchor="start" x="2479" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_calibration</text>
+<text text-anchor="start" x="2479" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2484" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">aoc_camera_calibrator</text>
+<text text-anchor="start" x="2537" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -35,622 +35,624 @@
 <g id="node3" class="node">
 <title>aoc_distro</title>
 <g id="a_node3"><a xlink:href="https://github.com/LCAS/aoc_distro.git" xlink:title="externals dependencies: aoc_navigation, aoc_safety, aoc_tomato_farm, human_detection_rgbd_camera, hunter_robot">
-<polygon fill="none" stroke="#aa0000" points="813.5,-507 810.5,-511 789.5,-511 786.5,-507 717.5,-507 717.5,-469 813.5,-469 813.5,-507"/>
-<text text-anchor="start" x="725.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_distro</text>
-<text text-anchor="start" x="725.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="730.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">aoc_distro</text>
-<text text-anchor="start" x="764" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="1608.5,-507 1605.5,-511 1584.5,-511 1581.5,-507 1512.5,-507 1512.5,-469 1608.5,-469 1608.5,-507"/>
+<text text-anchor="start" x="1520.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_distro</text>
+<text text-anchor="start" x="1520.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1525.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">aoc_distro</text>
+<text text-anchor="start" x="1559" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- aoc_distro&#45;&gt;aoc_calibration -->
 <g id="edge1" class="edge">
 <title>aoc_distro&#45;&gt;aoc_calibration</title>
-<g id="a_edge1"><a xlink:href="https://github.com/LCAS/aoc_calibration.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M751.69,-468.75C741.1,-456.28 725.32,-440.68 707.5,-433 592.36,-383.4 262.78,-438.54 144.5,-397 126.21,-390.58 108.33,-378.5 94.41,-367.39"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="96.63,-364.69 86.69,-361.02 92.18,-370.09 96.63,-364.69"/>
-</a>
-</g>
-</g>
-<!-- volumetric_viewpoint_planner -->
-<g id="node4" class="node">
-<title>volumetric_viewpoint_planner</title>
-<g id="a_node4"><a xlink:href="https://github.com/LCAS/volumetric_viewpoint_planner.git" xlink:title="externals dependencies: geometry_msgs, graph_msgs, image_view, moveit_ros_planning_interface, moveit_visual_tools, python3&#45;numpy, python3&#45;scipy, rclcpp, rclpy, rviz_visual_tools, sensor_msgs, sensor_msgs_py, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="405.5,-365 402.5,-369 381.5,-369 378.5,-365 153.5,-365 153.5,-319 405.5,-319 405.5,-365"/>
-<text text-anchor="start" x="161.5" y="-350.8" font-family="Times,serif" font-weight="bold" font-size="14.00">volumetric_viewpoint_planner</text>
-<text text-anchor="start" x="161.5" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="166.5" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">moveit2_commander_recorder</text>
-<text text-anchor="start" x="161.5" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="166.5" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">viewpoint_generator</text>
-<text text-anchor="start" x="278" y="-325.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;volumetric_viewpoint_planner -->
-<g id="edge2" class="edge">
-<title>aoc_distro&#45;&gt;volumetric_viewpoint_planner</title>
-<g id="a_edge2"><a xlink:href="https://github.com/LCAS/volumetric_viewpoint_planner.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M751.32,-468.81C740.66,-456.54 724.95,-441.15 707.5,-433 590.63,-378.4 544.6,-428.44 419.5,-397 391.83,-390.05 362.22,-379.16 337.38,-368.98"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="338.69,-365.73 328.11,-365.12 336,-372.2 338.69,-365.73"/>
-</a>
-</g>
-</g>
-<!-- topological_navigation -->
-<g id="node5" class="node">
-<title>topological_navigation</title>
-<g id="a_node5"><a xlink:href="https://github.com/LCAS/topological_navigation.git" xlink:title="externals dependencies: action_msgs, actionlib_msgs, ament_cmake, ament_copyright, ament_flake8, ament_pep257, builtin_interfaces, geometry_msgs, launch_pytest, nav_msgs, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, tf_transformations, visualization_msgs">
-<polygon fill="none" stroke="#00aa00" points="696,-203 693,-207 672,-207 669,-203 503,-203 503,-149 696,-149 696,-203"/>
-<text text-anchor="start" x="511" y="-188.8" font-family="Times,serif" font-weight="bold" font-size="14.00">topological_navigation</text>
-<text text-anchor="start" x="511" y="-179.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="516" y="-179.6" font-family="Times,serif" font-style="italic" font-size="8.00">topological_navigation</text>
-<text text-anchor="start" x="511" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="516" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">topological_navigation_msgs</text>
-<text text-anchor="start" x="511" y="-163.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="516" y="-163.6" font-family="Times,serif" font-style="italic" font-size="8.00">topological_utils</text>
-<text text-anchor="start" x="598" y="-155.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;topological_navigation -->
-<g id="edge3" class="edge">
-<title>aoc_distro&#45;&gt;topological_navigation</title>
-<g id="a_edge3"><a xlink:href="https://github.com/LCAS/topological_navigation.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M751.28,-468.89C740.6,-456.66 724.89,-441.29 707.5,-433 655.84,-408.37 490.03,-440.2 452.5,-397 420.44,-360.09 430.61,-330.72 452.5,-287 469.58,-252.89 502.82,-226.63 533.38,-208.33"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="535.43,-211.19 542.33,-203.15 531.92,-205.13 535.43,-211.19"/>
-</a>
-</g>
-</g>
-<!-- fruit_detector -->
-<g id="node6" class="node">
-<title>fruit_detector</title>
-<g id="a_node6"><a xlink:href="https://github.com/LCAS/fruit_detector.git" xlink:title="externals dependencies: ament_cmake_python, cv_bridge, cyclonedds, geometry_msgs, image_geometry, rmw_cyclonedds_cpp, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, visualization_msgs">
-<polygon fill="none" stroke="#aa0000" points="1146,-361 1143,-365 1122,-365 1119,-361 1021,-361 1021,-323 1146,-323 1146,-361"/>
-<text text-anchor="start" x="1029" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">fruit_detector</text>
-<text text-anchor="start" x="1029" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1034" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">aoc_fruit_detector</text>
-<text text-anchor="start" x="1082" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;fruit_detector -->
-<g id="edge4" class="edge">
-<title>aoc_distro&#45;&gt;fruit_detector</title>
-<g id="a_edge4"><a xlink:href="https://github.com/LCAS/fruit_detector.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.51,-473.99C864.43,-459.17 946.34,-432.35 1011.5,-397 1026.7,-388.75 1042.2,-377.53 1055,-367.46"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1057.34,-370.07 1062.9,-361.05 1052.93,-364.63 1057.34,-370.07"/>
-</a>
-</g>
-</g>
-<!-- pcl_density_estimator -->
-<g id="node7" class="node">
-<title>pcl_density_estimator</title>
-<g id="a_node7"><a xlink:href="https://github.com/LCAS/pcl_density_estimator.git" xlink:title="externals dependencies: ament_index_cpp, pcl, pcl_conversions, pcl_msgs, rclcpp, sensor_msgs">
-<polygon fill="none" stroke="#aa0000" points="1352.5,-361 1349.5,-365 1328.5,-365 1325.5,-361 1164.5,-361 1164.5,-323 1352.5,-323 1352.5,-361"/>
-<text text-anchor="start" x="1172.5" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">pcl_density_estimator</text>
-<text text-anchor="start" x="1172.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1177.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">pcl_density_estimator</text>
-<text text-anchor="start" x="1257" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;pcl_density_estimator -->
-<g id="edge5" class="edge">
-<title>aoc_distro&#45;&gt;pcl_density_estimator</title>
-<g id="a_edge5"><a xlink:href="https://github.com/LCAS/pcl_density_estimator.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.52,-477.46C903,-459.44 1091.8,-420.1 1154.5,-397 1176.9,-388.74 1200.6,-376.7 1219.8,-366.08"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1221.52,-369.13 1228.5,-361.16 1218.07,-363.04 1221.52,-369.13"/>
-</a>
-</g>
-</g>
-<!-- dogtooth_platform -->
-<g id="node8" class="node">
-<title>dogtooth_platform</title>
-<g id="a_node8"><a xlink:href="https://github.com/LCAS/dogtooth_platform.git" xlink:title="externals dependencies: controller_manager, diff_drive_controller, gazebo_ros, gazebo_ros_pkgs, joint_state_broadcaster, joint_state_publisher, robot_state_publisher">
-<polygon fill="none" stroke="#aa0000" points="1532.5,-369 1529.5,-373 1508.5,-373 1505.5,-369 1370.5,-369 1370.5,-315 1532.5,-315 1532.5,-369"/>
-<text text-anchor="start" x="1378.5" y="-354.8" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_platform</text>
-<text text-anchor="start" x="1378.5" y="-345.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1383.5" y="-345.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_bringup</text>
-<text text-anchor="start" x="1378.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1383.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_description</text>
-<text text-anchor="start" x="1378.5" y="-329.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1383.5" y="-329.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_gazebo</text>
-<text text-anchor="start" x="1450" y="-321.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;dogtooth_platform -->
-<g id="edge6" class="edge">
-<title>aoc_distro&#45;&gt;dogtooth_platform</title>
-<g id="a_edge6"><a xlink:href="https://github.com/LCAS/dogtooth_platform.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.86,-475.95C867.54,-464 956.83,-445.05 1034.5,-433 1179,-410.59 1222.9,-443.69 1361.5,-397 1377.4,-391.65 1393.5,-383.18 1407.5,-374.52"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1409.43,-377.44 1416,-369.13 1405.68,-371.53 1409.43,-377.44"/>
+<g id="a_edge1"><a xlink:href="https://github.com/LCAS/aoc_calibration.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1587.4,-468.86C1607.7,-456.28 1636.6,-440.48 1664.5,-433 1835.7,-387.07 2293.7,-454.18 2461.5,-397 2479.8,-390.75 2497.7,-378.69 2511.6,-367.54"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2513.85,-370.22 2519.3,-361.14 2509.37,-364.84 2513.85,-370.22"/>
 </a>
 </g>
 </g>
 <!-- environment_template -->
-<g id="node9" class="node">
+<g id="node4" class="node">
 <title>environment_template</title>
-<g id="a_node9"><a xlink:href="https://github.com/LCAS/environment_template.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="1746,-361 1743,-365 1722,-365 1719,-361 1551,-361 1551,-323 1746,-323 1746,-361"/>
-<text text-anchor="start" x="1559" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">environment_template</text>
-<text text-anchor="start" x="1559" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1564" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">environment_template</text>
-<text text-anchor="start" x="1647" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node4"><a xlink:href="https://github.com/LCAS/environment_template.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="2819,-361 2816,-365 2795,-365 2792,-361 2624,-361 2624,-323 2819,-323 2819,-361"/>
+<text text-anchor="start" x="2632" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">environment_template</text>
+<text text-anchor="start" x="2632" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2637" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">environment_template</text>
+<text text-anchor="start" x="2720" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- aoc_distro&#45;&gt;environment_template -->
-<g id="edge7" class="edge">
+<g id="edge2" class="edge">
 <title>aoc_distro&#45;&gt;environment_template</title>
-<g id="a_edge7"><a xlink:href="https://github.com/LCAS/environment_template.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.78,-475.38C867.38,-462.93 956.62,-443.54 1034.5,-433 1258.4,-402.71 1323.7,-457.07 1541.5,-397 1566,-390.23 1591.5,-377.61 1611.5,-366.27"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1613.34,-369.25 1620.2,-361.18 1609.8,-363.21 1613.34,-369.25"/>
+<g id="a_edge2"><a xlink:href="https://github.com/LCAS/environment_template.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1587.4,-468.8C1607.6,-456.19 1636.6,-440.38 1664.5,-433 1868.7,-379.02 2409.9,-449.8 2614.5,-397 2639.3,-390.6 2665,-377.86 2685,-366.36"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2686.95,-369.27 2693.8,-361.19 2683.4,-363.24 2686.95,-369.27"/>
 </a>
 </g>
 </g>
-<!-- hunter_platform -->
-<g id="node10" class="node">
-<title>hunter_platform</title>
-<g id="a_node10"><a xlink:href="https://github.com/LCAS/hunter_platform.git" xlink:title="externals dependencies: controller_manager, gazebo_ros, robot_state_publisher">
-<polygon fill="none" stroke="#aa0000" points="1910.5,-369 1907.5,-373 1886.5,-373 1883.5,-369 1764.5,-369 1764.5,-315 1910.5,-315 1910.5,-369"/>
-<text text-anchor="start" x="1772.5" y="-354.8" font-family="Times,serif" font-weight="bold" font-size="14.00">hunter_platform</text>
-<text text-anchor="start" x="1772.5" y="-345.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1777.5" y="-345.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_pltf_bringup</text>
-<text text-anchor="start" x="1772.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1777.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_pltf_description</text>
-<text text-anchor="start" x="1772.5" y="-329.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1777.5" y="-329.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_pltf_gazebo</text>
-<text text-anchor="start" x="1836" y="-321.6" font-family="Times,serif" font-size="8.00"> </text>
+<!-- volumetric_viewpoint_planner -->
+<g id="node5" class="node">
+<title>volumetric_viewpoint_planner</title>
+<g id="a_node5"><a xlink:href="https://github.com/LCAS/volumetric_viewpoint_planner.git" xlink:title="externals dependencies: geometry_msgs, graph_msgs, image_view, moveit_ros_planning_interface, moveit_visual_tools, python3&#45;numpy, python3&#45;scipy, rclcpp, rclpy, rviz_visual_tools, sensor_msgs, sensor_msgs_py, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="3089.5,-365 3086.5,-369 3065.5,-369 3062.5,-365 2837.5,-365 2837.5,-319 3089.5,-319 3089.5,-365"/>
+<text text-anchor="start" x="2845.5" y="-350.8" font-family="Times,serif" font-weight="bold" font-size="14.00">volumetric_viewpoint_planner</text>
+<text text-anchor="start" x="2845.5" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2850.5" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">moveit2_commander_recorder</text>
+<text text-anchor="start" x="2845.5" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2850.5" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">viewpoint_generator</text>
+<text text-anchor="start" x="2962" y="-325.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
-<!-- aoc_distro&#45;&gt;hunter_platform -->
-<g id="edge8" class="edge">
-<title>aoc_distro&#45;&gt;hunter_platform</title>
-<g id="a_edge8"><a xlink:href="https://github.com/LCAS/hunter_platform.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.74,-475.07C867.31,-462.35 956.51,-442.72 1034.5,-433 1193.5,-413.18 1602.1,-446.39 1754.5,-397 1769.7,-392.09 1784.7,-383.65 1797.8,-374.89"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1799.84,-377.74 1806,-369.12 1795.81,-372.01 1799.84,-377.74"/>
-</a>
-</g>
-</g>
-<!-- ros2_topic_monitor -->
-<g id="node11" class="node">
-<title>ros2_topic_monitor</title>
-<g id="a_node11"><a xlink:href="https://github.com/LCAS/ros2_topic_monitor.git" xlink:title="externals dependencies: nav_msgs, rclpy, sensor_msgs, std_msgs, tf2_msgs">
-<polygon fill="none" stroke="#aa0000" points="2096,-361 2093,-365 2072,-365 2069,-361 1929,-361 1929,-323 2096,-323 2096,-361"/>
-<text text-anchor="start" x="1937" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ros2_topic_monitor</text>
-<text text-anchor="start" x="1937" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1942" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2_topic_monitor</text>
-<text text-anchor="start" x="2011" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;ros2_topic_monitor -->
-<g id="edge9" class="edge">
-<title>aoc_distro&#45;&gt;ros2_topic_monitor</title>
-<g id="a_edge9"><a xlink:href="https://github.com/LCAS/ros2_topic_monitor.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.72,-474.93C867.27,-462.09 956.46,-442.36 1034.5,-433 1229.9,-409.56 1730.5,-452.03 1919.5,-397 1941.2,-390.69 1963.1,-378.29 1980.3,-366.97"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1982.45,-369.74 1988.7,-361.18 1978.48,-363.97 1982.45,-369.74"/>
-</a>
-</g>
-</g>
-<!-- trimble_gnss_driver_ros2 -->
-<g id="node12" class="node">
-<title>trimble_gnss_driver_ros2</title>
-<g id="a_node12"><a xlink:href="https://github.com/LCAS/trimble_gnss_driver_ros2.git" xlink:title="externals dependencies: ament_cmake, geometry_msgs, sensor_msgs, tf2_ros">
-<polygon fill="none" stroke="#00aa00" points="928.5,-195 925.5,-199 904.5,-199 901.5,-195 714.5,-195 714.5,-157 928.5,-157 928.5,-195"/>
-<text text-anchor="start" x="722.5" y="-180.8" font-family="Times,serif" font-weight="bold" font-size="14.00">trimble_gnss_driver_ros2</text>
-<text text-anchor="start" x="722.5" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="727.5" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">trimble_gnss_driver_ros2</text>
-<text text-anchor="start" x="820" y="-163.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;trimble_gnss_driver_ros2 -->
-<g id="edge10" class="edge">
-<title>aoc_distro&#45;&gt;trimble_gnss_driver_ros2</title>
-<g id="a_edge10"><a xlink:href="https://github.com/LCAS/trimble_gnss_driver_ros2.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M765.83,-468.86C766.79,-433.5 770.46,-353.01 784.5,-287 790.61,-258.29 801.75,-226.63 810.21,-204.68"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="813.49,-205.91 813.89,-195.32 806.97,-203.35 813.49,-205.91"/>
-</a>
-</g>
-</g>
-<!-- scans_merger -->
-<g id="node13" class="node">
-<title>scans_merger</title>
-<g id="a_node13"><a xlink:href="https://github.com/LCAS/scans_merger.git" xlink:title="externals dependencies: laser_geometry, pcl_conversions, pcl_ros, rclcpp, sensor_msgs, tf2, tf2_ros">
-<polygon fill="none" stroke="#aa0000" points="2239,-361 2236,-365 2215,-365 2212,-361 2114,-361 2114,-323 2239,-323 2239,-361"/>
-<text text-anchor="start" x="2122" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">scans_merger</text>
-<text text-anchor="start" x="2122" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2127" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">scans_merger</text>
-<text text-anchor="start" x="2175" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;scans_merger -->
-<g id="edge11" class="edge">
-<title>aoc_distro&#45;&gt;scans_merger</title>
-<g id="a_edge11"><a xlink:href="https://github.com/LCAS/scans_merger.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.71,-474.83C867.25,-461.89 956.43,-442.09 1034.5,-433 1152.7,-419.25 1992.3,-436.51 2104.5,-397 2121.8,-390.9 2138.4,-379.01 2151.3,-367.93"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2153.69,-370.48 2158.8,-361.2 2149.02,-365.27 2153.69,-370.48"/>
-</a>
-</g>
-</g>
-<!-- autonomy_metrics_logger -->
-<g id="node14" class="node">
-<title>autonomy_metrics_logger</title>
-<g id="a_node14"><a xlink:href="https://github.com/LCAS/autonomy_metrics_logger.git" xlink:title="externals dependencies: nav_msgs, rclpy, sensor_msgs, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="2475.5,-361 2472.5,-365 2451.5,-365 2448.5,-361 2257.5,-361 2257.5,-323 2475.5,-323 2475.5,-361"/>
-<text text-anchor="start" x="2265.5" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">autonomy_metrics_logger</text>
-<text text-anchor="start" x="2265.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2270.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">autonomy_metrics</text>
-<text text-anchor="start" x="2365" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;autonomy_metrics_logger -->
-<g id="edge12" class="edge">
-<title>aoc_distro&#45;&gt;autonomy_metrics_logger</title>
-<g id="a_edge12"><a xlink:href="https://github.com/LCAS/autonomy_metrics_logger.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.71,-474.77C867.24,-461.78 956.41,-441.93 1034.5,-433 1302.4,-402.35 1984.8,-457.91 2247.5,-397 2275.1,-390.6 2304.1,-377.61 2326.5,-365.97"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2328.2,-369.03 2335.4,-361.26 2324.92,-362.84 2328.2,-369.03"/>
-</a>
-</g>
-</g>
-<!-- aoc_strawberry_scenario -->
-<g id="node15" class="node">
-<title>aoc_strawberry_scenario</title>
-<g id="a_node15"><a xlink:href="https://github.com/LCAS/aoc_strawberry_scenario.git" xlink:title="externals dependencies: interactive_marker_twist_server, joy, robot_localization, spatio_temporal_voxel_layer, teleop_twist_joy, twist_mux">
-<polygon fill="none" stroke="#aa0000" points="1003,-361 1000,-365 979,-365 976,-361 794,-361 794,-323 1003,-323 1003,-361"/>
-<text text-anchor="start" x="802" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_strawberry_scenario</text>
-<text text-anchor="start" x="802" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="807" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">aoc_strawberry_scenario_bringup</text>
-<text text-anchor="start" x="897" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;aoc_strawberry_scenario -->
-<g id="edge13" class="edge">
-<title>aoc_distro&#45;&gt;aoc_strawberry_scenario</title>
-<g id="a_edge13"><a xlink:href="https://github.com/LCAS/aoc_strawberry_scenario.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M782.34,-468.76C805.73,-443.44 848.15,-397.52 874.74,-368.73"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="877.58,-370.81 881.79,-361.09 872.44,-366.07 877.58,-370.81"/>
-</a>
-</g>
-</g>
-<!-- aoc_tomato_farm -->
-<g id="node16" class="node">
-<title>aoc_tomato_farm</title>
-<g id="a_node16"><a xlink:href="https://github.com/LCAS/aoc_tomato_farm.git" xlink:title="externals dependencies: ament_index_cpp, gazebo_ros, launch, launch_ros, python3&#45;cookiecutter, python3&#45;numpy, rclcpp">
-<polygon fill="none" stroke="#aa0000" points="2643,-365 2640,-369 2619,-369 2616,-365 2494,-365 2494,-319 2643,-319 2643,-365"/>
-<text text-anchor="start" x="2502" y="-350.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_tomato_farm</text>
-<text text-anchor="start" x="2502" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2507" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">gz_tomato_farm_generator</text>
-<text text-anchor="start" x="2502" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2507" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">tomato_farm_simulator</text>
-<text text-anchor="start" x="2567" y="-325.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_distro&#45;&gt;aoc_tomato_farm -->
-<g id="edge14" class="edge">
-<title>aoc_distro&#45;&gt;aoc_tomato_farm</title>
-<g id="a_edge14"><a xlink:href="https://github.com/LCAS/aoc_tomato_farm.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.7,-474.7C867.22,-461.65 956.39,-441.74 1034.5,-433 1194.7,-415.07 2330.4,-444.33 2484.5,-397 2502.2,-391.55 2519.8,-381.22 2534.3,-371.05"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2536.41,-373.85 2542.4,-365.11 2532.27,-368.2 2536.41,-373.85"/>
+<!-- aoc_distro&#45;&gt;volumetric_viewpoint_planner -->
+<g id="edge3" class="edge">
+<title>aoc_distro&#45;&gt;volumetric_viewpoint_planner</title>
+<g id="a_edge3"><a xlink:href="https://github.com/LCAS/volumetric_viewpoint_planner.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1587.4,-468.75C1607.6,-456.1 1636.5,-440.29 1664.5,-433 1914.7,-367.8 2574.3,-449.5 2827.5,-397 2855.7,-391.15 2885.7,-379.87 2910.2,-369.13"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2911.68,-372.3 2919.4,-365.05 2908.84,-365.9 2911.68,-372.3"/>
 </a>
 </g>
 </g>
 <!-- aoc_hri_ros2_pkg -->
-<g id="node17" class="node">
+<g id="node6" class="node">
 <title>aoc_hri_ros2_pkg</title>
-<g id="a_node17"><a xlink:href="https://github.com/LCAS/aoc_hri_ros2_pkg.git" xlink:title="externals dependencies: cv_bridge, geometry_msgs, image_geometry, image_view, message_filters, pcl_conversions, pcl_ros, rclcpp, rclpy, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, tf2_eigen, tf2_ros, vision_msgs, visualization_msgs">
-<polygon fill="none" stroke="#aa0000" points="2810.5,-373 2807.5,-377 2786.5,-377 2783.5,-373 2660.5,-373 2660.5,-311 2810.5,-311 2810.5,-373"/>
-<text text-anchor="start" x="2668.5" y="-358.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_hri_ros2_pkg</text>
-<text text-anchor="start" x="2668.5" y="-349.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2673.5" y="-349.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_camlidar_det_uol</text>
-<text text-anchor="start" x="2668.5" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2673.5" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_lidar_det_uol</text>
-<text text-anchor="start" x="2668.5" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2673.5" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_rgbd_det_uol</text>
-<text text-anchor="start" x="2668.5" y="-325.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2673.5" y="-325.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_tracker_uol</text>
-<text text-anchor="start" x="2734" y="-317.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node6"><a xlink:href="https://github.com/LCAS/aoc_hri_ros2_pkg.git" xlink:title="externals dependencies: cv_bridge, geometry_msgs, image_geometry, image_view, message_filters, pcl_conversions, pcl_ros, rclcpp, rclpy, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, tf2_eigen, tf2_ros, vision_msgs, visualization_msgs">
+<polygon fill="none" stroke="#aa0000" points="429.5,-373 426.5,-377 405.5,-377 402.5,-373 279.5,-373 279.5,-311 429.5,-311 429.5,-373"/>
+<text text-anchor="start" x="287.5" y="-358.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_hri_ros2_pkg</text>
+<text text-anchor="start" x="287.5" y="-349.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="292.5" y="-349.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_camlidar_det_uol</text>
+<text text-anchor="start" x="287.5" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="292.5" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_lidar_det_uol</text>
+<text text-anchor="start" x="287.5" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="292.5" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_rgbd_det_uol</text>
+<text text-anchor="start" x="287.5" y="-325.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="292.5" y="-325.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_tracker_uol</text>
+<text text-anchor="start" x="353" y="-317.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- aoc_distro&#45;&gt;aoc_hri_ros2_pkg -->
-<g id="edge15" class="edge">
+<g id="edge4" class="edge">
 <title>aoc_distro&#45;&gt;aoc_hri_ros2_pkg</title>
-<g id="a_edge15"><a xlink:href="https://github.com/LCAS/aoc_hri_ros2_pkg.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.69,-474.66C867.21,-461.58 956.38,-441.64 1034.5,-433 1213.1,-413.24 2479.6,-449.56 2651.5,-397 2664.8,-392.92 2678.1,-386.07 2690,-378.59"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2691.97,-381.49 2698.4,-373.07 2688.12,-375.64 2691.97,-381.49"/>
+<g id="a_edge4"><a xlink:href="https://github.com/LCAS/aoc_hri_ros2_pkg.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1547,-468.85C1536.4,-456.26 1520.6,-440.46 1502.5,-433 1283.6,-342.59 663.35,-468.18 437.5,-397 424.57,-392.92 411.72,-386.23 400.14,-378.92"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="401.82,-375.84 391.55,-373.25 397.97,-381.68 401.82,-375.84"/>
+</a>
+</g>
+</g>
+<!-- scans_merger -->
+<g id="node7" class="node">
+<title>scans_merger</title>
+<g id="a_node7"><a xlink:href="https://github.com/LCAS/scans_merger.git" xlink:title="externals dependencies: laser_geometry, pcl_conversions, pcl_ros, rclcpp, sensor_msgs, tf2, tf2_ros">
+<polygon fill="none" stroke="#aa0000" points="572,-361 569,-365 548,-365 545,-361 447,-361 447,-323 572,-323 572,-361"/>
+<text text-anchor="start" x="455" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">scans_merger</text>
+<text text-anchor="start" x="455" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="460" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">scans_merger</text>
+<text text-anchor="start" x="508" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;scans_merger -->
+<g id="edge5" class="edge">
+<title>aoc_distro&#45;&gt;scans_merger</title>
+<g id="a_edge5"><a xlink:href="https://github.com/LCAS/scans_merger.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1547,-468.88C1536.4,-456.3 1520.5,-440.51 1502.5,-433 1313.4,-354.3 774.51,-465.55 581.5,-397 564.19,-390.85 547.59,-378.96 534.7,-367.89"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="536.97,-365.22 527.18,-361.17 532.3,-370.44 536.97,-365.22"/>
+</a>
+</g>
+</g>
+<!-- pcl_density_estimator -->
+<g id="node8" class="node">
+<title>pcl_density_estimator</title>
+<g id="a_node8"><a xlink:href="https://github.com/LCAS/pcl_density_estimator.git" xlink:title="externals dependencies: ament_index_cpp, pcl, pcl_conversions, pcl_msgs, rclcpp, sensor_msgs">
+<polygon fill="none" stroke="#aa0000" points="778.5,-361 775.5,-365 754.5,-365 751.5,-361 590.5,-361 590.5,-323 778.5,-323 778.5,-361"/>
+<text text-anchor="start" x="598.5" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">pcl_density_estimator</text>
+<text text-anchor="start" x="598.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="603.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">pcl_density_estimator</text>
+<text text-anchor="start" x="683" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;pcl_density_estimator -->
+<g id="edge6" class="edge">
+<title>aoc_distro&#45;&gt;pcl_density_estimator</title>
+<g id="a_edge6"><a xlink:href="https://github.com/LCAS/pcl_density_estimator.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1546.9,-468.94C1536.4,-456.39 1520.5,-440.61 1502.5,-433 1356,-371.05 940.97,-438.91 787.5,-397 763.62,-390.48 739,-377.82 719.81,-366.4"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="721.49,-363.32 711.13,-361.09 717.83,-369.29 721.49,-363.32"/>
+</a>
+</g>
+</g>
+<!-- ros2_topic_monitor -->
+<g id="node9" class="node">
+<title>ros2_topic_monitor</title>
+<g id="a_node9"><a xlink:href="https://github.com/LCAS/ros2_topic_monitor.git" xlink:title="externals dependencies: nav_msgs, rclpy, sensor_msgs, std_msgs, tf2_msgs">
+<polygon fill="none" stroke="#aa0000" points="964,-361 961,-365 940,-365 937,-361 797,-361 797,-323 964,-323 964,-361"/>
+<text text-anchor="start" x="805" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ros2_topic_monitor</text>
+<text text-anchor="start" x="805" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="810" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2_topic_monitor</text>
+<text text-anchor="start" x="879" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;ros2_topic_monitor -->
+<g id="edge7" class="edge">
+<title>aoc_distro&#45;&gt;ros2_topic_monitor</title>
+<g id="a_edge7"><a xlink:href="https://github.com/LCAS/ros2_topic_monitor.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1546.7,-468.77C1536.1,-456.31 1520.3,-440.71 1502.5,-433 1394.4,-386.16 1086.2,-431.48 973.5,-397 952.06,-390.44 930.28,-378.15 913.18,-366.96"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="914.95,-363.93 904.7,-361.24 911.03,-369.73 914.95,-363.93"/>
+</a>
+</g>
+</g>
+<!-- autonomy_metrics_logger -->
+<g id="node10" class="node">
+<title>autonomy_metrics_logger</title>
+<g id="a_node10"><a xlink:href="https://github.com/LCAS/autonomy_metrics_logger.git" xlink:title="externals dependencies: nav_msgs, rclpy, sensor_msgs, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="1200.5,-361 1197.5,-365 1176.5,-365 1173.5,-361 982.5,-361 982.5,-323 1200.5,-323 1200.5,-361"/>
+<text text-anchor="start" x="990.5" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">autonomy_metrics_logger</text>
+<text text-anchor="start" x="990.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="995.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">autonomy_metrics</text>
+<text text-anchor="start" x="1090" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;autonomy_metrics_logger -->
+<g id="edge8" class="edge">
+<title>aoc_distro&#45;&gt;autonomy_metrics_logger</title>
+<g id="a_edge8"><a xlink:href="https://github.com/LCAS/autonomy_metrics_logger.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1546.3,-468.81C1535.7,-456.54 1520,-441.15 1502.5,-433 1385.6,-378.4 1338.9,-431.29 1214.5,-397 1187,-389.43 1157.8,-376.78 1134.7,-365.64"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1136.02,-362.39 1125.5,-361.13 1132.94,-368.67 1136.02,-362.39"/>
+</a>
+</g>
+</g>
+<!-- aoc_strawberry_scenario -->
+<g id="node11" class="node">
+<title>aoc_strawberry_scenario</title>
+<g id="a_node11"><a xlink:href="https://github.com/LCAS/aoc_strawberry_scenario.git" xlink:title="externals dependencies: interactive_marker_twist_server, joy, robot_localization, spatio_temporal_voxel_layer, teleop_twist_joy, twist_mux">
+<polygon fill="none" stroke="#aa0000" points="1798,-361 1795,-365 1774,-365 1771,-361 1589,-361 1589,-323 1798,-323 1798,-361"/>
+<text text-anchor="start" x="1597" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_strawberry_scenario</text>
+<text text-anchor="start" x="1597" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1602" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">aoc_strawberry_scenario_bringup</text>
+<text text-anchor="start" x="1692" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;aoc_strawberry_scenario -->
+<g id="edge9" class="edge">
+<title>aoc_distro&#45;&gt;aoc_strawberry_scenario</title>
+<g id="a_edge9"><a xlink:href="https://github.com/LCAS/aoc_strawberry_scenario.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1577.3,-468.76C1600.7,-443.44 1643.1,-397.52 1669.7,-368.73"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1672.56,-370.8 1676.8,-361.09 1667.43,-366.03 1672.56,-370.8"/>
+</a>
+</g>
+</g>
+<!-- fruit_detector -->
+<g id="node12" class="node">
+<title>fruit_detector</title>
+<g id="a_node12"><a xlink:href="https://github.com/LCAS/fruit_detector.git" xlink:title="externals dependencies: ament_cmake_python, cv_bridge, cyclonedds, geometry_msgs, image_geometry, rmw_cyclonedds_cpp, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, visualization_msgs">
+<polygon fill="none" stroke="#aa0000" points="1941,-361 1938,-365 1917,-365 1914,-361 1816,-361 1816,-323 1941,-323 1941,-361"/>
+<text text-anchor="start" x="1824" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">fruit_detector</text>
+<text text-anchor="start" x="1824" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1829" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">aoc_fruit_detector</text>
+<text text-anchor="start" x="1877" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;fruit_detector -->
+<g id="edge10" class="edge">
+<title>aoc_distro&#45;&gt;fruit_detector</title>
+<g id="a_edge10"><a xlink:href="https://github.com/LCAS/fruit_detector.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1591,-468.76C1611.3,-457.25 1638.8,-442.77 1664.5,-433 1725.4,-409.84 1747.8,-425.08 1806.5,-397 1822.3,-389.43 1838.2,-378.1 1850.9,-367.77"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1853.37,-370.27 1858.8,-361.17 1848.88,-364.9 1853.37,-370.27"/>
+</a>
+</g>
+</g>
+<!-- aoc_tomato_farm -->
+<g id="node13" class="node">
+<title>aoc_tomato_farm</title>
+<g id="a_node13"><a xlink:href="https://github.com/LCAS/aoc_tomato_farm.git" xlink:title="externals dependencies: ament_index_cpp, gazebo_ros, launch, launch_ros, python3&#45;cookiecutter, python3&#45;numpy, rclcpp">
+<polygon fill="none" stroke="#aa0000" points="2108,-365 2105,-369 2084,-369 2081,-365 1959,-365 1959,-319 2108,-319 2108,-365"/>
+<text text-anchor="start" x="1967" y="-350.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_tomato_farm</text>
+<text text-anchor="start" x="1967" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1972" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">gz_tomato_farm_generator</text>
+<text text-anchor="start" x="1967" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1972" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">tomato_farm_simulator</text>
+<text text-anchor="start" x="2032" y="-325.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;aoc_tomato_farm -->
+<g id="edge11" class="edge">
+<title>aoc_distro&#45;&gt;aoc_tomato_farm</title>
+<g id="a_edge11"><a xlink:href="https://github.com/LCAS/aoc_tomato_farm.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1588.9,-468.75C1609.2,-456.62 1637.5,-441.42 1664.5,-433 1786.4,-394.99 1829.5,-440.6 1949.5,-397 1966.4,-390.87 1983.3,-380.87 1997.5,-371.13"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1999.84,-373.76 2006,-365.14 1995.81,-368.04 1999.84,-373.76"/>
+</a>
+</g>
+</g>
+<!-- hunter_platform -->
+<g id="node14" class="node">
+<title>hunter_platform</title>
+<g id="a_node14"><a xlink:href="https://github.com/LCAS/hunter_platform.git" xlink:title="externals dependencies: controller_manager, gazebo_ros, robot_state_publisher">
+<polygon fill="none" stroke="#aa0000" points="2272.5,-369 2269.5,-373 2248.5,-373 2245.5,-369 2126.5,-369 2126.5,-315 2272.5,-315 2272.5,-369"/>
+<text text-anchor="start" x="2134.5" y="-354.8" font-family="Times,serif" font-weight="bold" font-size="14.00">hunter_platform</text>
+<text text-anchor="start" x="2134.5" y="-345.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2139.5" y="-345.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_pltf_bringup</text>
+<text text-anchor="start" x="2134.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2139.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_pltf_description</text>
+<text text-anchor="start" x="2134.5" y="-329.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2139.5" y="-329.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_pltf_gazebo</text>
+<text text-anchor="start" x="2198" y="-321.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;hunter_platform -->
+<g id="edge12" class="edge">
+<title>aoc_distro&#45;&gt;hunter_platform</title>
+<g id="a_edge12"><a xlink:href="https://github.com/LCAS/hunter_platform.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1587.9,-468.88C1608.2,-456.48 1636.9,-440.91 1664.5,-433 1858.2,-377.46 1925.7,-461.95 2116.5,-397 2131.5,-391.91 2146.4,-383.52 2159.3,-374.85"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2161.34,-377.7 2167.6,-369.15 2157.38,-371.93 2161.34,-377.7"/>
+</a>
+</g>
+</g>
+<!-- trimble_gnss_driver_ros2 -->
+<g id="node15" class="node">
+<title>trimble_gnss_driver_ros2</title>
+<g id="a_node15"><a xlink:href="https://github.com/LCAS/trimble_gnss_driver_ros2.git" xlink:title="externals dependencies: ament_cmake, geometry_msgs, sensor_msgs, tf2_ros">
+<polygon fill="none" stroke="#00aa00" points="1390.5,-195 1387.5,-199 1366.5,-199 1363.5,-195 1176.5,-195 1176.5,-157 1390.5,-157 1390.5,-195"/>
+<text text-anchor="start" x="1184.5" y="-180.8" font-family="Times,serif" font-weight="bold" font-size="14.00">trimble_gnss_driver_ros2</text>
+<text text-anchor="start" x="1184.5" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1189.5" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">trimble_gnss_driver_ros2</text>
+<text text-anchor="start" x="1282" y="-163.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_distro&#45;&gt;trimble_gnss_driver_ros2 -->
+<g id="edge13" class="edge">
+<title>aoc_distro&#45;&gt;trimble_gnss_driver_ros2</title>
+<g id="a_edge13"><a xlink:href="https://github.com/LCAS/trimble_gnss_driver_ros2.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1546.3,-468.89C1535.6,-456.66 1519.9,-441.29 1502.5,-433 1450.8,-408.37 1285,-440.2 1247.5,-397 1199.9,-342.2 1241.4,-249.59 1267,-204"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1270.06,-205.7 1272,-195.28 1263.99,-202.21 1270.06,-205.7"/>
 </a>
 </g>
 </g>
 <!-- human_detection_rgbd_camera -->
-<g id="node18" class="node">
+<g id="node16" class="node">
 <title>human_detection_rgbd_camera</title>
-<g id="a_node18"><a xlink:href="https://github.com/LCAS/human_detection_rgbd_camera.git" xlink:title="externals dependencies: cv_bridge, geometry_msgs, image_geometry, image_view, message_filters, pcl_conversions, pcl_ros, rclcpp, rclpy, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, tf2_eigen, tf2_ros, vision_msgs, visualization_msgs">
-<polygon fill="none" stroke="#aa0000" points="3090,-361 3087,-365 3066,-365 3063,-361 2829,-361 2829,-323 3090,-323 3090,-361"/>
-<text text-anchor="start" x="2837" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">human_detection_rgbd_camera</text>
-<text text-anchor="start" x="2837" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2842" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_detection</text>
-<text text-anchor="start" x="2958" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node16"><a xlink:href="https://github.com/LCAS/human_detection_rgbd_camera.git" xlink:title="externals dependencies: cv_bridge, geometry_msgs, image_geometry, image_view, message_filters, pcl_conversions, pcl_ros, rclcpp, rclpy, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, tf2_eigen, tf2_ros, vision_msgs, visualization_msgs">
+<polygon fill="none" stroke="#aa0000" points="261,-361 258,-365 237,-365 234,-361 0,-361 0,-323 261,-323 261,-361"/>
+<text text-anchor="start" x="8" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">human_detection_rgbd_camera</text>
+<text text-anchor="start" x="8" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="13" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">human_detection</text>
+<text text-anchor="start" x="129" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- aoc_distro&#45;&gt;human_detection_rgbd_camera -->
-<g id="edge16" class="edge">
+<g id="edge14" class="edge">
 <title>aoc_distro&#45;&gt;human_detection_rgbd_camera</title>
-<g id="a_edge16"><a xlink:href="https://github.com/LCAS/human_detection_rgbd_camera.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;aoc_calibration&#10; &#160;volumetric_viewpoint_planner&#10; &#160;topological_navigation&#10; &#160;fruit_detector&#10; &#160;pcl_density_estimator&#10; &#160;dogtooth_platform&#10; &#160;environment_template&#10; &#160;hunter_platform&#10; &#160;ros2_topic_monitor&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;scans_merger&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;aoc_tomato_farm&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;human_detection_rgbd_camera">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M813.69,-474.63C867.21,-461.52 956.37,-441.56 1034.5,-433 1428.9,-389.79 2430.2,-473.54 2819.5,-397 2852.2,-390.57 2887.2,-377.08 2914,-365.2"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2915.44,-368.39 2923.1,-361.07 2912.55,-362.02 2915.44,-368.39"/>
+<g id="a_edge14"><a xlink:href="https://github.com/LCAS/human_detection_rgbd_camera.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1547,-468.82C1536.4,-456.22 1520.6,-440.42 1502.5,-433 1375.8,-381 404.75,-424.03 270.5,-397 238.09,-390.47 203.4,-377.15 176.67,-365.37"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="177.76,-362.02 167.2,-361.11 174.88,-368.4 177.76,-362.02"/>
 </a>
 </g>
 </g>
-<!-- dogtooth_robot -->
-<g id="node19" class="node">
-<title>dogtooth_robot</title>
-<g id="a_node19"><a xlink:href="https://github.com/LCAS/dogtooth_robot.git" xlink:title="externals dependencies: action_msgs, backward_ros, builtin_interfaces, controller_interface, controller_manager, diff_drive_controller, generate_parameter_library, geometry_msgs, hardware_interface, joint_state_broadcaster, joint_state_publisher, nav_msgs, pluginlib, rclcpp, rclcpp_lifecycle, rcpputils, realtime_tools, robot_state_publisher, ros2_control, rosidl_default_runtime, std_msgs, tf2, tf2_msgs, xacro">
-<polygon fill="none" stroke="#aa0000" points="1519.5,-211 1516.5,-215 1495.5,-215 1492.5,-211 1383.5,-211 1383.5,-141 1519.5,-141 1519.5,-211"/>
-<text text-anchor="start" x="1391.5" y="-196.8" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_robot</text>
-<text text-anchor="start" x="1391.5" y="-187.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1396.5" y="-187.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_base</text>
-<text text-anchor="start" x="1391.5" y="-179.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1396.5" y="-179.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_controller</text>
-<text text-anchor="start" x="1391.5" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1396.5" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_description</text>
-<text text-anchor="start" x="1391.5" y="-163.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1396.5" y="-163.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_gazebo</text>
-<text text-anchor="start" x="1391.5" y="-155.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1396.5" y="-155.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_msgs</text>
-<text text-anchor="start" x="1450" y="-147.6" font-family="Times,serif" font-size="8.00"> </text>
+<!-- dogtooth_platform -->
+<g id="node17" class="node">
+<title>dogtooth_platform</title>
+<g id="a_node17"><a xlink:href="https://github.com/LCAS/dogtooth_platform.git" xlink:title="externals dependencies: controller_manager, diff_drive_controller, gazebo_ros, gazebo_ros_pkgs, joint_state_broadcaster, joint_state_publisher, robot_state_publisher">
+<polygon fill="none" stroke="#aa0000" points="2452.5,-369 2449.5,-373 2428.5,-373 2425.5,-369 2290.5,-369 2290.5,-315 2452.5,-315 2452.5,-369"/>
+<text text-anchor="start" x="2298.5" y="-354.8" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_platform</text>
+<text text-anchor="start" x="2298.5" y="-345.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2303.5" y="-345.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_bringup</text>
+<text text-anchor="start" x="2298.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2303.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_description</text>
+<text text-anchor="start" x="2298.5" y="-329.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2303.5" y="-329.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_pltf_gazebo</text>
+<text text-anchor="start" x="2370" y="-321.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
-<!-- dogtooth_platform&#45;&gt;dogtooth_robot -->
-<g id="edge17" class="edge">
-<title>dogtooth_platform&#45;&gt;dogtooth_robot</title>
-<g id="a_edge17"><a xlink:href="https://github.com/LCAS/dogtooth_robot.git" xlink:title="&quot;dogtooth_platform&quot; requires:&#10; &#160;dogtooth_robot">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M1451.5,-314.65C1451.5,-289.54 1451.5,-251.25 1451.5,-221.43"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1455,-221.26 1451.5,-211.26 1448,-221.26 1455,-221.26"/>
+<!-- aoc_distro&#45;&gt;dogtooth_platform -->
+<g id="edge15" class="edge">
+<title>aoc_distro&#45;&gt;dogtooth_platform</title>
+<g id="a_edge15"><a xlink:href="https://github.com/LCAS/dogtooth_platform.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1587.4,-468.97C1607.7,-456.44 1636.6,-440.67 1664.5,-433 1929.3,-360.1 2019,-478.01 2281.5,-397 2297.8,-391.97 2314.2,-383.4 2328.5,-374.56"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2330.52,-377.42 2337,-369.04 2326.71,-371.55 2330.52,-377.42"/>
 </a>
 </g>
 </g>
-<!-- hunter_robot -->
-<g id="node20" class="node">
-<title>hunter_robot</title>
-<g id="a_node20"><a xlink:href="https://github.com/LCAS/hunter_robot.git" xlink:title="externals dependencies: ament_cmake, ament_lint_auto, ament_lint_common, controller_manager, gazebo_ros, robot_state_publisher">
-<polygon fill="none" stroke="#00aa00" points="1762.5,-199 1759.5,-203 1738.5,-203 1735.5,-199 1642.5,-199 1642.5,-153 1762.5,-153 1762.5,-199"/>
-<text text-anchor="start" x="1650.5" y="-184.8" font-family="Times,serif" font-weight="bold" font-size="14.00">hunter_robot</text>
-<text text-anchor="start" x="1650.5" y="-175.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1655.5" y="-175.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_description</text>
-<text text-anchor="start" x="1650.5" y="-167.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1655.5" y="-167.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_gazebo</text>
-<text text-anchor="start" x="1701" y="-159.6" font-family="Times,serif" font-size="8.00"> </text>
+<!-- topological_navigation -->
+<g id="node18" class="node">
+<title>topological_navigation</title>
+<g id="a_node18"><a xlink:href="https://github.com/LCAS/topological_navigation.git" xlink:title="externals dependencies: action_msgs, actionlib_msgs, ament_cmake, ament_copyright, ament_flake8, ament_pep257, builtin_interfaces, geometry_msgs, launch_pytest, nav_msgs, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, tf_transformations, visualization_msgs">
+<polygon fill="none" stroke="#00aa00" points="1657,-203 1654,-207 1633,-207 1630,-203 1464,-203 1464,-149 1657,-149 1657,-203"/>
+<text text-anchor="start" x="1472" y="-188.8" font-family="Times,serif" font-weight="bold" font-size="14.00">topological_navigation</text>
+<text text-anchor="start" x="1472" y="-179.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1477" y="-179.6" font-family="Times,serif" font-style="italic" font-size="8.00">topological_navigation</text>
+<text text-anchor="start" x="1472" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1477" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">topological_navigation_msgs</text>
+<text text-anchor="start" x="1472" y="-163.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1477" y="-163.6" font-family="Times,serif" font-style="italic" font-size="8.00">topological_utils</text>
+<text text-anchor="start" x="1559" y="-155.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
-<!-- hunter_platform&#45;&gt;hunter_robot -->
-<g id="edge18" class="edge">
-<title>hunter_platform&#45;&gt;hunter_robot</title>
-<g id="a_edge18"><a xlink:href="https://github.com/LCAS/hunter_robot.git" xlink:title="&quot;hunter_platform&quot; requires:&#10; &#160;hunter_robot&#10; &#160;hunter_ros2&#10; &#160;livox_laser_simulation_ros2">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1815.8,-314.65C1791.6,-285.23 1752.5,-237.7 1727.1,-206.91"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1729.74,-204.61 1720.7,-199.08 1724.32,-209.04 1729.74,-204.61"/>
-</a>
-</g>
-</g>
-<!-- hunter_ros2 -->
-<g id="node21" class="node">
-<title>hunter_ros2</title>
-<g id="a_node21"><a xlink:href="https://github.com/LCAS/hunter_ros2.git" xlink:title="externals dependencies: ament_cmake, ament_lint_auto, ament_lint_common, geometry_msgs, nav_msgs, rclcpp, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, tf2, tf2_geometry_msgs, tf2_ros">
-<polygon fill="none" stroke="#00aa00" points="1894,-199 1891,-203 1870,-203 1867,-199 1781,-199 1781,-153 1894,-153 1894,-199"/>
-<text text-anchor="start" x="1789" y="-184.8" font-family="Times,serif" font-weight="bold" font-size="14.00">hunter_ros2</text>
-<text text-anchor="start" x="1789" y="-175.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1794" y="-175.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_base</text>
-<text text-anchor="start" x="1789" y="-167.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1794" y="-167.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_msgs</text>
-<text text-anchor="start" x="1836" y="-159.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- hunter_platform&#45;&gt;hunter_ros2 -->
-<g id="edge19" class="edge">
-<title>hunter_platform&#45;&gt;hunter_ros2</title>
-<g id="a_edge19"><a xlink:href="https://github.com/LCAS/hunter_ros2.git" xlink:title="&quot;hunter_platform&quot; requires:&#10; &#160;hunter_robot&#10; &#160;hunter_ros2&#10; &#160;livox_laser_simulation_ros2">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1837.5,-314.65C1837.5,-285.98 1837.5,-240.12 1837.5,-209.3"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1841,-209.08 1837.5,-199.08 1834,-209.08 1841,-209.08"/>
-</a>
-</g>
-</g>
-<!-- livox_laser_simulation_ros2 -->
-<g id="node22" class="node">
-<title>livox_laser_simulation_ros2</title>
-<g id="a_node22"><a xlink:href="https://github.com/LCAS/livox_laser_simulation_ros2" xlink:title="externals dependencies: gazebo, gazebo_dev, gazebo_plugins, gazebo_ros, geometry_msgs, rclcpp, sensor_msgs, std_msgs, tf2_ros">
-<polygon fill="none" stroke="#aa0000" points="2143,-195 2140,-199 2119,-199 2116,-195 1912,-195 1912,-157 2143,-157 2143,-195"/>
-<text text-anchor="start" x="1920" y="-180.8" font-family="Times,serif" font-weight="bold" font-size="14.00">livox_laser_simulation_ros2</text>
-<text text-anchor="start" x="1920" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1925" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2_livox_simulation</text>
-<text text-anchor="start" x="2026" y="-163.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- hunter_platform&#45;&gt;livox_laser_simulation_ros2 -->
-<g id="edge20" class="edge">
-<title>hunter_platform&#45;&gt;livox_laser_simulation_ros2</title>
-<g id="a_edge20"><a xlink:href="https://github.com/LCAS/livox_laser_simulation_ros2" xlink:title="&quot;hunter_platform&quot; requires:&#10; &#160;hunter_robot&#10; &#160;hunter_ros2&#10; &#160;livox_laser_simulation_ros2">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M1868,-314.65C1904,-283.64 1963.2,-232.51 1998.5,-202.06"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2001.21,-204.34 2006.5,-195.16 1996.64,-199.04 2001.21,-204.34"/>
-</a>
-</g>
-</g>
-<!-- aoc_strawberry_scenario&#45;&gt;topological_navigation -->
-<g id="edge21" class="edge">
-<title>aoc_strawberry_scenario&#45;&gt;topological_navigation</title>
-<g id="a_edge21"><a xlink:href="https://github.com/LCAS/topological_navigation.git" xlink:title="&quot;aoc_strawberry_scenario&quot; requires:&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;topological_navigation&#10; &#160;point_cloud_msg_wrapper&#10; &#160;aoc_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M854.1,-322.9C814.26,-306.05 754.67,-279.34 705.5,-251 683.82,-238.5 660.92,-222.85 641.97,-209.17"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="643.97,-206.3 633.83,-203.24 639.85,-211.96 643.97,-206.3"/>
-</a>
-</g>
-</g>
-<!-- aoc_strawberry_scenario&#45;&gt;trimble_gnss_driver_ros2 -->
-<g id="edge22" class="edge">
-<title>aoc_strawberry_scenario&#45;&gt;trimble_gnss_driver_ros2</title>
-<g id="a_edge22"><a xlink:href="https://github.com/LCAS/trimble_gnss_driver_ros2.git" xlink:title="&quot;aoc_strawberry_scenario&quot; requires:&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;topological_navigation&#10; &#160;point_cloud_msg_wrapper&#10; &#160;aoc_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M889.97,-322.82C876.49,-294.13 850.21,-238.16 834.42,-204.52"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="837.49,-202.82 830.07,-195.26 831.15,-205.8 837.49,-202.82"/>
-</a>
-</g>
-</g>
-<!-- aoc_navigation -->
-<g id="node23" class="node">
-<title>aoc_navigation</title>
-<g id="a_node23"><a xlink:href="https://github.com/LCAS/aoc_navigation.git" xlink:title="externals dependencies: action_msgs, angles, behaviortree_cpp_v3, builtin_interfaces, curl, cv_bridge, diagnostic_updater, dwb_critics, geometry_msgs, grid_map_msgs, grid_map_ros, image_transport, message_filters, nav2_behavior_tree, nav2_behaviors, nav2_bringup, nav2_common, nav2_core, nav2_costmap_2d, nav2_msgs, nav2_util, nav_msgs, pcl_conversions, pcl_msgs, pcl_ros, pluginlib, rclcpp, rclcpp_action, rclcpp_components, rclcpp_lifecycle, rclpy, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, spatio_temporal_voxel_layer, std_msgs, tf2, tf2_eigen, tf2_geometry_msgs, tf2_ros, visualization_msgs, yaml&#45;cpp">
-<polygon fill="none" stroke="#aa0000" points="1176,-251 1173,-255 1152,-255 1149,-251 1043,-251 1043,-101 1176,-101 1176,-251"/>
-<text text-anchor="start" x="1051" y="-236.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_navigation</text>
-<text text-anchor="start" x="1051" y="-227.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-227.6" font-family="Times,serif" font-style="italic" font-size="8.00">behavioral_controller</text>
-<text text-anchor="start" x="1051" y="-219.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-219.6" font-family="Times,serif" font-style="italic" font-size="8.00">common_utility</text>
-<text text-anchor="start" x="1051" y="-211.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-211.6" font-family="Times,serif" font-style="italic" font-size="8.00">euclidean_cluster</text>
-<text text-anchor="start" x="1051" y="-203.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-203.6" font-family="Times,serif" font-style="italic" font-size="8.00">nav2_robot_behavior</text>
-<text text-anchor="start" x="1051" y="-195.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-195.6" font-family="Times,serif" font-style="italic" font-size="8.00">nav2_rownav_planner</text>
-<text text-anchor="start" x="1051" y="-187.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-187.6" font-family="Times,serif" font-style="italic" font-size="8.00">path_search_common_utility</text>
-<text text-anchor="start" x="1051" y="-179.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-179.6" font-family="Times,serif" font-style="italic" font-size="8.00">perception_msgs</text>
-<text text-anchor="start" x="1051" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">planning_common_utility</text>
-<text text-anchor="start" x="1051" y="-163.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-163.6" font-family="Times,serif" font-style="italic" font-size="8.00">pointcloud_processing</text>
-<text text-anchor="start" x="1051" y="-155.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-155.6" font-family="Times,serif" font-style="italic" font-size="8.00">robot_behavior_msg</text>
-<text text-anchor="start" x="1051" y="-147.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-147.6" font-family="Times,serif" font-style="italic" font-size="8.00">robot_pose_localization</text>
-<text text-anchor="start" x="1051" y="-139.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-139.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2_viz_tools</text>
-<text text-anchor="start" x="1051" y="-131.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-131.6" font-family="Times,serif" font-style="italic" font-size="8.00">rownav_local_planner</text>
-<text text-anchor="start" x="1051" y="-123.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-123.6" font-family="Times,serif" font-style="italic" font-size="8.00">rownav_msgs</text>
-<text text-anchor="start" x="1051" y="-115.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1056" y="-115.6" font-family="Times,serif" font-style="italic" font-size="8.00">slam_ekf</text>
-<text text-anchor="start" x="1108" y="-107.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_strawberry_scenario&#45;&gt;aoc_navigation -->
-<g id="edge23" class="edge">
-<title>aoc_strawberry_scenario&#45;&gt;aoc_navigation</title>
-<g id="a_edge23"><a xlink:href="https://github.com/LCAS/aoc_navigation.git" xlink:title="&quot;aoc_strawberry_scenario&quot; requires:&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;topological_navigation&#10; &#160;point_cloud_msg_wrapper&#10; &#160;aoc_navigation">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M921.89,-322.82C948.93,-301.8 994.82,-266.13 1034.4,-235.34"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1037.03,-237.73 1042.8,-228.84 1032.75,-232.19 1037.03,-237.73"/>
-</a>
-</g>
-</g>
-<!-- point_cloud_msg_wrapper -->
-<g id="node24" class="node">
-<title>point_cloud_msg_wrapper</title>
-<g id="a_node24"><a xlink:href="https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git" xlink:title="externals dependencies: ament_cmake, sensor_msgs">
-<polygon fill="none" stroke="#aa0000" points="1008.5,-61 1005.5,-65 984.5,-65 981.5,-61 790.5,-61 790.5,-23 1008.5,-23 1008.5,-61"/>
-<text text-anchor="start" x="798.5" y="-46.8" font-family="Times,serif" font-weight="bold" font-size="14.00">point_cloud_msg_wrapper</text>
-<text text-anchor="start" x="798.5" y="-37.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="803.5" y="-37.6" font-family="Times,serif" font-style="italic" font-size="8.00">point_cloud_msg_wrapper</text>
-<text text-anchor="start" x="898" y="-29.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- aoc_strawberry_scenario&#45;&gt;point_cloud_msg_wrapper -->
-<g id="edge24" class="edge">
-<title>aoc_strawberry_scenario&#45;&gt;point_cloud_msg_wrapper</title>
-<g id="a_edge24"><a xlink:href="https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git" xlink:title="&quot;aoc_strawberry_scenario&quot; requires:&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;topological_navigation&#10; &#160;point_cloud_msg_wrapper&#10; &#160;aoc_navigation">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M909.05,-322.78C918.63,-305.1 932.07,-277.18 937.5,-251 951.04,-185.72 956.56,-164.88 937.5,-101 934.15,-89.78 927.87,-78.72 921.36,-69.31"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="924.13,-67.17 915.39,-61.18 918.49,-71.31 924.13,-67.17"/>
+<!-- aoc_distro&#45;&gt;topological_navigation -->
+<g id="edge16" class="edge">
+<title>aoc_distro&#45;&gt;topological_navigation</title>
+<g id="a_edge16"><a xlink:href="https://github.com/LCAS/topological_navigation.git" xlink:title="&quot;aoc_distro&quot; requires:&#10; &#160;environment_template&#10; &#160;volumetric_viewpoint_planner&#10; &#160;aoc_hri_ros2_pkg&#10; &#160;scans_merger&#10; &#160;pcl_density_estimator&#10; &#160;ros2_topic_monitor&#10; &#160;autonomy_metrics_logger&#10; &#160;aoc_strawberry_scenario&#10; &#160;fruit_detector&#10; &#160;aoc_tomato_farm&#10; &#160;hunter_platform&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;human_detection_rgbd_camera&#10; &#160;dogtooth_platform&#10; &#160;topological_navigation&#10; &#160;aoc_calibration">
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1560.5,-468.99C1560.5,-419.32 1560.5,-279.62 1560.5,-213.09"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1564,-213.07 1560.5,-203.07 1557,-213.07 1564,-213.07"/>
 </a>
 </g>
 </g>
 <!-- ultralytics_ros -->
-<g id="node25" class="node">
+<g id="node19" class="node">
 <title>ultralytics_ros</title>
-<g id="a_node25"><a xlink:href="https://github.com/LCAS/ultralytics_ros.git" xlink:title="externals dependencies: cv_bridge, geometry_msgs, image_geometry, image_view, message_filters, pcl_conversions, pcl_ros, rclcpp, rclpy, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, tf2_eigen, tf2_ros, vision_msgs, visualization_msgs">
-<polygon fill="none" stroke="#aa0000" points="2912,-195 2909,-199 2888,-199 2885,-195 2783,-195 2783,-157 2912,-157 2912,-195"/>
-<text text-anchor="start" x="2791" y="-180.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ultralytics_ros</text>
-<text text-anchor="start" x="2791" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2796" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">ultralytics_ros</text>
-<text text-anchor="start" x="2846" y="-163.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node19"><a xlink:href="https://github.com/LCAS/ultralytics_ros.git" xlink:title="externals dependencies: cv_bridge, geometry_msgs, image_geometry, image_view, message_filters, pcl_conversions, pcl_ros, rclcpp, rclpy, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, tf2_eigen, tf2_ros, vision_msgs, visualization_msgs">
+<polygon fill="none" stroke="#aa0000" points="307,-195 304,-199 283,-199 280,-195 178,-195 178,-157 307,-157 307,-195"/>
+<text text-anchor="start" x="186" y="-180.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ultralytics_ros</text>
+<text text-anchor="start" x="186" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="191" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">ultralytics_ros</text>
+<text text-anchor="start" x="241" y="-163.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- aoc_hri_ros2_pkg&#45;&gt;ultralytics_ros -->
-<g id="edge25" class="edge">
+<g id="edge17" class="edge">
 <title>aoc_hri_ros2_pkg&#45;&gt;ultralytics_ros</title>
-<g id="a_edge25"><a xlink:href="https://github.com/LCAS/ultralytics_ros.git" xlink:title="&quot;aoc_hri_ros2_pkg&quot; requires:&#10; &#160;ultralytics_ros">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M2756,-310.92C2777,-280.25 2809.2,-233.11 2829.3,-203.72"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2832.37,-205.44 2835.1,-195.2 2826.58,-201.5 2832.37,-205.44"/>
+<g id="a_edge17"><a xlink:href="https://github.com/LCAS/ultralytics_ros.git" xlink:title="&quot;aoc_hri_ros2_pkg&quot; requires:&#10; &#160;ultralytics_ros">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M333.96,-310.92C313.01,-280.25 280.82,-233.11 260.75,-203.72"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="263.46,-201.48 254.93,-195.2 257.68,-205.43 263.46,-201.48"/>
+</a>
+</g>
+</g>
+<!-- aoc_strawberry_scenario&#45;&gt;trimble_gnss_driver_ros2 -->
+<g id="edge18" class="edge">
+<title>aoc_strawberry_scenario&#45;&gt;trimble_gnss_driver_ros2</title>
+<g id="a_edge18"><a xlink:href="https://github.com/LCAS/trimble_gnss_driver_ros2.git" xlink:title="&quot;aoc_strawberry_scenario&quot; requires:&#10; &#160;point_cloud_msg_wrapper&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;topological_navigation&#10; &#160;aoc_navigation">
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1643.3,-322.91C1594.8,-305.21 1519.2,-277.18 1454.5,-251 1413.2,-234.32 1366.9,-214.2 1332.9,-199.15"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1334.26,-195.92 1323.7,-195.05 1331.41,-202.32 1334.26,-195.92"/>
+</a>
+</g>
+</g>
+<!-- aoc_strawberry_scenario&#45;&gt;topological_navigation -->
+<g id="edge19" class="edge">
+<title>aoc_strawberry_scenario&#45;&gt;topological_navigation</title>
+<g id="a_edge19"><a xlink:href="https://github.com/LCAS/topological_navigation.git" xlink:title="&quot;aoc_strawberry_scenario&quot; requires:&#10; &#160;point_cloud_msg_wrapper&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;topological_navigation&#10; &#160;aoc_navigation">
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1678.8,-322.82C1656.9,-295.88 1615.5,-244.87 1588,-210.9"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1590.64,-208.6 1581.6,-203.08 1585.22,-213.04 1590.64,-208.6"/>
+</a>
+</g>
+</g>
+<!-- aoc_navigation -->
+<g id="node20" class="node">
+<title>aoc_navigation</title>
+<g id="a_node20"><a xlink:href="https://github.com/LCAS/aoc_navigation.git" xlink:title="externals dependencies: action_msgs, angles, behaviortree_cpp_v3, builtin_interfaces, curl, cv_bridge, diagnostic_updater, dwb_critics, geometry_msgs, grid_map_msgs, grid_map_ros, image_transport, message_filters, nav2_behavior_tree, nav2_behaviors, nav2_bringup, nav2_common, nav2_core, nav2_costmap_2d, nav2_msgs, nav2_util, nav_msgs, pcl_conversions, pcl_msgs, pcl_ros, pluginlib, rclcpp, rclcpp_action, rclcpp_components, rclcpp_lifecycle, rclpy, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, spatio_temporal_voxel_layer, std_msgs, tf2, tf2_eigen, tf2_geometry_msgs, tf2_ros, visualization_msgs, yaml&#45;cpp">
+<polygon fill="none" stroke="#aa0000" points="1847,-251 1844,-255 1823,-255 1820,-251 1714,-251 1714,-101 1847,-101 1847,-251"/>
+<text text-anchor="start" x="1722" y="-236.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_navigation</text>
+<text text-anchor="start" x="1722" y="-227.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-227.6" font-family="Times,serif" font-style="italic" font-size="8.00">behavioral_controller</text>
+<text text-anchor="start" x="1722" y="-219.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-219.6" font-family="Times,serif" font-style="italic" font-size="8.00">common_utility</text>
+<text text-anchor="start" x="1722" y="-211.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-211.6" font-family="Times,serif" font-style="italic" font-size="8.00">euclidean_cluster</text>
+<text text-anchor="start" x="1722" y="-203.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-203.6" font-family="Times,serif" font-style="italic" font-size="8.00">nav2_robot_behavior</text>
+<text text-anchor="start" x="1722" y="-195.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-195.6" font-family="Times,serif" font-style="italic" font-size="8.00">nav2_rownav_planner</text>
+<text text-anchor="start" x="1722" y="-187.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-187.6" font-family="Times,serif" font-style="italic" font-size="8.00">path_search_common_utility</text>
+<text text-anchor="start" x="1722" y="-179.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-179.6" font-family="Times,serif" font-style="italic" font-size="8.00">perception_msgs</text>
+<text text-anchor="start" x="1722" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">planning_common_utility</text>
+<text text-anchor="start" x="1722" y="-163.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-163.6" font-family="Times,serif" font-style="italic" font-size="8.00">pointcloud_processing</text>
+<text text-anchor="start" x="1722" y="-155.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-155.6" font-family="Times,serif" font-style="italic" font-size="8.00">robot_behavior_msg</text>
+<text text-anchor="start" x="1722" y="-147.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-147.6" font-family="Times,serif" font-style="italic" font-size="8.00">robot_pose_localization</text>
+<text text-anchor="start" x="1722" y="-139.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-139.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2_viz_tools</text>
+<text text-anchor="start" x="1722" y="-131.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-131.6" font-family="Times,serif" font-style="italic" font-size="8.00">rownav_local_planner</text>
+<text text-anchor="start" x="1722" y="-123.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-123.6" font-family="Times,serif" font-style="italic" font-size="8.00">rownav_msgs</text>
+<text text-anchor="start" x="1722" y="-115.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1727" y="-115.6" font-family="Times,serif" font-style="italic" font-size="8.00">slam_ekf</text>
+<text text-anchor="start" x="1779" y="-107.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_strawberry_scenario&#45;&gt;aoc_navigation -->
+<g id="edge20" class="edge">
+<title>aoc_strawberry_scenario&#45;&gt;aoc_navigation</title>
+<g id="a_edge20"><a xlink:href="https://github.com/LCAS/aoc_navigation.git" xlink:title="&quot;aoc_strawberry_scenario&quot; requires:&#10; &#160;point_cloud_msg_wrapper&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;topological_navigation&#10; &#160;aoc_navigation">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1703.1,-322.82C1711.4,-307.29 1723.9,-283.77 1736.4,-260.12"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1739.61,-261.54 1741.2,-251.07 1733.42,-258.26 1739.61,-261.54"/>
+</a>
+</g>
+</g>
+<!-- point_cloud_msg_wrapper -->
+<g id="node21" class="node">
+<title>point_cloud_msg_wrapper</title>
+<g id="a_node21"><a xlink:href="https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git" xlink:title="externals dependencies: ament_cmake, sensor_msgs">
+<polygon fill="none" stroke="#aa0000" points="1515.5,-61 1512.5,-65 1491.5,-65 1488.5,-61 1297.5,-61 1297.5,-23 1515.5,-23 1515.5,-61"/>
+<text text-anchor="start" x="1305.5" y="-46.8" font-family="Times,serif" font-weight="bold" font-size="14.00">point_cloud_msg_wrapper</text>
+<text text-anchor="start" x="1305.5" y="-37.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1310.5" y="-37.6" font-family="Times,serif" font-style="italic" font-size="8.00">point_cloud_msg_wrapper</text>
+<text text-anchor="start" x="1405" y="-29.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_strawberry_scenario&#45;&gt;point_cloud_msg_wrapper -->
+<g id="edge21" class="edge">
+<title>aoc_strawberry_scenario&#45;&gt;point_cloud_msg_wrapper</title>
+<g id="a_edge21"><a xlink:href="https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git" xlink:title="&quot;aoc_strawberry_scenario&quot; requires:&#10; &#160;point_cloud_msg_wrapper&#10; &#160;trimble_gnss_driver_ros2&#10; &#160;topological_navigation&#10; &#160;aoc_navigation">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1694,-322.99C1694.9,-272.92 1694.8,-133.57 1665.5,-101 1659.9,-94.83 1578.4,-77.2 1508.3,-62.99"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1509,-59.56 1498.5,-61.01 1507.61,-66.42 1509,-59.56"/>
+</a>
+</g>
+</g>
+<!-- hunter_ros2 -->
+<g id="node22" class="node">
+<title>hunter_ros2</title>
+<g id="a_node22"><a xlink:href="https://github.com/LCAS/hunter_ros2.git" xlink:title="externals dependencies: ament_cmake, ament_lint_auto, ament_lint_common, geometry_msgs, nav_msgs, rclcpp, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, tf2, tf2_geometry_msgs, tf2_ros">
+<polygon fill="none" stroke="#00aa00" points="2106,-199 2103,-203 2082,-203 2079,-199 1993,-199 1993,-153 2106,-153 2106,-199"/>
+<text text-anchor="start" x="2001" y="-184.8" font-family="Times,serif" font-weight="bold" font-size="14.00">hunter_ros2</text>
+<text text-anchor="start" x="2001" y="-175.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2006" y="-175.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_base</text>
+<text text-anchor="start" x="2001" y="-167.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2006" y="-167.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_msgs</text>
+<text text-anchor="start" x="2048" y="-159.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- hunter_platform&#45;&gt;hunter_ros2 -->
+<g id="edge22" class="edge">
+<title>hunter_platform&#45;&gt;hunter_ros2</title>
+<g id="a_edge22"><a xlink:href="https://github.com/LCAS/hunter_ros2.git" xlink:title="&quot;hunter_platform&quot; requires:&#10; &#160;hunter_ros2&#10; &#160;livox_laser_simulation_ros2&#10; &#160;hunter_robot">
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2174.3,-314.85C2157.3,-297.01 2134.3,-272.77 2114.5,-251 2101.4,-236.63 2087.1,-220.43 2075.3,-206.86"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2077.82,-204.42 2068.6,-199.2 2072.55,-209.03 2077.82,-204.42"/>
+</a>
+</g>
+</g>
+<!-- livox_laser_simulation_ros2 -->
+<g id="node23" class="node">
+<title>livox_laser_simulation_ros2</title>
+<g id="a_node23"><a xlink:href="https://github.com/LCAS/livox_laser_simulation_ros2" xlink:title="externals dependencies: gazebo, gazebo_dev, gazebo_plugins, gazebo_ros, geometry_msgs, rclcpp, sensor_msgs, std_msgs, tf2_ros">
+<polygon fill="none" stroke="#aa0000" points="2355,-195 2352,-199 2331,-199 2328,-195 2124,-195 2124,-157 2355,-157 2355,-195"/>
+<text text-anchor="start" x="2132" y="-180.8" font-family="Times,serif" font-weight="bold" font-size="14.00">livox_laser_simulation_ros2</text>
+<text text-anchor="start" x="2132" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2137" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2_livox_simulation</text>
+<text text-anchor="start" x="2238" y="-163.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- hunter_platform&#45;&gt;livox_laser_simulation_ros2 -->
+<g id="edge23" class="edge">
+<title>hunter_platform&#45;&gt;livox_laser_simulation_ros2</title>
+<g id="a_edge23"><a xlink:href="https://github.com/LCAS/livox_laser_simulation_ros2" xlink:title="&quot;hunter_platform&quot; requires:&#10; &#160;hunter_ros2&#10; &#160;livox_laser_simulation_ros2&#10; &#160;hunter_robot">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M2205.9,-314.65C2213.2,-284.68 2225.1,-235.94 2232.6,-205.22"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2236.08,-205.71 2235.1,-195.16 2229.29,-204.02 2236.08,-205.71"/>
+</a>
+</g>
+</g>
+<!-- hunter_robot -->
+<g id="node24" class="node">
+<title>hunter_robot</title>
+<g id="a_node24"><a xlink:href="https://github.com/LCAS/hunter_robot.git" xlink:title="externals dependencies: ament_cmake, ament_lint_auto, ament_lint_common, controller_manager, gazebo_ros, robot_state_publisher">
+<polygon fill="none" stroke="#00aa00" points="2493.5,-199 2490.5,-203 2469.5,-203 2466.5,-199 2373.5,-199 2373.5,-153 2493.5,-153 2493.5,-199"/>
+<text text-anchor="start" x="2381.5" y="-184.8" font-family="Times,serif" font-weight="bold" font-size="14.00">hunter_robot</text>
+<text text-anchor="start" x="2381.5" y="-175.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2386.5" y="-175.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_description</text>
+<text text-anchor="start" x="2381.5" y="-167.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2386.5" y="-167.6" font-family="Times,serif" font-style="italic" font-size="8.00">hunter_gazebo</text>
+<text text-anchor="start" x="2432" y="-159.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- hunter_platform&#45;&gt;hunter_robot -->
+<g id="edge24" class="edge">
+<title>hunter_platform&#45;&gt;hunter_robot</title>
+<g id="a_edge24"><a xlink:href="https://github.com/LCAS/hunter_robot.git" xlink:title="&quot;hunter_platform&quot; requires:&#10; &#160;hunter_ros2&#10; &#160;livox_laser_simulation_ros2&#10; &#160;hunter_robot">
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2236.2,-314.9C2250.1,-305.57 2266.2,-295.31 2281.5,-287 2316.5,-267.99 2331,-273.91 2363.5,-251 2380.9,-238.72 2397.5,-221.57 2410.1,-206.88"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2412.95,-208.93 2416.7,-199.02 2407.59,-204.43 2412.95,-208.93"/>
 </a>
 </g>
 </g>
 <!-- human_detection_rgbd_camera&#45;&gt;ultralytics_ros -->
-<g id="edge26" class="edge">
+<g id="edge25" class="edge">
 <title>human_detection_rgbd_camera&#45;&gt;ultralytics_ros</title>
-<g id="a_edge26"><a xlink:href="https://github.com/LCAS/ultralytics_ros.git" xlink:title="&quot;human_detection_rgbd_camera&quot; requires:&#10; &#160;ultralytics_ros">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M2947.1,-322.82C2927.3,-293.88 2888.6,-237.19 2865.7,-203.66"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2868.51,-201.57 2860,-195.26 2862.72,-205.5 2868.51,-201.57"/>
+<g id="a_edge25"><a xlink:href="https://github.com/LCAS/ultralytics_ros.git" xlink:title="&quot;human_detection_rgbd_camera&quot; requires:&#10; &#160;ultralytics_ros">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M142.91,-322.82C162.68,-293.88 201.39,-237.19 224.29,-203.66"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="227.28,-205.49 230.03,-195.26 221.5,-201.54 227.28,-205.49"/>
 </a>
 </g>
 </g>
-<!-- ugv_sdk_ros2 -->
-<g id="node26" class="node">
-<title>ugv_sdk_ros2</title>
-<g id="a_node26"><a xlink:href="https://github.com/LCAS/ugv_sdk.git" xlink:title="externals dependencies: ament_cmake">
-<polygon fill="none" stroke="#00aa00" points="1898,-61 1895,-65 1874,-65 1871,-61 1777,-61 1777,-23 1898,-23 1898,-61"/>
-<text text-anchor="start" x="1785" y="-46.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ugv_sdk_ros2</text>
-<text text-anchor="start" x="1785" y="-37.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1790" y="-37.6" font-family="Times,serif" font-style="italic" font-size="8.00">ugv_sdk</text>
-<text text-anchor="start" x="1836" y="-29.6" font-family="Times,serif" font-size="8.00"> </text>
+<!-- dogtooth_robot -->
+<g id="node25" class="node">
+<title>dogtooth_robot</title>
+<g id="a_node25"><a xlink:href="https://github.com/LCAS/dogtooth_robot.git" xlink:title="externals dependencies: action_msgs, backward_ros, builtin_interfaces, controller_interface, controller_manager, diff_drive_controller, generate_parameter_library, geometry_msgs, hardware_interface, joint_state_broadcaster, joint_state_publisher, nav_msgs, pluginlib, rclcpp, rclcpp_lifecycle, rcpputils, realtime_tools, robot_state_publisher, ros2_control, rosidl_default_runtime, std_msgs, tf2, tf2_msgs, xacro">
+<polygon fill="none" stroke="#aa0000" points="2647.5,-211 2644.5,-215 2623.5,-215 2620.5,-211 2511.5,-211 2511.5,-141 2647.5,-141 2647.5,-211"/>
+<text text-anchor="start" x="2519.5" y="-196.8" font-family="Times,serif" font-weight="bold" font-size="14.00">dogtooth_robot</text>
+<text text-anchor="start" x="2519.5" y="-187.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2524.5" y="-187.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_base</text>
+<text text-anchor="start" x="2519.5" y="-179.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2524.5" y="-179.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_controller</text>
+<text text-anchor="start" x="2519.5" y="-171.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2524.5" y="-171.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_description</text>
+<text text-anchor="start" x="2519.5" y="-163.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2524.5" y="-163.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_gazebo</text>
+<text text-anchor="start" x="2519.5" y="-155.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2524.5" y="-155.6" font-family="Times,serif" font-style="italic" font-size="8.00">dogtooth_msgs</text>
+<text text-anchor="start" x="2578" y="-147.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
-<!-- hunter_ros2&#45;&gt;ugv_sdk_ros2 -->
-<g id="edge27" class="edge">
-<title>hunter_ros2&#45;&gt;ugv_sdk_ros2</title>
-<g id="a_edge27"><a xlink:href="https://github.com/LCAS/ugv_sdk.git" xlink:title="&quot;hunter_ros2&quot; requires:&#10; &#160;ugv_sdk_ros2">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M1837.5,-152.91C1837.5,-130.53 1837.5,-95.83 1837.5,-71.42"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1841,-71.33 1837.5,-61.33 1834,-71.33 1841,-71.33"/>
-</a>
-</g>
-</g>
-<!-- livox_ros_driver2 -->
-<g id="node27" class="node">
-<title>livox_ros_driver2</title>
-<g id="a_node27"><a xlink:href="https://github.com/LCAS/livox_ros_driver2.git" xlink:title="externals dependencies: apr, git, libpcl&#45;all&#45;dev, pcl_conversions, rcl_interfaces, rclcpp, rclcpp_components, rcutils, rosbag2, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="2101.5,-61 2098.5,-65 2077.5,-65 2074.5,-61 1953.5,-61 1953.5,-23 2101.5,-23 2101.5,-61"/>
-<text text-anchor="start" x="1961.5" y="-46.8" font-family="Times,serif" font-weight="bold" font-size="14.00">livox_ros_driver2</text>
-<text text-anchor="start" x="1961.5" y="-37.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1966.5" y="-37.6" font-family="Times,serif" font-style="italic" font-size="8.00">livox_ros_driver2</text>
-<text text-anchor="start" x="2026" y="-29.6" font-family="Times,serif" font-size="8.00"> </text>
-</a>
-</g>
-</g>
-<!-- livox_laser_simulation_ros2&#45;&gt;livox_ros_driver2 -->
-<g id="edge28" class="edge">
-<title>livox_laser_simulation_ros2&#45;&gt;livox_ros_driver2</title>
-<g id="a_edge28"><a xlink:href="https://github.com/LCAS/livox_ros_driver2.git" xlink:title="&quot;livox_laser_simulation_ros2&quot; requires:&#10; &#160;livox_ros_driver2">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M2027.5,-156.92C2027.5,-134.93 2027.5,-97.53 2027.5,-71.61"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2031,-71.28 2027.5,-61.28 2024,-71.28 2031,-71.28"/>
+<!-- dogtooth_platform&#45;&gt;dogtooth_robot -->
+<g id="edge26" class="edge">
+<title>dogtooth_platform&#45;&gt;dogtooth_robot</title>
+<g id="a_edge26"><a xlink:href="https://github.com/LCAS/dogtooth_robot.git" xlink:title="&quot;dogtooth_platform&quot; requires:&#10; &#160;dogtooth_robot">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M2413.2,-314.88C2439.5,-297.75 2473.9,-274.27 2502.5,-251 2514.9,-240.91 2527.6,-229.24 2539.1,-218.18"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2541.74,-220.5 2546.5,-211.03 2536.88,-215.46 2541.74,-220.5"/>
 </a>
 </g>
 </g>
 <!-- aoc_navigation&#45;&gt;point_cloud_msg_wrapper -->
-<g id="edge29" class="edge">
+<g id="edge27" class="edge">
 <title>aoc_navigation&#45;&gt;point_cloud_msg_wrapper</title>
-<g id="a_edge29"><a xlink:href="https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git" xlink:title="&quot;aoc_navigation&quot; requires:&#10; &#160;costmap_converter&#10; &#160;tinyspline_ros&#10; &#160;point_cloud_msg_wrapper&#10; &#160;decomp_ros">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M1042.8,-133.05C1007.8,-111.09 966.34,-85.02 937.03,-66.59"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="938.67,-63.49 928.34,-61.13 934.95,-69.41 938.67,-63.49"/>
+<g id="a_edge27"><a xlink:href="https://gitlab.com/ApexAI/point_cloud_msg_wrapper.git" xlink:title="&quot;aoc_navigation&quot; requires:&#10; &#160;point_cloud_msg_wrapper&#10; &#160;tinyspline_ros&#10; &#160;decomp_ros&#10; &#160;costmap_converter">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1713.5,-109.19C1708.9,-106.17 1704.3,-103.41 1699.5,-101 1695.1,-98.78 1593.2,-78.86 1510.8,-62.97"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1511.28,-59.5 1500.8,-61.05 1509.96,-66.37 1511.28,-59.5"/>
+</a>
+</g>
+</g>
+<!-- tinyspline_ros -->
+<g id="node26" class="node">
+<title>tinyspline_ros</title>
+<g id="a_node26"><a xlink:href="https://github.com/LCAS/tinyspline_ros.git" xlink:title="externals dependencies: rclcpp">
+<polygon fill="none" stroke="#aa0000" points="1844,-61 1841,-65 1820,-65 1817,-61 1717,-61 1717,-23 1844,-23 1844,-61"/>
+<text text-anchor="start" x="1725" y="-46.8" font-family="Times,serif" font-weight="bold" font-size="14.00">tinyspline_ros</text>
+<text text-anchor="start" x="1725" y="-37.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1730" y="-37.6" font-family="Times,serif" font-style="italic" font-size="8.00">tinyspline_ros</text>
+<text text-anchor="start" x="1779" y="-29.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_navigation&#45;&gt;tinyspline_ros -->
+<g id="edge28" class="edge">
+<title>aoc_navigation&#45;&gt;tinyspline_ros</title>
+<g id="a_edge28"><a xlink:href="https://github.com/LCAS/tinyspline_ros.git" xlink:title="&quot;aoc_navigation&quot; requires:&#10; &#160;point_cloud_msg_wrapper&#10; &#160;tinyspline_ros&#10; &#160;decomp_ros&#10; &#160;costmap_converter">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1780.5,-100.9C1780.5,-90.37 1780.5,-80.12 1780.5,-71.24"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1784,-71.17 1780.5,-61.17 1777,-71.17 1784,-71.17"/>
+</a>
+</g>
+</g>
+<!-- decomp_ros -->
+<g id="node27" class="node">
+<title>decomp_ros</title>
+<g id="a_node27"><a xlink:href="https://github.com/LCAS/DecompROS.git" xlink:title="externals dependencies: builtin_interfaces, geometry_msgs, nav_msgs, pcl_conversions, rclcpp, rclcpp_components, rosidl_default_runtime, rviz_common, rviz_default_plugins, rviz_ogre_vendor, rviz_rendering, sensor_msgs, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="1971,-65 1968,-69 1947,-69 1944,-65 1862,-65 1862,-19 1971,-19 1971,-65"/>
+<text text-anchor="start" x="1870" y="-50.8" font-family="Times,serif" font-weight="bold" font-size="14.00">decomp_ros</text>
+<text text-anchor="start" x="1870" y="-41.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1875" y="-41.6" font-family="Times,serif" font-style="italic" font-size="8.00">decomp_ros_msgs</text>
+<text text-anchor="start" x="1870" y="-33.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1875" y="-33.6" font-family="Times,serif" font-style="italic" font-size="8.00">decomp_rviz_plugins</text>
+<text text-anchor="start" x="1915" y="-25.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_navigation&#45;&gt;decomp_ros -->
+<g id="edge29" class="edge">
+<title>aoc_navigation&#45;&gt;decomp_ros</title>
+<g id="a_edge29"><a xlink:href="https://github.com/LCAS/DecompROS.git" xlink:title="&quot;aoc_navigation&quot; requires:&#10; &#160;point_cloud_msg_wrapper&#10; &#160;tinyspline_ros&#10; &#160;decomp_ros&#10; &#160;costmap_converter">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1847.3,-110.16C1861,-96.9 1874.7,-83.57 1886.3,-72.32"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1888.85,-74.73 1893.6,-65.26 1883.98,-69.7 1888.85,-74.73"/>
 </a>
 </g>
 </g>
@@ -658,66 +660,64 @@
 <g id="node28" class="node">
 <title>costmap_converter</title>
 <g id="a_node28"><a xlink:href="https://github.com/rst-tu-dortmund/costmap_converter.git" xlink:title="externals dependencies: builtin_interfaces, class_loader, cv_bridge, geometry_msgs, nav2_costmap_2d, pluginlib, rclcpp, rosidl_default_runtime, std_msgs, tf2">
-<polygon fill="none" stroke="#aa0000" points="1192,-65 1189,-69 1168,-69 1165,-65 1027,-65 1027,-19 1192,-19 1192,-65"/>
-<text text-anchor="start" x="1035" y="-50.8" font-family="Times,serif" font-weight="bold" font-size="14.00">costmap_converter</text>
-<text text-anchor="start" x="1035" y="-41.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1040" y="-41.6" font-family="Times,serif" font-style="italic" font-size="8.00">costmap_converter</text>
-<text text-anchor="start" x="1035" y="-33.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1040" y="-33.6" font-family="Times,serif" font-style="italic" font-size="8.00">costmap_converter_msgs</text>
-<text text-anchor="start" x="1108" y="-25.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="1699,-65 1696,-69 1675,-69 1672,-65 1534,-65 1534,-19 1699,-19 1699,-65"/>
+<text text-anchor="start" x="1542" y="-50.8" font-family="Times,serif" font-weight="bold" font-size="14.00">costmap_converter</text>
+<text text-anchor="start" x="1542" y="-41.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1547" y="-41.6" font-family="Times,serif" font-style="italic" font-size="8.00">costmap_converter</text>
+<text text-anchor="start" x="1542" y="-33.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1547" y="-33.6" font-family="Times,serif" font-style="italic" font-size="8.00">costmap_converter_msgs</text>
+<text text-anchor="start" x="1615" y="-25.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- aoc_navigation&#45;&gt;costmap_converter -->
 <g id="edge30" class="edge">
 <title>aoc_navigation&#45;&gt;costmap_converter</title>
-<g id="a_edge30"><a xlink:href="https://github.com/rst-tu-dortmund/costmap_converter.git" xlink:title="&quot;aoc_navigation&quot; requires:&#10; &#160;costmap_converter&#10; &#160;tinyspline_ros&#10; &#160;point_cloud_msg_wrapper&#10; &#160;decomp_ros">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M1109.5,-100.9C1109.5,-91.93 1109.5,-83.16 1109.5,-75.27"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1113,-75.12 1109.5,-65.12 1106,-75.13 1113,-75.12"/>
+<g id="a_edge30"><a xlink:href="https://github.com/rst-tu-dortmund/costmap_converter.git" xlink:title="&quot;aoc_navigation&quot; requires:&#10; &#160;point_cloud_msg_wrapper&#10; &#160;tinyspline_ros&#10; &#160;decomp_ros&#10; &#160;costmap_converter">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M1713.9,-112.93C1709.1,-108.82 1704.3,-104.81 1699.5,-101 1686.7,-90.73 1672.1,-80.22 1658.9,-71.02"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1660.54,-67.9 1650.3,-65.18 1656.61,-73.69 1660.54,-67.9"/>
 </a>
 </g>
 </g>
-<!-- tinyspline_ros -->
+<!-- ugv_sdk_ros2 -->
 <g id="node29" class="node">
-<title>tinyspline_ros</title>
-<g id="a_node29"><a xlink:href="https://github.com/LCAS/tinyspline_ros.git" xlink:title="externals dependencies: rclcpp">
-<polygon fill="none" stroke="#aa0000" points="1337,-61 1334,-65 1313,-65 1310,-61 1210,-61 1210,-23 1337,-23 1337,-61"/>
-<text text-anchor="start" x="1218" y="-46.8" font-family="Times,serif" font-weight="bold" font-size="14.00">tinyspline_ros</text>
-<text text-anchor="start" x="1218" y="-37.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1223" y="-37.6" font-family="Times,serif" font-style="italic" font-size="8.00">tinyspline_ros</text>
-<text text-anchor="start" x="1272" y="-29.6" font-family="Times,serif" font-size="8.00"> </text>
+<title>ugv_sdk_ros2</title>
+<g id="a_node29"><a xlink:href="https://github.com/LCAS/ugv_sdk.git" xlink:title="externals dependencies: ament_cmake">
+<polygon fill="none" stroke="#00aa00" points="2110,-61 2107,-65 2086,-65 2083,-61 1989,-61 1989,-23 2110,-23 2110,-61"/>
+<text text-anchor="start" x="1997" y="-46.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ugv_sdk_ros2</text>
+<text text-anchor="start" x="1997" y="-37.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2002" y="-37.6" font-family="Times,serif" font-style="italic" font-size="8.00">ugv_sdk</text>
+<text text-anchor="start" x="2048" y="-29.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
-<!-- aoc_navigation&#45;&gt;tinyspline_ros -->
+<!-- hunter_ros2&#45;&gt;ugv_sdk_ros2 -->
 <g id="edge31" class="edge">
-<title>aoc_navigation&#45;&gt;tinyspline_ros</title>
-<g id="a_edge31"><a xlink:href="https://github.com/LCAS/tinyspline_ros.git" xlink:title="&quot;aoc_navigation&quot; requires:&#10; &#160;costmap_converter&#10; &#160;tinyspline_ros&#10; &#160;point_cloud_msg_wrapper&#10; &#160;decomp_ros">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M1176.2,-121.31C1199.4,-102.66 1224.2,-82.64 1243,-67.52"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1245.36,-70.11 1251,-61.15 1241,-64.64 1245.36,-70.11"/>
+<title>hunter_ros2&#45;&gt;ugv_sdk_ros2</title>
+<g id="a_edge31"><a xlink:href="https://github.com/LCAS/ugv_sdk.git" xlink:title="&quot;hunter_ros2&quot; requires:&#10; &#160;ugv_sdk_ros2">
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M2049.5,-152.91C2049.5,-130.53 2049.5,-95.83 2049.5,-71.42"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="2053,-71.33 2049.5,-61.33 2046,-71.33 2053,-71.33"/>
 </a>
 </g>
 </g>
-<!-- decomp_ros -->
+<!-- livox_ros_driver2 -->
 <g id="node30" class="node">
-<title>decomp_ros</title>
-<g id="a_node30"><a xlink:href="https://github.com/LCAS/DecompROS.git" xlink:title="externals dependencies: builtin_interfaces, geometry_msgs, nav_msgs, pcl_conversions, rclcpp, rclcpp_components, rosidl_default_runtime, rviz_common, rviz_default_plugins, rviz_ogre_vendor, rviz_rendering, sensor_msgs, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="1464,-65 1461,-69 1440,-69 1437,-65 1355,-65 1355,-19 1464,-19 1464,-65"/>
-<text text-anchor="start" x="1363" y="-50.8" font-family="Times,serif" font-weight="bold" font-size="14.00">decomp_ros</text>
-<text text-anchor="start" x="1363" y="-41.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1368" y="-41.6" font-family="Times,serif" font-style="italic" font-size="8.00">decomp_ros_msgs</text>
-<text text-anchor="start" x="1363" y="-33.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="1368" y="-33.6" font-family="Times,serif" font-style="italic" font-size="8.00">decomp_rviz_plugins</text>
-<text text-anchor="start" x="1408" y="-25.6" font-family="Times,serif" font-size="8.00"> </text>
+<title>livox_ros_driver2</title>
+<g id="a_node30"><a xlink:href="https://github.com/LCAS/livox_ros_driver2.git" xlink:title="externals dependencies: apr, git, libpcl&#45;all&#45;dev, pcl_conversions, rcl_interfaces, rclcpp, rclcpp_components, rcutils, rosbag2, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="2313.5,-61 2310.5,-65 2289.5,-65 2286.5,-61 2165.5,-61 2165.5,-23 2313.5,-23 2313.5,-61"/>
+<text text-anchor="start" x="2173.5" y="-46.8" font-family="Times,serif" font-weight="bold" font-size="14.00">livox_ros_driver2</text>
+<text text-anchor="start" x="2173.5" y="-37.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2178.5" y="-37.6" font-family="Times,serif" font-style="italic" font-size="8.00">livox_ros_driver2</text>
+<text text-anchor="start" x="2238" y="-29.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
-<!-- aoc_navigation&#45;&gt;decomp_ros -->
+<!-- livox_laser_simulation_ros2&#45;&gt;livox_ros_driver2 -->
 <g id="edge32" class="edge">
-<title>aoc_navigation&#45;&gt;decomp_ros</title>
-<g id="a_edge32"><a xlink:href="https://github.com/LCAS/DecompROS.git" xlink:title="&quot;aoc_navigation&quot; requires:&#10; &#160;costmap_converter&#10; &#160;tinyspline_ros&#10; &#160;point_cloud_msg_wrapper&#10; &#160;decomp_ros">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M1176.1,-145.7C1228.1,-122.8 1299.8,-91.25 1350,-69.18"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="1351.66,-72.27 1359.4,-65.04 1348.84,-65.87 1351.66,-72.27"/>
+<title>livox_laser_simulation_ros2&#45;&gt;livox_ros_driver2</title>
+<g id="a_edge32"><a xlink:href="https://github.com/LCAS/livox_ros_driver2.git" xlink:title="&quot;livox_laser_simulation_ros2&quot; requires:&#10; &#160;livox_ros_driver2">
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M2239.5,-156.92C2239.5,-134.93 2239.5,-97.53 2239.5,-71.61"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="2243,-71.28 2239.5,-61.28 2236,-71.28 2243,-71.28"/>
 </a>
 </g>
 </g>
@@ -725,31 +725,43 @@
 <g id="node31" class="node">
 <title>aoc_robot_boundary_checker</title>
 <g id="a_node31"><a xlink:href="https://github.com/LCAS/aoc_robot_boundary_checker.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="1285.5,-506 1282.5,-510 1261.5,-510 1258.5,-506 1043.5,-506 1043.5,-470 1285.5,-470 1285.5,-506"/>
-<text text-anchor="start" x="1051.5" y="-488.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_robot_boundary_checker</text>
-<text text-anchor="start" x="1163" y="-479.6" font-family="Times,serif" font-size="8.00"> </text>
+<polygon fill="none" stroke="#aa0000" points="1915.5,-506 1912.5,-510 1891.5,-510 1888.5,-506 1673.5,-506 1673.5,-470 1915.5,-470 1915.5,-506"/>
+<text text-anchor="start" x="1681.5" y="-488.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_robot_boundary_checker</text>
+<text text-anchor="start" x="1793" y="-479.6" font-family="Times,serif" font-size="8.00"> </text>
+</a>
+</g>
+</g>
+<!-- aoc_ros2_calib -->
+<g id="node32" class="node">
+<title>aoc_ros2_calib</title>
+<g id="a_node32"><a xlink:href="https://github.com/LCAS/aoc_ros2_calib.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="2437.5,-507 2434.5,-511 2413.5,-511 2410.5,-507 2309.5,-507 2309.5,-469 2437.5,-469 2437.5,-507"/>
+<text text-anchor="start" x="2317.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_ros2_calib</text>
+<text text-anchor="start" x="2317.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2322.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2&#45;calib</text>
+<text text-anchor="start" x="2372" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- aoc_safety -->
-<g id="node32" class="node">
+<g id="node33" class="node">
 <title>aoc_safety</title>
-<g id="a_node32"><a xlink:href="https://github.com/LCAS/aoc_safety.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="2248,-506 2245,-510 2224,-510 2221,-506 2151,-506 2151,-470 2248,-470 2248,-506"/>
-<text text-anchor="start" x="2159" y="-488.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_safety</text>
-<text text-anchor="start" x="2198" y="-479.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node33"><a xlink:href="https://github.com/LCAS/aoc_safety.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="2741,-506 2738,-510 2717,-510 2714,-506 2644,-506 2644,-470 2741,-470 2741,-506"/>
+<text text-anchor="start" x="2652" y="-488.8" font-family="Times,serif" font-weight="bold" font-size="14.00">aoc_safety</text>
+<text text-anchor="start" x="2691" y="-479.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- bayesian_topological_localisation -->
-<g id="node33" class="node">
+<g id="node34" class="node">
 <title>bayesian_topological_localisation</title>
-<g id="a_node33"><a xlink:href="https://github.com/LCAS/bayesian_topological_localisation.git" xlink:title="externals dependencies: geometry_msgs, std_msgs, visualization_msgs">
-<polygon fill="none" stroke="#aa0000" points="737.5,-361 734.5,-365 713.5,-365 710.5,-361 461.5,-361 461.5,-323 737.5,-323 737.5,-361"/>
-<text text-anchor="start" x="469.5" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">bayesian_topological_localisation</text>
-<text text-anchor="start" x="469.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="474.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">bayesian_topological_localisation</text>
-<text text-anchor="start" x="598" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node34"><a xlink:href="https://github.com/LCAS/bayesian_topological_localisation.git" xlink:title="externals dependencies: geometry_msgs, std_msgs, visualization_msgs">
+<polygon fill="none" stroke="#aa0000" points="1532.5,-361 1529.5,-365 1508.5,-365 1505.5,-361 1256.5,-361 1256.5,-323 1532.5,-323 1532.5,-361"/>
+<text text-anchor="start" x="1264.5" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">bayesian_topological_localisation</text>
+<text text-anchor="start" x="1264.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="1269.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">bayesian_topological_localisation</text>
+<text text-anchor="start" x="1393" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -757,68 +769,68 @@
 <g id="edge33" class="edge">
 <title>bayesian_topological_localisation&#45;&gt;topological_navigation</title>
 <g id="a_edge33"><a xlink:href="https://github.com/LCAS/topological_navigation.git" xlink:title="&quot;bayesian_topological_localisation&quot; requires:&#10; &#160;topological_navigation">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M599.5,-322.82C599.5,-296.56 599.5,-247.44 599.5,-213.51"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="603,-213.08 599.5,-203.08 596,-213.08 603,-213.08"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M1412.9,-322.82C1440.3,-295.76 1492.2,-244.44 1526.6,-210.47"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="1529.43,-212.59 1534.1,-203.08 1524.52,-207.61 1529.43,-212.59"/>
 </a>
 </g>
 </g>
 <!-- flir_camera_driver -->
-<g id="node34" class="node">
+<g id="node35" class="node">
 <title>flir_camera_driver</title>
-<g id="a_node34"><a xlink:href="https://github.com/LCAS/flir_camera_driver.git" xlink:title="externals dependencies: builtin_interfaces, camera_info_manager, curl, dpkg, ffmpeg, image_transport, libusb&#45;1.0&#45;dev, python3&#45;distro, rclcpp, rclcpp_components, robot_state_publisher, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, urdf, xacro, yaml&#45;cpp">
-<polygon fill="none" stroke="#aa0000" points="2867.5,-519 2864.5,-523 2843.5,-523 2840.5,-519 2689.5,-519 2689.5,-457 2867.5,-457 2867.5,-519"/>
-<text text-anchor="start" x="2697.5" y="-504.8" font-family="Times,serif" font-weight="bold" font-size="14.00">flir_camera_driver</text>
-<text text-anchor="start" x="2697.5" y="-495.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2702.5" y="-495.6" font-family="Times,serif" font-style="italic" font-size="8.00">flir_camera_description</text>
-<text text-anchor="start" x="2697.5" y="-487.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2702.5" y="-487.6" font-family="Times,serif" font-style="italic" font-size="8.00">flir_camera_msgs</text>
-<text text-anchor="start" x="2697.5" y="-479.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2702.5" y="-479.6" font-family="Times,serif" font-style="italic" font-size="8.00">spinnaker_camera_driver</text>
-<text text-anchor="start" x="2697.5" y="-471.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="2702.5" y="-471.6" font-family="Times,serif" font-style="italic" font-size="8.00">spinnaker_synchronized_camera_driver</text>
-<text text-anchor="start" x="2777" y="-463.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node35"><a xlink:href="https://github.com/LCAS/flir_camera_driver.git" xlink:title="externals dependencies: builtin_interfaces, camera_info_manager, curl, dpkg, ffmpeg, image_transport, libusb&#45;1.0&#45;dev, python3&#45;distro, rclcpp, rclcpp_components, robot_state_publisher, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, std_msgs, urdf, xacro, yaml&#45;cpp">
+<polygon fill="none" stroke="#aa0000" points="3031.5,-519 3028.5,-523 3007.5,-523 3004.5,-519 2853.5,-519 2853.5,-457 3031.5,-457 3031.5,-519"/>
+<text text-anchor="start" x="2861.5" y="-504.8" font-family="Times,serif" font-weight="bold" font-size="14.00">flir_camera_driver</text>
+<text text-anchor="start" x="2861.5" y="-495.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2866.5" y="-495.6" font-family="Times,serif" font-style="italic" font-size="8.00">flir_camera_description</text>
+<text text-anchor="start" x="2861.5" y="-487.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2866.5" y="-487.6" font-family="Times,serif" font-style="italic" font-size="8.00">flir_camera_msgs</text>
+<text text-anchor="start" x="2861.5" y="-479.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2866.5" y="-479.6" font-family="Times,serif" font-style="italic" font-size="8.00">spinnaker_camera_driver</text>
+<text text-anchor="start" x="2861.5" y="-471.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="2866.5" y="-471.6" font-family="Times,serif" font-style="italic" font-size="8.00">spinnaker_synchronized_camera_driver</text>
+<text text-anchor="start" x="2941" y="-463.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- franka_arm_ros2 -->
-<g id="node35" class="node">
+<g id="node36" class="node">
 <title>franka_arm_ros2</title>
-<g id="a_node35"><a xlink:href="https://github.com/LCAS/franka_arm_ros2.git" xlink:title="externals dependencies: action_msgs, ament_index_cpp, backward_ros, builtin_interfaces, control_msgs, controller_interface, controller_manager, controller_manager_msgs, generate_parameter_library, hardware_interface, joint_state_broadcaster, joint_state_publisher, joint_state_publisher_gui, launch, launch_ros, moveit_kinematics, moveit_planners_ompl, moveit_ros_move_group, moveit_ros_visualization, moveit_simple_controller_manager, pilz_industrial_motion_planner, pluginlib, rclcpp, rclcpp_action, rclcpp_components, rclcpp_lifecycle, rclpy, rcpputils, rcutils, realtime_tools, robot_state_publisher, ros2_control_test_assets, ros2param, ros2run, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, std_srvs, warehouse_ros_sqlite, xacro">
-<polygon fill="none" stroke="#aa0000" points="3245.5,-543 3242.5,-547 3221.5,-547 3218.5,-543 3097.5,-543 3097.5,-433 3245.5,-433 3245.5,-543"/>
-<text text-anchor="start" x="3105.5" y="-528.8" font-family="Times,serif" font-weight="bold" font-size="14.00">franka_arm_ros2</text>
-<text text-anchor="start" x="3105.5" y="-519.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-519.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_bringup</text>
-<text text-anchor="start" x="3105.5" y="-511.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-511.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_control2</text>
-<text text-anchor="start" x="3105.5" y="-503.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-503.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_description</text>
-<text text-anchor="start" x="3105.5" y="-495.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-495.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_example_controllers</text>
-<text text-anchor="start" x="3105.5" y="-487.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-487.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_gripper</text>
-<text text-anchor="start" x="3105.5" y="-479.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-479.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_hardware</text>
-<text text-anchor="start" x="3105.5" y="-471.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-471.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_moveit_config</text>
-<text text-anchor="start" x="3105.5" y="-463.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-463.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_msgs</text>
-<text text-anchor="start" x="3105.5" y="-455.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-455.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_robot_state_broadcaster</text>
-<text text-anchor="start" x="3105.5" y="-447.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3110.5" y="-447.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_semantic_components</text>
-<text text-anchor="start" x="3170" y="-439.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node36"><a xlink:href="https://github.com/LCAS/franka_arm_ros2.git" xlink:title="externals dependencies: action_msgs, ament_index_cpp, backward_ros, builtin_interfaces, control_msgs, controller_interface, controller_manager, controller_manager_msgs, generate_parameter_library, hardware_interface, joint_state_broadcaster, joint_state_publisher, joint_state_publisher_gui, launch, launch_ros, moveit_kinematics, moveit_planners_ompl, moveit_ros_move_group, moveit_ros_visualization, moveit_simple_controller_manager, pilz_industrial_motion_planner, pluginlib, rclcpp, rclcpp_action, rclcpp_components, rclcpp_lifecycle, rclpy, rcpputils, rcutils, realtime_tools, robot_state_publisher, ros2_control_test_assets, ros2param, ros2run, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, std_srvs, warehouse_ros_sqlite, xacro">
+<polygon fill="none" stroke="#aa0000" points="3244.5,-543 3241.5,-547 3220.5,-547 3217.5,-543 3096.5,-543 3096.5,-433 3244.5,-433 3244.5,-543"/>
+<text text-anchor="start" x="3104.5" y="-528.8" font-family="Times,serif" font-weight="bold" font-size="14.00">franka_arm_ros2</text>
+<text text-anchor="start" x="3104.5" y="-519.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-519.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_bringup</text>
+<text text-anchor="start" x="3104.5" y="-511.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-511.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_control2</text>
+<text text-anchor="start" x="3104.5" y="-503.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-503.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_description</text>
+<text text-anchor="start" x="3104.5" y="-495.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-495.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_example_controllers</text>
+<text text-anchor="start" x="3104.5" y="-487.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-487.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_gripper</text>
+<text text-anchor="start" x="3104.5" y="-479.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-479.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_hardware</text>
+<text text-anchor="start" x="3104.5" y="-471.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-471.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_moveit_config</text>
+<text text-anchor="start" x="3104.5" y="-463.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-463.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_msgs</text>
+<text text-anchor="start" x="3104.5" y="-455.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-455.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_robot_state_broadcaster</text>
+<text text-anchor="start" x="3104.5" y="-447.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3109.5" y="-447.6" font-family="Times,serif" font-style="italic" font-size="8.00">franka_semantic_components</text>
+<text text-anchor="start" x="3169" y="-439.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- libfranka_lcas -->
-<g id="node36" class="node">
+<g id="node37" class="node">
 <title>libfranka_lcas</title>
-<g id="a_node36"><a xlink:href="https://github.com/LCAS/libfranka.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#00aa00" points="3234.5,-361 3231.5,-365 3210.5,-365 3207.5,-361 3108.5,-361 3108.5,-323 3234.5,-323 3234.5,-361"/>
-<text text-anchor="start" x="3116.5" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">libfranka_lcas</text>
-<text text-anchor="start" x="3116.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3121.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">libfranka</text>
-<text text-anchor="start" x="3170" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node37"><a xlink:href="https://github.com/LCAS/libfranka.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#00aa00" points="3233.5,-361 3230.5,-365 3209.5,-365 3206.5,-361 3107.5,-361 3107.5,-323 3233.5,-323 3233.5,-361"/>
+<text text-anchor="start" x="3115.5" y="-346.8" font-family="Times,serif" font-weight="bold" font-size="14.00">libfranka_lcas</text>
+<text text-anchor="start" x="3115.5" y="-337.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3120.5" y="-337.6" font-family="Times,serif" font-style="italic" font-size="8.00">libfranka</text>
+<text text-anchor="start" x="3169" y="-329.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -826,96 +838,96 @@
 <g id="edge34" class="edge">
 <title>franka_arm_ros2&#45;&gt;libfranka_lcas</title>
 <g id="a_edge34"><a xlink:href="https://github.com/LCAS/libfranka.git" xlink:title="&quot;franka_arm_ros2&quot; requires:&#10; &#160;libfranka_lcas">
-<path fill="none" stroke="#00aa00" stroke-width="2" d="M3171.5,-432.97C3171.5,-411.95 3171.5,-388.76 3171.5,-371.18"/>
-<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="3175,-371.03 3171.5,-361.03 3168,-371.03 3175,-371.03"/>
+<path fill="none" stroke="#00aa00" stroke-width="2" d="M3170.5,-432.97C3170.5,-411.95 3170.5,-388.76 3170.5,-371.18"/>
+<polygon fill="#00aa00" stroke="#00aa00" stroke-width="2" points="3174,-371.03 3170.5,-361.03 3167,-371.03 3174,-371.03"/>
 </a>
 </g>
 </g>
 <!-- gofar_navigation -->
-<g id="node37" class="node">
+<g id="node38" class="node">
 <title>gofar_navigation</title>
-<g id="a_node37"><a xlink:href="https://github.com/amieo-ra/gofar_navigation" xlink:title="externals dependencies: builtin_interfaces, diagnostic_msgs, geometry_msgs, rosidl_default_runtime, sensor_msgs, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="3411.5,-507 3408.5,-511 3387.5,-511 3384.5,-507 3263.5,-507 3263.5,-469 3411.5,-469 3411.5,-507"/>
-<text text-anchor="start" x="3271.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">gofar_navigation</text>
-<text text-anchor="start" x="3271.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3276.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">gofar_navigation_msgs</text>
-<text text-anchor="start" x="3336" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node38"><a xlink:href="https://github.com/amieo-ra/gofar_navigation" xlink:title="externals dependencies: builtin_interfaces, diagnostic_msgs, geometry_msgs, rosidl_default_runtime, sensor_msgs, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="3410.5,-507 3407.5,-511 3386.5,-511 3383.5,-507 3262.5,-507 3262.5,-469 3410.5,-469 3410.5,-507"/>
+<text text-anchor="start" x="3270.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">gofar_navigation</text>
+<text text-anchor="start" x="3270.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3275.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">gofar_navigation_msgs</text>
+<text text-anchor="start" x="3335" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- kindr_humble -->
-<g id="node38" class="node">
+<g id="node39" class="node">
 <title>kindr_humble</title>
-<g id="a_node38"><a xlink:href="https://github.com/LCAS/kindr_humble.git" xlink:title="externals dependencies: geometry_msgs, qtbase5&#45;dev, rosidl_default_generators, rosidl_default_runtime, rviz, std_msgs, tf2, trajectory_msgs">
-<polygon fill="none" stroke="#aa0000" points="3603,-519 3600,-523 3579,-523 3576,-519 3430,-519 3430,-457 3603,-457 3603,-519"/>
-<text text-anchor="start" x="3438" y="-504.8" font-family="Times,serif" font-weight="bold" font-size="14.00">kindr_humble</text>
-<text text-anchor="start" x="3438" y="-495.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3443" y="-495.6" font-family="Times,serif" font-style="italic" font-size="8.00">kindr_msgs</text>
-<text text-anchor="start" x="3438" y="-487.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3443" y="-487.6" font-family="Times,serif" font-style="italic" font-size="8.00">kindr_ros</text>
-<text text-anchor="start" x="3438" y="-479.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3443" y="-479.6" font-family="Times,serif" font-style="italic" font-size="8.00">kindr_rviz_plugins</text>
-<text text-anchor="start" x="3438" y="-471.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3443" y="-471.6" font-family="Times,serif" font-style="italic" font-size="8.00">multi_dof_joint_trajectory_rviz_plugins</text>
-<text text-anchor="start" x="3515" y="-463.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node39"><a xlink:href="https://github.com/LCAS/kindr_humble.git" xlink:title="externals dependencies: geometry_msgs, qtbase5&#45;dev, rosidl_default_generators, rosidl_default_runtime, rviz, std_msgs, tf2, trajectory_msgs">
+<polygon fill="none" stroke="#aa0000" points="3602,-519 3599,-523 3578,-523 3575,-519 3429,-519 3429,-457 3602,-457 3602,-519"/>
+<text text-anchor="start" x="3437" y="-504.8" font-family="Times,serif" font-weight="bold" font-size="14.00">kindr_humble</text>
+<text text-anchor="start" x="3437" y="-495.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3442" y="-495.6" font-family="Times,serif" font-style="italic" font-size="8.00">kindr_msgs</text>
+<text text-anchor="start" x="3437" y="-487.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3442" y="-487.6" font-family="Times,serif" font-style="italic" font-size="8.00">kindr_ros</text>
+<text text-anchor="start" x="3437" y="-479.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3442" y="-479.6" font-family="Times,serif" font-style="italic" font-size="8.00">kindr_rviz_plugins</text>
+<text text-anchor="start" x="3437" y="-471.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3442" y="-471.6" font-family="Times,serif" font-style="italic" font-size="8.00">multi_dof_joint_trajectory_rviz_plugins</text>
+<text text-anchor="start" x="3514" y="-463.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- kiss_icp -->
-<g id="node39" class="node">
+<g id="node40" class="node">
 <title>kiss_icp</title>
-<g id="a_node39"><a xlink:href="https://github.com/LCAS/kiss-icp.git" xlink:title="externals dependencies: eigen, geometry_msgs, nav_msgs, rclcpp, rclcpp_components, rcutils, robin&#45;map&#45;dev, ros2launch, sensor_msgs, sophus, std_msgs, std_srvs, tbb, tf2_ros">
-<polygon fill="none" stroke="#aa0000" points="3699.5,-507 3696.5,-511 3675.5,-511 3672.5,-507 3621.5,-507 3621.5,-469 3699.5,-469 3699.5,-507"/>
-<text text-anchor="start" x="3629.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">kiss_icp</text>
-<text text-anchor="start" x="3629.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3634.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">kiss_icp</text>
-<text text-anchor="start" x="3659" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node40"><a xlink:href="https://github.com/LCAS/kiss-icp.git" xlink:title="externals dependencies: eigen, geometry_msgs, nav_msgs, rclcpp, rclcpp_components, rcutils, robin&#45;map&#45;dev, ros2launch, sensor_msgs, sophus, std_msgs, std_srvs, tbb, tf2_ros">
+<polygon fill="none" stroke="#aa0000" points="3698.5,-507 3695.5,-511 3674.5,-511 3671.5,-507 3620.5,-507 3620.5,-469 3698.5,-469 3698.5,-507"/>
+<text text-anchor="start" x="3628.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">kiss_icp</text>
+<text text-anchor="start" x="3628.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3633.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">kiss_icp</text>
+<text text-anchor="start" x="3658" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- lcas_teaching -->
-<g id="node40" class="node">
+<g id="node41" class="node">
 <title>lcas_teaching</title>
-<g id="a_node40"><a xlink:href="https://github.com/LCAS/teaching.git" xlink:title="externals dependencies: geometry_msgs, rclcpp, rclpy, sensor_msgs, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="3873,-515 3870,-519 3849,-519 3846,-515 3718,-515 3718,-461 3873,-461 3873,-515"/>
-<text text-anchor="start" x="3726" y="-500.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_teaching</text>
-<text text-anchor="start" x="3726" y="-491.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3731" y="-491.6" font-family="Times,serif" font-style="italic" font-size="8.00">cmp3103m_ros2_code_fragments</text>
-<text text-anchor="start" x="3726" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3731" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">uol_tidybot</text>
-<text text-anchor="start" x="3726" y="-475.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3731" y="-475.6" font-family="Times,serif" font-style="italic" font-size="8.00">uol_tidybot_control</text>
-<text text-anchor="start" x="3794" y="-467.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node41"><a xlink:href="https://github.com/LCAS/teaching.git" xlink:title="externals dependencies: geometry_msgs, rclcpp, rclpy, sensor_msgs, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="3872,-515 3869,-519 3848,-519 3845,-515 3717,-515 3717,-461 3872,-461 3872,-515"/>
+<text text-anchor="start" x="3725" y="-500.8" font-family="Times,serif" font-weight="bold" font-size="14.00">lcas_teaching</text>
+<text text-anchor="start" x="3725" y="-491.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3730" y="-491.6" font-family="Times,serif" font-style="italic" font-size="8.00">cmp3103m_ros2_code_fragments</text>
+<text text-anchor="start" x="3725" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3730" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">uol_tidybot</text>
+<text text-anchor="start" x="3725" y="-475.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3730" y="-475.6" font-family="Times,serif" font-style="italic" font-size="8.00">uol_tidybot_control</text>
+<text text-anchor="start" x="3793" y="-467.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- limo_ros2 -->
-<g id="node41" class="node">
+<g id="node42" class="node">
 <title>limo_ros2</title>
-<g id="a_node41"><a xlink:href="https://github.com/LCAS/limo_ros2.git" xlink:title="externals dependencies: ament_index_cpp, ament_lint_auto, ament_lint_common, builtin_interfaces, cartographer, cartographer_ros, class_loader, cv_bridge, gazebo_plugins, gazebo_ros, geometry_msgs, image_geometry, image_publisher, image_transport, joint_state_publisher, joint_state_publisher_gui, nav2_amcl, nav2_behaviors, nav2_bt_navigator, nav2_controller, nav2_lifecycle_manager, nav2_map_server, nav2_planner, nav2_waypoint_follower, nav_msgs, rclcpp, rclcpp_components, rclpy, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, std_srvs, teleop_twist_keyboard, tf2, tf2_msgs, tf2_ros, tf2_sensor_msgs, visualization_msgs, xacro">
-<polygon fill="none" stroke="#aa0000" points="3844.5,-397 3841.5,-401 3820.5,-401 3817.5,-397 3746.5,-397 3746.5,-287 3844.5,-287 3844.5,-397"/>
-<text text-anchor="start" x="3754.5" y="-382.8" font-family="Times,serif" font-weight="bold" font-size="14.00">limo_ros2</text>
-<text text-anchor="start" x="3754.5" y="-373.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-373.6" font-family="Times,serif" font-style="italic" font-size="8.00">astra_camera</text>
-<text text-anchor="start" x="3754.5" y="-365.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-365.6" font-family="Times,serif" font-style="italic" font-size="8.00">astra_camera_msgs</text>
-<text text-anchor="start" x="3754.5" y="-357.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-357.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_base</text>
-<text text-anchor="start" x="3754.5" y="-349.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-349.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_bringup</text>
-<text text-anchor="start" x="3754.5" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_description</text>
-<text text-anchor="start" x="3754.5" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_gazebosim</text>
-<text text-anchor="start" x="3754.5" y="-325.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-325.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_msgs</text>
-<text text-anchor="start" x="3754.5" y="-317.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-317.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_navigation</text>
-<text text-anchor="start" x="3754.5" y="-309.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-309.6" font-family="Times,serif" font-style="italic" font-size="8.00">voice_control</text>
-<text text-anchor="start" x="3754.5" y="-301.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3759.5" y="-301.6" font-family="Times,serif" font-style="italic" font-size="8.00">ydlidar_ros2_driver</text>
-<text text-anchor="start" x="3794" y="-293.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node42"><a xlink:href="https://github.com/LCAS/limo_ros2.git" xlink:title="externals dependencies: ament_index_cpp, ament_lint_auto, ament_lint_common, builtin_interfaces, cartographer, cartographer_ros, class_loader, cv_bridge, gazebo_plugins, gazebo_ros, geometry_msgs, image_geometry, image_publisher, image_transport, joint_state_publisher, joint_state_publisher_gui, nav2_amcl, nav2_behaviors, nav2_bt_navigator, nav2_controller, nav2_lifecycle_manager, nav2_map_server, nav2_planner, nav2_waypoint_follower, nav_msgs, rclcpp, rclcpp_components, rclpy, rosidl_default_generators, rosidl_default_runtime, rviz2, sensor_msgs, std_msgs, std_srvs, teleop_twist_keyboard, tf2, tf2_msgs, tf2_ros, tf2_sensor_msgs, visualization_msgs, xacro">
+<polygon fill="none" stroke="#aa0000" points="3843.5,-397 3840.5,-401 3819.5,-401 3816.5,-397 3745.5,-397 3745.5,-287 3843.5,-287 3843.5,-397"/>
+<text text-anchor="start" x="3753.5" y="-382.8" font-family="Times,serif" font-weight="bold" font-size="14.00">limo_ros2</text>
+<text text-anchor="start" x="3753.5" y="-373.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-373.6" font-family="Times,serif" font-style="italic" font-size="8.00">astra_camera</text>
+<text text-anchor="start" x="3753.5" y="-365.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-365.6" font-family="Times,serif" font-style="italic" font-size="8.00">astra_camera_msgs</text>
+<text text-anchor="start" x="3753.5" y="-357.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-357.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_base</text>
+<text text-anchor="start" x="3753.5" y="-349.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-349.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_bringup</text>
+<text text-anchor="start" x="3753.5" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_description</text>
+<text text-anchor="start" x="3753.5" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_gazebosim</text>
+<text text-anchor="start" x="3753.5" y="-325.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-325.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_msgs</text>
+<text text-anchor="start" x="3753.5" y="-317.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-317.6" font-family="Times,serif" font-style="italic" font-size="8.00">limo_navigation</text>
+<text text-anchor="start" x="3753.5" y="-309.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-309.6" font-family="Times,serif" font-style="italic" font-size="8.00">voice_control</text>
+<text text-anchor="start" x="3753.5" y="-301.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3758.5" y="-301.6" font-family="Times,serif" font-style="italic" font-size="8.00">ydlidar_ros2_driver</text>
+<text text-anchor="start" x="3793" y="-293.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -923,108 +935,108 @@
 <g id="edge35" class="edge">
 <title>lcas_teaching&#45;&gt;limo_ros2</title>
 <g id="a_edge35"><a xlink:href="https://github.com/LCAS/limo_ros2.git" xlink:title="&quot;lcas_teaching&quot; requires:&#10; &#160;limo_ros2">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M3795.5,-460.92C3795.5,-445.88 3795.5,-426.24 3795.5,-407.32"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="3799,-407.22 3795.5,-397.22 3792,-407.22 3799,-407.22"/>
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M3794.5,-460.92C3794.5,-445.88 3794.5,-426.24 3794.5,-407.32"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="3798,-407.22 3794.5,-397.22 3791,-407.22 3798,-407.22"/>
 </a>
 </g>
 </g>
 <!-- livox_gazebo -->
-<g id="node42" class="node">
+<g id="node43" class="node">
 <title>livox_gazebo</title>
-<g id="a_node42"><a xlink:href="https://github.com/LCAS/livox_laser_simulation_RO2.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="4005.5,-507 4002.5,-511 3981.5,-511 3978.5,-507 3891.5,-507 3891.5,-469 4005.5,-469 4005.5,-507"/>
-<text text-anchor="start" x="3899.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">livox_gazebo</text>
-<text text-anchor="start" x="3899.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="3904.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2_livox_simulation</text>
-<text text-anchor="start" x="3947" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node43"><a xlink:href="https://github.com/LCAS/livox_laser_simulation_RO2.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="4004.5,-507 4001.5,-511 3980.5,-511 3977.5,-507 3890.5,-507 3890.5,-469 4004.5,-469 4004.5,-507"/>
+<text text-anchor="start" x="3898.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">livox_gazebo</text>
+<text text-anchor="start" x="3898.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="3903.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">ros2_livox_simulation</text>
+<text text-anchor="start" x="3946" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- meshroom_CLI -->
-<g id="node43" class="node">
+<g id="node44" class="node">
 <title>meshroom_CLI</title>
-<g id="a_node43"><a xlink:href="https://github.com/LCAS/meshroom_CLI.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="4149,-506 4146,-510 4125,-510 4122,-506 4024,-506 4024,-470 4149,-470 4149,-506"/>
-<text text-anchor="start" x="4032" y="-488.8" font-family="Times,serif" font-weight="bold" font-size="14.00">meshroom_cli</text>
-<text text-anchor="start" x="4085" y="-479.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node44"><a xlink:href="https://github.com/LCAS/meshroom_CLI.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="4148,-506 4145,-510 4124,-510 4121,-506 4023,-506 4023,-470 4148,-470 4148,-506"/>
+<text text-anchor="start" x="4031" y="-488.8" font-family="Times,serif" font-weight="bold" font-size="14.00">meshroom_cli</text>
+<text text-anchor="start" x="4084" y="-479.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- moveit2_commander_recorder -->
-<g id="node44" class="node">
+<g id="node45" class="node">
 <title>moveit2_commander_recorder</title>
-<g id="a_node44"><a xlink:href="https://github.com/LCAS/moveit2_commander_recorder.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="4421.5,-507 4418.5,-511 4397.5,-511 4394.5,-507 4167.5,-507 4167.5,-469 4421.5,-469 4421.5,-507"/>
-<text text-anchor="start" x="4175.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">moveit2_commander_recorder</text>
-<text text-anchor="start" x="4175.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4180.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">moveit2_commander_recorder</text>
-<text text-anchor="start" x="4293" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node45"><a xlink:href="https://github.com/LCAS/moveit2_commander_recorder.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="4420.5,-507 4417.5,-511 4396.5,-511 4393.5,-507 4166.5,-507 4166.5,-469 4420.5,-469 4420.5,-507"/>
+<text text-anchor="start" x="4174.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">moveit2_commander_recorder</text>
+<text text-anchor="start" x="4174.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4179.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">moveit2_commander_recorder</text>
+<text text-anchor="start" x="4292" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- mqtt_ros2 -->
-<g id="node45" class="node">
+<g id="node46" class="node">
 <title>mqtt_ros2</title>
-<g id="a_node45"><a xlink:href="https://github.com/amieo-ra/mqtt_ros2" xlink:title="externals dependencies: ament_cmake, builtin_interfaces, diagnostic_msgs, geometry_msgs, rosidl_default_runtime, sensor_msgs, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="4535.5,-507 4532.5,-511 4511.5,-511 4508.5,-507 4439.5,-507 4439.5,-469 4535.5,-469 4535.5,-507"/>
-<text text-anchor="start" x="4447.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">mqtt_ros2</text>
-<text text-anchor="start" x="4447.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4452.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">mqtt_ros2</text>
-<text text-anchor="start" x="4486" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node46"><a xlink:href="https://github.com/amieo-ra/mqtt_ros2" xlink:title="externals dependencies: ament_cmake, builtin_interfaces, diagnostic_msgs, geometry_msgs, rosidl_default_runtime, sensor_msgs, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="4534.5,-507 4531.5,-511 4510.5,-511 4507.5,-507 4438.5,-507 4438.5,-469 4534.5,-469 4534.5,-507"/>
+<text text-anchor="start" x="4446.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">mqtt_ros2</text>
+<text text-anchor="start" x="4446.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4451.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">mqtt_ros2</text>
+<text text-anchor="start" x="4485" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- rasberry_coordination -->
-<g id="node46" class="node">
+<g id="node47" class="node">
 <title>rasberry_coordination</title>
-<g id="a_node46"><a xlink:href="https://github.com/amieo-ra/rasberry_coordination" xlink:title="externals dependencies: builtin_interfaces, geometry_msgs, rosidl_default_runtime, sensor_msgs, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="4743.5,-507 4740.5,-511 4719.5,-511 4716.5,-507 4553.5,-507 4553.5,-469 4743.5,-469 4743.5,-507"/>
-<text text-anchor="start" x="4561.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rasberry_coordination</text>
-<text text-anchor="start" x="4561.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4566.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_coordination</text>
-<text text-anchor="start" x="4647" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node47"><a xlink:href="https://github.com/amieo-ra/rasberry_coordination" xlink:title="externals dependencies: builtin_interfaces, geometry_msgs, rosidl_default_runtime, sensor_msgs, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="4742.5,-507 4739.5,-511 4718.5,-511 4715.5,-507 4552.5,-507 4552.5,-469 4742.5,-469 4742.5,-507"/>
+<text text-anchor="start" x="4560.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rasberry_coordination</text>
+<text text-anchor="start" x="4560.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4565.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">rasberry_coordination</text>
+<text text-anchor="start" x="4646" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- ros2_param_dumper -->
-<g id="node47" class="node">
+<g id="node48" class="node">
 <title>ros2_param_dumper</title>
-<g id="a_node47"><a xlink:href="https://github.com/marc-hanheide/ros2_param_dumper.git" xlink:title="externals dependencies: rcl_interfaces, rclpy, rclpy_message_converter">
-<polygon fill="none" stroke="#aa0000" points="4937.5,-507 4934.5,-511 4913.5,-511 4910.5,-507 4761.5,-507 4761.5,-469 4937.5,-469 4937.5,-507"/>
-<text text-anchor="start" x="4769.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ros2_param_dumper</text>
-<text text-anchor="start" x="4769.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4774.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">param_inspector</text>
-<text text-anchor="start" x="4848" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node48"><a xlink:href="https://github.com/marc-hanheide/ros2_param_dumper.git" xlink:title="externals dependencies: rcl_interfaces, rclpy, rclpy_message_converter">
+<polygon fill="none" stroke="#aa0000" points="4936.5,-507 4933.5,-511 4912.5,-511 4909.5,-507 4760.5,-507 4760.5,-469 4936.5,-469 4936.5,-507"/>
+<text text-anchor="start" x="4768.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ros2_param_dumper</text>
+<text text-anchor="start" x="4768.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4773.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">param_inspector</text>
+<text text-anchor="start" x="4847" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- ros2_zed_multi_camera -->
-<g id="node48" class="node">
+<g id="node49" class="node">
 <title>ros2_zed_multi_camera</title>
-<g id="a_node48"><a xlink:href="https://github.com/LCAS/ros2_zed_multi_camera.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="5155,-507 5152,-511 5131,-511 5128,-507 4956,-507 4956,-469 5155,-469 5155,-507"/>
-<text text-anchor="start" x="4964" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ros2_zed_multi_camera</text>
-<text text-anchor="start" x="4964" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4969" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_multi_camera</text>
-<text text-anchor="start" x="5054" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node49"><a xlink:href="https://github.com/LCAS/ros2_zed_multi_camera.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="5154,-507 5151,-511 5130,-511 5127,-507 4955,-507 4955,-469 5154,-469 5154,-507"/>
+<text text-anchor="start" x="4963" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">ros2_zed_multi_camera</text>
+<text text-anchor="start" x="4963" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4968" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_multi_camera</text>
+<text text-anchor="start" x="5053" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- zed_ros2_wrapper -->
-<g id="node49" class="node">
+<g id="node50" class="node">
 <title>zed_ros2_wrapper</title>
-<g id="a_node49"><a xlink:href="https://github.com/LCAS/zed-ros2-wrapper.git" xlink:title="externals dependencies: builtin_interfaces, diagnostic_msgs, diagnostic_updater, geographic_msgs, geometry_msgs, image_transport, launch_ros, nav_msgs, nmea_msgs, rclcpp, rclcpp_components, rcutils, robot_localization, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, shape_msgs, std_msgs, std_srvs, stereo_msgs, tf2, tf2_geometry_msgs, tf2_ros, visualization_msgs, xacro">
-<polygon fill="none" stroke="#aa0000" points="5133.5,-373 5130.5,-377 5109.5,-377 5106.5,-373 4977.5,-373 4977.5,-311 5133.5,-311 5133.5,-373"/>
-<text text-anchor="start" x="4985.5" y="-358.8" font-family="Times,serif" font-weight="bold" font-size="14.00">zed_ros2_wrapper</text>
-<text text-anchor="start" x="4985.5" y="-349.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4990.5" y="-349.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_components</text>
-<text text-anchor="start" x="4985.5" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4990.5" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_interfaces</text>
-<text text-anchor="start" x="4985.5" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4990.5" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_ros2</text>
-<text text-anchor="start" x="4985.5" y="-325.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="4990.5" y="-325.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_wrapper</text>
-<text text-anchor="start" x="5054" y="-317.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node50"><a xlink:href="https://github.com/LCAS/zed-ros2-wrapper.git" xlink:title="externals dependencies: builtin_interfaces, diagnostic_msgs, diagnostic_updater, geographic_msgs, geometry_msgs, image_transport, launch_ros, nav_msgs, nmea_msgs, rclcpp, rclcpp_components, rcutils, robot_localization, rosidl_default_generators, rosidl_default_runtime, sensor_msgs, shape_msgs, std_msgs, std_srvs, stereo_msgs, tf2, tf2_geometry_msgs, tf2_ros, visualization_msgs, xacro">
+<polygon fill="none" stroke="#aa0000" points="5132.5,-373 5129.5,-377 5108.5,-377 5105.5,-373 4976.5,-373 4976.5,-311 5132.5,-311 5132.5,-373"/>
+<text text-anchor="start" x="4984.5" y="-358.8" font-family="Times,serif" font-weight="bold" font-size="14.00">zed_ros2_wrapper</text>
+<text text-anchor="start" x="4984.5" y="-349.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4989.5" y="-349.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_components</text>
+<text text-anchor="start" x="4984.5" y="-341.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4989.5" y="-341.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_interfaces</text>
+<text text-anchor="start" x="4984.5" y="-333.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4989.5" y="-333.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_ros2</text>
+<text text-anchor="start" x="4984.5" y="-325.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="4989.5" y="-325.6" font-family="Times,serif" font-style="italic" font-size="8.00">zed_wrapper</text>
+<text text-anchor="start" x="5053" y="-317.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
@@ -1032,70 +1044,70 @@
 <g id="edge36" class="edge">
 <title>ros2_zed_multi_camera&#45;&gt;zed_ros2_wrapper</title>
 <g id="a_edge36"><a xlink:href="https://github.com/LCAS/zed-ros2-wrapper.git" xlink:title="&quot;ros2_zed_multi_camera&quot; requires:&#10; &#160;zed_ros2_wrapper">
-<path fill="none" stroke="#aa0000" stroke-width="2" d="M5055.5,-468.76C5055.5,-447.42 5055.5,-411.44 5055.5,-383.42"/>
-<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="5059,-383.12 5055.5,-373.12 5052,-383.12 5059,-383.12"/>
+<path fill="none" stroke="#aa0000" stroke-width="2" d="M5054.5,-468.76C5054.5,-447.42 5054.5,-411.44 5054.5,-383.42"/>
+<polygon fill="#aa0000" stroke="#aa0000" stroke-width="2" points="5058,-383.12 5054.5,-373.12 5051,-383.12 5058,-383.12"/>
 </a>
 </g>
 </g>
 <!-- rviz_2d_overlay_plugins -->
-<g id="node50" class="node">
+<g id="node51" class="node">
 <title>rviz_2d_overlay_plugins</title>
-<g id="a_node50"><a xlink:href="https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins.git" xlink:title="externals dependencies: boost, rosidl_default_runtime, rviz_common, rviz_ogre_vendor, rviz_rendering, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="5374,-511 5371,-515 5350,-515 5347,-511 5173,-511 5173,-465 5374,-465 5374,-511"/>
-<text text-anchor="start" x="5181" y="-496.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rviz_2d_overlay_plugins</text>
-<text text-anchor="start" x="5181" y="-487.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="5186" y="-487.6" font-family="Times,serif" font-style="italic" font-size="8.00">rviz_2d_overlay_msgs</text>
-<text text-anchor="start" x="5181" y="-479.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="5186" y="-479.6" font-family="Times,serif" font-style="italic" font-size="8.00">rviz_2d_overlay_plugins</text>
-<text text-anchor="start" x="5272" y="-471.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node51"><a xlink:href="https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins.git" xlink:title="externals dependencies: boost, rosidl_default_runtime, rviz_common, rviz_ogre_vendor, rviz_rendering, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="5373,-511 5370,-515 5349,-515 5346,-511 5172,-511 5172,-465 5373,-465 5373,-511"/>
+<text text-anchor="start" x="5180" y="-496.8" font-family="Times,serif" font-weight="bold" font-size="14.00">rviz_2d_overlay_plugins</text>
+<text text-anchor="start" x="5180" y="-487.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="5185" y="-487.6" font-family="Times,serif" font-style="italic" font-size="8.00">rviz_2d_overlay_msgs</text>
+<text text-anchor="start" x="5180" y="-479.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="5185" y="-479.6" font-family="Times,serif" font-style="italic" font-size="8.00">rviz_2d_overlay_plugins</text>
+<text text-anchor="start" x="5271" y="-471.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- sandbox -->
-<g id="node51" class="node">
+<g id="node52" class="node">
 <title>sandbox</title>
-<g id="a_node51"><a xlink:href="https://github.com/LCAS/sandbox.git" xlink:title="externals dependencies: ament_cmake, rosidl_default_generators, rosidl_default_runtime, std_msgs">
-<polygon fill="none" stroke="#00aa00" points="5476.5,-507 5473.5,-511 5452.5,-511 5449.5,-507 5392.5,-507 5392.5,-469 5476.5,-469 5476.5,-507"/>
-<text text-anchor="start" x="5400.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">sandbox</text>
-<text text-anchor="start" x="5400.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="5405.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">colcon_test_pkg</text>
-<text text-anchor="start" x="5433" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node52"><a xlink:href="https://github.com/LCAS/sandbox.git" xlink:title="externals dependencies: ament_cmake, rosidl_default_generators, rosidl_default_runtime, std_msgs">
+<polygon fill="none" stroke="#00aa00" points="5475.5,-507 5472.5,-511 5451.5,-511 5448.5,-507 5391.5,-507 5391.5,-469 5475.5,-469 5475.5,-507"/>
+<text text-anchor="start" x="5399.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">sandbox</text>
+<text text-anchor="start" x="5399.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="5404.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">colcon_test_pkg</text>
+<text text-anchor="start" x="5432" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- teach_repeat -->
-<g id="node52" class="node">
+<g id="node53" class="node">
 <title>teach_repeat</title>
-<g id="a_node52"><a xlink:href="https://github.com/LCAS/teach_repeat.git" xlink:title="externals dependencies: action_msgs, cv_bridge, geometry_msgs, nav_msgs, opencv, rosidl_default_runtime, sensor_msgs, std_msgs">
-<polygon fill="none" stroke="#aa0000" points="5612.5,-507 5609.5,-511 5588.5,-511 5585.5,-507 5494.5,-507 5494.5,-469 5612.5,-469 5612.5,-507"/>
-<text text-anchor="start" x="5502.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">teach_repeat</text>
-<text text-anchor="start" x="5502.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="5507.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">teach_repeat</text>
-<text text-anchor="start" x="5552" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node53"><a xlink:href="https://github.com/LCAS/teach_repeat.git" xlink:title="externals dependencies: action_msgs, cv_bridge, geometry_msgs, nav_msgs, opencv, rosidl_default_runtime, sensor_msgs, std_msgs">
+<polygon fill="none" stroke="#aa0000" points="5611.5,-507 5608.5,-511 5587.5,-511 5584.5,-507 5493.5,-507 5493.5,-469 5611.5,-469 5611.5,-507"/>
+<text text-anchor="start" x="5501.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">teach_repeat</text>
+<text text-anchor="start" x="5501.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="5506.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">teach_repeat</text>
+<text text-anchor="start" x="5551" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- teach_repeat_controller_plugin -->
-<g id="node53" class="node">
+<g id="node54" class="node">
 <title>teach_repeat_controller_plugin</title>
-<g id="a_node53"><a xlink:href="https://github.com/LCAS/teach_repeat_controller_plugin.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="5890.5,-507 5887.5,-511 5866.5,-511 5863.5,-507 5630.5,-507 5630.5,-469 5890.5,-469 5890.5,-507"/>
-<text text-anchor="start" x="5638.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">teach_repeat_controller_plugin</text>
-<text text-anchor="start" x="5638.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="5643.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">nav2_teach_repeat_controller</text>
-<text text-anchor="start" x="5759" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node54"><a xlink:href="https://github.com/LCAS/teach_repeat_controller_plugin.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="5889.5,-507 5886.5,-511 5865.5,-511 5862.5,-507 5629.5,-507 5629.5,-469 5889.5,-469 5889.5,-507"/>
+<text text-anchor="start" x="5637.5" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">teach_repeat_controller_plugin</text>
+<text text-anchor="start" x="5637.5" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="5642.5" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">nav2_teach_repeat_controller</text>
+<text text-anchor="start" x="5758" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
 <!-- viewpoint_generator -->
-<g id="node54" class="node">
+<g id="node55" class="node">
 <title>viewpoint_generator</title>
-<g id="a_node54"><a xlink:href="https://github.com/LCAS/viewpoint_generator.git" xlink:title="externals dependencies: ">
-<polygon fill="none" stroke="#aa0000" points="6086,-507 6083,-511 6062,-511 6059,-507 5909,-507 5909,-469 6086,-469 6086,-507"/>
-<text text-anchor="start" x="5917" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">viewpoint_generator</text>
-<text text-anchor="start" x="5917" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
-<text text-anchor="start" x="5922" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">viewpoint_generator</text>
-<text text-anchor="start" x="5996" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
+<g id="a_node55"><a xlink:href="https://github.com/LCAS/viewpoint_generator.git" xlink:title="externals dependencies: ">
+<polygon fill="none" stroke="#aa0000" points="6085,-507 6082,-511 6061,-511 6058,-507 5908,-507 5908,-469 6085,-469 6085,-507"/>
+<text text-anchor="start" x="5916" y="-492.8" font-family="Times,serif" font-weight="bold" font-size="14.00">viewpoint_generator</text>
+<text text-anchor="start" x="5916" y="-483.6" font-family="Times,serif" font-size="8.00"> &#160;</text>
+<text text-anchor="start" x="5921" y="-483.6" font-family="Times,serif" font-style="italic" font-size="8.00">viewpoint_generator</text>
+<text text-anchor="start" x="5995" y="-475.6" font-family="Times,serif" font-size="8.00"> </text>
 </a>
 </g>
 </g>
